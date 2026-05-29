@@ -1,64 +1,99 @@
-# Astro Starter Kit: Blog
+# Lonetrail
 
-```sh
-npm create astro@latest -- --template blog
+<p align="center">
+  <img src="public/og.webp" alt="Lonetrail" width="100%">
+</p>
+
+![Astro](https://img.shields.io/badge/Astro-6.3-FF5D01?style=for-the-badge&logo=astro&logoColor=white)
+![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind-4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
+
+![Astro](https://img.shields.io/badge/Astro-6.3-FF5D01?logo=astro&logoColor=white)
+![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-4-06B6D4?logo=tailwindcss&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)
+![License](https://img.shields.io/badge/license-MIT-green)
+
+极简 Astro 博客模板。YAML 全配置驱动，开箱即用。
+
+## 功能
+
+- **Astro v6** — Island 架构，零 JS 默认输出
+- **React 19** — 按需交互组件
+- **Tailwind CSS 4** — 原子化样式
+- **全文归档** — 可搜索的文章列表
+- **分类与标签** — 基于分类法的组织方式
+- **专题系列** — 将文章归入系列
+- **多语言** — 简体中文、繁体中文、英文
+- **KaTeX** — 数学公式渲染
+- **Mermaid** — 图表支持
+- **代码高亮** — 带主题的语法着色
+- **PostHog 统计** — 可选，可配置
+- **RSS / Atom / Sitemap** — 自动生成
+- **深色模式** — 内置主题切换
+- **响应式** — 移动优先，桌面优化
+
+## 快速开始
+
+```bash
+pnpm install
+pnpm dev       # http://localhost:4321
+pnpm build     # 输出: dist/
 ```
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+## 配置
 
-Features:
+所有站点设置在 `src/site.yml`：
 
-- ✅ Minimal styling (make it your own!)
-- ✅ 100/100 Lighthouse performance
-- ✅ SEO-friendly with canonical URLs and Open Graph data
-- ✅ Sitemap support
-- ✅ RSS Feed support
-- ✅ Markdown & MDX support
-
-## 🚀 Project Structure
-
-Inside of your Astro project, you'll see the following folders and files:
-
-```text
-├── public/
-├── src/
-│   ├── assets/
-│   ├── components/
-│   ├── content/
-│   ├── layouts/
-│   └── pages/
-├── astro.config.mjs
-├── README.md
-├── package.json
-└── tsconfig.json
+```yaml
+site:
+  title: "你的博客"
+  subtitle: "记录你的想法"
+  url: "https://your-site.com"
+  author: "你的名字"
 ```
 
-Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
+功能开关：
 
-There's nothing special about `src/components/`, but that's where we like to put any Astro/React/Vue/Svelte/Preact components.
+```yaml
+features:
+  comments: false   # 评论区
+  donate: false     # 捐赠按钮
+  series: true      # 专题系列
+```
 
-The `src/content/` directory contains "collections" of related Markdown and MDX documents. Use `getCollection()` to retrieve posts from `src/content/blog/`, and type-check your frontmatter using an optional schema. See [Astro's Content Collections docs](https://docs.astro.build/en/guides/content-collections/) to learn more.
+## 添加内容
 
-Any static assets, like images, can be placed in the `public/` directory.
+在 `src/content/posts/` 下创建文章：
 
-## 🧞 Commands
+```markdown
+---
+title: "第一篇文章"
+published: 2025-01-01
+tags: ["astro", "博客"]
+category: "技术"
+---
 
-All commands are run from the root of the project, from a terminal:
+内容...
+```
 
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
+其他内容类型：
+- `src/content/seri/` — 专题系列
+- `src/content/spec/` — 独立页面（关于等）
+- `src/data/links.yml` — 友链
+- `src/data/essays.yml` — 微记录
+- `src/data/photos.yml` — 相册
 
-## 👀 Want to learn more?
+## 部署
 
-Check out [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+```bash
+pnpm build     # 生成 dist/
+```
 
-## Credit
+纯静态输出，可部署到 Cloudflare Pages、Vercel、Netlify 或任意静态托管服务。
 
-This theme is based off of the lovely [Bear Blog](https://github.com/HermanMartinus/bearblog/).
-# my-blog
+## 许可
+
+MIT — 自由使用，无需署名。

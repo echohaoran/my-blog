@@ -1,0 +1,136 @@
+# ============================================================
+# EchoSpace 站点配置文件
+# 修改此文件即可自定义整个站点，无需改动代码
+# ============================================================
+
+# ---------- 站点基本信息 ----------
+site:
+  title: "Echo's blog"
+          # 站点标题，显示在浏览器标签页和页面头部
+  subtitle: "Echo's blog"
+          # 站点副标题，显示在首页和 SEO 描述中
+  url: "https://echohaoran.github.io/my-blog"
+          # 站点完整 URL，用于生成 RSS、Sitemap、OG 标签等
+  lang: "zh_CN"
+          # 站点语言，决定界面文字语言（zh_CN=中文，en=英文）
+  author: "HaoRan"
+          # 作者名称，用于 RSS 和 SEO 元数据
+  email: "echohaoran@gmail.com"
+          # 作者邮箱，用于 RSS feed
+  favicon: "/images/icon.gif"
+          # 网站图标，显示在浏览器标签页上（路径相对于 public/ 目录）
+  banner: "/images/06.png"
+          # 首页顶部横幅图片，留空则不显示（路径相对于 public/ 目录）
+  og_image: "/images/06.png"
+          # 社交分享时的默认预览图（OG = Open Graph），路径相对于 public/ 目录
+
+# ---------- 个人信息（侧边栏） ----------
+profile:
+  avatar: "/images/icon.gif"
+          # 侧边栏头像图片，路径相对于 public/ 目录
+  name: "Echo HaoRan"
+          # 侧边栏显示的名字
+  bio: "大师，要怀着一颗学徒的心"
+          # 侧边栏个人简介，一句话介绍自己
+  links:
+          # 侧边栏社交链接列表，可以添加多个
+    - name: "GitHub"
+      url: "https://github.com/echohaoran"
+    - name: "Docs"
+      url: "https://github.com/ChongxiSama/Lonetrail#readme"
+    - name: "主题目录"
+      url: "https://astro.build/themes/"
+
+# ---------- 导航栏 ----------
+nav:
+          # 页面顶部/侧边栏的导航链接，可以增删或改名
+          # 左侧为显示名称，右侧为链接路径
+  - Home: "/"
+  - Archive: "/archive/"
+  - series : "/seri/"
+  - links: "/links/"
+  - about: "/about/"
+
+# ---------- 功能开关 ----------
+features:
+          # 控制各个功能模块的开启/关闭，true=开启，false=关闭
+  breadcrumb: true
+          # 面包屑导航（页面顶部的路径指示，如：首页 > 分类 > 文章）
+  comments: true
+          # 文章评论功能
+  search: true
+          # 搜索功能
+
+# ---------- Giscus 评论 ----------
+giscus:
+  repo: "echohaoran/my-blog"
+          # GitHub 仓库，格式：用户名/仓库名
+  repo_id: "R_kgDOSrWSdA"
+          # 仓库 ID，从 giscus.app 获取
+  category: "General"
+          # Discussions 分类名称
+  category_id: "DIC_kwDOSrWSdM4C-Ft6"
+          # 分类 ID，从 giscus.app 获取
+  mapping: "pathname"
+          # 页面与 Discussion 的映射方式：pathname（按路径）、url、title 等
+  theme: "preferred_color_scheme"
+          # 主题：preferred_color_scheme（跟随系统）、dark、light 等
+  donate: false
+          # 打赏/赞助功能
+  rss_feed: true
+          # RSS 订阅源（/rss.xml），方便读者通过阅读器订阅
+  sitemap: false
+          # 站点地图（sitemap.xml），帮助搜索引擎索引你的网站
+  related_posts: true
+          # 文章底部的"相关文章"推荐
+  series: true
+          # 系列/专题功能（可将多篇文章归入一个系列）
+          # 设为 false 后，文章页和导航栏中的系列入口都会隐藏
+  links: false
+          # 友链页面功能
+          # 设为 false 后，导航栏中的友链入口会隐藏
+  license: true
+          # 文章版权声明（显示在每篇文章底部）
+
+# ---------- SEO（搜索引擎优化） ----------
+seo:
+  enable_json_ld: false
+          # JSON-LD 结构化数据，帮助搜索引擎理解页面内容
+  breadcrumb: true
+          # 面包屑的结构化数据标记
+  keywords: "echo, blog, hermes, openclaw, agent, dify"
+          # 站点全局关键词，用于 meta 标签，多个关键词用逗号分隔
+  same_as: []
+          # 社交媒体身份关联（JSON-LD sameAs），如 Twitter、GitHub 链接
+
+# ---------- 第三方服务 ----------
+services:
+  posthog:
+          # PostHog 网站分析服务（类似 Google Analytics），留空则不启用
+    api_key: ""
+    api_host: ""
+  webmention:
+          # Webmention 社交互动协议，留空则不启用
+    url: ""
+  blogsclub:
+          # BlogsClub 博客聚合平台，留空则不启用
+    badge_url: ""
+  issue_tracker:
+          # 问题追踪器，用于在文章底部显示"报告问题"链接
+    url: ""
+
+# ---------- 安全 ----------
+trusted_domains:
+          # 外链跳转信任域名白名单，访问这些域名不会弹出安全确认页
+  - "echohaoran.github.io"
+
+# ---------- 版权信息 ----------
+copyright:
+  text: "By Echo HaoRan"
+          # 版权声明文字
+  site_name: "EchoSpace"
+          # 版权中的站点名称
+  license: "MIT"
+          # 内容许可协议名称（如 MIT、CC BY-NC-SA 4.0）
+  license_url: "https://opensource.org/licenses/MIT"
+          # 许可协议的详细说明链接
