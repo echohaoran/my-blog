@@ -9,7 +9,7 @@ site:
           # 站点标题，显示在浏览器标签页和页面头部
   subtitle: "Echo's blog"
           # 站点副标题，显示在首页和 SEO 描述中
-  url: "https://echohaoran.github.io/my-blog"
+  url: "https://blog.echohaoran.top"
           # 站点完整 URL，用于生成 RSS、Sitemap、OG 标签等
   lang: "zh_CN"
           # 站点语言，决定界面文字语言（zh_CN=中文，en=英文）

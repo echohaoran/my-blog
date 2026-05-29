@@ -5,7 +5,7 @@
     "category": "Dify平台",
     "published": "2026-05-29",
     "excerpt": "Dify API 集成完整指南 概述 Dify 的 API 让你将 AI 能力集成到现有应用程序中，而无需从零开始构建 AI 基础设施。你可以获得大型语言模型的全部功能，同时拥有创建自定义用户体验的灵活性。 为什么使用 Dify API 核心优势 优势 说明 跳过后端复杂性 直接从前端应用访问 LLM 能力，无需管理 AI 基础设施 可视化应用管理 可视化设计和更新 AI 行为——更改会立即同步到",
-    "url": "/my-blog/posts/Dify-API集成完整指南/"
+    "url": "/posts/Dify-API集成完整指南/"
   },
   {
     "slug": "Nextcloud搭建",
@@ -13,7 +13,7 @@
     "category": "办公协作",
     "published": "2026-05-18",
     "excerpt": "本文详解NextCloud的部署配置，打造功能完善的私有云存储服务。 前言 百度网盘限速、iCloud空间贵、Google Drive国内用不了... 不如自建一个私有云盘： 数据完全自己掌控 不限速、不限容量 功能比网盘还多 NextCloud是最流行的开源私有云方案。 NextCloud简介 功能特点 diff 核心功能： 文件存储与同步 多设备同步 文件分享 版本历史 扩展功能： 在线Off",
-    "url": "/my-blog/posts/Nextcloud搭建/"
+    "url": "/posts/Nextcloud搭建/"
   },
   {
     "slug": "机场自部署",
@@ -21,7 +21,7 @@
     "category": "网络与安全",
     "published": "2026-05-18",
     "excerpt": "机场自部署 本文记录如何利用 Docker 在境外服务器（香港）部署 Xray + VLESS + WebSocket + TLS 代理服务，配合 Nginx 反向代理实现流量伪装，并通过 Clash 客户端连接使用。 部署架构 ┌─────────────────────────────────────────────────────────────┐ │ 用户设备 │ │ (Clash / F",
-    "url": "/my-blog/posts/机场自部署/"
+    "url": "/posts/机场自部署/"
   },
   {
     "slug": "AnduinOS让Windows用户无痛转型Linux",
@@ -29,7 +29,7 @@
     "category": "操作系统体验",
     "published": "2026-04-08",
     "excerpt": "Linux发行版AnduinOS让Windows用户无痛转型Linux 大家好，我是Echo。 很多人一听linux就想到密密麻麻的命令搞得头都大，又听那些使用过linux的人说系统容易滚炸。但我今天我推荐这个AnduinOS，简直就是想要尝试Linux的小白福音，安装简单，界面友好，日常使用几乎完全可以丢掉终端，真正做到了“Windows用户无痛转型”。 AnduinOS 是一个基于 Ubunt",
-    "url": "/my-blog/posts/AnduinOS让Windows用户无痛转型Linux/"
+    "url": "/posts/AnduinOS让Windows用户无痛转型Linux/"
   },
   {
     "slug": "Anthropic起诉美国政府",
@@ -37,7 +37,7 @@
     "category": "资讯",
     "published": "2026-04-08",
     "excerpt": "Anthropic起诉美国政府：因坚守AI安全底线而遭\"报复\" 当AI公司开始对军事应用说\"不\"，美国政府会用怎样的手段回应？Anthropic用一场诉讼给出了答案。 被\"拉黑\"的来龙去脉 3月初，美国国防部将AI公司Anthropic正式列入\"供应链风险\"名单，同时特朗普总统下令所有政府机构在六个月内停止使用Anthropic的技术产品。这一决定引发了罕见的跨党派争议——一家美国本土AI公司，仅",
-    "url": "/my-blog/posts/Anthropic起诉美国政府/"
+    "url": "/posts/Anthropic起诉美国政府/"
   },
   {
     "slug": "Bitwarden免费密码自托管管理器",
@@ -45,7 +45,7 @@
     "category": "密码与管理",
     "published": "2026-04-08",
     "excerpt": "今天推荐的软件是Bitwarden，一款开源安全的自部署密码管理工具。 为什么要自建密码管理器？ 1. 省钱：类似于1password这种全平台软件价格很贵。 2. 全平台同步：各个手机品牌，不同的浏览器都有自己的密码管理，要么是不能全平台同步，要么就是不能所有软件都可以调用。 3. 隐私保护：除了自己搭建的密码管理器，其他所有的密码管理都是存在云端，有很大的安全风险。 4. 无限制：没有设备限制",
-    "url": "/my-blog/posts/Bitwarden免费密码自托管管理器/"
+    "url": "/posts/Bitwarden免费密码自托管管理器/"
   },
   {
     "slug": "Bluesky推出AI应用Attie",
@@ -53,7 +53,7 @@
     "category": "资讯",
     "published": "2026-04-08",
     "excerpt": "Bluesky推出AI应用Attie：用自然语言构建个性化信息流 采集时间： 2026年03月29日 08:00（周日） 核心产品 Attie — Bluesky团队推出的全新独立AI应用 定位：AI助手，让用户通过自然语言指令构建个性化社交信息流、推荐帖子和内容 底层模型：基于 Anthropic 的 Claude 协议基础：运行在 Bluesky 开放社交协议 atproto（Atmosphe",
-    "url": "/my-blog/posts/Bluesky推出AI应用Attie/"
+    "url": "/posts/Bluesky推出AI应用Attie/"
   },
   {
     "slug": "CSS学习",
@@ -61,7 +61,7 @@
     "category": "前端学习",
     "published": "2026-04-08",
     "excerpt": "语法规范: 语法: h1 {color:red; fontsize:25px;}:h1<sup选择器</supcolor:<sup属性</supred:<sup值</sup 需要写在头文件的<style标签内 紧凑格式:h1 {color:red; fontsize:25px;} 展开格式: h1 { color:red; fontsize:25px; } <small都是用小写</small <",
-    "url": "/my-blog/posts/CSS学习/"
+    "url": "/posts/CSS学习/"
   },
   {
     "slug": "ChatGPT5.2独立证明数学猜想",
@@ -69,7 +69,7 @@
     "category": "资讯",
     "published": "2026-04-08",
     "excerpt": "ChatGPT5.2 首次独立证明数学猜想：AI 进入\"原创推理\"时代 原创声明：本文内容综合编译自 AIbase 及布鲁塞尔自由大学（VUB）公开研究成果，原始链接：https://www.aibase.com/news/26710 2026年3月，AI 发展史上又一个里程碑事件诞生：商业大模型首次独立完成了一个数学猜想的证明。 布鲁塞尔自由大学（VUB）发布的一项研究显示，OpenAI 开发的",
-    "url": "/my-blog/posts/ChatGPT5.2独立证明数学猜想/"
+    "url": "/posts/ChatGPT5.2独立证明数学猜想/"
   },
   {
     "slug": "ChatGPT广告六周1亿美元",
@@ -77,7 +77,7 @@
     "category": "资讯",
     "published": "2026-04-08",
     "excerpt": "ChatGPT广告业务六周狂赚1亿美元，即将向全球扩张 采集时间： 2026年03月28日 08:00（周六） 核心数据 指标 数值 广告试点上线时间 2026年1月（美国） 达成1亿美元年化收入时间 不到1个月 达成里程碑总耗时 6周 下一步扩张地区 澳大利亚、新西兰、加拿大 关键特点 用户体验保障： 广告内容与ChatGPT回答完全隔离，绝不干扰AI输出结果 用户与AI的对话绝对私密，不会与营",
-    "url": "/my-blog/posts/ChatGPT广告六周1亿美元/"
+    "url": "/posts/ChatGPT广告六周1亿美元/"
   },
   {
     "slug": "Claude-Code泄露",
@@ -85,7 +85,7 @@
     "category": "资讯",
     "published": "2026-04-08",
     "excerpt": "Anthropic Claude Code源码泄露：一次紧急维权，误伤了8100个无辜仓库 作者：多多来报 日期：20260402 一个Bug，让Claude Code的源码\"裸奔\"了 2026年3月的某一天，AI开发者社区发现了一件大事：Anthropic旗下最受欢迎的产品之一Claude Code的源代码，被意外泄露在了最新版本发布包中。 消息一出，开发者社区沸腾了。Claude Code是A",
-    "url": "/my-blog/posts/Claude-Code泄露/"
+    "url": "/posts/Claude-Code泄露/"
   },
   {
     "slug": "ClaudeCode部署指南",
@@ -93,7 +93,7 @@
     "category": "AI开发工具",
     "published": "2026-04-08",
     "excerpt": "ClaudeCode 部署指南：如何安装并使用第三方模型 本文适合人群：希望在本地使用 Claude Code CLI 工具，并希望通过第三方模型（如 MiniMax）降低使用成本的开发者。 <! more 前言 Claude Code 是 Anthropic 官方推出的命令行交互工具，支持通过终端与 Claude 大模型进行对话。与网页版相比，CLI 工具更适合深度代码开发、自动化任务和工作流集",
-    "url": "/my-blog/posts/ClaudeCode部署指南/"
+    "url": "/posts/ClaudeCode部署指南/"
   },
   {
     "slug": "CoPaw-Agent架构详解",
@@ -101,7 +101,7 @@
     "category": "阿里CoPaw",
     "published": "2026-04-08",
     "excerpt": "CoPaw Agent 架构详解 概述 CoPaw 的 Agent 架构是一个完全模块化的系统，所有核心组件均为解耦模块。这种设计使得 CoPaw 具有高度的可扩展性和可定制性。 Agent 核心架构 架构概览 ┌─────────────────────────────────────────┐ │ 用户交互层 │ │ (多渠道接入：钉钉、飞书、QQ等) │ └──────────────┬──",
-    "url": "/my-blog/posts/CoPaw-Agent架构详解/"
+    "url": "/posts/CoPaw-Agent架构详解/"
   },
   {
     "slug": "CoPaw介绍和核心概念",
@@ -109,7 +109,7 @@
     "category": "阿里CoPaw",
     "published": "2026-04-08",
     "excerpt": "CoPaw 介绍和核心概念 概述 CoPaw（协作个人智能体工作站）是基于 AgentScope 框架构建的开源个人 AI 助手。支持本地或云端部署，连接你常用的聊天应用，运行本地大模型，完全掌控隐私。 CoPaw 是什么 产品定位 CoPaw 是一个协作个人智能体工作站，让你完全掌控你的 AI 助手 —— 从运行的模型到连接的渠道。 核心理念： 一只温暖的小\"爪\"，随时准备帮助你 你的数字生活好",
-    "url": "/my-blog/posts/CoPaw介绍和核心概念/"
+    "url": "/posts/CoPaw介绍和核心概念/"
   },
   {
     "slug": "CoPaw多渠道聊天配置",
@@ -117,7 +117,7 @@
     "category": "阿里CoPaw",
     "published": "2026-04-08",
     "excerpt": "CoPaw 多渠道聊天配置 概述 CoPaw 原生支持多种聊天平台，让你可以在你沟通的任何地方使用 AI。统一的渠道协议确保跨每个连接平台的一致行为和可靠投递。 支持的渠道 渠道 状态 特性 配置难度 钉钉 ✅ 完整支持 企业级、安全 ⭐ 飞书 ✅ 完整支持 企业协作 ⭐⭐ QQ ✅ 完整支持 个人社交 ⭐ Discord ✅ 完整支持 社区交流 ⭐⭐ iMessage ✅ 完整支持 Apple ",
-    "url": "/my-blog/posts/CoPaw多渠道聊天配置/"
+    "url": "/posts/CoPaw多渠道聊天配置/"
   },
   {
     "slug": "CoPaw安装和部署指南",
@@ -125,7 +125,7 @@
     "category": "阿里CoPaw",
     "published": "2026-04-08",
     "excerpt": "CoPaw 安装和部署指南 概述 本指南详细介绍 CoPaw 的各种安装和部署方式，帮助你根据自己的需求选择最适合的方案。 部署方式概览 部署方式 复杂度 适用场景 优势 pip 安装 低 快速上手、开发环境 最快、最简单 一键脚本 低 首次使用、自动配置 自动配置环境 Docker 中 容器化部署、生产环境 隔离性好、易管理 云端部署 中 无本地环境、快速部署 无需本地环境 源码部署 高 自定义",
-    "url": "/my-blog/posts/CoPaw安装和部署指南/"
+    "url": "/posts/CoPaw安装和部署指南/"
   },
   {
     "slug": "CoPaw常见问题解答",
@@ -133,7 +133,7 @@
     "category": "阿里CoPaw",
     "published": "2026-04-08",
     "excerpt": "CoPaw 常见问题解答 概述 本文档收集了 CoPaw 使用过程中常见的问题及其解决方案，帮助你快速定位和解决问题。 安装和配置问题 Q1: pip 安装失败怎么办？ 问题：执行 pip install copaw 时出现错误 解决方案： bash 升级 pip pip install upgrade pip 使用镜像源 pip install copaw i https://pypi.tuna",
-    "url": "/my-blog/posts/CoPaw常见问题解答/"
+    "url": "/posts/CoPaw常见问题解答/"
   },
   {
     "slug": "CoPaw快速入门教程",
@@ -141,7 +141,7 @@
     "category": "阿里CoPaw",
     "published": "2026-04-08",
     "excerpt": "CoPaw 快速入门教程 概述 本教程将带你快速了解如何安装、配置和使用 CoPaw 个人 AI 助手。从零开始，在几分钟内拥有你自己的智能助手。 安装前准备 系统要求 平台 最低要求 推荐配置 macOS macOS 11+ macOS 13+, Apple Silicon M1+ Linux Ubuntu 20.04+ Ubuntu 22.04+, 8GB RAM Windows Window",
-    "url": "/my-blog/posts/CoPaw快速入门教程/"
+    "url": "/posts/CoPaw快速入门教程/"
   },
   {
     "slug": "CoPaw技能系统详解",
@@ -149,7 +149,7 @@
     "category": "阿里CoPaw",
     "published": "2026-04-08",
     "excerpt": "CoPaw 技能系统详解 概述 CoPaw 的技能系统是一个可扩展的插件系统，允许你为 CoPaw 添加各种功能。技能从工作区自动加载，内置定时调度，是一等公民 —— 可发现、可组合、可独立部署。 技能系统概述 什么是技能 技能是 CoPaw 的功能扩展模块，可以为 CoPaw 添加新的能力。 技能特点： 可发现：可以通过 CLI 命令发现和安装 可组合：多个技能可以组合使用 可独立部署：技能可以",
-    "url": "/my-blog/posts/CoPaw技能系统详解/"
+    "url": "/posts/CoPaw技能系统详解/"
   },
   {
     "slug": "CoPaw本地模型配置",
@@ -157,7 +157,7 @@
     "category": "阿里CoPaw",
     "published": "2026-04-08",
     "excerpt": "CoPaw 本地模型配置 概述 CoPaw 支持在本地运行大语言模型，无需 API 密钥，无需云依赖。支持 llama.cpp（跨平台）和 MLX（Apple Silicon）两种本地模型运行方式。 本地模型概述 为什么使用本地模型 优势 说明 完全隐私 数据不上传云端，完全本地处理 无网络依赖 离线运行，无需网络连接 无 API 费用 无需支付 API 调用费用 完全控制 完全掌控模型和行为 数",
-    "url": "/my-blog/posts/CoPaw本地模型配置/"
+    "url": "/posts/CoPaw本地模型配置/"
   },
   {
     "slug": "DJI起诉Insta360专利战",
@@ -165,7 +165,7 @@
     "category": "资讯",
     "published": "2026-04-08",
     "excerpt": "大疆\"先发制人\"：新品发布前三天起诉影石，360无人机市场战火升级 3月23日，中国无人机巨头大疆创新向深圳市中级人民法院提起专利侵权诉讼，指控全景相机和运动相机厂商影石创新（Insta360）侵犯其六项核心专利。这一诉讼发生在DJI即将发布旗下首款360度FPV无人机Avata 360的前三天，被外界解读为\"先发制人\"式的专利布局。 六项专利与360度市场争夺 诉讼涉及大疆持有的六项核心技术专利",
-    "url": "/my-blog/posts/DJI起诉Insta360专利战/"
+    "url": "/posts/DJI起诉Insta360专利战/"
   },
   {
     "slug": "Dify-Agent节点使用指南",
@@ -173,7 +173,7 @@
     "category": "Dify平台",
     "published": "2026-04-08",
     "excerpt": "MySQL PostgreSQL Posts React 技术手册 Dify Agent 节点使用指南 概述 Agent 节点是 Dify 中高度封装的智能单元，具备自主思考和规划能力。你只需要给它设定目标（Goal）并提供工具（Tools），它就能在内部自主地思考、规划、执行任务。 Agent 节点基础 什么是 Agent 节点 Agent 节点是一个高度封装的智能单元，可以： 自主思考任务目标",
-    "url": "/my-blog/posts/Dify-Agent节点使用指南/"
+    "url": "/posts/Dify-Agent节点使用指南/"
   },
   {
     "slug": "Dify介绍和核心概念",
@@ -181,7 +181,7 @@
     "category": "Dify平台",
     "published": "2026-04-08",
     "excerpt": "Git HTTP Kubernetes LLM Ollama Dify 介绍和核心概念 概述 Dify 是一个用于构建 AI 工作流的开源平台。通过在可视化画布上编排 AI 模型、连接数据源、定义处理流程，直接将你的领域知识转化为可运行的软件。Dify 融合了后端即服务（Backend as Service）和 LLMOps 的理念，使开发者可以快速搭建生产级的生成式 AI 应用。 Dify 是什",
-    "url": "/my-blog/posts/Dify介绍和核心概念/"
+    "url": "/posts/Dify介绍和核心概念/"
   },
   {
     "slug": "Dify大语言模型配置",
@@ -189,7 +189,7 @@
     "category": "Dify平台",
     "published": "2026-04-08",
     "excerpt": "LLM Ollama OpenClaw Posts 安全 Dify 大语言模型配置 概述 在使用大型语言模型节点之前，需要在 系统设置 → 模型供应商 中配置至少一个模型供应商。本文将详细介绍如何在 Dify 中配置和使用各种大语言模型。 模型选择和参数 配置模型供应商 步骤： 1. 进入 系统设置 2. 选择 模型供应商 3. 点击 添加供应商 4. 配置 API 密钥 5. 测试连接 支持的模",
-    "url": "/my-blog/posts/Dify大语言模型配置/"
+    "url": "/posts/Dify大语言模型配置/"
   },
   {
     "slug": "Dify工作流详解",
@@ -197,7 +197,7 @@
     "category": "Dify平台",
     "published": "2026-04-08",
     "excerpt": "LLM Posts Python 技术手册 教程 Dify 工作流详解 概述 工作流是 Dify 中用于构建复杂 AI 应用的核心功能。通过可视化画布编排多个节点，你可以创建强大的自动化流程。本文将详细介绍工作流的各种节点类型、执行模式和最佳实践。 工作流基础 工作流 ID 工作流 ID 是一个唯一标识符，记录当前工作流应用中所有节点的信息。 用途： 跟踪和记录工作流执行 调试和监控 日志关联 系",
-    "url": "/my-blog/posts/Dify工作流详解/"
+    "url": "/posts/Dify工作流详解/"
   },
   {
     "slug": "Dify应用发布和部署",
@@ -205,7 +205,7 @@
     "category": "Dify平台",
     "published": "2026-04-08",
     "excerpt": "Docker HTTP Kubernetes PostgreSQL Posts Python Dify 应用发布和部署 概述 Dify 提供多种发布和部署方式，让你可以将创建的 AI 应用快速推向用户。本文将详细介绍如何将应用发布为 Web 站点、API 工具，以及如何进行私有化部署。 发布方式概览 发布方式 复杂度 适用场景 特点 Web 应用 低 快速分享、用户体验 几分钟即可发布 API 工",
-    "url": "/my-blog/posts/Dify应用发布和部署/"
+    "url": "/posts/Dify应用发布和部署/"
   },
   {
     "slug": "Dify应用类型详解",
@@ -213,7 +213,7 @@
     "category": "Dify平台",
     "published": "2026-04-08",
     "excerpt": "Dify 应用类型详解 概述 Dify 提供多种应用类型，适用于不同的场景和需求。本文将详细介绍每种应用类型的特点、适用场景和配置方法。 应用类型概览 应用类型 复杂度 适用场景 特点 聊天机器人 低 客服、问答、虚拟助手 基于对话，简单易用 智能代理 高 复杂任务自动化、多步骤操作 具备自主规划能力 文本生成器 低 内容创作、文案生成 单次文本生成 工作流 中高 自动化业务流程、数据处理 可视化",
-    "url": "/my-blog/posts/Dify应用类型详解/"
+    "url": "/posts/Dify应用类型详解/"
   },
   {
     "slug": "Dify快速入门教程",
@@ -221,7 +221,7 @@
     "category": "Dify平台",
     "published": "2026-04-08",
     "excerpt": "Dify 快速入门教程 概述 本教程将带你从零开始，在 30 分钟内创建一个多平台内容生成器。你将学习如何使用 Dify 的核心功能，包括工作流编排、节点配置、模型调用等。 开始之前 注册 Dify Cloud 1. 访问 https://cloud.dify.ai 2. 免费注册账户 3. Sandbox 计划的新账户包含 200 条消息额度 4. 额度可用于调用 OpenAI、Anthropi",
-    "url": "/my-blog/posts/Dify快速入门教程/"
+    "url": "/posts/Dify快速入门教程/"
   },
   {
     "slug": "Dify智能客服机器人搭建",
@@ -229,7 +229,7 @@
     "category": "Dify平台",
     "published": "2026-04-08",
     "excerpt": "Dify 智能客服机器人搭建 概述 使用 Dify 可以快速搭建智能客服机器人，基于产品文档、FAQ 和故障排查指南智能回复客户问题。本文将详细介绍如何从零开始构建一个功能完善的智能客服系统。 准备工作 明确需求 在开始之前，明确以下问题： 客服机器人的主要功能是什么？ 需要回答哪些类型的问题？ 支持哪些渠道（网页、微信、邮件等）？ 需要处理多少并发用户？ 收集资料 收集以下资料： 产品文档 FA",
-    "url": "/my-blog/posts/Dify智能客服机器人搭建/"
+    "url": "/posts/Dify智能客服机器人搭建/"
   },
   {
     "slug": "Dify知识库使用指南",
@@ -237,7 +237,7 @@
     "category": "Dify平台",
     "published": "2026-04-08",
     "excerpt": "Dify 知识库使用指南 概述 知识库是 Dify 中将自有数据集成到 AI 应用的核心功能。通过检索增强生成（RAG）技术，知识库能够让 LLM 的回复更加准确、相关，并显著减少幻觉。 知识库基础 什么是知识库 知识库允许将自有数据作为「知识」集成到 AI 应用中，为大语言模型提供特定领域的上下文信息。 RAG 技术原理 检索增强生成（RAG）的核心在于： 1. 检索（Retrieval）：处理",
-    "url": "/my-blog/posts/Dify知识库使用指南/"
+    "url": "/posts/Dify知识库使用指南/"
   },
   {
     "slug": "Fedora换源教程",
@@ -245,7 +245,7 @@
     "category": "系统管理",
     "published": "2026-04-08",
     "excerpt": "常用国内镜像源 阿里云镜像源 Fedora: https://mirrors.aliyun.com/fedora/ Updates: https://mirrors.aliyun.com/fedora/updates/ 清华大学镜像源 Fedora: https://mirrors.tuna.tsinghua.edu.cn/fedora/ Updates: https://mirrors.tuna",
-    "url": "/my-blog/posts/Fedora换源教程/"
+    "url": "/posts/Fedora换源教程/"
   },
   {
     "slug": "GPT-SoVITS语音训练",
@@ -253,7 +253,7 @@
     "category": "AI开发工具",
     "published": "2026-04-08",
     "excerpt": "如何使用 GPTSoVITS 训练专属语音模型 概述 本文介绍如何在个人电脑上，使用自己的声音数据训练一个专属的文本转语音（TexttoSpeech, TTS）模型。训练完成后，你可以通过 API 调用这个模型，让 AI Agent 使用你的声音进行对话。 核心技术栈： 模型框架：GPTSoVITS v4（专为中文少样本语音克隆设计） 训练方式：零样本克隆（5秒音频）+ 少样本微调（1分钟以上） ",
-    "url": "/my-blog/posts/GPT-SoVITS语音训练/"
+    "url": "/posts/GPT-SoVITS语音训练/"
   },
   {
     "slug": "HTML学习",
@@ -261,7 +261,7 @@
     "category": "前端学习",
     "published": "2026-04-08",
     "excerpt": "语法规范 兄弟标签 html 1. <html <head </head <body </body </html 2. <html <title </title </html 单标签 <br / 基本结构 html <html <!根标签 <head <!头标签 <title</title <!标题 </head <body <!主体 Test,Test1,Test2 </body </html ",
-    "url": "/my-blog/posts/HTML学习/"
+    "url": "/posts/HTML学习/"
   },
   {
     "slug": "Hassabis警告超级AI灭绝风险",
@@ -269,7 +269,7 @@
     "category": "资讯",
     "published": "2026-04-08",
     "excerpt": "DeepMind创始人哈萨比斯：超级AI或致人类灭绝，竞争已失控 采集时间： 2026年04月01日 08:05（周三） 核心警告 DeepMind创始人德米斯·哈萨比斯近期发出惊人警告： 正在开发的超级人工智能确实存在导致人类灭绝的风险 全球AI发展竞争已步入「不可逆转」的失控状态 传统外部治理措施已难以有效监管AI 系统性防线崩溃 曾经的倡导者： 哈萨比斯曾是AI安全的坚定倡导者 曾尝试通过独",
-    "url": "/my-blog/posts/Hassabis警告超级AI灭绝风险/"
+    "url": "/posts/Hassabis警告超级AI灭绝风险/"
   },
   {
     "slug": "Hexo博客NexT主题进阶配置指南",
@@ -277,7 +277,7 @@
     "category": "博客与建站",
     "published": "2026-04-08",
     "excerpt": "这是一个非常详尽的 Hexo Next 主题进阶配置指南。 本文记录了对 Hexo + NexT 博客进行定制和美化的进阶技巧。 作者：多多是只猫 (https://blog.echospace.top) 原作者：木鸟杂记 （https://www.qtmuniao.com） 此贴仅进行主题的教学需要了解怎么部署点[[Hexo 博客完整部署与 Git 管理指南]] 🎨 Hexo NexT 主题进",
-    "url": "/my-blog/posts/Hexo博客NexT主题进阶配置指南/"
+    "url": "/posts/Hexo博客NexT主题进阶配置指南/"
   },
   {
     "slug": "Hexo博客部署与Git版本管理完全指南",
@@ -285,7 +285,7 @@
     "category": "博客与建站",
     "published": "2026-04-08",
     "excerpt": "本指南总结了您从零开始创建 Hexo 博客，解决配置问题，并最终实现双仓库（Source + Pages）分离管理的全部流程。 环境准备与 Hexo 初始化 在开始之前，确保您的电脑上已安装 Node.js 和 Git。 1. 全局安装 Hexo 命令行工具 (CLI)： bash npm install g hexocli 如果出现报错提示,请使用命令提权(Linux系统可以忽略这个步骤) sh",
-    "url": "/my-blog/posts/Hexo博客部署与Git版本管理完全指南/"
+    "url": "/posts/Hexo博客部署与Git版本管理完全指南/"
   },
   {
     "slug": "Jellyfin开源免费媒体服务器部署指南",
@@ -293,7 +293,7 @@
     "category": "媒体与存储",
     "published": "2026-04-08",
     "excerpt": "今天推荐的软件是Jellyfin，一款开源免费的媒体服务器，让你轻松打造私人影音库。 为什么要自建媒体服务器？ 1. 省钱：替代Plex、Emby等付费媒体服务器，完全免费使用。 2. 数据掌控：所有媒体文件存储在自己的服务器上，完全掌控数据安全。 3. 无广告干扰：没有商业广告，纯净的观影体验。 4. 多平台支持：支持各种设备访问，包括手机、平板、电视、电脑等。 5. 功能强大：自动刮削海报、字",
-    "url": "/my-blog/posts/Jellyfin开源免费媒体服务器部署指南/"
+    "url": "/posts/Jellyfin开源免费媒体服务器部署指南/"
   },
   {
     "slug": "Linux每日命令-01-pwd",
@@ -301,7 +301,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 01 pwd Linux定位神器！掌握pwd命令，随时知道自己在哪，再也不怕在文件系统中迷路！ pwd命令是什么？ pwd是\"Print Working Directory\"的缩写，用于显示当前所在目录的完整路径，就像手机地图显示当前位置。 基本用法 bash 显示当前目录完整路径 pwd 显示符号链接的真实路径 pwd P 显示符号链接本身路径 pwd L 实用技巧 bash",
-    "url": "/my-blog/posts/Linux每日命令-01-pwd/"
+    "url": "/posts/Linux每日命令-01-pwd/"
   },
   {
     "slug": "Linux每日命令-02-cd",
@@ -309,7 +309,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 02 cd Linux目录导航神器！掌握cd命令，自由穿梭于文件系统之间，想去哪就去哪！ cd命令是什么？ cd是\"Change Directory\"的缩写，用于切换当前工作目录，就像用遥控器切换电视频道一样简单。 基本用法 切换到指定目录 cd /path/to/directory 返回上一级目录 cd .. 返回上一次所在目录 cd 切换到当前用户家目录 cd 切换到指定用",
-    "url": "/my-blog/posts/Linux每日命令-02-cd/"
+    "url": "/posts/Linux每日命令-02-cd/"
   },
   {
     "slug": "Linux每日命令-03-ls",
@@ -317,7 +317,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 03 ls Linux目录清单神器！掌握ls命令，一览文件系统全貌，再也不怕找不到文件！ ls命令是什么？ ls是\"List\"的缩写，用于列出目录内容，就像打开文件夹查看里面有什么文件和子目录一样。 基本用法 列出当前目录内容 ls 列出指定目录内容 ls /path/to/directory 显示详细信息 ls l 显示隐藏文件 ls a 按时间排序 ls t 以人类可读格式",
-    "url": "/my-blog/posts/Linux每日命令-03-ls/"
+    "url": "/posts/Linux每日命令-03-ls/"
   },
   {
     "slug": "Linux每日命令-04-mkdir",
@@ -325,7 +325,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 04 mkdir Linux文件夹创建神器！掌握mkdir命令，想创建什么文件夹就创建什么，再也不用手动一个个建！ mkdir命令是什么？ mkdir是\"Make Directory\"的缩写，用于创建新的目录（文件夹），就像在手机上新建文件夹一样简单方便。 基本用法 创建单个目录 mkdir 目录名 创建多个目录 mkdir dir1 dir2 dir3 创建嵌套目录 mkdi",
-    "url": "/my-blog/posts/Linux每日命令-04-mkdir/"
+    "url": "/posts/Linux每日命令-04-mkdir/"
   },
   {
     "slug": "Linux每日命令-05-rm",
@@ -333,7 +333,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 05 rm Linux文件清理神器！掌握rm命令，精准删除不需要的文件，但请谨慎使用，删除不可恢复！ rm命令是什么？ rm是\"Remove\"的缩写，用于删除文件和目录，就像把文件扔进回收站，但Linux中没有回收站概念，删除即永久消失。 基本用法 删除文件 rm filename 删除多个文件 rm file1 file2 file3 强制删除（不提示） rm f filen",
-    "url": "/my-blog/posts/Linux每日命令-05-rm/"
+    "url": "/posts/Linux每日命令-05-rm/"
   },
   {
     "slug": "Linux每日命令-06-cp",
@@ -341,7 +341,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 06 cp Linux文件复制神器！掌握cp命令，轻松备份和复制文件，让数据迁移变得简单高效！ cp命令是什么？ cp是\"Copy\"的缩写，用于复制文件或目录，就像在Windows中复制粘贴一样，是日常操作中最常用的命令之一。 基本用法 复制单个文件 cp sourcefile destinationfile 复制多个文件到目录 cp file1 file2 file3 des",
-    "url": "/my-blog/posts/Linux每日命令-06-cp/"
+    "url": "/posts/Linux每日命令-06-cp/"
   },
   {
     "slug": "Linux每日命令-07-mv",
@@ -349,7 +349,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 07 mv Linux文件移动重命名神器！掌握mv命令，轻松移动和重命名文件，让文件管理变得得心应手！ mv命令是什么？ mv是\"Move\"的缩写，用于移动文件或目录，也可以用来重命名文件或目录，是文件管理中的核心命令之一。 基本用法 重命名文件 mv oldfilename newfilename 移动文件到指定目录 mv sourcefile destinationdire",
-    "url": "/my-blog/posts/Linux每日命令-07-mv/"
+    "url": "/posts/Linux每日命令-07-mv/"
   },
   {
     "slug": "Linux每日命令-08-cat",
@@ -357,7 +357,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 08 cat Linux文件查看神器！掌握cat命令，轻松查看和合并文件内容，让文本操作变得简单高效！ cat命令是什么？ cat是\"Concatenate\"的缩写，用于查看文件内容、创建文件、合并文件，是Linux中最常用的文本操作命令之一。 基本用法 查看文件内容 cat filename 查看多个文件内容 cat file1 file2 file3 创建新文件并输入内容 ",
-    "url": "/my-blog/posts/Linux每日命令-08-cat/"
+    "url": "/posts/Linux每日命令-08-cat/"
   },
   {
     "slug": "Linux每日命令-09-head",
@@ -365,7 +365,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 09 head Linux文件头部查看神器！掌握head命令，快速查看文件开头内容，让大文件预览变得轻松简单！ head命令是什么？ head命令用于显示文件的开头部分，默认显示前10行，是快速预览文件内容的重要工具。 基本用法 显示文件前10行（默认） head filename 显示文件前N行 head n 20 filename 显示文件前N个字符 head c 100 ",
-    "url": "/my-blog/posts/Linux每日命令-09-head/"
+    "url": "/posts/Linux每日命令-09-head/"
   },
   {
     "slug": "Linux每日命令-10-tail",
@@ -373,7 +373,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 10 tail Linux文件尾部查看神器！掌握tail命令，轻松查看文件末尾内容，实时监控日志变得简单！ tail命令是什么？ tail命令用于显示文件的末尾部分，默认显示最后10行，常用于实时监控日志文件的变化。 基本用法 显示文件最后10行（默认） tail filename 显示文件最后N行 tail n 20 filename 显示文件最后N个字符 tail c 10",
-    "url": "/my-blog/posts/Linux每日命令-10-tail/"
+    "url": "/posts/Linux每日命令-10-tail/"
   },
   {
     "slug": "Linux每日命令-11-less",
@@ -381,7 +381,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 11 less Linux文件浏览神器！掌握less命令，高效查看大文件内容，让文件阅读变得游刃有余！ less命令是什么？ less命令是一个功能强大的文件浏览工具，允许前后翻页查看文件内容，是查看大文件的最佳选择。 基本用法 查看文件 less filename 查看多个文件 less file1.txt file2.txt 从指定行号开始显示 less +100 file",
-    "url": "/my-blog/posts/Linux每日命令-11-less/"
+    "url": "/posts/Linux每日命令-11-less/"
   },
   {
     "slug": "Linux每日命令-12-wc",
@@ -389,7 +389,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 12 wc Linux文件统计神器！掌握wc命令，轻松统计文件行数、单词数、字符数，让文本分析变得简单！ wc命令是什么？ wc是\"Word Count\"的缩写，用于统计文件的行数、单词数、字符数等信息，是文本分析的重要工具。 基本用法 统计文件的行数、单词数、字符数 wc filename 只统计行数 wc l filename 只统计单词数 wc w filename 只统",
-    "url": "/my-blog/posts/Linux每日命令-12-wc/"
+    "url": "/posts/Linux每日命令-12-wc/"
   },
   {
     "slug": "Linux每日命令-13-find",
@@ -397,7 +397,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 13 find Linux文件搜索神器！掌握find命令，快速定位任意文件，让文件查找变得轻而易举！ find命令是什么？ find命令是Linux中最强大的文件搜索工具，可以根据文件名、类型、大小、时间等多种条件在指定目录下查找文件。 基本用法 在指定目录下查找文件 find /path/to/search name filename 查找所有匹配特定名称的文件 find /",
-    "url": "/my-blog/posts/Linux每日命令-13-find/"
+    "url": "/posts/Linux每日命令-13-find/"
   },
   {
     "slug": "Linux每日命令-14-grep",
@@ -405,7 +405,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 14 grep Linux文本搜索神器！掌握grep命令，快速查找文件中的特定内容，让文本处理变得高效！ grep命令是什么？ grep（Global Regular Expression Print）是Linux中最强大的文本搜索工具，可以在文件中搜索包含特定模式的行。 基本用法 在文件中搜索特定文本 grep \"pattern\" filename 搜索多个文件 grep \"",
-    "url": "/my-blog/posts/Linux每日命令-14-grep/"
+    "url": "/posts/Linux每日命令-14-grep/"
   },
   {
     "slug": "Linux每日命令-15-chmod",
@@ -413,7 +413,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 15 chmod Linux权限管理神器！掌握chmod命令，轻松控制文件访问权限，让系统安全更有保障！ chmod命令是什么？ chmod是\"Change Mode\"的缩写，用于修改文件或目录的访问权限，是Linux系统安全的重要组成部分。 基本用法 使用数字模式修改权限 chmod 755 filename 使用符号模式修改权限 chmod u+x filename 给文件",
-    "url": "/my-blog/posts/Linux每日命令-15-chmod/"
+    "url": "/posts/Linux每日命令-15-chmod/"
   },
   {
     "slug": "Linux每日命令-16-chown",
@@ -421,7 +421,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 16 chown Linux文件所有权管理神器！掌握chown命令，轻松更改文件所有者和组，让文件管理更安全！ chown命令是什么？ chown是\"Change Owner\"的缩写，用于更改文件或目录的所有者和所属组，是Linux系统管理的重要工具。 基本用法 更改文件所有者 chown username filename 更改文件所有者和组 chown username:g",
-    "url": "/my-blog/posts/Linux每日命令-16-chown/"
+    "url": "/posts/Linux每日命令-16-chown/"
   },
   {
     "slug": "Linux每日命令-17-df",
@@ -429,7 +429,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 17 df Linux磁盘空间查看神器！掌握df命令，实时监控磁盘使用情况，让存储管理更轻松！ df命令是什么？ df是\"Disk Free\"的缩写，用于显示文件系统磁盘空间的使用情况，包括总容量、已用空间、可用空间等信息。 基本用法 显示所有文件系统的磁盘使用情况 df 以人类可读格式显示（KB, MB, GB） df h 显示文件系统类型 df T 显示inode使用情况 ",
-    "url": "/my-blog/posts/Linux每日命令-17-df/"
+    "url": "/posts/Linux每日命令-17-df/"
   },
   {
     "slug": "Linux每日命令-18-du",
@@ -437,7 +437,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 18 du Linux目录空间分析神器！掌握du命令，精确查看目录和文件大小，让存储优化更智能！ du命令是什么？ du是\"Disk Usage\"的缩写，用于统计目录或文件的磁盘使用空间，帮助用户了解磁盘空间的分配情况。 基本用法 显示当前目录下各子目录的大小 du 以人类可读格式显示（KB, MB, GB） du h 显示指定目录的总大小 du sh /path/to/dir",
-    "url": "/my-blog/posts/Linux每日命令-18-du/"
+    "url": "/posts/Linux每日命令-18-du/"
   },
   {
     "slug": "Linux每日命令-19-free",
@@ -445,7 +445,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 19 free Linux内存监控神器！掌握free命令，实时查看内存使用情况，让系统性能优化更精准！ free命令是什么？ free命令用于显示系统内存使用情况，包括物理内存、交换内存的总量、已用、空闲等信息。 基本用法 显示内存使用情况 free 以人类可读格式显示（KB, MB, GB） free h 以字节为单位显示 free b 以KB为单位显示 free k 以MB",
-    "url": "/my-blog/posts/Linux每日命令-19-free/"
+    "url": "/posts/Linux每日命令-19-free/"
   },
   {
     "slug": "Linux每日命令-20-top",
@@ -453,7 +453,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 20 top Linux系统监控神器！掌握top命令，实时查看进程和系统资源使用情况，让性能分析更直观！ top命令是什么？ top命令是Linux中最常用的实时系统监控工具，可以动态显示系统中各个进程的资源占用情况，类似于Windows的任务管理器。 基本用法 启动top命令 top 显示特定用户的进程 top u username 设置刷新间隔（秒） top d 2 显示指",
-    "url": "/my-blog/posts/Linux每日命令-20-top/"
+    "url": "/posts/Linux每日命令-20-top/"
   },
   {
     "slug": "Linux每日命令-21-ps",
@@ -461,7 +461,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 21 ps Linux进程查看神器！掌握ps命令，轻松查看系统进程状态，让进程管理更高效！ ps命令是什么？ ps（Process Status）命令用于显示当前系统中的进程状态信息，是Linux系统管理的重要工具。 基本用法 显示当前终端的进程 ps 显示所有进程 ps ef 显示所有进程（BSD风格） ps aux 显示进程树 ps ef forest 显示特定用户的进程 ",
-    "url": "/my-blog/posts/Linux每日命令-21-ps/"
+    "url": "/posts/Linux每日命令-21-ps/"
   },
   {
     "slug": "Linux每日命令-22-kill",
@@ -469,7 +469,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 22 kill Linux进程管理神器！掌握kill命令，优雅终止进程，让系统管理更得心应手！ kill命令是什么？ kill命令用于向进程发送信号，最常用的用途是终止进程。除了终止进程外，还可以发送其他信号来控制进程行为。 基本用法 终止指定PID的进程 kill PID 强制终止进程（信号9，SIGKILL） kill 9 PID 发送TERM信号（优雅终止） kill T",
-    "url": "/my-blog/posts/Linux每日命令-22-kill/"
+    "url": "/posts/Linux每日命令-22-kill/"
   },
   {
     "slug": "Linux每日命令-23-curl",
@@ -477,7 +477,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 23 curl Linux网络传输神器！掌握curl命令，轻松进行HTTP请求和文件下载，让网络操作更简单！ curl命令是什么？ curl是\"Client URL\"的缩写，是一个强大的命令行工具，用于传输数据和与服务器进行通信，支持多种协议包括HTTP、HTTPS、FTP等。 基本用法 获取网页内容并显示在终端 curl http://example.com 下载文件并保存到",
-    "url": "/my-blog/posts/Linux每日命令-23-curl/"
+    "url": "/posts/Linux每日命令-23-curl/"
   },
   {
     "slug": "Linux每日命令-24-wget",
@@ -485,7 +485,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 24 wget Linux文件下载神器！掌握wget命令，轻松下载网络文件，让文件获取更高效！ wget命令是什么？ wget（Web Get）是Linux中一个强大的命令行下载工具，可以从网络上下载文件并支持断点续传、递归下载等功能。 基本用法 下载单个文件 wget http://example.com/file.txt 下载文件并指定保存名称 wget O newname",
-    "url": "/my-blog/posts/Linux每日命令-24-wget/"
+    "url": "/posts/Linux每日命令-24-wget/"
   },
   {
     "slug": "Linux每日命令-25-ssh",
@@ -493,7 +493,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 25 ssh Linux远程连接神器！掌握ssh命令，安全远程管理服务器，让运维工作更便捷！ ssh命令是什么？ SSH（Secure Shell）是Linux中用于安全远程登录和执行命令的协议和工具，通过加密通道安全地连接到远程服务器。 基本用法 连接到远程服务器 ssh username@hostname 指定端口连接 ssh p 2222 username@hostnam",
-    "url": "/my-blog/posts/Linux每日命令-25-ssh/"
+    "url": "/posts/Linux每日命令-25-ssh/"
   },
   {
     "slug": "Linux每日命令-26-tar",
@@ -501,7 +501,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 26 tar Linux归档压缩神器！掌握tar命令，轻松管理文件打包和压缩，让文件传输更便捷！ tar命令是什么？ tar（Tape Archive）是Linux中最常用的归档工具，可以将多个文件和目录打包成一个文件，并支持压缩。tar是备份和分发文件的重要工具。 基本用法 创建归档文件 tar cvf archive.tar file1 file2 directory/ 解",
-    "url": "/my-blog/posts/Linux每日命令-26-tar/"
+    "url": "/posts/Linux每日命令-26-tar/"
   },
   {
     "slug": "Linux每日命令-27-su",
@@ -509,7 +509,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 27 su Linux用户切换神器！掌握su命令，安全切换用户身份，让系统管理更灵活！ su命令是什么？ su（Switch User）是Linux中用于切换用户身份的命令，可以让当前用户以其他用户（通常是root）的身份执行命令。 基本用法 切换到root用户（需要root密码） su 切换到指定用户 su username 切换到指定用户并使用其环境变量 su userna",
-    "url": "/my-blog/posts/Linux每日命令-27-su/"
+    "url": "/posts/Linux每日命令-27-su/"
   },
   {
     "slug": "Linux每日命令-28-sudo",
@@ -517,7 +517,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 28 sudo Linux权限管理神器！掌握sudo命令，安全执行特权操作，让系统管理更安全！ sudo命令是什么？ sudo（Superuser Do）是Linux中用于以其他用户身份（通常是root）执行命令的安全机制，比直接使用su更安全和灵活。 基本用法 以root身份执行命令 sudo command 以指定用户身份执行命令 sudo u username comma",
-    "url": "/my-blog/posts/Linux每日命令-28-sudo/"
+    "url": "/posts/Linux每日命令-28-sudo/"
   },
   {
     "slug": "Linux每日命令-29-date",
@@ -525,7 +525,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 29 date Linux时间管理神器！掌握date命令，灵活显示和设置系统时间，让时间操作更精准！ date命令是什么？ date命令是Linux中用于显示和设置系统日期和时间的工具，还可以进行日期格式化和时间计算。 基本用法 显示当前日期和时间 date 以指定格式显示日期 date +\"%Y%m%d %H:%M:%S\" 显示UTC时间 date u 设置系统日期和时间 d",
-    "url": "/my-blog/posts/Linux每日命令-29-date/"
+    "url": "/posts/Linux每日命令-29-date/"
   },
   {
     "slug": "Linux每日命令-30-echo",
@@ -533,7 +533,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 30 echo Linux文本输出神器！掌握echo命令，灵活控制文本输出，让脚本编写更高效！ echo命令是什么？ echo命令是Linux中最基本的输出命令，用于在终端打印文本或变量内容，是Shell脚本编程的基础工具。 基本用法 输出简单文本 echo \"Hello World\" 输出变量值 name=\"Linux\" echo $name 输出命令执行结果 echo $(",
-    "url": "/my-blog/posts/Linux每日命令-30-echo/"
+    "url": "/posts/Linux每日命令-30-echo/"
   },
   {
     "slug": "Linux每日命令-31-touch",
@@ -541,7 +541,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 31 touch Linux文件时间戳管理神器！掌握touch命令，轻松创建和修改文件时间，让文件管理更灵活！ touch命令是什么？ touch命令是Linux中用于创建空文件或更新文件时间戳的工具。它可以创建新文件，也可以修改现有文件的访问时间(atime)和修改时间(mtime)。 基本用法 创建空文件 touch filename 创建多个空文件 touch file1",
-    "url": "/my-blog/posts/Linux每日命令-31-touch/"
+    "url": "/posts/Linux每日命令-31-touch/"
   },
   {
     "slug": "Linux每日命令-32-man",
@@ -549,7 +549,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 32 man Linux帮助文档神器！掌握man命令，快速查找命令用法，让Linux学习更高效！ man命令是什么？ man（Manual）命令是Linux系统中最重要和最常用的帮助工具，用于查看系统中各种命令、函数、配置文件等的详细使用说明文档。 基本用法 查看命令帮助 man commandname 查看特定章节的手册页 man 1 ls 查看ls命令（用户命令） man ",
-    "url": "/my-blog/posts/Linux每日命令-32-man/"
+    "url": "/posts/Linux每日命令-32-man/"
   },
   {
     "slug": "Linux每日命令-33-history",
@@ -557,7 +557,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 33 history Linux命令历史管理神器！掌握history命令，轻松查看和管理命令历史，让操作效率翻倍！ history命令是什么？ history命令是Shell内置功能，用于显示、搜索、管理用户在命令行中执行过的命令历史记录。它可以帮助用户快速找回之前执行的命令，提高工作效率。 基本用法 显示命令历史 history 显示最近N条命令 history 10 清空历",
-    "url": "/my-blog/posts/Linux每日命令-33-history/"
+    "url": "/posts/Linux每日命令-33-history/"
   },
   {
     "slug": "Linux每日命令-34-which",
@@ -565,7 +565,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 34 which Linux命令路径查找神器！掌握which命令，快速定位可执行文件位置，让命令管理更轻松！ which命令是什么？ which命令用于查找并显示可执行文件在PATH环境变量中的完整路径。它帮助用户确定运行的是哪个版本的命令，特别是在系统中安装了多个版本的同一命令时非常有用。 基本用法 查找命令的完整路径 which commandname 查找多个命令的路径 ",
-    "url": "/my-blog/posts/Linux每日命令-34-which/"
+    "url": "/posts/Linux每日命令-34-which/"
   },
   {
     "slug": "Linux每日命令-35-whereis",
@@ -573,7 +573,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 35 whereis Linux文件位置查找神器！掌握whereis命令，快速定位二进制文件、源码和手册页，让文件查找更高效！ whereis命令是什么？ whereis命令用于在特定标准目录中查找二进制文件、源代码文件和手册页文件的位置。与which命令不同，whereis搜索更广泛的目录，包括标准的系统目录。 基本用法 查找命令的二进制文件、源码和手册页位置 whereis",
-    "url": "/my-blog/posts/Linux每日命令-35-whereis/"
+    "url": "/posts/Linux每日命令-35-whereis/"
   },
   {
     "slug": "Linux每日命令-36-sort",
@@ -581,7 +581,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 36 sort Linux文本排序神器！掌握sort命令，轻松处理文本数据排序，让数据整理更专业！ sort命令是什么？ sort命令是Linux中用于对文本文件内容进行排序的工具，可以按照字典序、数值、月份等不同方式对文本行进行排序，是数据处理的重要工具。 基本用法 按字典序排序文件内容 sort filename 按数值排序（适用于数字内容） sort n filename",
-    "url": "/my-blog/posts/Linux每日命令-36-sort/"
+    "url": "/posts/Linux每日命令-36-sort/"
   },
   {
     "slug": "Linux每日命令-37-uniq",
@@ -589,7 +589,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 37 uniq Linux文本去重神器！掌握uniq命令，轻松处理重复数据，让文本分析更精准！ uniq命令是什么？ uniq命令是Linux中用于过滤和统计文本文件中重复行的工具。它可以删除相邻的重复行，统计重复次数，或只显示唯一行或重复行。uniq通常与sort命令结合使用以处理非相邻的重复行。 基本用法 删除相邻的重复行 uniq filename 显示每行重复的次数 u",
-    "url": "/my-blog/posts/Linux每日命令-37-uniq/"
+    "url": "/posts/Linux每日命令-37-uniq/"
   },
   {
     "slug": "Linux每日命令-38-cut",
@@ -597,7 +597,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 38 cut Linux文本截取神器！掌握cut命令，轻松提取文本字段，让数据处理更高效！ cut命令是什么？ cut命令是Linux中用于从文本文件的每一行中提取指定字段或字符的工具。它可以按字节、字符或字段（以分隔符分隔）来截取文本内容，是数据处理和文本分析的重要工具。 基本用法 按字节提取（b选项） cut b 15 filename 提取第1到第5字节 cut b 1,",
-    "url": "/my-blog/posts/Linux每日命令-38-cut/"
+    "url": "/posts/Linux每日命令-38-cut/"
   },
   {
     "slug": "Linux每日命令-39-paste",
@@ -605,7 +605,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 39 paste Linux文本合并神器！掌握paste命令，轻松合并多文件行，让数据处理更高效！ paste命令是什么？ paste命令是Linux中用于将多个文件的行按列合并的工具。它将每个文件的对应行连接起来，用制表符（或指定分隔符）分隔，是处理表格数据和合并相关文件的重要工具。 基本用法 合并两个文件的行 paste file1.txt file2.txt 合并多个文件",
-    "url": "/my-blog/posts/Linux每日命令-39-paste/"
+    "url": "/posts/Linux每日命令-39-paste/"
   },
   {
     "slug": "Linux每日命令-40-netstat",
@@ -613,7 +613,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 40 netstat Linux网络监控神器！掌握netstat命令，轻松查看网络连接状态，监控端口和服务！ netstat命令是什么？ netstat是\"Network Statistics\"的缩写，用于显示各种网络连接、路由表、接口统计信息、伪装连接和多播成员信息的命令行工具，就像网络世界的\"全息扫描仪\"。 基本用法 显示所有活动的网络连接 netstat a 显示TCP连",
-    "url": "/my-blog/posts/Linux每日命令-40-netstat/"
+    "url": "/posts/Linux每日命令-40-netstat/"
   },
   {
     "slug": "Linux每日命令-41-ifconfig",
@@ -621,7 +621,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 41 ifconfig Linux网络接口配置神器！掌握ifconfig命令，轻松管理网络接口，配置IP地址！ ifconfig命令是什么？ ifconfig是\"Interface Configuration\"的缩写，用于配置和显示网络接口参数的命令行工具，就像网络接口的\"遥控器\"。 基本用法 显示所有网络接口信息 ifconfig 显示指定网络接口信息 ifconfig et",
-    "url": "/my-blog/posts/Linux每日命令-41-ifconfig/"
+    "url": "/posts/Linux每日命令-41-ifconfig/"
   },
   {
     "slug": "Linux每日命令-42-ip",
@@ -629,7 +629,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 42 ip Linux网络配置新神器！掌握ip命令，全面管理网络接口，跟上时代潮流！ ip命令是什么？ ip命令是现代Linux系统中用于配置、管理和显示网络接口、路由和隧道的命令行工具，是ifconfig和route等传统工具的现代化替代品，功能更强大，信息更详细。 基本用法 显示所有网络接口信息 ip addr show 简写形式 ip a 显示特定网络接口信息 ip ad",
-    "url": "/my-blog/posts/Linux每日命令-42-ip/"
+    "url": "/posts/Linux每日命令-42-ip/"
   },
   {
     "slug": "Linux每日命令-43-ping",
@@ -637,7 +637,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 43 ping Linux网络诊断神器！掌握ping命令，轻松测试网络连通性，诊断网络问题！ ping命令是什么？ ping命令是\"Packet Internet Groper\"的缩写，用于测试网络连通性和测量往返延迟的网络工具，就像网络世界的\"声呐\"。 基本用法 测试到指定主机的连通性 ping google.com 指定发送数据包的数量 ping c 4 google.co",
-    "url": "/my-blog/posts/Linux每日命令-43-ping/"
+    "url": "/posts/Linux每日命令-43-ping/"
   },
   {
     "slug": "Linux每日命令-44-traceroute",
@@ -645,7 +645,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 44 traceroute Linux路由追踪神器！掌握traceroute命令，轻松追踪网络路径，分析路由节点！ traceroute命令是什么？ traceroute命令用于追踪数据包从源主机到目标主机所经过的路由路径，通过发送具有递增TTL值的数据包来确定路径中的每一跳，就像网络世界的\"GPS导航\"。 基本用法 追踪到指定主机的路由路径 traceroute google",
-    "url": "/my-blog/posts/Linux每日命令-44-traceroute/"
+    "url": "/posts/Linux每日命令-44-traceroute/"
   },
   {
     "slug": "Linux每日命令-45-nslookup",
@@ -653,7 +653,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 45 nslookup Linux DNS查询神器！掌握nslookup命令，轻松查询域名解析，诊断DNS问题！ nslookup命令是什么？ nslookup是\"Name Server Lookup\"的缩写，用于查询DNS记录和诊断DNS相关问题的网络工具，就像域名世界的\"电话号码簿查询器\"。 基本用法 查询域名的A记录（IP地址） nslookup google.com 指",
-    "url": "/my-blog/posts/Linux每日命令-45-nslookup/"
+    "url": "/posts/Linux每日命令-45-nslookup/"
   },
   {
     "slug": "Linux每日命令-46-dig",
@@ -661,7 +661,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 46 dig Linux DNS查询利器！掌握dig命令，精准查询域名解析，诊断DNS问题！ dig命令是什么？ dig是\"Domain Information Groper\"的缩写，是功能强大且灵活的DNS查询工具，比nslookup提供更详细的输出和更多功能选项，是网络管理员的必备工具。 基本用法 查询域名的A记录 dig google.com 查询特定类型的DNS记录 d",
-    "url": "/my-blog/posts/Linux每日命令-46-dig/"
+    "url": "/posts/Linux每日命令-46-dig/"
   },
   {
     "slug": "Linux每日命令-47-host",
@@ -669,7 +669,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 47 host Linux DNS快速查询工具！掌握host命令，快速检查域名解析，诊断DNS问题！ host命令是什么？ host命令是一个用于执行DNS查询的简单工具，主要用于查找主机名到IP地址的映射，或者执行反向查询，是DNS诊断中最直观、最简单的工具之一。 基本用法 查询域名的IP地址 host google.com 指定DNS服务器查询 host google.co",
-    "url": "/my-blog/posts/Linux每日命令-47-host/"
+    "url": "/posts/Linux每日命令-47-host/"
   },
   {
     "slug": "Linux每日命令-48-route",
@@ -677,7 +677,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 48 route Linux路由表管理神器！掌握route命令，轻松配置网络路径，管理路由表！ route命令是什么？ route命令用于显示和操作IP路由表，可以查看、添加、删除路由表项，是网络配置的重要工具，就像网络世界的\"交通指挥官\"。 基本用法 显示当前路由表 route 显示路由表（详细格式） route n 添加默认网关 route add default gw 1",
-    "url": "/my-blog/posts/Linux每日命令-48-route/"
+    "url": "/posts/Linux每日命令-48-route/"
   },
   {
     "slug": "Linux每日命令-49-arp",
@@ -685,7 +685,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 49 arp Linux ARP管理神器！掌握arp命令，轻松管理地址解析缓存，诊断网络问题！ arp命令是什么？ arp是\"Address Resolution Protocol\"的缩写，用于管理系统ARP缓存表，实现IP地址到MAC地址的映射，是网络通信中不可或缺的协议工具。 基本用法 显示ARP缓存表 arp a 显示所有ARP缓存（详细格式） arp n 显示特定主机的",
-    "url": "/my-blog/posts/Linux每日命令-49-arp/"
+    "url": "/posts/Linux每日命令-49-arp/"
   },
   {
     "slug": "Linux每日命令-50-ss",
@@ -693,7 +693,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 50 ss Linux套接字监控神器！掌握ss命令，全面查看网络连接状态，替代老旧netstat！ ss命令是什么？ ss是\"Socket Statistics\"的缩写，用于显示活动套接字信息的命令行工具，是netstat的现代化替代品，速度更快，功能更强大，信息更详细。 基本用法 显示所有TCP连接 ss t 显示所有UDP连接 ss u 显示所有监听端口 ss l 显示所有",
-    "url": "/my-blog/posts/Linux每日命令-50-ss/"
+    "url": "/posts/Linux每日命令-50-ss/"
   },
   {
     "slug": "Linux每日命令-51-tcpdump",
@@ -701,7 +701,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 51 tcpdump Linux网络包分析神器！掌握tcpdump命令，捕获分析网络流量，诊断网络问题！ tcpdump命令是什么？ tcpdump是强大的网络数据包分析工具，可以截获网络接口上的数据包并以可读格式显示，是网络故障排查和安全分析的必备工具。 基本用法 捕获所有网络接口的数据包 tcpdump 捕获指定接口的数据包 tcpdump i eth0 捕获指定数量的数据",
-    "url": "/my-blog/posts/Linux每日命令-51-tcpdump/"
+    "url": "/posts/Linux每日命令-51-tcpdump/"
   },
   {
     "slug": "Linux每日命令-52-wget",
@@ -709,7 +709,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 52 wget Linux文件下载神器！掌握wget命令，高效下载文件，支持断点续传！ wget命令是什么？ wget是\"World Wide Web get\"的缩写，是一个从网络上下载文件的命令行工具，支持HTTP、HTTPS和FTP协议，具有断点续传、递归下载等强大功能。 基本用法 下载单个文件 wget https://example.com/file.zip 指定下载文",
-    "url": "/my-blog/posts/Linux每日命令-52-wget/"
+    "url": "/posts/Linux每日命令-52-wget/"
   },
   {
     "slug": "Linux每日命令-53-curl",
@@ -717,7 +717,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 53 curl Linux数据传输神器！掌握curl命令，高效传输数据，支持多种协议！ curl命令是什么？ curl是\"Client URL\"的缩写，是一个强大的命令行工具，用于在服务器之间传输数据，支持HTTP、HTTPS、FTP、FTPS、SFTP等多种协议，是网络开发和调试的必备工具。 基本用法 获取网页内容 curl https://example.com 下载文件 ",
-    "url": "/my-blog/posts/Linux每日命令-53-curl/"
+    "url": "/posts/Linux每日命令-53-curl/"
   },
   {
     "slug": "Linux每日命令-54-nc",
@@ -725,7 +725,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 54 nc Linux网络连接神器！掌握nc命令，建立网络连接，进行端口扫描！ nc命令是什么？ nc是\"Netcat\"的缩写，被称为\"网络界的瑞士军刀\"，是一个功能强大的网络工具，可以读写网络连接，支持TCP和UDP协议，常用于端口扫描、文件传输、端口监听等。 基本用法 连接到指定主机和端口 nc example.com 80 监听指定端口 nc l 8080 使用UDP协议",
-    "url": "/my-blog/posts/Linux每日命令-54-nc/"
+    "url": "/posts/Linux每日命令-54-nc/"
   },
   {
     "slug": "Linux每日命令-55-ssh",
@@ -733,7 +733,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 55 ssh Linux安全远程登录神器！掌握ssh命令，建立加密连接，安全管理远程服务器！ ssh命令是什么？ ssh是\"Secure Shell\"的缩写，是一个加密网络协议，用于在不安全的网络中安全地操作网络服务，通过加密和认证机制，确保数据传输的安全性。 基本用法 连接到远程服务器 ssh username@hostname 指定端口连接 ssh p 2222 usern",
-    "url": "/my-blog/posts/Linux每日命令-55-ssh/"
+    "url": "/posts/Linux每日命令-55-ssh/"
   },
   {
     "slug": "Linux每日命令-56-scp",
@@ -741,7 +741,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 56 scp Linux安全文件传输神器！掌握scp命令，使用SSH加密传输文件，安全高效！ scp命令是什么？ scp是\"Secure Copy\"的缩写，基于SSH协议的安全文件传输命令，用于在本地主机和远程主机之间，或两个远程主机之间安全地复制文件和目录。 基本用法 从本地复制到远程 scp file.txt user@remote:/path/to/destination",
-    "url": "/my-blog/posts/Linux每日命令-56-scp/"
+    "url": "/posts/Linux每日命令-56-scp/"
   },
   {
     "slug": "Linux每日命令-57-sftp",
@@ -749,7 +749,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 57 sftp Linux安全FTP神器！掌握sftp命令，使用SSH加密传输文件，提供交互式操作！ sftp命令是什么？ sftp是\"SSH File Transfer Protocol\"的缩写，基于SSH协议的安全文件传输工具，提供交互式命令行界面，用于在本地主机和远程主机之间安全地传输文件。 基本用法 连接到远程服务器 sftp username@hostname 指定端",
-    "url": "/my-blog/posts/Linux每日命令-57-sftp/"
+    "url": "/posts/Linux每日命令-57-sftp/"
   },
   {
     "slug": "Linux每日命令-58-ftp",
@@ -757,7 +757,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 58 ftp Linux文件传输神器！掌握ftp命令，使用FTP协议传输文件，提供交互式操作！ ftp命令是什么？ ftp是\"File Transfer Protocol\"的缩写，是一个标准的网络协议，用于在客户端和服务器之间传输文件。虽然不如sftp安全，但在某些场景下仍有使用价值。 基本用法 连接到FTP服务器 ftp hostname 连接到FTP服务器（指定端口） ft",
-    "url": "/my-blog/posts/Linux每日命令-58-ftp/"
+    "url": "/posts/Linux每日命令-58-ftp/"
   },
   {
     "slug": "Linux每日命令-59-telnet",
@@ -765,7 +765,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 59 telnet Linux远程连接神器！掌握telnet命令，测试端口连通性，连接远程服务！ telnet命令是什么？ telnet是\"Teletype Network\"的缩写，是一个网络协议和命令行工具，用于远程登录到其他计算机系统或测试网络服务的连通性。虽然由于安全原因不推荐用于远程登录，但在网络测试中仍有用处。 基本用法 连接到远程主机的指定端口 telnet hos",
-    "url": "/my-blog/posts/Linux每日命令-59-telnet/"
+    "url": "/posts/Linux每日命令-59-telnet/"
   },
   {
     "slug": "Linux每日命令-60-rsync",
@@ -773,7 +773,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 60 rsync Linux文件同步神器！掌握rsync命令，高效同步文件，支持增量备份！ rsync命令是什么？ rsync是\"Remote Sync\"的缩写，是一个快速、高效的文件同步和备份工具，支持本地和远程同步，具有增量更新、压缩传输、权限保持等强大功能。 基本用法 本地同步 rsync av source/ destination/ 远程同步（推送） rsync av",
-    "url": "/my-blog/posts/Linux每日命令-60-rsync/"
+    "url": "/posts/Linux每日命令-60-rsync/"
   },
   {
     "slug": "Linux每日命令-61-dd",
@@ -781,7 +781,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 61 dd Linux数据复制神器！掌握dd命令，精确复制转换数据，创建镜像文件！ dd命令是什么？ dd是\"Convert and Copy\"的缩写，是一个强大的命令行工具，用于转换和复制文件，常用于创建磁盘镜像、备份系统、测试磁盘性能等操作。 基本用法 基本格式 dd if=输入文件 of=输出文件 [参数] 指定块大小和数量 dd if=source of=destina",
-    "url": "/my-blog/posts/Linux每日命令-61-dd/"
+    "url": "/posts/Linux每日命令-61-dd/"
   },
   {
     "slug": "Linux每日命令-62-df",
@@ -789,7 +789,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 62 df Linux磁盘空间查看神器！掌握df命令，轻松监控存储容量，管理磁盘空间！ df命令是什么？ df是\"Disk Free\"的缩写，用于显示文件系统磁盘空间使用情况的命令，可以查看各个挂载点的总容量、已用空间、可用空间等信息。 基本用法 显示所有文件系统的磁盘使用情况 df 以人类可读格式显示 df h 以KB为单位显示 df k 以MB为单位显示 df m 以GB为",
-    "url": "/my-blog/posts/Linux每日命令-62-df/"
+    "url": "/posts/Linux每日命令-62-df/"
   },
   {
     "slug": "Linux每日命令-63-du",
@@ -797,7 +797,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 63 du Linux目录空间查看神器！掌握du命令，轻松找出占用空间大的文件，管理磁盘空间！ du命令是什么？ du是\"Disk Usage\"的缩写，用于显示目录或文件磁盘使用情况的命令，可以查看指定目录下各子目录和文件的大小，帮助用户了解磁盘空间分布。 基本用法 显示当前目录下各子目录的大小 du 以人类可读格式显示 du h 显示指定目录的总大小 du sh /path/",
-    "url": "/my-blog/posts/Linux每日命令-63-du/"
+    "url": "/posts/Linux每日命令-63-du/"
   },
   {
     "slug": "Linux每日命令-64-mount",
@@ -805,7 +805,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 64 mount Linux文件系统挂载神器！掌握mount命令，轻松管理存储设备，挂载文件系统！ mount命令是什么？ mount命令用于将文件系统挂载到目录树中的指定挂载点，使存储设备（如硬盘、U盘、光盘等）的内容可以被访问。这是Linux系统管理的重要命令之一。 基本用法 显示所有已挂载的文件系统 mount 挂载设备到指定目录 mount /dev/sdb1 /mnt",
-    "url": "/my-blog/posts/Linux每日命令-64-mount/"
+    "url": "/posts/Linux每日命令-64-mount/"
   },
   {
     "slug": "Linux每日命令-65-umount",
@@ -813,7 +813,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 65 umount Linux文件系统卸载神器！掌握umount命令，安全释放存储设备，管理挂载点！ umount命令是什么？ umount命令用于卸载已挂载的文件系统，将此前通过mount命令挂载的设备与目录树中的挂载点分离，确保数据安全并释放设备资源。 基本用法 卸载指定挂载点 umount /mnt/mydisk 卸载指定设备 umount /dev/sdb1 强制卸载（",
-    "url": "/my-blog/posts/Linux每日命令-65-umount/"
+    "url": "/posts/Linux每日命令-65-umount/"
   },
   {
     "slug": "Linux每日命令-66-fdisk",
@@ -821,7 +821,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 66 fdisk Linux磁盘分区神器！掌握fdisk命令，轻松管理磁盘分区，创建删除分区！ fdisk命令是什么？ fdisk是\"Fixed Disk\"的缩写，是一个磁盘分区表操作工具，可以查看、创建、删除、修改磁盘分区，是Linux系统管理中的重要工具。 基本用法 查看所有磁盘分区 fdisk l 查看指定磁盘分区 fdisk l /dev/sda 进入交互模式管理磁盘 ",
-    "url": "/my-blog/posts/Linux每日命令-66-fdisk/"
+    "url": "/posts/Linux每日命令-66-fdisk/"
   },
   {
     "slug": "Linux每日命令-67-parted",
@@ -829,7 +829,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 67 parted Linux高级分区神器！掌握parted命令，轻松管理大容量磁盘，支持GPT分区表！ parted命令是什么？ parted是\"GNU Partition Editor\"的缩写，是一个功能强大的磁盘分区工具，支持MBR和GPT分区表，可以处理大于2TB的磁盘，提供命令行和交互式操作界面。 基本用法 查看所有磁盘分区信息 parted l 查看指定磁盘分区信息",
-    "url": "/my-blog/posts/Linux每日命令-67-parted/"
+    "url": "/posts/Linux每日命令-67-parted/"
   },
   {
     "slug": "Linux每日命令-68-blkid",
@@ -837,7 +837,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 68 blkid Linux块设备属性查看神器！掌握blkid命令，轻松识别文件系统类型，查看设备UUID！ blkid命令是什么？ blkid是\"Block ID\"的缩写，用于查询块设备的属性信息，包括文件系统类型、UUID、标签等，是识别和管理存储设备的重要工具。 基本用法 显示所有块设备属性 blkid 显示指定设备属性 blkid /dev/sda1 显示设备的UUID",
-    "url": "/my-blog/posts/Linux每日命令-68-blkid/"
+    "url": "/posts/Linux每日命令-68-blkid/"
   },
   {
     "slug": "Linux每日命令-69-lsblk",
@@ -845,7 +845,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 69 lsblk Linux块设备查看神器！掌握lsblk命令，清晰显示磁盘分区树状结构，了解存储设备关系！ lsblk命令是什么？ lsblk是\"List Block Devices\"的缩写，用于列出所有可用块设备的信息，并以树状结构显示设备之间的依赖关系，是查看磁盘分区结构的重要工具。 基本用法 显示所有块设备的树状结构 lsblk 以列表格式显示 lsblk l 显示设备",
-    "url": "/my-blog/posts/Linux每日命令-69-lsblk/"
+    "url": "/posts/Linux每日命令-69-lsblk/"
   },
   {
     "slug": "Linux每日命令-70-lshw",
@@ -853,7 +853,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 70 lshw Linux硬件信息查看神器！掌握lshw命令，全面了解系统硬件配置，查看设备详细信息！ lshw命令是什么？ lshw是\"Hardware Lister\"的缩写，是一个功能强大的硬件信息查看工具，可以显示系统中各种硬件组件的详细信息，包括CPU、内存、磁盘、网络设备、USB设备等。 基本用法 显示所有硬件信息 lshw 以简短格式显示 lshw short 显示",
-    "url": "/my-blog/posts/Linux每日命令-70-lshw/"
+    "url": "/posts/Linux每日命令-70-lshw/"
   },
   {
     "slug": "Linux每日命令-71-hwinfo",
@@ -861,7 +861,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 71 hwinfo Linux硬件信息检测神器！掌握hwinfo命令，深度查看硬件设备信息，检测系统配置！ hwinfo命令是什么？ hwinfo是\"Hardware Information\"的缩写，是一个功能强大的硬件信息检测工具，可以详细显示系统中各种硬件设备的信息，包括设备名称、型号、驱动、配置等，是系统管理员的重要工具。 基本用法 显示所有硬件信息 hwinfo 显示特",
-    "url": "/my-blog/posts/Linux每日命令-71-hwinfo/"
+    "url": "/posts/Linux每日命令-71-hwinfo/"
   },
   {
     "slug": "Linux每日命令-72-lscpu",
@@ -869,7 +869,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 72 lscpu Linux CPU信息查看神器！掌握lscpu命令，全面了解处理器架构，查看CPU配置信息！ lscpu命令是什么？ lscpu是\"List CPU\"的缩写，用于显示CPU架构信息和系统中处理器的详细配置，包括CPU核心数、线程数、架构、频率、缓存等信息。 基本用法 显示CPU详细信息 lscpu 以可解析格式输出 lscpu p 显示CPU亲和性信息 lsc",
-    "url": "/my-blog/posts/Linux每日命令-72-lscpu/"
+    "url": "/posts/Linux每日命令-72-lscpu/"
   },
   {
     "slug": "Linux每日命令-73-lsusb",
@@ -877,7 +877,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 73 lsusb Linux USB设备查看神器！掌握lsusb命令，轻松查看USB设备信息，检测连接设备！ lsusb命令是什么？ lsusb是\"List USB\"的缩写，用于显示系统中连接的USB设备信息，包括设备ID、制造商、产品名称、设备类别等详细信息，是管理USB设备的重要工具。 基本用法 显示所有USB设备 lsusb 显示详细信息 lsusb v 显示树状结构 l",
-    "url": "/my-blog/posts/Linux每日命令-73-lsusb/"
+    "url": "/posts/Linux每日命令-73-lsusb/"
   },
   {
     "slug": "Linux每日命令-74-lspci",
@@ -885,7 +885,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 74 lspci Linux PCI设备查看神器！掌握lspci命令，全面了解扩展卡配置，查看硬件设备信息！ lspci命令是什么？ lspci是\"List PCI\"的缩写，用于显示系统中所有PCI总线设备的信息，包括显卡、网卡、声卡、存储控制器等扩展设备，是诊断硬件问题的重要工具。 基本用法 显示所有PCI设备 lspci 显示详细信息 lspci v 显示更详细的设备信息 ",
-    "url": "/my-blog/posts/Linux每日命令-74-lspci/"
+    "url": "/posts/Linux每日命令-74-lspci/"
   },
   {
     "slug": "Linux每日命令-75-uname",
@@ -893,7 +893,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 75 uname Linux系统信息查看神器！掌握uname命令，轻松查看内核版本，了解系统配置！ uname命令是什么？ uname是\"Unix Name\"的缩写，用于显示系统信息，包括内核名称、版本、主机名、架构等，是了解系统基本信息的重要命令。 基本用法 显示系统信息 uname 显示所有信息 uname a 显示内核名称 uname s 显示内核版本 uname r 显",
-    "url": "/my-blog/posts/Linux每日命令-75-uname/"
+    "url": "/posts/Linux每日命令-75-uname/"
   },
   {
     "slug": "Linux每日命令-76-dmesg",
@@ -901,7 +901,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 76 dmesg Linux内核消息查看神器！掌握dmesg命令，轻松诊断系统问题，查看硬件检测信息！ dmesg命令是什么？ dmesg是\"Display Message\"的缩写，用于显示内核环形缓冲区的内容，包含系统启动时的硬件检测信息、驱动加载信息、系统错误等，是诊断系统问题的重要工具。 基本用法 显示所有内核消息 dmesg 以人类可读格式显示 dmesg H 显示带时",
-    "url": "/my-blog/posts/Linux每日命令-76-dmesg/"
+    "url": "/posts/Linux每日命令-76-dmesg/"
   },
   {
     "slug": "Linux每日命令-77-who",
@@ -909,7 +909,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 77 who Linux用户信息查看神器！掌握who命令，轻松查看登录用户，了解系统使用情况！ who命令是什么？ who命令用于显示当前登录到系统的用户信息，包括用户名、登录终端、登录时间、远程主机等，是了解系统当前使用情况的重要工具。 基本用法 显示当前登录用户 who 显示详细信息 who u 显示进程ID who p 显示用户登录时间 who b 显示系统运行时间 wh",
-    "url": "/my-blog/posts/Linux每日命令-77-who/"
+    "url": "/posts/Linux每日命令-77-who/"
   },
   {
     "slug": "Linux每日命令-78-whoami",
@@ -917,7 +917,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 78 whoami Linux当前用户查看神器！掌握whoami命令，轻松确认用户身份，确保操作权限正确！ whoami命令是什么？ whoami是\"Who am I?\"的缩写，用于显示当前有效用户ID的用户名，是确认当前登录用户身份的简单实用工具。 基本用法 显示当前用户名 whoami 在脚本中使用 if [ \"$(whoami)\" = \"root\" ]; then ech",
-    "url": "/my-blog/posts/Linux每日命令-78-whoami/"
+    "url": "/posts/Linux每日命令-78-whoami/"
   },
   {
     "slug": "Linux每日命令-79-w",
@@ -925,7 +925,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 79 w Linux用户活动查看神器！掌握w命令，轻松查看用户活动和系统负载，了解系统使用情况！ w命令是什么？ w命令用于显示当前登录系统的用户及其正在执行的进程信息，包括用户名、终端、登录时间、空闲时间、CPU使用情况等，是了解系统活动状态的重要工具。 基本用法 显示当前用户活动 w 不显示标题头 w h 显示特定用户的活动 w username 显示详细信息 w u 显示",
-    "url": "/my-blog/posts/Linux每日命令-79-w/"
+    "url": "/posts/Linux每日命令-79-w/"
   },
   {
     "slug": "Linux每日命令-80-users",
@@ -933,7 +933,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 80 users Linux登录用户查看神器！掌握users命令，轻松查看当前登录用户列表，了解系统使用情况！ users命令是什么？ users命令用于显示当前登录到系统的用户列表，只显示用户名，是了解系统当前使用情况的简单实用工具。 基本用法 显示当前登录的所有用户 users 在脚本中使用 LOGGEDUSERS=$(users) echo \"当前登录用户: $LOGGE",
-    "url": "/my-blog/posts/Linux每日命令-80-users/"
+    "url": "/posts/Linux每日命令-80-users/"
   },
   {
     "slug": "Linux每日命令-81-id",
@@ -941,7 +941,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 81 id Linux用户身份查看神器！掌握id命令，轻松查看用户ID和组ID信息，了解权限配置！ id命令是什么？ id命令用于显示用户的ID信息，包括用户ID（UID）、组ID（GID）以及用户所属的所有组，是了解用户权限配置的重要工具。 基本用法 显示当前用户ID信息 id 显示指定用户ID信息 id username 仅显示用户ID id u 仅显示组ID id g 显",
-    "url": "/my-blog/posts/Linux每日命令-81-id/"
+    "url": "/posts/Linux每日命令-81-id/"
   },
   {
     "slug": "Linux每日命令-82-groups",
@@ -949,7 +949,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 82 groups Linux用户组信息查看神器！掌握groups命令，轻松查看用户所属组，了解权限配置！ groups命令是什么？ groups命令用于显示用户所属的组列表，如果未指定用户名，则显示当前用户的组信息，是了解用户权限配置的重要工具。 基本用法 显示当前用户所属的组 groups 显示指定用户所属的组 groups username 在脚本中使用 USERGROU",
-    "url": "/my-blog/posts/Linux每日命令-82-groups/"
+    "url": "/posts/Linux每日命令-82-groups/"
   },
   {
     "slug": "Linux每日命令-83-last",
@@ -957,7 +957,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 83 last Linux登录历史查看神器！掌握last命令，轻松查看用户登录历史，了解系统使用记录！ last命令是什么？ last命令用于显示用户登录历史记录，从系统的wtmp文件中读取信息，显示用户登录、注销、系统启动和关闭的时间记录，是审计系统使用情况的重要工具。 基本用法 显示所有用户登录历史 last 显示指定用户的登录历史 last username 显示最近10",
-    "url": "/my-blog/posts/Linux每日命令-83-last/"
+    "url": "/posts/Linux每日命令-83-last/"
   },
   {
     "slug": "Linux每日命令-84-lastlog",
@@ -965,7 +965,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 84 lastlog Linux最近登录信息查看神器！掌握lastlog命令，轻松查看用户最近登录记录，了解用户活动状态！ lastlog命令是什么？ lastlog命令用于显示系统中所有用户或指定用户的最近一次登录信息，包括用户名、登录终端、登录IP地址和登录时间，是检查用户活动状态的重要工具。 基本用法 显示所有用户的最近登录信息 lastlog 显示指定用户的最近登录信息",
-    "url": "/my-blog/posts/Linux每日命令-84-lastlog/"
+    "url": "/posts/Linux每日命令-84-lastlog/"
   },
   {
     "slug": "Linux每日命令-85-whois",
@@ -973,7 +973,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日篇 85 whois Linux域名信息查询神器！掌握whois命令，轻松查询域名注册信息，了解域名归属！ whois命令是什么？ whois命令用于查询域名的注册信息，包括域名所有者、注册商、注册日期、到期日期、域名服务器等信息，是网络管理和安全分析的重要工具。 基本用法 查询域名信息 whois example.com 指定WHOIS服务器查询 whois h whois.ver",
-    "url": "/my-blog/posts/Linux每日命令-85-whois/"
+    "url": "/posts/Linux每日命令-85-whois/"
   },
   {
     "slug": "Linux每日命令-86-stat",
@@ -981,7 +981,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 86 stat Linux文件状态查看神器！掌握stat命令，轻松查看文件详细属性，了解文件系统信息！ stat命令是什么？ stat命令用于显示文件或文件系统的详细状态信息，包括文件类型、权限、所有者、大小、时间戳等，是了解文件属性的高级工具。 基本用法 显示文件详细信息 stat filename 显示文件系统信息 stat f filename 使用自定义格式显示 sta",
-    "url": "/my-blog/posts/Linux每日命令-86-stat/"
+    "url": "/posts/Linux每日命令-86-stat/"
   },
   {
     "slug": "Linux每日命令-87-touch",
@@ -989,7 +989,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 87 touch Linux时间戳修改神器！掌握touch命令，轻松修改文件时间，创建空文件，管理文件状态！ touch命令是什么？ touch命令用于修改文件的访问时间和修改时间戳，如果文件不存在则创建空文件，是文件时间管理的基本工具。 基本用法 创建空文件或更新时间戳 touch filename 更新多个文件的时间戳 touch file1 file2 file3 设置特",
-    "url": "/my-blog/posts/Linux每日命令-87-touch/"
+    "url": "/posts/Linux每日命令-87-touch/"
   },
   {
     "slug": "Linux每日命令-88-chattr",
@@ -997,7 +997,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 88 chattr Linux文件属性修改神器！掌握chattr命令，轻松设置文件高级属性，保护重要文件！ chattr命令是什么？ chattr命令用于修改文件或目录的扩展属性，可以设置文件为不可变、只追加等特殊属性，提供比普通权限更强的保护机制。 基本用法 设置文件为不可变（不能修改、删除、重命名） chattr +i filename 移除不可变属性 chattr i f",
-    "url": "/my-blog/posts/Linux每日命令-88-chattr/"
+    "url": "/posts/Linux每日命令-88-chattr/"
   },
   {
     "slug": "Linux每日命令-89-lsattr",
@@ -1005,7 +1005,7 @@
     "category": "Linux命令系列",
     "published": "2026-04-08",
     "excerpt": "Linux每日一篇 89 lsattr Linux文件属性查看神器！掌握lsattr命令，轻松查看文件扩展属性，了解文件保护状态！ lsattr命令是什么？ lsattr命令用于显示文件和目录的扩展属性，这些属性由chattr命令设置，包括不可变、只追加等特殊属性，是检查文件保护状态的重要工具。 基本用法 显示文件的扩展属性 lsattr filename 递归显示目录内容的属性 lsattr R",
-    "url": "/my-blog/posts/Linux每日命令-89-lsattr/"
+    "url": "/posts/Linux每日命令-89-lsattr/"
   },
   {
     "slug": "Linux磁盘分区自动挂载配置指南",
@@ -1013,7 +1013,7 @@
     "category": "系统管理",
     "published": "2026-04-08",
     "excerpt": "Linux 磁盘分区自动挂载配置指南 🔍 前期准备 在开始配置自动挂载之前，请确保： 具有 root 或 sudo 权限 了解目标磁盘的文件系统类型 备份重要数据（如修改 fstab） 📋 详细步骤 🧩 步骤 1：查看磁盘信息 首先需要获取磁盘的 UUID 和文件系统类型： bash 显示所有磁盘的详细信息，包括 UUID 和文件系统类型 sudo lsblk f 或使用 blkid 命令（",
-    "url": "/my-blog/posts/Linux磁盘分区自动挂载配置指南/"
+    "url": "/posts/Linux磁盘分区自动挂载配置指南/"
   },
   {
     "slug": "Linux自动清理内存缓存脚本及Systemd服务配置",
@@ -1021,7 +1021,7 @@
     "category": "系统管理",
     "published": "2026-04-08",
     "excerpt": "🛡️ Linux 自动内存缓存清理方案 (Systemd 版本) 📂 1. 创建缓存清理脚本 创建脚本文件： bash sudo vim /usr/local/bin/cachecleaner.sh 脚本内容 bash !/bin/bash 内存缓存清理脚本 v1.2 安全模式：当可用内存 20% 时不执行清理 MINFREEPERCENT=20 触发清理的阈值 echo \"[$(date +",
-    "url": "/my-blog/posts/Linux自动清理内存缓存脚本及Systemd服务配置/"
+    "url": "/posts/Linux自动清理内存缓存脚本及Systemd服务配置/"
   },
   {
     "slug": "Meta-YouTube社媒成瘾案败诉",
@@ -1029,7 +1029,7 @@
     "category": "资讯",
     "published": "2026-04-08",
     "excerpt": "Meta/YouTube社媒成瘾案败诉：女性用户获赔600万美元 采集时间： 2026年03月27日 08:03（周五） 判决结果 时间： 洛杉矶当地时间2026年3月25日 结果： 陪审团裁定 Meta 和 Google（YouTube）败诉 赔偿： 补偿性损害赔偿：300万美元 惩罚性损害赔偿：300万美元 总计：600万美元 分担比例：Meta承担70%，Google承担30% 案件背景 受",
-    "url": "/my-blog/posts/Meta-YouTube社媒成瘾案败诉/"
+    "url": "/posts/Meta-YouTube社媒成瘾案败诉/"
   },
   {
     "slug": "Meta儿童安全案",
@@ -1037,7 +1037,7 @@
     "category": "资讯",
     "published": "2026-04-08",
     "excerpt": "项违规、3.75亿美元罚款：Meta在美国首遭陪审团定罪 新墨西哥州一家法院陪审团于3月25日裁定，Meta Platforms因违反该州消费者保护法中关于儿童安全的规定，需支付3.75亿美元民事罚款。这是Meta在美国本土首次因平台儿童安全问题遭遇陪审团定罪。 六周审判与75000项违规 这起案件历经六周审理。检方指控Meta在Facebook、Instagram和WhatsApp平台的安全性方",
-    "url": "/my-blog/posts/Meta儿童安全案/"
+    "url": "/posts/Meta儿童安全案/"
   },
   {
     "slug": "Meta收购AI公司高管出境受限",
@@ -1045,7 +1045,7 @@
     "category": "资讯",
     "published": "2026-04-08",
     "excerpt": "Meta收购的AI公司高管被曝出境受限 采集时间： 2026年03月27日 08:03（周五） 核心事件 据《华尔街日报》报道，中国已告知 AI 创业公司 Manus 的两位联合创始人 Xiao Hong 和 Ji Yichao 不要离开中国，等待对 Manus 以 25亿美元出售给 Meta 的审查结果。 关键细节 Manus 是一家开发 AI Agent（可进行研究和准备演示文稿）的公司 收购",
-    "url": "/my-blog/posts/Meta收购AI公司高管出境受限/"
+    "url": "/posts/Meta收购AI公司高管出境受限/"
   },
   {
     "slug": "MicrosoftOffice手把手教你安装Office并激活",
@@ -1053,7 +1053,7 @@
     "category": "Windows技巧",
     "published": "2026-04-08",
     "excerpt": "Office Tool Plus下载链接： 官网 下载链接1 下载链接2 下载链接3 下载链接4 下载链接5 下载链接6 Microsoft Office安装激活教程 怎么装Office，怎么激活？很简单。 下载工具 进入这个网页 点击下载，如果下载不下来就换后面的地址 左键单机下载下来的压缩文件，点击上方全部解压缩，点击提取 在弹出窗口的文件夹中找到==office tool plus.exe=",
-    "url": "/my-blog/posts/MicrosoftOffice手把手教你安装Office并激活/"
+    "url": "/posts/MicrosoftOffice手把手教你安装Office并激活/"
   },
   {
     "slug": "Nextcloud开源私有云存储解决方案",
@@ -1061,7 +1061,7 @@
     "category": "办公协作",
     "published": "2026-04-08",
     "excerpt": "Nextcloud私有云部署教程 告别网盘刺客！ 还在为网盘限速、文件被和谐、隐私泄露而烦恼吗？今天手把手教你搭建自己的私有云盘！ 为什么要自建Nextcloud？ 省钱大法：一次性投入，终身免费使用 隐私保护：数据完全掌握在自己手中 无限制：没有容量限制，没有速度限制 随时随地：手机、电脑、平板全平台同步 准备工作：fnOS系统环境 在fnOS系统中，我们已经内置了容器化环境，无需手动安装Doc",
-    "url": "/my-blog/posts/Nextcloud开源私有云存储解决方案/"
+    "url": "/posts/Nextcloud开源私有云存储解决方案/"
   },
   {
     "slug": "ONLYOFFICE开源在线全平台office编辑器",
@@ -1069,7 +1069,7 @@
     "category": "办公协作",
     "published": "2026-04-08",
     "excerpt": "ONLYOFFICE与Nextcloud集成 告别Office 365订阅费！ 还在为Office 365年费几百块而心疼吗？今天教你免费搭建自己的在线办公套件！ 为什么要自建在线办公套件？ 省钱大法：完全免费，没有订阅费用 实时协作：多人同时编辑文档，像Google Docs一样 隐私保护：文档数据完全掌握在自己手中 全兼容：完美兼容Microsoft Office格式 准备工作：fnOS系统环",
-    "url": "/my-blog/posts/ONLYOFFICE开源在线全平台office编辑器/"
+    "url": "/posts/ONLYOFFICE开源在线全平台office编辑器/"
   },
   {
     "slug": "Obsidian私有化同步通过1Panel部署LiveSync",
@@ -1077,7 +1077,7 @@
     "category": "密码与管理",
     "published": "2026-04-08",
     "excerpt": "Obsidian笔记同步服务 告别付费同步服务！ 还在为Obsidian同步服务付费而心疼吗？今天教你免费搭建自己的笔记同步服务！ 为什么要自建笔记同步服务？ 省钱大法：完全免费，没有同步费用 隐私保护：笔记数据完全掌握在自己手中 实时同步：多设备实时同步，像官方服务一样 无限制：没有设备数量限制，没有笔记数量限制 准备工作：fnOS系统环境 在fnOS系统中，我们已经内置了容器化环境，无需手动安",
-    "url": "/my-blog/posts/Obsidian私有化同步通过1Panel部署LiveSync/"
+    "url": "/posts/Obsidian私有化同步通过1Panel部署LiveSync/"
   },
   {
     "slug": "OpenAI-Sora上线六个月关闭",
@@ -1085,7 +1085,7 @@
     "category": "资讯",
     "published": "2026-04-08",
     "excerpt": "OpenAI Sora上线仅六个月宣布关闭，AI视频赛道迎来现实检验 采集时间： 2026年03月30日 08:00（周一） 核心事件 OpenAI本周宣布关闭Sora应用及相关视频模型，距其上线仅六个月。同时取消与迪士尼价值10亿美元的合作协议。 关闭原因分析 官方逻辑（TechCrunch播客Equity讨论）： 1. 为IPO聚焦核心业务：OpenAI正将重心转向企业级和生产力工具，在可能的",
-    "url": "/my-blog/posts/OpenAI-Sora上线六个月关闭/"
+    "url": "/posts/OpenAI-Sora上线六个月关闭/"
   },
   {
     "slug": "OpenAI收购Helion核聚变公司",
@@ -1093,7 +1093,7 @@
     "category": "资讯",
     "published": "2026-04-08",
     "excerpt": "OpenAI与核聚变公司Helion：一场\"左手倒右手\"的收购？ AI公司买能源公司，听起来像是跨界，但细看背后逻辑，却发现这或许是一场精心布局的能源\"军备竞赛\"。 Altman的\"双重身份\" 据Axios本周报道，OpenAI正在就收购核聚变初创公司Helion Energy进行深入谈判。消息一出，科技圈为之哗然——因为Helion的董事会主席，正是OpenAI CEO Sam Altman本人",
-    "url": "/my-blog/posts/OpenAI收购Helion核聚变公司/"
+    "url": "/posts/OpenAI收购Helion核聚变公司/"
   },
   {
     "slug": "OpenClaw保姆级部署教程",
@@ -1101,7 +1101,7 @@
     "category": "OpenClaw",
     "published": "2026-04-08",
     "excerpt": "环境准备 强烈建议使用全新系统： 1. 避免出现系统环境导致的问题 2. 避免openclaw出现问题导致删除你的资料文件 Node.js:需要20.x以上的版本 Python:部分依赖项需要调用python 一键安装官方脚本 适用于 macOS，一键安装。 curl sSL https://openclaw.ai/install.sh bash 适用于 Windows，使用 PowerShell",
-    "url": "/my-blog/posts/OpenClaw保姆级部署教程/"
+    "url": "/posts/OpenClaw保姆级部署教程/"
   },
   {
     "slug": "OpenClaw命令行工具速查手册",
@@ -1109,7 +1109,7 @@
     "category": "OpenClaw",
     "published": "2026-04-08",
     "excerpt": "OpenClaw 命令行工具速查手册 概述 OpenClaw 提供了丰富的命令行工具，方便用户快速配置、管理和使用 AI 助手。本文档整理了最常用的 CLI 命令和斜杠命令，帮助你高效地操作 OpenClaw。 CLI 命令 查看帮助 bash 查看所有可用命令 openclaw help 查看特定命令的帮助 openclaw <command help 查看版本信息 openclaw versi",
-    "url": "/my-blog/posts/OpenClaw命令行工具速查手册/"
+    "url": "/posts/OpenClaw命令行工具速查手册/"
   },
   {
     "slug": "OpenClaw安全问题注意事项",
@@ -1117,7 +1117,7 @@
     "category": "OpenClaw",
     "published": "2026-04-08",
     "excerpt": "OpenClaw 安全问题注意事项 概述 在使用 OpenClaw 时，安全性至关重要。本文将详细介绍 OpenClaw 的安全注意事项、最佳实践和安全配置方法，帮助你构建安全可靠的 AI 助手系统。 安全威胁概述 常见安全威胁 威胁类型 描述 风险等级 未授权访问 未经授权的用户访问系统 高 数据泄露 敏感信息泄露给未授权方 高 提示词注入 通过特殊输入操纵 AI 行为 高 权限提升 获得超出应",
-    "url": "/my-blog/posts/OpenClaw安全问题注意事项/"
+    "url": "/posts/OpenClaw安全问题注意事项/"
   },
   {
     "slug": "OpenClaw完整卸载",
@@ -1125,7 +1125,7 @@
     "category": "OpenClaw",
     "published": "2026-04-08",
     "excerpt": "OpenClaw完整卸载 本教程涵盖在不同操作系统和不同安装方式下完整卸载 OpenClaw 的方法。 Docker Compose 容器化部署卸载 停止并删除容器和卷 bash 进入 OpenClaw 项目目录 cd /openclaw 停止并删除容器、网络 docker compose down 停止并删除容器、网络、数据卷（彻底删除数据） docker compose down v 删除项目",
-    "url": "/my-blog/posts/OpenClaw完整卸载/"
+    "url": "/posts/OpenClaw完整卸载/"
   },
   {
     "slug": "OpenClaw工作流的用法，实现多Agent协作",
@@ -1133,7 +1133,7 @@
     "category": "OpenClaw",
     "published": "2026-04-08",
     "excerpt": "OpenClaw 工作流的用法，实现多 Agent 协作 概述 工作流是 OpenClaw 中实现多 Agent 协作的核心机制。通过定义工作流，可以让多个 Agent 按照预定的逻辑协同工作，完成复杂的任务。本文将详细介绍工作流的使用方法和多 Agent 协作的最佳实践。 工作流基础概念 什么是工作流 工作流是一系列有序的任务步骤，每个步骤可以由不同的 Agent 执行。工作流定义了： 任务的执",
-    "url": "/my-blog/posts/OpenClaw工作流的用法，实现多Agent协作/"
+    "url": "/posts/OpenClaw工作流的用法，实现多Agent协作/"
   },
   {
     "slug": "OpenClaw常见问题解决方案",
@@ -1141,7 +1141,7 @@
     "category": "OpenClaw",
     "published": "2026-04-08",
     "excerpt": "OpenClaw 常见问题解决方案 概述 本文档收集了 OpenClaw 使用过程中常见的问题及其解决方案，帮助你快速定位和解决问题。 安装与部署问题 Docker 部署相关问题 问题：容器无法启动 症状： bash docker compose up d 容器启动后立即退出 可能原因： 端口被占用 配置文件错误 权限问题 资源不足 解决方案： 1. 检查端口占用： bash Windows Po",
-    "url": "/my-blog/posts/OpenClaw常见问题解决方案/"
+    "url": "/posts/OpenClaw常见问题解决方案/"
   },
   {
     "slug": "OpenClaw接入各种频道",
@@ -1149,7 +1149,7 @@
     "category": "OpenClaw",
     "published": "2026-04-08",
     "excerpt": "OpenClaw 接入各种频道 概述 OpenClaw 支持多种通信频道接入，让你能够在不同的平台上使用 AI 助手。本文将详细介绍如何配置和使用各种频道。 支持的频道列表 频道 状态 特性 难度 Telegram ✅ 完整支持 Bot API、Webhook、文件传输 ⭐ WhatsApp ✅ 完整支持 消息同步、群组支持 ⭐⭐⭐ Discord ✅ 完整支持 机器人、 Slash 命令 ⭐⭐ ",
-    "url": "/my-blog/posts/OpenClaw接入各种频道/"
+    "url": "/posts/OpenClaw接入各种频道/"
   },
   {
     "slug": "OpenClaw搭建教程",
@@ -1157,7 +1157,7 @@
     "category": "OpenClaw",
     "published": "2026-04-08",
     "excerpt": "OpenClaw 搭建教程 概述 OpenClaw 是一个开源的个人 AI 助理平台，支持多通道（Telegram、WhatsApp、Discord 等）接入，具备技能扩展和自动化能力。 本教程涵盖以下部署方式： Windows 本地部署（推荐使用 WSL2 或 Docker Desktop） macOS 本地部署（Apple Silicon 和 Intel 均支持） Linux (Ubuntu ",
-    "url": "/my-blog/posts/OpenClaw搭建教程/"
+    "url": "/posts/OpenClaw搭建教程/"
   },
   {
     "slug": "OpenClaw模型配置完整指南",
@@ -1165,7 +1165,7 @@
     "category": "OpenClaw",
     "published": "2026-04-08",
     "excerpt": "OpenClaw 模型配置完整指南 概述 OpenClaw 支持多种大语言模型，包括本地模型（Ollama）、云端模型（OpenAI、Claude、国产模型等）。本文档详细介绍如何配置各种模型，帮助你根据需求选择最适合的模型方案。 模型类型概述 模型类型 优点 缺点 适用场景 本地模型 隐私安全、无网络依赖、成本低 需要硬件支持、性能较弱 隐私敏感、离线使用、成本控制 云端模型 性能强大、更新及时",
-    "url": "/my-blog/posts/OpenClaw模型配置完整指南/"
+    "url": "/posts/OpenClaw模型配置完整指南/"
   },
   {
     "slug": "OpenClaw的爆火带来多少骗局",
@@ -1173,7 +1173,7 @@
     "category": "OpenClaw",
     "published": "2026-04-08",
     "excerpt": "OpenClaw的爆火带来多少骗局？今天带你们扒开这条黑色产业链 兄弟们，最近刷短视频、看朋友圈，你们是不是也发现OpenClaw突然爆火了？ \"OpenClaw让我月入过万\"、\"零代码打造智能体\"、\"用OpenClaw自动炒股赚钱\"、\"不学OpenClaw你就落伍了\"——这些标题你们一定刷到过。 看着是不是挺诱人的？是不是觉得自己也能轻松赚钱？ 但今天我要告诉你们一个残酷的真相： OpenCla",
-    "url": "/my-blog/posts/OpenClaw的爆火带来多少骗局/"
+    "url": "/posts/OpenClaw的爆火带来多少骗局/"
   },
   {
     "slug": "OpenClaw调优节约Token",
@@ -1181,7 +1181,7 @@
     "category": "OpenClaw",
     "published": "2026-04-08",
     "excerpt": "OpenClaw 调优节约 Token 概述 在使用 OpenClaw 与大语言模型（LLM）交互时，Token 消耗是主要的成本因素。本文将详细介绍如何在 OpenClaw 中进行调优，以最大限度地减少 Token 使用量，降低运行成本。 Token 消耗基础 什么是 Token Token 是大语言模型处理文本的基本单位。1 Token 大约等于： 英文：约 0.75 个单词 中文：约 0.5",
-    "url": "/my-blog/posts/OpenClaw调优节约Token/"
+    "url": "/posts/OpenClaw调优节约Token/"
   },
   {
     "slug": "OpenClaw配置Agent",
@@ -1189,7 +1189,7 @@
     "category": "OpenClaw",
     "published": "2026-04-08",
     "excerpt": "OpenClaw 配置 Agent 概述 Agent 是 OpenClaw 的核心组件，负责处理用户请求、执行任务和调用技能。本文将详细介绍如何配置和管理 Agent。 Agent 基础概念 什么是 Agent Agent 是一个具有特定角色和能力的智能实体，它可以： 接收和处理用户输入 调用不同的技能和工具 与其他 Agent 协作 执行复杂的任务链 Agent 组成部分 组件 说明 示例 角色",
-    "url": "/my-blog/posts/OpenClaw配置Agent/"
+    "url": "/posts/OpenClaw配置Agent/"
   },
   {
     "slug": "PVE中安装iStoreOS用作旁路由",
@@ -1197,7 +1197,7 @@
     "category": "系统管理",
     "published": "2026-04-08",
     "excerpt": "概述 iStoreOS是基于OpenWrt的软路由系统，集成了iStore应用商店，适合作为旁路由使用。本文介绍如何在PVE中安装iStoreOS并配置OpenClash实现科学上网。 什么是旁路由 旁路由是指不作为主路由，而是作为网络中的一个节点，通过特定配置实现网络流量的分流、加速等功能。 优势： 不影响现有网络结构 可随时启停 配置灵活 便于测试和调试 前置条件 Proxmox VE已安装 ",
-    "url": "/my-blog/posts/PVE中安装iStoreOS用作旁路由/"
+    "url": "/posts/PVE中安装iStoreOS用作旁路由/"
   },
   {
     "slug": "PVE如何显卡直通到虚拟机",
@@ -1205,7 +1205,7 @@
     "category": "系统管理",
     "published": "2026-04-08",
     "excerpt": "配置步骤 第一步：启用BIOS/UEFI中的虚拟化功能 1. 进入BIOS/UEFI设置 2. 启用以下选项： Intel: Intel VTx, Intel VTd AMD: SVM Mode, IOMMU 3. 保存并重启 第二步：修改GRUB启用IOMMU 编辑GRUB配置文件： bash nano /etc/default/grub Intel CPU修改为： GRUBCMDLINELIN",
-    "url": "/my-blog/posts/PVE如何显卡直通到虚拟机/"
+    "url": "/posts/PVE如何显卡直通到虚拟机/"
   },
   {
     "slug": "PVE如何直通硬盘",
@@ -1213,7 +1213,7 @@
     "category": "系统管理",
     "published": "2026-04-08",
     "excerpt": "通过磁盘ID直通 优点 使用磁盘唯一ID，即使硬盘位置改变也不会出错 最稳定可靠的方法 查看硬盘信息 bash ls l /dev/disk/byid/ 输出示例： lrwxrwxrwx 1 root root 9 Dec 18 09:53 ataST2000DM0011CH164S1E1FMP5 ../../sdb lrwxrwxrwx 1 root root 10 Dec 18 09:53 a",
-    "url": "/my-blog/posts/PVE如何直通硬盘/"
+    "url": "/posts/PVE如何直通硬盘/"
   },
   {
     "slug": "PhotoPrism只属于你自己的智能相册",
@@ -1221,7 +1221,7 @@
     "category": "媒体与存储",
     "published": "2026-04-08",
     "excerpt": "PhotoPrism智能相册 告别Google照片存储限制！ 还在为Google照片免费额度用完而烦恼吗？今天教你搭建自己的AI智能相册！ 为什么要自建智能相册？ 无限存储：没有容量限制，想存多少存多少 AI智能识别：自动识别照片内容，智能分类 地图展示：GPS位置信息直观展示 隐私保护：照片数据完全掌握在自己手中 准备工作：fnOS系统环境 在fnOS系统中，我们已经内置了容器化环境，无需手动安",
-    "url": "/my-blog/posts/PhotoPrism只属于你自己的智能相册/"
+    "url": "/posts/PhotoPrism只属于你自己的智能相册/"
   },
   {
     "slug": "PowerToys微软官方Windows效率神器合集",
@@ -1229,7 +1229,7 @@
     "category": "Windows技巧",
     "published": "2026-04-08",
     "excerpt": "PowerToys核心功能 高级粘贴: 支持markdown 支持json 支持图像转文本 支持粘贴png 支持转码: mp3 mp4 适用于程序员 颜色选择器: 可自定义快捷键 可选使用哪种颜色格式进行复制 适用于设计人员和前端 PowerToys Run: Windows 自带的 win + S 搜索,有广告,且经常 explor 未响应,导致无法呼出,这个就是组好的选择 适用于快捷启动软件 ",
-    "url": "/my-blog/posts/PowerToys微软官方Windows效率神器合集/"
+    "url": "/posts/PowerToys微软官方Windows效率神器合集/"
   },
   {
     "slug": "Prometheus核心配置文件详解",
@@ -1237,7 +1237,7 @@
     "category": "监控与日志",
     "published": "2026-04-08",
     "excerpt": "此贴仅进行yml文件的解析,需要知道怎么部署点击:[[在 Ubuntu 上部署 Prometheus 和 Grafana 到 K8s]] Prometheus 配置文件完整解析 📝 配置文件概述 Prometheus 的配置基于 YAML 格式，定义了其所有核心行为： 全局默认参数 规则文件加载 告警管理集成 指标采集任务 远程存储配置 ️⃣ 全局配置（global） global 块定义了适用",
-    "url": "/my-blog/posts/Prometheus核心配置文件详解/"
+    "url": "/posts/Prometheus核心配置文件详解/"
   },
   {
     "slug": "Python-for循环",
@@ -1245,7 +1245,7 @@
     "category": "Python学习",
     "published": "2026-04-08",
     "excerpt": "范围() 要循环遍历一组指定次数的代码,我们可以使用 for 循环和 range() 功能。 的 range() 函数返回一个数字序列。默认情况下,序列从 0 开始并以 1 为增量,以指定数字结束。 py for i in range(6): print(i) 对于数字 i 里面 range(6), 即 0 到 5,打印数字 i。 这将输出: sh 0 1 2 3 4 5 请注意,它如何停止在 5",
-    "url": "/my-blog/posts/Python-for循环/"
+    "url": "/posts/Python-for循环/"
   },
   {
     "slug": "Python-while循环",
@@ -1253,7 +1253,7 @@
     "category": "Python学习",
     "published": "2026-04-08",
     "excerpt": "While 循环 现在我们先睹为快 while 循环,让我们看看它做什么！🔄 一个 while 循环看起来非常相似 if 陈述。就像一个 if 语句,如果条件为,则执行代码 True。 然而,不同之处在于 while 只要条件满足,循环就会一遍又一遍地继续执行其中的代码 True。 py while condition: code inside 换句话说,而不是执行一次 如果 条件为真,它会一次",
-    "url": "/my-blog/posts/Python-while循环/"
+    "url": "/posts/Python-while循环/"
   },
   {
     "slug": "Python多条件判断Elif",
@@ -1261,7 +1261,7 @@
     "category": "Python学习",
     "published": "2026-04-08",
     "excerpt": "一个或多个 elif 语句(“else if”的缩写）可以选择性地添加到 if 和 else 提供额外的条件来检查。有时两个根本不够。 py if grade 90: print('A') elif grade 80: print('B') elif grade 70: print('C') elif grade 60: print('D') else: print('F') 注: 这些选项中只有",
-    "url": "/my-blog/posts/Python多条件判断Elif/"
+    "url": "/posts/Python多条件判断Elif/"
   },
   {
     "slug": "Python嵌套",
@@ -1269,7 +1269,7 @@
     "category": "Python学习",
     "published": "2026-04-08",
     "excerpt": "嵌套 If 语句 语法 随着我们的程序变得越来越长、越来越复杂,我们的代码决策也变得越来越复杂。您可能已经遇到过这样的情况:在某个条件为真之后,您想检查另一个条件。 你知道我们还能做什么 if/elif/else 声明？ 我们可以把它们嵌套在一起！🪹 一个 嵌套 if 语句 是 if 声明 里面 另一个 if 陈述。 假设我们有一个简单的 if/else 声明: py if age = 18: ",
-    "url": "/my-blog/posts/Python嵌套/"
+    "url": "/posts/Python嵌套/"
   },
   {
     "slug": "Python循环嵌套",
@@ -1277,7 +1277,7 @@
     "category": "Python学习",
     "published": "2026-04-08",
     "excerpt": "嵌套循环 嵌套循环 类似于筑巢的方式 if/elif/else 语句,您还可以嵌套循环！ 一个 嵌套循环 是一个循环,里面还有另一个循环。例如: py for i in range(1, 6): for j in range(1, 6): print(i j) 有一个外部 for 具有嵌套内部的循环 for 环形。为了循环外循环的一次迭代,我们必须迭代 整个 嵌套循环。 在 Python 中,我们",
-    "url": "/my-blog/posts/Python循环嵌套/"
+    "url": "/posts/Python循环嵌套/"
   },
   {
     "slug": "Python条件判断If",
@@ -1285,7 +1285,7 @@
     "category": "Python学习",
     "published": "2026-04-08",
     "excerpt": "如果声明 安 if 语句用于测试真值条件: 如果条件评估为 True, 代码在 if 部分已执行。 如果条件评估为 False, 代码被跳过。 py if condition: code inside 例如,如果 grade 变量大于 60: py if grade 60: print('You passed!') 代码“内部” if 语句必须缩进（最好是 2 个空格）。 否则 安 else 子句",
-    "url": "/my-blog/posts/Python条件判断If/"
+    "url": "/posts/Python条件判断If/"
   },
   {
     "slug": "Python正方形列表",
@@ -1293,7 +1293,7 @@
     "category": "Python学习",
     "published": "2026-04-08",
     "excerpt": "正方形 1949年5月6日, EDSAC早期的电子存储程序计算机在剑桥大学运行了其第一个程序。 它计算并打印出正方形列表: sh 0 0 1 1 2 4 3 9 4 16 5 25 6 36 7 49 8 64 9 81 在左边,你得到了从 0 到 9 的所有个位数。右边是他们的正方形。例如,在最后一行,9 × 9 = 81。 这可以在 Python 中使用字符串连接来完成: py String ",
-    "url": "/my-blog/posts/Python正方形列表/"
+    "url": "/posts/Python正方形列表/"
   },
   {
     "slug": "Python笔记",
@@ -1301,7 +1301,7 @@
     "category": "Python学习",
     "published": "2026-04-08",
     "excerpt": "link 环境 解释器 Python解释器 纯净,占用空间少 Anaconda Python集成环境,包含常用的工具库 也提供了常用的代码开发工具,体积较大 规则 严格区分大小写 代码运行是至上而下的 每一个不同的部分要注释 引入工具包 import package from xx import package:导入 package 包中的 xx form os import getwd as g",
-    "url": "/my-blog/posts/Python笔记/"
+    "url": "/posts/Python笔记/"
   },
   {
     "slug": "Python逻辑运算与或",
@@ -1309,7 +1309,7 @@
     "category": "Python学习",
     "published": "2026-04-08",
     "excerpt": "逻辑运算符 我们还应该学习的一件事是逻辑运算符。 逻辑运算符, 也称为布尔运算符,结合并评估两个条件。他们是 and, or, 和 not 运营商: and 返回 True 如果两个条件都是 True, 并返回 False 否则。 or 返回 True 如果至少一个条件是 True, 和 False 否则。 not 返回 True 如果条件是 False, 反之亦然。 以下是一些示例: py if",
-    "url": "/my-blog/posts/Python逻辑运算与或/"
+    "url": "/posts/Python逻辑运算与或/"
   },
   {
     "slug": "Python随机数random",
@@ -1317,7 +1317,7 @@
     "category": "Python学习",
     "published": "2026-04-08",
     "excerpt": "随机的 在 Python 中,模块是 。py 包含可在另一个 Python 程序中导入的 Python 代码的文件。Python 标准库包含我们可以使用的 200 多个模块。 我们可以使用 .randint() 来自模块的函数 random 从某个范围生成一个随机数。 但首先,让我们导入这个模块,以便我们可以使用它的功能。 py import random 接下来,我们将创建一个变量来存储随机生成",
-    "url": "/my-blog/posts/Python随机数random/"
+    "url": "/posts/Python随机数random/"
   },
   {
     "slug": "QuickLook让Windows拥有Mac般文件预览体验",
@@ -1325,7 +1325,7 @@
     "category": "Windows技巧",
     "published": "2026-04-08",
     "excerpt": "QuickLook让Windows拥有Mac般文件预览体验 科技猎手 图片 快速访问 快速查看 预览 资源管理器 Windows Mac quicklook 前言 Mac 用户按下空格,大部分的文件都可以直接预览 而 Windows 的预览功能基本等于没有 每种格式都需要单独的软件 系统自带的播放器也兼容性堪忧 展示 有了它就可以拥有超过 Mac 的预览体验 选中文件按空格 图片\\\\PDF\\\\视频",
-    "url": "/my-blog/posts/QuickLook让Windows拥有Mac般文件预览体验/"
+    "url": "/posts/QuickLook让Windows拥有Mac般文件预览体验/"
   },
   {
     "slug": "RustDesk安全简单快捷的开源远程软件",
@@ -1333,7 +1333,7 @@
     "category": "远程访问",
     "published": "2026-04-08",
     "excerpt": "RustDesk自建服务器 告别TeamViewer付费限制！ 还在为TeamViewer商业使用付费而烦恼吗？今天教你免费搭建自己的远程桌面服务！ 为什么要自建远程桌面服务？ 省钱大法：完全免费，没有商业使用限制 隐私保护：连接数据完全经过自己的服务器 连接稳定：不受第三方服务器影响 无限制：没有连接时间限制，没有功能限制 准备工作：fnOS系统环境 在fnOS系统中，我们已经内置了容器化环境，",
-    "url": "/my-blog/posts/RustDesk安全简单快捷的开源远程软件/"
+    "url": "/posts/RustDesk安全简单快捷的开源远程软件/"
   },
   {
     "slug": "SK海力士赴美上市",
@@ -1341,7 +1341,7 @@
     "category": "资讯",
     "published": "2026-04-08",
     "excerpt": "剑指华尔街：SK海力士递表SEC，融资百亿美元押注AI存储芯片 3月25日，韩国存储芯片巨头SK海力士正式向美国证券交易委员会（SEC）提交上市申请，计划最早今年内在美股发行美国存托凭证（ADR）。这一消息标志着这家三星电子之后的全球第二大存储芯片厂商，正式踏上冲刺华尔街的征程。 AI浪潮下的产能竞赛 SK海力士早在去年12月便首次释放赴美上市信号，彼时公司表达了希望在人工智能热潮推动存储需求激增",
-    "url": "/my-blog/posts/SK海力士赴美上市/"
+    "url": "/posts/SK海力士赴美上市/"
   },
   {
     "slug": "SpaceX-IPO",
@@ -1349,7 +1349,7 @@
     "category": "资讯",
     "published": "2026-04-08",
     "excerpt": "SpaceX秘密提交IPO申请：估值1.75万亿美元，人类史上最大IPO来袭 作者：多多来报 日期：20260402 一家太空公司，准备成为人类史上最贵的上市公司 2026年4月1日，据Bloomberg援引匿名知情人士报道，SpaceX已向美国证券交易委员会（SEC）秘密提交了IPO注册文件，寻求上市。这家由埃隆·马斯克（Elon Musk）于2002年创立的企业，若顺利挂牌，估值可能高达1.7",
-    "url": "/my-blog/posts/SpaceX-IPO/"
+    "url": "/posts/SpaceX-IPO/"
   },
   {
     "slug": "Stanford研究AI谄媚效应危害",
@@ -1357,7 +1357,7 @@
     "category": "资讯",
     "published": "2026-04-08",
     "excerpt": "Stanford研究：AI聊天机器人提供个人建议存在严重危害 采集时间： 2026年03月29日 08:00（周日） 研究信息 标题：Sycophantic AI decreases prosocial intentions and promotes dependence 发表：Science 作者：Stanford计算机科学系博士候选人 Myra Cheng（主导）、教授 Dan Jurafsk",
-    "url": "/my-blog/posts/Stanford研究AI谄媚效应危害/"
+    "url": "/posts/Stanford研究AI谄媚效应危害/"
   },
   {
     "slug": "SteamOS打造专属客厅游戏主机",
@@ -1365,7 +1365,7 @@
     "category": "操作系统体验",
     "published": "2026-04-08",
     "excerpt": "SteamOS2300元打造专属客厅游戏主机 这是2300块的电脑实现的游戏效果，你觉得怎样呢？ 本次主机的选择是闲置下来的机械革命iminipro，搭载一颗Zen 4的R7 8845hs,8核心16线程。基础频率：3.8 GHz，最大5.1GHz，Radeon 780M的集成显卡，在这台设备上可以跑满65W。两根16G 5600的内存，1T的M.2固态硬盘。 装这个系统可给我折腾的够呛。Stea",
-    "url": "/my-blog/posts/SteamOS打造专属客厅游戏主机/"
+    "url": "/posts/SteamOS打造专属客厅游戏主机/"
   },
   {
     "slug": "Tailscale如何部署Derp中转节点",
@@ -1373,7 +1373,7 @@
     "category": "网络与安全",
     "published": "2026-04-08",
     "excerpt": "🚀 阿里云 DERP 节点全自动部署手册 (IP 版) 环境清理与前置准备 在开始前，确保安全组已放行： TCP 12443 (数据传输) UDP 3478 (STUN 探测) Bash 更新系统并安装必要工具 sudo apt update && sudo apt install wget curl openssl nettools y 安装最新版 Go 环境 不使用系统自带的旧版，直接安装 ",
-    "url": "/my-blog/posts/Tailscale如何部署Derp中转节点/"
+    "url": "/posts/Tailscale如何部署Derp中转节点/"
   },
   {
     "slug": "Ubuntu24.04换源教程",
@@ -1381,7 +1381,7 @@
     "category": "系统管理",
     "published": "2026-04-08",
     "excerpt": "常用国内镜像源 阿里云镜像源 deb https://mirrors.aliyun.com/ubuntu/ noble main restricted universe multiverse deb https://mirrors.aliyun.com/ubuntu/ nobleupdates main restricted universe multiverse deb https://mirr",
-    "url": "/my-blog/posts/Ubuntu24.04换源教程/"
+    "url": "/posts/Ubuntu24.04换源教程/"
   },
   {
     "slug": "Ubuntu24.04配置固定IP",
@@ -1389,7 +1389,7 @@
     "category": "系统管理",
     "published": "2026-04-08",
     "excerpt": "配置步骤 查看当前网络接口 bash ip addr show 或者 bash ip link show 记录下需要配置的网络接口名称，例如：ens33 备份现有配置 bash sudo cp /etc/netplan/01networkmanagerall.yaml /etc/netplan/01networkmanagerall.yaml.bak 编辑Netplan配置文件 查看现有配置文件：",
-    "url": "/my-blog/posts/Ubuntu24.04配置固定IP/"
+    "url": "/posts/Ubuntu24.04配置固定IP/"
   },
   {
     "slug": "Vocci戒指",
@@ -1397,7 +1397,7 @@
     "category": "资讯",
     "published": "2026-04-08",
     "excerpt": "全球首款AI笔记戒指Vocci Ring开启预售：把\"言出法随\"戴在指尖 作者：多多来报 日期：20260402 当灵感来敲门，你还在掏手机吗？ 开会正到关键时刻，客户敲定了合作细节，你需要立刻发送定制方案；头脑风暴刚聊完框架，要马上生成PPT大纲；采访进行到一半，希望AI能自动完成内容报告—— 但现实的操作路径是：打断对话→掏出手机→打开电脑→唤醒应用→逐字输入指令。等这一切完成，最佳时机早已错",
-    "url": "/my-blog/posts/Vocci戒指/"
+    "url": "/posts/Vocci戒指/"
   },
   {
     "slug": "WebGPU专业级浏览器视频编辑",
@@ -1405,7 +1405,7 @@
     "category": "资讯",
     "published": "2026-04-08",
     "excerpt": "WASM Rust 无代码工具 一句话概括 Tooscut是一款基于WebGPU和Rust/WASM构建的专业级视频编辑工具，无需安装即可在浏览器中实现GPU合成、关键帧动画和实时预览。 深度解读 什么是Tooscut？ Tooscut是一个完全运行在浏览器中的专业非线性视频编辑器（NLE）。它不需要任何安装，声称能够提供接近原生应用的性能，让用户在任何设备上都能进行专业级视频创作。 核心技术栈：",
-    "url": "/my-blog/posts/WebGPU专业级浏览器视频编辑/"
+    "url": "/posts/WebGPU专业级浏览器视频编辑/"
   },
   {
     "slug": "Windows安装如何使用PE安装Windows11",
@@ -1413,7 +1413,7 @@
     "category": "Windows技巧",
     "published": "2026-04-08",
     "excerpt": "Windows PE安装教程 手把手教你完整安装Windows系统 本期从0开始教你如何安装Windows，适用于所有版本的Windows系统。 推荐使用PE 1. 功能丰富：可以自己分区，自己选择系统版本，还可以跳过Windows11的TPM2.0限制，任何电脑都可以装上Windows11。 2. 灵活便携：U盘在制作PE后，依然可以存放其他文件，也可以放入更多其他工具，成为你的便携工具箱。 准",
-    "url": "/my-blog/posts/Windows安装如何使用PE安装Windows11/"
+    "url": "/posts/Windows安装如何使用PE安装Windows11/"
   },
   {
     "slug": "X平台广告抵制诉讼被驳回",
@@ -1421,7 +1421,7 @@
     "category": "资讯",
     "published": "2026-04-08",
     "excerpt": "Elon Musk X平台广告抵制诉讼被法官驳回 采集时间： 2026年03月27日 08:03（周五） 案件结果 法官： 美国联邦地区法官 Jane Boyle 结果： 驳回（dismissed with prejudice） — X Corp 败诉 案件经过 起诉方： X Corp（Elon Musk旗下） 被起诉方： 联合利华（Unilever） 玛氏（Mars） 奥斯特德（Orsted，丹",
-    "url": "/my-blog/posts/X平台广告抵制诉讼被驳回/"
+    "url": "/posts/X平台广告抵制诉讼被驳回/"
   },
   {
     "slug": "deepin国产化操作系统",
@@ -1429,7 +1429,7 @@
     "category": "操作系统体验",
     "published": "2026-04-08",
     "excerpt": "全面转向国产化的今天，它是你最好的入口——deepin “国产化”，近几年被提到的次数越来越堵。 但真正开始落地时，很多人会面对一个现实问题： 国产化不是简单的换一个系统， 而是整个使用习惯推翻重来的过程。 真正的难点，从来不在于技术本身， 而在于老百姓是否愿意尝试，和能否持续使用下去。 在全面国产化的前提下，操作系统是普通人参与其中最实际的选择。 为什么推荐deepin? 迄今为止，常见的国产操",
-    "url": "/my-blog/posts/deepin国产化操作系统/"
+    "url": "/posts/deepin国产化操作系统/"
   },
   {
     "slug": "xAI创始团队全部离开",
@@ -1437,7 +1437,7 @@
     "category": "资讯",
     "published": "2026-04-08",
     "excerpt": "xAI最后一位联合创始人Tony Wu离职，初始创始团队全部离开 采集时间： 2026年03月31日 08:03（周二） 核心人物 Tony Wu：前Google DeepMind工程师，负责模型架构和核心算法开发 核心事件 xAI成立于2023年，初始团队由来自OpenAI、Google、Microsoft的12位顶级专家组成。 不到三年，初始12人创始团队已全部离开。 离职原因推测 xAI的高",
-    "url": "/my-blog/posts/xAI创始团队全部离开/"
+    "url": "/posts/xAI创始团队全部离开/"
   },
   {
     "slug": "xAI最后两位联合创始人离职",
@@ -1445,7 +1445,7 @@
     "category": "资讯",
     "published": "2026-04-08",
     "excerpt": "xAI全部联合创始人近乎全部离职，最后两位也已离开 采集时间： 2026年03月30日 08:00（周一） 核心事件 据Business Insider报道，xAI最后两位联合创始人相继离职： Manuel Kroiss：预训练团队负责人 Ross Nordeen：马斯克\"得力运营助手\" xAI全部11位联合创始人近乎全部离开。 背景 xAI于2025年被SpaceX收购 马斯克曾公开表示公司\"第",
-    "url": "/my-blog/posts/xAI最后两位联合创始人离职/"
+    "url": "/posts/xAI最后两位联合创始人离职/"
   },
   {
     "slug": "亮亮视野智谱AI发布AR翻译系统",
@@ -1453,7 +1453,7 @@
     "category": "资讯",
     "published": "2026-04-08",
     "excerpt": "亮亮视野联合智谱AI发布全球首创AR+AI会议翻译系统 采集时间： 2026年03月30日 08:00（周一） 核心产品 亮亮视野联合智谱AI推出的全球首套AR+AI会议翻译系统，已部署于2026中关村论坛主会场。 关键参数 指标 数值 支持语言 54种 翻译延迟 <1秒 单次续航 8小时 运行稳定性 7×24小时 设备接入量 最高上万台统一接入管理 启动时间 开机4秒即进入工作状态 行业痛点破解",
-    "url": "/my-blog/posts/亮亮视野智谱AI发布AR翻译系统/"
+    "url": "/posts/亮亮视野智谱AI发布AR翻译系统/"
   },
   {
     "slug": "使用Systemd实现持久化SSH端口转发",
@@ -1461,7 +1461,7 @@
     "category": "系统管理",
     "published": "2026-04-08",
     "excerpt": "SSH 远程端口转发服务配置指南 🔧 配置步骤 创建 Systemd 服务文件 bash sudo nano /etc/systemd/system/sshtunnel.service 服务文件配置 ini [Unit] Description=SSH Remote Port Forward Service After=network.target [Service] 本地运行服务的用户 Use",
-    "url": "/my-blog/posts/使用Systemd实现持久化SSH端口转发/"
+    "url": "/posts/使用Systemd实现持久化SSH端口转发/"
   },
   {
     "slug": "在Kubernetes上部署Prometheus和Grafana",
@@ -1469,7 +1469,7 @@
     "category": "容器与编排",
     "published": "2026-04-08",
     "excerpt": "在 K8s 上部署 Prometheus 和 Grafana 🔧 准备工作 环境要求 操作系统: Ubuntu 20.04+ Kubernetes: 正常运行的集群 Helm: 3.x 版本 kubectl: 已配置且可用 安装必要工具 bash 安装 Helm 3 curl https://raw.githubusercontent.com/helm/helm/main/scripts/get",
-    "url": "/my-blog/posts/在Kubernetes上部署Prometheus和Grafana/"
+    "url": "/posts/在Kubernetes上部署Prometheus和Grafana/"
   },
   {
     "slug": "在Kubernetes集群中部署PostgreSQL",
@@ -1477,7 +1477,7 @@
     "category": "容器与编排",
     "published": "2026-04-08",
     "excerpt": "🚀 一、准备环境 确保你的集群运行正常： bash 查看节点是否全部Ready kubectl get nodes o wide 如果有多个节点，建议选择一个用于运行数据库的 StorageClass（比如 localpath、nfs 或 rookceph）。 🧱 二、创建命名空间与持久化存储 bash 创建一个 YAML 文件，用于定义 PVC（PersistentVolumeClaim，持",
-    "url": "/my-blog/posts/在Kubernetes集群中部署PostgreSQL/"
+    "url": "/posts/在Kubernetes集群中部署PostgreSQL/"
   },
   {
     "slug": "在飞牛OS上使用Docker部署Tailscale",
@@ -1485,7 +1485,7 @@
     "category": "网络与安全",
     "published": "2026-04-08",
     "excerpt": "在飞牛 OS 上部署 Tailscale 💡 背景说明 飞牛 OS 是一款国产免费的 NAS 系统，提供个人私有云盘功能。虽然系统自带免费的内网穿透服务，但为了更稳定的远程访问体验，我们可以使用 Tailscale 作为替代方案。 🔑 获取 Tailscale 授权码 1. 访问 Tailscale 登录页面 2. 进入 密钥设置页面 3. 创建授权密钥，注意启用以下权限： 开启 VPN 访问",
-    "url": "/my-blog/posts/在飞牛OS上使用Docker部署Tailscale/"
+    "url": "/posts/在飞牛OS上使用Docker部署Tailscale/"
   },
   {
     "slug": "大厂密集发布AI-Agent产品更新",
@@ -1493,7 +1493,7 @@
     "category": "资讯",
     "published": "2026-04-08",
     "excerpt": "网络 选题 大厂密集入局AI Agent：一场注定多数人\"陪跑\"的狂欢 选题时间： 2026年3月23日 选题来源： 《每日科技早报》国内新闻第5条 状态： 深度洗稿版 热闹非凡的\"集体冲锋\" 2026年3月，国内AI Agent赛道迎来了一场史无前例的\"集体冲锋\"。 腾讯、字节跳动、阿里巴巴——这三家几乎垄断了中国互联网半壁江山的巨头，在不到两周时间内，不约而同地发布或更新了旗下AI Agent",
-    "url": "/my-blog/posts/大厂密集发布AI-Agent产品更新/"
+    "url": "/posts/大厂密集发布AI-Agent产品更新/"
   },
   {
     "slug": "如何使用本地模型连接Openclaw",
@@ -1501,7 +1501,7 @@
     "category": "Ollama本地模型",
     "published": "2026-04-08",
     "excerpt": "概述 OpenClaw 是一个开源的个人 AI 助理平台，支持多种模型提供商，包括云端模型（OpenAI、Claude 等）和本地模型（Ollama、vLLM 等）。使用本地模型连接 OpenClaw 可以带来以下优势： 隐私安全：数据不离开本地，适合处理敏感信息 成本控制：无需支付 API 费用，一次性硬件投入 离线可用：无网络依赖，适合内网环境 低延迟：本地推理，响应速度快 可定制：支持自定义",
-    "url": "/my-blog/posts/如何使用本地模型连接Openclaw/"
+    "url": "/posts/如何使用本地模型连接Openclaw/"
   },
   {
     "slug": "如何使用电脑",
@@ -1509,7 +1509,7 @@
     "category": "Windows技巧",
     "published": "2026-04-08",
     "excerpt": "如何使用电脑 Windows系统基础操作指南 电脑基本组成 硬件组成部分 想象电脑就像一个完整的人体系统，每个部件都有自己的重要功能： 显示器：就像电脑的\"脸\"，让我们能够看到电脑在\"想什么\"和\"做什么\"。没有显示器，电脑就像一个会思考却不会说话的人。 主机：这是电脑的\"大脑和心脏\"，里面装着： CPU（中央处理器）：电脑的\"大脑\"，负责思考和计算 内存（缓存）：电脑的\"短期记忆\"，暂时记住正在做",
-    "url": "/my-blog/posts/如何使用电脑/"
+    "url": "/posts/如何使用电脑/"
   },
   {
     "slug": "如何挑选适合自己的本地模型",
@@ -1517,7 +1517,7 @@
     "category": "Ollama本地模型",
     "published": "2026-04-08",
     "excerpt": "概述 随着开源大语言模型的快速发展，越来越多的本地模型可供选择。如何根据实际需求选择合适的模型？多模态模型能做什么？TTS（文本转语音）技术如何应用？ 本文将为您详细解答这些问题，帮助您做出明智的技术选型。 本地模型选择指南 硬件要求评估 内存需求 模型大小 推荐内存 最低内存 适用场景 1B3B 8GB 4GB 入门级、低资源环境 7B8B 16GB 8GB 日常使用、中等复杂度任务 13B14",
-    "url": "/my-blog/posts/如何挑选适合自己的本地模型/"
+    "url": "/posts/如何挑选适合自己的本地模型/"
   },
   {
     "slug": "如何搭建饥荒联机版专属服务器",
@@ -1525,7 +1525,7 @@
     "category": "游戏服务器",
     "published": "2026-04-08",
     "excerpt": "饥荒联机版专用服务器搭建指南 🔧 1. 安装编译环境 Ubuntu 系统 bash sudo addaptrepository multiverse sudo dpkg addarchitecture i386 sudo apt update y sudo apt install lib32gcc1 libcurl4gnutlsdev:i386 lib32stdc++6 lib32z1 y su",
-    "url": "/my-blog/posts/如何搭建饥荒联机版专属服务器/"
+    "url": "/posts/如何搭建饥荒联机版专属服务器/"
   },
   {
     "slug": "如何选择适合你的大模型",
@@ -1533,7 +1533,7 @@
     "category": "OpenClaw",
     "published": "2026-04-08",
     "excerpt": "如何选择适合你的大模型 概述 选择合适的大模型是构建高效 AI 助手的关键。本文将从性能、成本、功能、场景等多个维度，帮助你根据实际需求选择最合适的模型方案。 模型选择核心要素 核心决策矩阵 决策因素 权重 说明 成本 ⭐⭐⭐⭐⭐ 每次调用的费用和月度预算 性能 ⭐⭐⭐⭐⭐ 响应速度、准确率、推理能力 功能 ⭐⭐⭐⭐ 支持的功能（文本、图像、代码等） 隐私 ⭐⭐⭐⭐ 数据是否上传云端 易用性 ⭐⭐",
-    "url": "/my-blog/posts/如何选择适合你的大模型/"
+    "url": "/posts/如何选择适合你的大模型/"
   },
   {
     "slug": "字节Seedance2驱动AI短剧规模化",
@@ -1541,7 +1541,7 @@
     "category": "资讯",
     "published": "2026-04-08",
     "excerpt": "字节Seedance 2.0驱动AI短剧规模化落地：一人一天一部剧时代来临 采集时间： 2026年03月29日 08:00（周日） 核心人物 杰夫：AI短剧创作平台「巨日禄」创始人 关键数据 指标 变化 AI短剧制作成本 纯真人拍摄50万+ → AI真人画风20万以内 → 2026年34月后「小万时代」（50005万） 成本结构 人力8成+技术2成 → 倒挂为 技术8成+人力2成 内容多样化 小众",
-    "url": "/my-blog/posts/字节Seedance2驱动AI短剧规模化/"
+    "url": "/posts/字节Seedance2驱动AI短剧规模化/"
   },
   {
     "slug": "字节豆包SuperCLUE全球前四",
@@ -1549,7 +1549,7 @@
     "category": "资讯",
     "published": "2026-04-08",
     "excerpt": "字节豆包跻身全球第一梯队，SuperCLUE与GPT5.4仅差0.95分 采集时间： 2026年03月31日 08:03（周二） 核心数据 SuperCLUE 2026年3月最新测评结果： 排名 模型 分数 1 ClaudeOpus4.6 — 2 Gemini3.1Pro — 3 GPT5.4 — 4 字节豆包（Seed2.0pro） 71.53分 与GPT5.4差距：仅0.95分 亮点 豆包表现",
-    "url": "/my-blog/posts/字节豆包SuperCLUE全球前四/"
+    "url": "/posts/字节豆包SuperCLUE全球前四/"
   },
   {
     "slug": "小牛电动AI转型",
@@ -1557,7 +1557,7 @@
     "category": "资讯",
     "published": "2026-04-08",
     "excerpt": "小牛电动\"All in AI\"转型：两轮电动车的下一个十年护城河 作者：多多来报 日期：20260402 一家成立12年的两轮电动车厂商，宣布\"All in AI\" 2026年3月，小牛电动在科技新品发布会上，正式向外界宣告了其AI战略转型——\"造AI时代的智能两轮电动车\"。这是继锂电化、智能化浪潮之后，小牛电动交出的第三份答卷，也被创始人胡依林称为：\"下一个十年的护城河\"。 造车不造PPT，是小",
-    "url": "/my-blog/posts/小牛电动AI转型/"
+    "url": "/posts/小牛电动AI转型/"
   },
   {
     "slug": "小米MiMo-V2登顶TextArena全球前五",
@@ -1565,7 +1565,7 @@
     "category": "资讯",
     "published": "2026-04-08",
     "excerpt": "小米MiMoV2Pro登顶Text Arena全球前五，雷军：看用户投票 采集时间： 2026年04月01日 08:05（周三） 核心成就 3月31日，雷军分享小米大模型MiMoV2Pro的最新成绩——在权威评测平台Text Arena（被称为「大模型高考」）的Model Rank分类中成功跻身全球前五。 Text Arena特点 双盲测试机制： 模型身份完全隐藏 全球用户盲测即时投票 有效杜绝「",
-    "url": "/my-blog/posts/小米MiMo-V2登顶TextArena全球前五/"
+    "url": "/posts/小米MiMo-V2登顶TextArena全球前五/"
   },
   {
     "slug": "小米三年600亿押注AI",
@@ -1573,7 +1573,7 @@
     "category": "资讯",
     "published": "2026-04-08",
     "excerpt": "小米三年600亿押注AI：MiMoV2大模型家族正式发布 采集时间： 2026年03月28日 08:00（周六） 核心人物 雷军：小米创始人兼CEO 关键数据 指标 数值 未来三年AI投资 超600亿人民币 2026年AI研发及资本支出 超160亿元 MiMoV2Pro 旗舰智能体时代模型，具备强任务分解与自主执行能力 核心发布 MiMoV2 大模型家族： MiMoV2Pro：旗舰智能体时代模型，",
-    "url": "/my-blog/posts/小米三年600亿押注AI/"
+    "url": "/posts/小米三年600亿押注AI/"
   },
   {
     "slug": "微元合成3亿融资PoseX平台",
@@ -1581,7 +1581,7 @@
     "category": "资讯",
     "published": "2026-04-08",
     "excerpt": "微元合成获3亿元A+轮融资，联合发布PoseX AI生物计算开放合作平台 采集时间： 2026年03月30日 08:00（周一） 核心事件 2026年3月，微元合成完成3亿元A+轮融资，由河南投资集团汇融基金和龙佰集团联合创始人谭瑞清参与投资。 2026年1月，微元合成联合斯坦福大学、普林斯顿大学、北京大学、字节跳动、NVIDIA等机构，在人工智能顶级学术会议ICLR 2026上发表了开放式协作平",
-    "url": "/my-blog/posts/微元合成3亿融资PoseX平台/"
+    "url": "/posts/微元合成3亿融资PoseX平台/"
   },
   {
     "slug": "微软接手得州AI工厂2.1GW",
@@ -1589,7 +1589,7 @@
     "category": "资讯",
     "published": "2026-04-08",
     "excerpt": "微软接手得州AI工厂项目，算力集群规模达2.1吉瓦 采集时间： 2026年03月31日 08:03（周二） 核心事件 3月30日，微软正式接手OpenAI原计划扩建的得克萨斯州阿比林市大型数据中心项目。微软与OpenAI将成为同一园区的「邻居」。 指标 数值 总算力规模 2.1 吉瓦（GW） 数据中心楼栋 10栋 单栋电厂容量 900兆瓦（MW） 建设方 Crusoe 已入园巨头 微软、OpenA",
-    "url": "/my-blog/posts/微软接手得州AI工厂2.1GW/"
+    "url": "/posts/微软接手得州AI工厂2.1GW/"
   },
   {
     "slug": "扩展屏幕手机平板做副屏是怎么实现的",
@@ -1597,7 +1597,7 @@
     "category": "Windows技巧",
     "published": "2026-04-08",
     "excerpt": "扩展屏幕手机平板做副屏是怎么实现的 扩展屏幕手机平板做副屏是怎么实现的，跟着我操作 准备工具 在我的博客找到这两个软件下载： ParsecVDisplay：用于生成虚拟屏幕 UU远程：可以用任意远程软件替代 电脑版 安卓版 IOS版本 MACOS版本 装虚拟显示器 1. 打开安装包 2. 点击同意继续 3. 等它装完 4. 安装好后会自动打开，点击中间的添加屏幕 装UU远程 主机端（电脑）： 1.",
-    "url": "/my-blog/posts/扩展屏幕手机平板做副屏是怎么实现的/"
+    "url": "/posts/扩展屏幕手机平板做副屏是怎么实现的/"
   },
   {
     "slug": "日志轮转与压缩脚本",
@@ -1605,7 +1605,7 @@
     "category": "Shell学习",
     "published": "2026-04-08",
     "excerpt": "要求 shell ✅ 自动备份日志文件（如 app.log → app.log.1） ✅ 压缩旧日志（使用 gzip 节省空间） ✅ 保留最近 N 份日志（默认保留 7 天） ✅ 安全处理：不删除原日志直到新日志创建成功 ✅ 适合放入 crontab 定时执行 shell !/bin/bash ====================================================",
-    "url": "/my-blog/posts/日志轮转与压缩脚本/"
+    "url": "/posts/日志轮转与压缩脚本/"
   },
   {
     "slug": "智谱AI年收入7.24亿API涨价仍需求暴涨",
@@ -1613,7 +1613,7 @@
     "category": "资讯",
     "published": "2026-04-08",
     "excerpt": "智谱 AI 年报出炉：年收入 7.24 亿，涨价 83% 反而卖得更好 原创声明：本文内容综合编译自 AIbase 及智谱 AI 官方年报公开数据，原始链接：https://www.aibase.com/news/26727 国内大模型商业化，终于有了真正站得住脚的案例。 2026年3月底，智谱 AI 正式发布2025年度财报。数据显示，智谱全年总收入超过 7.24 亿元，同比增长 132%；核心",
-    "url": "/my-blog/posts/智谱AI年收入7.24亿API涨价仍需求暴涨/"
+    "url": "/posts/智谱AI年收入7.24亿API涨价仍需求暴涨/"
   },
   {
     "slug": "林俊旸从训练模型转向训练智能体",
@@ -1621,7 +1621,7 @@
     "category": "资讯",
     "published": "2026-04-08",
     "excerpt": "前阿里千问负责人林俊旸：从训练模型转向训练智能体 采集时间： 2026年03月29日 08:00（周日） 核心人物 林俊旸（Justin Lin）：原阿里通义千问（Qwen）技术负责人 核心观点 3月26日，林俊旸在社交平台发布长文《From 'Reasoning' Thinking to 'Agentic' Thinking（从推理式思考到智能体思考）》——这是他自本月初从阿里辞职后发布的第一篇",
-    "url": "/my-blog/posts/林俊旸从训练模型转向训练智能体/"
+    "url": "/posts/林俊旸从训练模型转向训练智能体/"
   },
   {
     "slug": "深圳AI服务器产业链三年行动计划",
@@ -1629,7 +1629,7 @@
     "category": "选题素材",
     "published": "2026-04-08",
     "excerpt": "产业链 GPU 国产替代 人工智能 深圳AI服务器产业链三年蓝图：光模块冲刺1.6T/3.2T，国产芯片加速崛起 采集时间： 2026年3月25日 09:01（周三） Asia/HongKong 政策背景 2026年3月，深圳市工业和信息化局正式印发《深圳市加快推进人工智能服务器产业链高质量发展行动计划（2026—2028年）》（以下简称\"行动计划\"）。这份为期三年的产业规划，瞄准人工智能服务器产",
-    "url": "/my-blog/posts/深圳AI服务器产业链三年行动计划/"
+    "url": "/posts/深圳AI服务器产业链三年行动计划/"
   },
   {
     "slug": "监控平台",
@@ -1637,7 +1637,7 @@
     "category": "监控与日志",
     "published": "2026-04-08",
     "excerpt": "docker国内安装脚本： bash <(curl sSL https://linuxmirrors.cn/docker.sh) Nagios 适合： 小规模服务器 内网 / 传统 IDC 想“看得见机器活没活”的场景 不适合： 云原生 自动扩缩容 指标维度特别复杂（这时候你该上 Prometheus 了） 直接部署 .更新系统+安装依赖 shell 更新系统 sudo apt update 安装",
-    "url": "/my-blog/posts/监控平台/"
+    "url": "/posts/监控平台/"
   },
   {
     "slug": "系统信息收集器",
@@ -1645,7 +1645,7 @@
     "category": "Shell学习",
     "published": "2026-04-08",
     "excerpt": "shell 要求： 显示系统版本，系统名称 显示用户名称 显示cpu型号，核心数量 显示内存大小，可用内存大小 显示系统盘总大小，还有多少GB可用 shell !/bin/bash 说明：这是一个 Bash 脚本，用于收集并显示当前 Linux 系统的基本信息 打印标题，用于视觉分隔 echo \"=====系统数据=====\" 强制使用英文环境运行 lscpu 命令 原因：你的系统是中文，但英文字",
-    "url": "/my-blog/posts/系统信息收集器/"
+    "url": "/posts/系统信息收集器/"
   },
   {
     "slug": "维基百科禁止LLM生成内容",
@@ -1653,7 +1653,7 @@
     "category": "资讯",
     "published": "2026-04-08",
     "excerpt": "维基百科向AI下\"逐客令\"：严禁LLM生成内容 采集时间： 2026年03月28日 08:00（周六） 核心政策 3月27日，维基百科发布新规： 严禁使用大语言模型（LLM）生成或改写词条内容 违者可能面临编辑权限处罚 政策细节 从「不推荐」到「严禁」： 维基百科指出，LLM生成的文本通常违反网站的多项核心内容政策 包括事实准确性和来源可靠性 AI仅能作为辅助顾问： ✅ 可以：使用LLM为自有文章",
-    "url": "/my-blog/posts/维基百科禁止LLM生成内容/"
+    "url": "/posts/维基百科禁止LLM生成内容/"
   },
   {
     "slug": "腾讯QClaw公测",
@@ -1661,7 +1661,7 @@
     "category": "资讯",
     "published": "2026-04-08",
     "excerpt": "微信 OpenClaw AI Agent 一句话概括 腾讯AI助手产品QClaw正式公测，无需邀请码即可使用，通过微信小程序即可远程操控电脑，被内部昵称为\"小龙虾\"。 深度解读 什么是QClaw？ QClaw是腾讯官方发布的AI助手产品，基于开源OpenClaw框架开发，被称为\"本地AI智能体一键包\"。它的核心理念是\"微信直连 + 零门槛部署\"——用户只需3分钟即可完成安装和绑定，随时随地通过微信",
-    "url": "/my-blog/posts/腾讯QClaw公测/"
+    "url": "/posts/腾讯QClaw公测/"
   },
   {
     "slug": "苹果iOS27开放Siri生态",
@@ -1669,7 +1669,7 @@
     "category": "资讯",
     "published": "2026-04-08",
     "excerpt": "苹果iOS 27将开放Siri生态：第三方AI助手可深度集成 采集时间： 2026年03月28日 08:00（周六） 核心事件 据知名科技记者 Gurman 3月26日披露，苹果计划在即将发布的 iOS 27 系统中彻底改变策略，向外部AI助手全面开放Siri核心能力。 关键变化 从封闭到开放： 此前Siri虽已接入OpenAI和ChatGPT，但苹果显然不满意于此 未来通过App Store安装",
-    "url": "/my-blog/posts/苹果iOS27开放Siri生态/"
+    "url": "/posts/苹果iOS27开放Siri生态/"
   },
   {
     "slug": "苹果谷歌AI合作",
@@ -1677,7 +1677,7 @@
     "category": "资讯",
     "published": "2026-04-08",
     "excerpt": "\"完全访问\"Gemini：苹果借谷歌大模型训练端侧AI，隐私与性能的博弈 据The Information获得的内部消息，苹果与谷歌今年1月高调宣布的AI战略合作细节近日浮出水面：苹果获得在数据中心\"完全访问\"谷歌Gemini模型的权限，并可利用这一能力训练专门针对iPhone、Mac等设备优化的端侧AI模型。 知识蒸馏：端侧AI的新路径 这一合作的核心技术方案被称为\"知识蒸馏\"（Knowledg",
-    "url": "/my-blog/posts/苹果谷歌AI合作/"
+    "url": "/posts/苹果谷歌AI合作/"
   },
   {
     "slug": "阿里云OpenClaw一键部署教程",
@@ -1685,7 +1685,7 @@
     "category": "OpenClaw",
     "published": "2026-04-08",
     "excerpt": "阿里云 OpenClaw 一键部署教程 概述 阿里云轻量应用服务器提供了一键部署 OpenClaw 的方案，让你在几分钟内就能拥有自己的 AI 助手。本教程将指导你完成从购买到配置的全过程。 准备工作 账户准备 1. 注册阿里云账户：https://www.aliyun.com 2. 完成实名认证（需要身份证） 3. 绑定支付宝或银行卡 了解费用 资源类型 价格 说明 服务器（2核2G） ¥68/",
-    "url": "/my-blog/posts/阿里云OpenClaw一键部署教程/"
+    "url": "/posts/阿里云OpenClaw一键部署教程/"
   },
   {
     "slug": "飞牛OS老旧笔记本变身全能服务器",
@@ -1693,7 +1693,7 @@
     "category": "媒体与存储",
     "published": "2026-04-08",
     "excerpt": "飞牛OS废物转生老旧笔记本变身全能服务器 一台2018年的老笔记本，如何让他继续发光发热，不如给它换个赛道，NAS服务器如何。 为什么会选择飞牛OS 轻量：更加适合小型设备使用 自带WebUI：简单，上手容易 访问方便：提供FN Connect可以更方便的连接到服务 准备工作： 1. U盘：至少8GB容量的U盘 2. 系统镜像：从飞牛OS官网下载最新版本镜像 3. 刻录工具：Rufus（Windo",
-    "url": "/my-blog/posts/飞牛OS老旧笔记本变身全能服务器/"
+    "url": "/posts/飞牛OS老旧笔记本变身全能服务器/"
   },
   {
     "slug": "饥荒服务器喂饭级专属服务器搭建",
@@ -1701,7 +1701,7 @@
     "category": "游戏服务器",
     "published": "2026-04-08",
     "excerpt": "如何搭建《饥荒：联机版》专属服务器 简单搭建方式，推荐使用dst服务器面板 准备工作 基础环境安装 Ubuntu/Debian系统： bash 更新包列表并安装必要的32位库文件 sudo apt update sudo apt install y lib32gcc1 lib32stdc++6 lib32z1 lib32ncurses6 lib32bz21.0 lib32gomp1 libcurl",
-    "url": "/my-blog/posts/饥荒服务器喂饭级专属服务器搭建/"
+    "url": "/posts/饥荒服务器喂饭级专属服务器搭建/"
   },
   {
     "slug": "黄仁勋称AGI已实现",
@@ -1709,7 +1709,7 @@
     "category": "资讯",
     "published": "2026-04-08",
     "excerpt": "黄仁勋称\"AGI已实现\"：技术里程碑还是营销话术？ 当\"GPU之王\"宣布AGI已成现实，科技圈炸开了锅。但仔细读完他的发言，许多人反而更困惑了。 \"我认为是现在——我们已实现AGI\" 这句话出自Nvidia CEO黄仁勋（Jensen Huang）3月23日做客Lex Fridman播客节目时的原话。面对主持人\"AGI还需要多少年\"的追问，黄仁勋给出了令人意外的答案：\"我认为是现在。我认为我们已经",
-    "url": "/my-blog/posts/黄仁勋称AGI已实现/"
+    "url": "/posts/黄仁勋称AGI已实现/"
   },
   {
     "slug": "SRE学习",
@@ -1717,7 +1717,7 @@
     "category": "学习与认证",
     "published": "2026-04-06",
     "excerpt": ".Shell .基础格式 shell !/bin/bash echo \"你好，世界！\" echo \"今天是：\" date echo \"我是谁：\" whoami !/bin/bash → 告诉系统：“请用 bash 程序来运行这个文件”（必须写在第一行） echo \"你好，世界！\" → 在屏幕上打印一句话（echo 就是“回显”） date → 运行 date 命令，显示当前时间 whoami → ",
-    "url": "/my-blog/posts/SRE学习/"
+    "url": "/posts/SRE学习/"
   },
   {
     "slug": "Shell学习路径",
@@ -1725,7 +1725,7 @@
     "category": "Shell学习",
     "published": "2026-04-06",
     "excerpt": "格式与执行方式 注释 单行注释 shell 注释内容 多行注释 shell :<<! 注释内容 注释内容 ! 解释器 意义在告诉脚本使用什么解释器 shell !/bin/bash 执行方式 1. sh 解析器 1. 利用sh直接执行脚本文件 2. sh 脚本文件 3. 本质就是使用sh解析器执行脚本 2. bash解析器 1. 利用bash直接执行脚本文件 2. bash 脚本文件 3. 本质就",
-    "url": "/my-blog/posts/Shell学习路径/"
+    "url": "/posts/Shell学习路径/"
   },
   {
     "slug": "安全漏洞扫描脚本",
@@ -1733,7 +1733,7 @@
     "category": "运维脚本",
     "published": "2026-04-06",
     "excerpt": "创建安全漏洞扫描脚本 securityscan.sh bash !/bin/bash 配置：安全扫描参数（可按需修改） REPORTDIR=\"$HOME/securityreports\" DATE=$(date +%Y%m%d%H%M%S) REPORTFILE=\"$REPORTDIR/securityreport$DATE.txt\" EMAIL=\"admin@example.com\" 创建报告目",
-    "url": "/my-blog/posts/安全漏洞扫描脚本/"
+    "url": "/posts/安全漏洞扫描脚本/"
   },
   {
     "slug": "容器化部署管理脚本",
@@ -1741,7 +1741,7 @@
     "category": "运维脚本",
     "published": "2026-04-06",
     "excerpt": "创建容器化部署管理脚本 dockermanager.sh bash !/bin/bash 配置：Docker项目参数（可按需修改） PROJECTNAME=\"myapp\" COMPOSEFILE=\"dockercompose.yml\" WORKINGDIR=\"/var/www/$PROJECTNAME\" BACKUPDIR=\"/var/backups/$PROJECTNAME\" DATE=$(da",
-    "url": "/my-blog/posts/容器化部署管理脚本/"
+    "url": "/posts/容器化部署管理脚本/"
   },
   {
     "slug": "数据库备份与恢复脚本",
@@ -1749,7 +1749,7 @@
     "category": "运维脚本",
     "published": "2026-04-06",
     "excerpt": "创建数据库备份脚本 dbbackup.sh bash !/bin/bash 配置：数据库参数（可按需修改） DBTYPE=\"mysql\" mysql 或 postgresql DBHOST=\"localhost\" DBPORT=\"3306\" 或 PostgreSQL 默认 5432 DBUSER=\"root\" DBPASS=\"password\" DBNAME=\"myapp\" BACKUPDIR=\"",
-    "url": "/my-blog/posts/数据库备份与恢复脚本/"
+    "url": "/posts/数据库备份与恢复脚本/"
   },
   {
     "slug": "日志自动备份脚本",
@@ -1757,7 +1757,7 @@
     "category": "运维脚本",
     "published": "2026-04-06",
     "excerpt": "创建备份脚本 backuplogs.sh bash !/bin/bash 配置：日志保存目录（可按需修改） LOGDIR=\"$HOME/logs\" DATE=$(date +%Y%m%d%H%M%S) 创建日志目录（若不存在）——确保目标路径可用 mkdir p \"$LOGDIR\" 备份常见系统日志(根据实际情况修改)——文件名后方添加Date时间戳 若需外带脚本，将cp替换为scp 进行外带拷贝",
-    "url": "/my-blog/posts/日志自动备份脚本/"
+    "url": "/posts/日志自动备份脚本/"
   },
   {
     "slug": "服务器性能监控脚本",
@@ -1765,7 +1765,7 @@
     "category": "运维脚本",
     "published": "2026-04-06",
     "excerpt": "创建性能监控脚本 monitorserver.sh bash !/bin/bash 配置：监控阈值（可按需修改） CPUTHRESHOLD=80 MEMTHRESHOLD=85 DISKTHRESHOLD=85 EMAIL=\"admin@example.com\" 获取当前服务器性能指标 CPUUSAGE=$(top bn1 grep \"Cpu(s)\" awk '{print $2}' cut d'",
-    "url": "/my-blog/posts/服务器性能监控脚本/"
+    "url": "/posts/服务器性能监控脚本/"
   },
   {
     "slug": "自动化部署脚本",
@@ -1773,7 +1773,7 @@
     "category": "运维脚本",
     "published": "2026-04-06",
     "excerpt": "创建自动化部署脚本 deploy.sh bash !/bin/bash 配置：部署参数（可按需修改） APPNAME=\"myapp\" REPOURL=\"git@github.com:username/myapp.git\" DEPLOYPATH=\"/var/www/$APPNAME\" BACKUPPATH=\"/var/backups/$APPNAME\" SERVERS=(\"server1.examp",
-    "url": "/my-blog/posts/自动化部署脚本/"
+    "url": "/posts/自动化部署脚本/"
   },
   {
     "slug": "Ollama使用指南",
@@ -1781,7 +1781,7 @@
     "category": "Ollama本地模型",
     "published": "2026-03-24",
     "excerpt": "概述 Ollama 是一个开源的大语言模型运行框架，支持在本地运行 Llama、Gemma、Mistral、Qwen 等多种开源模型。它提供了两种主要的使用方式： CLI 命令行：直接在终端中与模型交互 REST API：通过 HTTP 接口集成到应用程序中 本文将详细介绍 Ollama 的完整使用方法，帮助您快速上手并充分利用其功能。 安装与验证 安装 Ollama Windows powers",
-    "url": "/my-blog/posts/Ollama使用指南/"
+    "url": "/posts/Ollama使用指南/"
   },
   {
     "slug": "Ollama常见问题解决方式",
@@ -1789,7 +1789,7 @@
     "category": "Ollama本地模型",
     "published": "2026-03-24",
     "excerpt": "概述 在使用 Ollama 的过程中，可能会遇到各种问题，包括安装失败、模型下载缓慢、GPU 不可用、内存不足、API 调用失败等。本文总结了常见问题及其解决方案，帮助您快速排查和解决问题。 安装问题 Windows 安装失败 症状： 安装程序无法启动 安装完成后无法运行 提示缺少依赖 解决方案： powershell 检查系统要求 Windows 10 64位 或更高版本 以管理员身份运行安装程",
-    "url": "/my-blog/posts/Ollama常见问题解决方式/"
+    "url": "/posts/Ollama常见问题解决方式/"
   },
   {
     "slug": "Ollama部署——8845HS、32G",
@@ -1797,7 +1797,7 @@
     "category": "Ollama本地模型",
     "published": "2026-03-24",
     "excerpt": "简介： 我的设备是机械革命iminipro cpu:8845hs 内存：32G 硬盘：990evo 1T 系统：Ubuntu24.04 环境准备 Docker shell 更新软件包索引 sudo apt update 安装 Docker 及其依赖 sudo apt install y docker.io dockercomposev2 启动并设置开机自启 sudo systemctl enabl",
-    "url": "/my-blog/posts/Ollama部署——8845HS、32G/"
+    "url": "/posts/Ollama部署——8845HS、32G/"
   },
   {
     "slug": "AI_Agent智能体架构与实践",
@@ -1805,7 +1805,7 @@
     "category": "AI核心基础",
     "published": "2026-03-21",
     "excerpt": "概述 AI Agent（智能体）是一种能够自主感知环境、做出决策并执行行动的智能系统。与单纯的语言模型不同，Agent 具备规划、记忆、工具使用三大核心能力，能够完成复杂的多步骤任务。 如果说 LLM 是「大脑」，那么 Agent 就是「大脑+手脚+感官」的完整智能体。Agent 让 AI 从被动响应走向主动行动，从单步回答走向任务闭环。 Agent vs 传统软件 维度 传统软件 AI Agen",
-    "url": "/my-blog/posts/AI_Agent智能体架构与实践/"
+    "url": "/posts/AI_Agent智能体架构与实践/"
   },
   {
     "slug": "Brave浏览器评测",
@@ -1813,7 +1813,7 @@
     "category": "桌面与工具",
     "published": "2026-03-21",
     "excerpt": "1. Brave Shields（广告与跟踪一键屏蔽） 功能是什么： Brave 自带一个叫 Shields 的实时拦截系统，会自动屏蔽： 各种广告脚本 隐私跟踪代码 社交平台的隐藏收集 指纹识别脚本 第三方 Cookie 实际体验： 网页干净、加载快、不发热、不卡顿。 你会第一次体验到“原来我家网速挺快，只是以前被广告拖累了”。 Chrome/Edge 为什么不做： 因为他们本身就需要广告生态支",
-    "url": "/my-blog/posts/Brave浏览器评测/"
+    "url": "/posts/Brave浏览器评测/"
   },
   {
     "slug": "Function_Calling函数调用完全指南",
@@ -1821,7 +1821,7 @@
     "category": "AI核心基础",
     "published": "2026-03-21",
     "excerpt": "概述 Function Calling（函数调用）是一种让 LLM 主动调用预定义函数的能力。模型可以根据对话上下文，判断何时需要调用哪个函数，并从外部获取执行结果。 如果说普通 LLM 是一个\"会说话的大脑\"，那么 Function Calling 让它拥有了\"动手能力\"——可以查询实时数据、执行代码、操作文件，真正从被动回答走向主动行动。 为什么需要 Function Calling LLM ",
-    "url": "/my-blog/posts/Function_Calling函数调用完全指南/"
+    "url": "/posts/Function_Calling函数调用完全指南/"
   },
   {
     "slug": "LLM微调Fine-tuning完全指南",
@@ -1829,7 +1829,7 @@
     "category": "AI核心基础",
     "published": "2026-03-21",
     "excerpt": "概述 Finetuning（微调）是指在大语言模型（LLM）的基础上，使用特定领域或任务的数据进行二次训练，使模型在特定场景下表现更优。 与 RAG 不同，微调是让模型真正学会新知识，而不是每次回答时从外部检索。微调适合需要模型深度理解某个领域、掌握特定行为模式的场景。 什么时候需要微调 场景 建议 原因 需要特定的输出格式/风格 ✅ 微调 Prompt难以稳定约束 需要模型学习领域专有表达 ✅ ",
-    "url": "/my-blog/posts/LLM微调Fine-tuning完全指南/"
+    "url": "/posts/LLM微调Fine-tuning完全指南/"
   },
   {
     "slug": "Model_Context_Protocol_MCP协议完全指南",
@@ -1837,7 +1837,7 @@
     "category": "AI核心基础",
     "published": "2026-03-21",
     "excerpt": "概述 MCP（Model Context Protocol，模型上下文协议）是由 Anthropic 于 2024 年底开源的协议标准，旨在为 AI 模型与外部数据源、工具之间建立标准化通信接口。 在 MCP 出现之前，每个 AI 应用都需要为不同的数据源和工具单独开发适配代码，导致： 重复开发，资源浪费 工具无法复用，生态碎片化 用户难以灵活组合不同工具 MCP 的出现解决了这些问题——它就像 ",
-    "url": "/my-blog/posts/Model_Context_Protocol_MCP协议完全指南/"
+    "url": "/posts/Model_Context_Protocol_MCP协议完全指南/"
   },
   {
     "slug": "Prompt_Engineering_提示词工程完全指南",
@@ -1845,7 +1845,7 @@
     "category": "AI核心基础",
     "published": "2026-03-21",
     "excerpt": "概述 Prompt 工程（Prompt Engineering）是指通过设计和优化输入提示词，引导 AI 模型产生更准确、更有价值的输出的一系列技术方法。 在 LLM 时代，Prompt 是人类与 AI 沟通的唯一界面。同样的模型，优秀的 Prompt 和普通的 Prompt 效果差距可能达到 80% 以上。掌握 Prompt 工程，是每个人提升 AI 使用效率的必备技能。 为什么 Prompt ",
-    "url": "/my-blog/posts/Prompt_Engineering_提示词工程完全指南/"
+    "url": "/posts/Prompt_Engineering_提示词工程完全指南/"
   },
   {
     "slug": "RAG检索增强生成技术完全指南",
@@ -1853,7 +1853,7 @@
     "category": "AI核心基础",
     "published": "2026-03-21",
     "excerpt": "概述 RAG（RetrievalAugmented Generation，检索增强生成）是由 Meta AI 研究团队于 2020 年提出的技术架构，其核心思想是让 LLM 在回答问题前先检索相关资料，再基于检索结果生成答案。 RAG 完美解决了 LLM 的两大痛点： 1. 知识过时：模型知识截止于训练时间点 2. 幻觉问题：模型可能生成看似合理但错误的内容 为什么需要 RAG LLM 的知识局限",
-    "url": "/my-blog/posts/RAG检索增强生成技术完全指南/"
+    "url": "/posts/RAG检索增强生成技术完全指南/"
   },
   {
     "slug": "Token与LLM上下文管理完全指南",
@@ -1861,7 +1861,7 @@
     "category": "AI核心基础",
     "published": "2026-03-21",
     "excerpt": "概述 Token（词元）是 AI 模型处理文本的最小单元。理解 Token 对于控制 AI 使用成本和优化输入至关重要。 当你说\"你好\"时，模型实际处理的不是这2个字，而是若干个 Token。理解 Token 的计算方式，能帮助你： 准确估算 API 成本 优化 Prompt，减少浪费 合理规划上下文使用 Token 的基本原理 什么是 Tokenization Tokenization（分词）是",
-    "url": "/my-blog/posts/Token与LLM上下文管理完全指南/"
+    "url": "/posts/Token与LLM上下文管理完全指南/"
   },
   {
     "slug": "向量Embedding与语义搜索完全指南",
@@ -1869,7 +1869,7 @@
     "category": "AI核心基础",
     "published": "2026-03-21",
     "excerpt": "概述 Embedding（向量嵌入）是将高维离散数据（文字、图像、声音等）转换为低维连续向量的技术，使得语义相似的内容在向量空间中距离更近。 如果说文本是\"符号世界\"，那么向量就是\"数学世界\"。Embedding 让\"语义\"这种抽象概念变得可计算、可检索。 Embedding 的直观理解 从文本到数字 文本：「人工智能」 ↓ Embedding 向量：[0.23, 0.45, 0.78, 0.12",
-    "url": "/my-blog/posts/向量Embedding与语义搜索完全指南/"
+    "url": "/posts/向量Embedding与语义搜索完全指南/"
   },
   {
     "slug": "大语言模型LLM技术完全指南",
@@ -1877,7 +1877,7 @@
     "category": "AI核心基础",
     "published": "2026-03-21",
     "excerpt": "概述 LLM（Large Language Model，大语言模型）是一类基于深度学习的大规模预训练语言模型，能够理解和生成人类语言文本。它是当前人工智能领域最核心、最受关注的技术之一。 2017年，Google在论文《Attention Is All You Need》中提出了Transformer架构，奠定了现代NLP的根基。此后，OpenAI沿着「规模越大、能力越强」的Scaling Law",
-    "url": "/my-blog/posts/大语言模型LLM技术完全指南/"
+    "url": "/posts/大语言模型LLM技术完全指南/"
   },
   {
     "slug": "提示词实战模板与最佳实践",
@@ -1885,7 +1885,7 @@
     "category": "AI核心基础",
     "published": "2026-03-21",
     "excerpt": "概述 本指南将系统化拆解提示词的各个组成部分，提供可直接套用的模板和经过验证的实战技巧。无论你是 AI 新手还是有一定基础的开发者，都能从中获得实用价值。 提示词基础结构 一个高质量的提示词通常包含六大模块： ┌─────────────────────────────────────────┐ │ 高质量提示词结构 │ ├─────────────────────────────────────",
-    "url": "/my-blog/posts/提示词实战模板与最佳实践/"
+    "url": "/posts/提示词实战模板与最佳实践/"
   },
   {
     "slug": "爬虫学习",
@@ -1893,7 +1893,7 @@
     "category": "学习与认证",
     "published": "2026-03-21",
     "excerpt": "学习路径 天数 学习目标 产出 耗时 第 1 天 用 5 行代码抓取网页标题 0能运行、看到结果 20 分钟 第 2 天 学会用浏览器“检查”HTML 结构 能找到文章标题的标签 15 分钟 第 3 天 用 BeautifulSoup 提取多篇文章标题 打印出 5 篇文章标题 30 分钟 第 4 天 提取发布时间 + 链接 标题 + 时间 + 链接三件套 30 分钟 第 5 天 把结果保存到 ar",
-    "url": "/my-blog/posts/爬虫学习/"
+    "url": "/posts/爬虫学习/"
   },
   {
     "slug": "网络工程学习",
@@ -1901,7 +1901,7 @@
     "category": "学习与认证",
     "published": "2026-03-21",
     "excerpt": "常用命令 需要先执行systemview后才可以编辑 基础 interface g0/0/0/:进入g0/0/0接口 路由 dhcp enable:打开DHCP ip address 192.168.10.1 255.255.255.0: shell interface g0/0/1 进入g0/0/1接口 ip address 192.168.10.1 255.255.255.0 配置当前接口IP",
-    "url": "/my-blog/posts/网络工程学习/"
+    "url": "/posts/网络工程学习/"
   },
   {
     "slug": "CoPaw记忆系统使用指南",
@@ -1909,7 +1909,7 @@
     "category": "阿里CoPaw",
     "published": "2026-03-20",
     "excerpt": "CoPaw 记忆系统使用指南 概述 CoPaw 的记忆系统是一个强大的长期记忆管理工具，能够主动从对话中捕获决策、偏好和待办事项。你使用 CoPaw 越久，它就越了解你。 记忆系统概述 什么是记忆系统 记忆系统是 CoPaw 的核心组件之一，负责： 存储对话历史：保存用户与 CoPaw 的对话记录 提取关键信息：从对话中提取重要信息 长期记忆：持久化存储用户的偏好和习惯 智能检索：根据上下文快速检",
-    "url": "/my-blog/posts/CoPaw记忆系统使用指南/"
+    "url": "/posts/CoPaw记忆系统使用指南/"
   },
   {
     "slug": "CoPaw高级功能配置",
@@ -1917,7 +1917,7 @@
     "category": "阿里CoPaw",
     "published": "2026-03-20",
     "excerpt": "CoPaw 高级功能配置 概述 CoPaw 提供丰富的高级功能，包括定时任务、心跳机制、自定义插件等，让你可以完全自定义 CoPaw 的行为和功能。 定时任务 定时任务概述 CoPaw 支持通过 Cron 表达式配置定时任务，自动执行预定义的操作。 应用场景： 定时发送消息 定期收集信息 自动化报告生成 定期清理数据 配置定时任务 配置文件： yaml /.copaw/config/schedul",
-    "url": "/my-blog/posts/CoPaw高级功能配置/"
+    "url": "/posts/CoPaw高级功能配置/"
   },
   {
     "slug": "Tailscale子路由部署教程",
@@ -1925,7 +1925,7 @@
     "category": "远程访问",
     "published": "2026-01-01",
     "excerpt": "Tailscale 子路由部署教程 x01 概述 本文介绍如何将 Tailscale 部署为子路由（Subnet Router），使 Tailscale 网络中的其他设备能够访问部署节点所在的局域网，同时实现 NAT 转发和流量代理。 前置条件：已有可用的 Tailscale 账号，部署节点已安装 Tailscale 并完成认证。 x02 核心概念 x02.1 什么是子路由 子路由（Subnet ",
-    "url": "/my-blog/posts/Tailscale子路由部署教程/"
+    "url": "/posts/Tailscale子路由部署教程/"
   },
   {
     "slug": "月之暗面K2.5-ARR破亿",
@@ -1933,7 +1933,7 @@
     "category": "资讯",
     "published": "2026-01-01",
     "excerpt": "月之暗面K2.5发布后营收破亿，客户预付千万抢算力 采集时间： 2026年03月31日 08:03（周二） 核心数据 指标 数值 ARR（年度经常性收入） 突破1亿美元 达成时间 发布后仅1个月 最新融资 超7亿美元 洽谈中融资 10亿美元（估值有望达180亿美元） 客户预付金额 数百万美元（锁定算力配额） 核心技术 Kimi K2.5 多模态思考模型 发展路径： 2025年11月：发布 Kimi",
-    "url": "/my-blog/posts/月之暗面K2.5-ARR破亿/"
+    "url": "/posts/月之暗面K2.5-ARR破亿/"
   },
   {
     "slug": "浙大博士造出机器人F1",
@@ -1941,6 +1941,6 @@
     "category": "资讯",
     "published": "2026-01-01",
     "excerpt": "核心人物 金永斌：浙江大学博士，\" date: 20260408 11:45 tags: News 选题 浙大博士造出「机器人界的F1」：不卷脑子卷身体，要比博尔特跑得快 采集时间： 2026年03月27日 08:03（周五） 核心人物 金永斌：浙江大学博士，镜识科技联合创始人兼CTO，1995年生，本科学力学，2017年读博后开始研究高速足式机器人 王宏涛：浙大交叉力学中心执行主任，与金永斌联合",
-    "url": "/my-blog/posts/浙大博士造出机器人F1/"
+    "url": "/posts/浙大博士造出机器人F1/"
   }
 ]

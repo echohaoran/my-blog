@@ -10,7 +10,7 @@ import { fileURLToPath } from "node:url";
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const POSTS_DIR = path.resolve(__dirname, "../src/content/posts");
 const OUTPUT = path.resolve(__dirname, "../public/search-index.json");
-const BASE = "/my-blog";  // GitHub Pages base path, use "/" for custom domain
+const BASE = "";  // Cloudflare Pages root path
 
 function parsePost(filePath) {
   const content = fs.readFileSync(filePath, "utf-8");

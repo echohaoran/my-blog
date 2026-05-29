@@ -15,7 +15,7 @@ let cachedIndex: SearchItem[] | null = null;
 
 async function loadIndex(): Promise<SearchItem[]> {
 	if (cachedIndex) return cachedIndex;
-	const resp = await fetch("/my-blog/search-index.json");
+	const resp = await fetch("/search-index.json");
 	cachedIndex = await resp.json();
 	return cachedIndex!;
 }

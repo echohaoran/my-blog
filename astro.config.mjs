@@ -29,8 +29,8 @@ import { remarkReadingTime } from "./src/plugins/remark-reading-time.mjs";
 const isCI = true;
 
 export default defineConfig({
-    site: "https://echohaoran.github.io",
-    base: "/my-blog/",
+    site: "https://blog.echohaoran.top",
+    base: "/",
     trailingSlash: "always",
     prefetch: true,
     fonts: [

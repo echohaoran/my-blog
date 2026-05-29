@@ -62,6 +62,7 @@ export class PageLifecycle {
 		} else {
 			document.body.classList.remove("is-home");
 		}
+		}
 	public static syncTheme() {
 		const storedTheme = localStorage.getItem("theme") || "auto";
 		const isDark =
