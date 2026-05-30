@@ -47,7 +47,7 @@ nav:
           # 左侧为显示名称，右侧为链接路径
   - Home: "/"
   - Archive: "/archive/"
-  - series : "/seri/"
+  - series: "/seri/"
   - links: "/links/"
   - about: "/about/"
 
@@ -60,21 +60,6 @@ features:
           # 文章评论功能
   search: true
           # 搜索功能
-
-# ---------- Giscus 评论 ----------
-giscus:
-  repo: "echohaoran/my-blog"
-          # GitHub 仓库，格式：用户名/仓库名
-  repo_id: "R_kgDOSrWSdA"
-          # 仓库 ID，从 giscus.app 获取
-  category: "General"
-          # Discussions 分类名称
-  category_id: "DIC_kwDOSrWSdM4C-Ft6"
-          # 分类 ID，从 giscus.app 获取
-  mapping: "pathname"
-          # 页面与 Discussion 的映射方式：pathname（按路径）、url、title 等
-  theme: "preferred_color_scheme"
-          # 主题：preferred_color_scheme（跟随系统）、dark、light 等
   donate: false
           # 打赏/赞助功能
   rss_feed: true
@@ -91,6 +76,21 @@ giscus:
           # 设为 false 后，导航栏中的友链入口会隐藏
   license: true
           # 文章版权声明（显示在每篇文章底部）
+
+# ---------- Giscus 评论 ----------
+giscus:
+  repo: "echohaoran/my-blog"
+          # GitHub 仓库，格式：用户名/仓库名
+  repo_id: "R_kgDOSrWSdA"
+          # 仓库 ID，从 giscus.app 获取
+  category: "General"
+          # Discussions 分类名称
+  category_id: "DIC_kwDOSrWSdM4C-Ft6"
+          # 分类 ID，从 giscus.app 获取
+  mapping: "pathname"
+          # 页面与 Discussion 的映射方式：pathname（按路径）、url、title 等
+  theme: "preferred_color_scheme"
+          # 主题：preferred_color_scheme（跟随系统）、dark、light 等
 
 # ---------- SEO（搜索引擎优化） ----------
 seo:
