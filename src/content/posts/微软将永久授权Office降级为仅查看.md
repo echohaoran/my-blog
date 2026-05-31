@@ -1,6 +1,6 @@
      1|---
      2|title: "微软将永久授权Office降级为仅查看模式"
-     3|published: 2026-05-31
+     3|published: 2026-05-31T23:56:00.000Z
      4|category: "资讯"
      5|lang: "zh"
      6|draft: false

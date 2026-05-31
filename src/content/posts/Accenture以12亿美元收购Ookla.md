@@ -1,6 +1,6 @@
 ---
 title: "Accenture以12亿美元收购Ookla"
-published: 2026-05-31
+published: 2026-05-31T23:59:00.000Z
 category: "资讯"
 lang: "zh"
 draft: false

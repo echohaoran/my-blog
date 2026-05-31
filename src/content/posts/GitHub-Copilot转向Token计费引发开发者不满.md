@@ -1,6 +1,6 @@
      1|---
      2|title: "GitHub Copilot转向Token计费引发开发者不满"
-     3|published: 2026-05-31
+     3|published: 2026-05-31T23:58:00.000Z
      4|category: "资讯"
      5|lang: "zh"
      6|draft: false
