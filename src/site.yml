@@ -7,7 +7,7 @@
 site:
   title: "Echo's blog"
           # 站点标题，显示在浏览器标签页和页面头部
-  subtitle: "Echo's blog"
+  subtitle: "Echo HaoRan 的技术博客 — AI、Linux、自托管与开源教程"
           # 站点副标题，显示在首页和 SEO 描述中
   url: "https://blog.echohaoran.top"
           # 站点完整 URL，用于生成 RSS、Sitemap、OG 标签等
@@ -64,7 +64,7 @@ features:
           # 打赏/赞助功能
   rss_feed: true
           # RSS 订阅源（/rss.xml），方便读者通过阅读器订阅
-  sitemap: false
+  sitemap: true
           # 站点地图（sitemap.xml），帮助搜索引擎索引你的网站
   related_posts: true
           # 文章底部的"相关文章"推荐
@@ -94,13 +94,14 @@ giscus:
 
 # ---------- SEO（搜索引擎优化） ----------
 seo:
-  enable_json_ld: false
+  enable_json_ld: true
           # JSON-LD 结构化数据，帮助搜索引擎理解页面内容
   breadcrumb: true
           # 面包屑的结构化数据标记
-  keywords: "echo, blog, hermes, openclaw, agent, dify"
+  keywords: "echo, blog, hermes, openclaw, agent, dify, AI, LLM, Linux, 运维, 教程, echohaoran, echohaoran.top"
           # 站点全局关键词，用于 meta 标签，多个关键词用逗号分隔
-  same_as: []
+  same_as:
+    - "https://github.com/echohaoran"
           # 社交媒体身份关联（JSON-LD sameAs），如 Twitter、GitHub 链接
 
 # ---------- 第三方服务 ----------

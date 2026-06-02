@@ -12,7 +12,7 @@ import ConfigCarrier from "@components/layout/ConfigCarrier.astro";
 import { SideDrawer } from "@components/layout/SideDrawer";
 import SearchDialog from "@components/search/SearchDialog";
 import Footer from "@components/layout/Footer.astro";
-import { navBarConfig, profileConfig, siteConfig } from "@/config";
+import { navBarConfig, profileConfig, siteConfig, siteYaml } from "@/config";
 import { i18n } from "@i18n/translation";
 import I18nKey from "@i18n/i18nKey";
 import {
@@ -83,11 +83,11 @@ if (!canonicalURL.endsWith("/")) {
 }
 const favicons: Favicon[] =
 	siteConfig.favicon.length > 0 ? siteConfig.favicon : defaultFavicons;
-let ogImage = new URL(banner || "(cfg as any).site.og_image", Astro.site).toString();
+let ogImage = new URL(banner || siteYaml.site.og_image, Astro.site).toString();
 const ogType = setOGTypeArticle ? "article" : "website";
 const siteName = siteConfig.title;
 const jsonLd = generateJsonLd({
-	siteUrl: Astro.site?.toString() || "https://your-site.com/",
+	siteUrl: (Astro.site?.toString() || "https://your-site.com").replace(/\/$/, ""),
 	canonicalURL,
 	title,
 	metaDescription,
