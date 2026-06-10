@@ -1,46 +1,47 @@
 # Echo's blog
 
-我的个人技术博客，基于 [Astro](https://astro.build) + [Lonetrail](https://github.com/ChongxiSama/Lonetrail) 主题构建，部署在 Cloudflare Pages。
+My personal tech blog, built with [Astro](https://astro.build) + [Lonetrail](https://github.com/ChongxiSama/Lonetrail) theme, deployed on Cloudflare Pages.
 
-## 关于我
+## About Me
 
-**Echo HaoRan**，全平台同名"汪多多是只猫"，专注分享实用技术教程。涉及 AI 技术栈、Linux 运维、自托管服务、桌面工具等领域。
+**Echo HaoRan** (aka "汪多多是只猫" across platforms), focused on sharing practical tech tutorials. Topics include AI tech stack, Linux administration, self-hosted services, and desktop tools.
 
-- 博客：[blog.echohaoran.top](https://blog.echohaoran.top)
-- GitHub：[github.com/echohaoran](https://github.com/echohaoran)
+- Blog: [blog.echohaoran.top](https://blog.echohaoran.top)
+- GitHub: [github.com/echohaoran](https://github.com/echohaoran)
+- Gitee: [gitee.com/echohaoran](https://gitee.com/echohaoran)
 
-## 内容分类
+## Topics
 
-| 专题 | 内容 |
-|------|------|
-| AI 技术栈 | LLM、Prompt 工程、MCP、RAG、Agent 等 AI 核心知识 |
-| Dify 平台 | 开源 AI 工作流平台从入门到精通 |
-| OpenClaw | Claude Code 命令行工具搭建与配置 |
-| 阿里 CoPaw | 智能体平台使用教程 |
-| Ollama | 本地大模型部署指南 |
-| Linux 与运维 | Linux 命令、系统管理、容器、网络、运维脚本 |
-| 自托管服务 | Nextcloud、Jellyfin、Bitwarden 等自部署方案 |
-| 桌面与工具 | Windows 技巧、浏览器、操作系统体验 |
+| Category | Content |
+|----------|---------|
+| AI Tech Stack | LLM, Prompt Engineering, MCP, RAG, Agents and more |
+| Dify Platform | Open-source AI workflow platform tutorials |
+| OpenClaw | Claude Code CLI setup and configuration |
+| CoPaw (Alibaba) | Agent platform usage tutorials |
+| Ollama | Local LLM deployment guide |
+| Linux & Ops | Linux commands, system administration, containers, networking, scripts |
+| Self-Hosted Services | Nextcloud, Jellyfin, Bitwarden and other self-deployment solutions |
+| Desktop & Tools | Windows tips, browsers, OS experience |
 
-## 技术栈
+## Tech Stack
 
-- **框架**：Astro 6
-- **UI**：React + Tailwind CSS
-- **内容**：Markdown / MDX
-- **评论**：Giscus（GitHub Discussions）
-- **部署**：Cloudflare Pages
+- **Framework**: Astro 6
+- **UI**: React + Tailwind CSS
+- **Content**: Markdown / MDX
+- **Comments**: Giscus (GitHub Discussions)
+- **Deployment**: Cloudflare Pages
 
-## 本地开发
+## Local Development
 
 ```bash
 npm install
 npm run dev
 ```
 
-构建：
+Build:
 
 ```bash
 npm run build
 ```
 
-> 使用说明详见 [How-to-use.md](./How-to-use.md)
+> See [How-to-use.md](./How-to-use.md) for detailed usage instructions.
