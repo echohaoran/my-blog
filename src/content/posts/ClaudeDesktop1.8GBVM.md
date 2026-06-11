@@ -9,6 +9,9 @@ tags:
   - "News"
 ---
 
+![cover](https://image.echohaoran.top/my-blog/cover_20260611_3.png)
+
+
 你打开 Claude Desktop。
 
 想让它帮你润色一段文字。
