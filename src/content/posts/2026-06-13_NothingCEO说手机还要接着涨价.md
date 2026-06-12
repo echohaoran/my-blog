@@ -9,13 +9,9 @@ tags:
   - "News"
 ---
 
-![cover](https://image.echohaoran.top/my-blog/illustrations-20260613/nothing-price-01.png)
-
 你现在兜里那部手机，下一部大概率会更贵。
 
 Nothing的CEO裴宇（Carl Pei）在接受The Verge采访时直言不讳：手机价格还会继续涨。不是预测，是预告。
-
-![手机价格持续上涨](https://image.echohaoran.top/my-blog/illustrations-20260613/nothing-price-01.png)
 
 ## 元器件的账单
 

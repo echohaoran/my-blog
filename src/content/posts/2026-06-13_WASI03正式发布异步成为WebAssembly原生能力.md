@@ -9,8 +9,6 @@ tags:
   - "News"
 ---
 
-![cover](https://image.echohaoran.top/my-blog/illustrations-20260613/wasi-02.png)
-
 WebAssembly的生态系统刚刚跨过一个关键的里程碑。
 
 Bytecode Alliance 正式宣布 WASI 0.3 版本通过投票、批准发布。这次更新的核心变化只有一件事，但它改变了 WebAssembly 的运行逻辑——异步操作不再需要外部运行时，它成了组件模型的原生能力。
@@ -33,8 +31,6 @@ WASI 0.3 把异步操作从"组件自己实现"变成了"宿主系统统一管�
 - 整个系统的资源利用效率会明显提升
 
 从 API 层面看，之前 WASI 0.2 里用来处理流的 pollables、input-streams、output-streams 接口，现在被 Component Model 的异步原语替代。接口签名简化了很多，开发者写起来更直观。
-
-![统一宿主调度系统](https://image.echohaoran.top/my-blog/illustrations-20260613/wasi-02.png)
 
 ## 为什么重要
 
