@@ -11,6 +11,10 @@ tags:
 
 ## 危险？它在帮我赶羊
 
+![危险？它在帮我赶羊](https://image.echohaoran.top/my-blog/illustrations-20260614/01-危险它在帮我赶羊.png)
+
+
+
 Anthropic 造出了一个"危险到不该给世界看"的模型。
 
 代号 Fable 5，据说能力太强，强到让人害怕。
@@ -27,6 +31,10 @@ Anthropic 造出了一个"危险到不该给世界看"的模型。
 
 ## 一个心愿，等了多年
 
+![一个心愿，等了多年](https://image.echohaoran.top/my-blog/illustrations-20260614/02-一个心愿等了多年.png)
+
+
+
 Koen 想做一个牧羊游戏很久了。
 
 不是那种复杂的3A大作。就是一个简单的游戏——你是一只牧羊犬，在草地上把羊群赶到圈里。
@@ -40,6 +48,10 @@ Koen 想做一个牧羊游戏很久了。
 然后他拿到了 Fable 5 的访问权限——就是那个"太危险了，不能给公众用"的模型。
 
 ## 一次生成，45分钟，两万行
+
+![一次生成，45分钟，两万行](https://image.echohaoran.top/my-blog/illustrations-20260614/03-一次生成45分钟两万行.png)
+
+
 
 他给了模型一个 prompt：帮我做《牧羊犬》。
 
@@ -60,6 +72,10 @@ Fable 5 一直沉默地在"思考"——没有输出，没有进度条，只有�
 Koen 说了一句意味深长的话："这是第一次，一个AI模型能一次就帮我做成这个游戏。"
 
 ## 所以，到底谁更危险？
+
+![所以，到底谁更危险？](https://image.echohaoran.top/my-blog/illustrations-20260614/04-所以到底谁更危险.png)
+
+
 
 这篇文章在 Hacker News 上引发了热烈讨论。
 
