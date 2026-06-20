@@ -4,12 +4,14 @@ published: "2026-06-20T23:58:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260620_1.png/my-blog/cover_20260620_2.png"
+image: "https://image.echohaoran.top/my-blog/cover_20260620_2.png"
 tags:
   - "News"
 ---
 
 ## 耳机里的孤岛
+
+![耳机里的孤岛](https://image.echohaoran.top/my-blog/illust_20260620_airpods_0.png)
 
 刚从德国飞回美国那几天，我注意到一件事。机场里、地铁上、咖啡馆中，几乎每个人的耳朵里都塞着白色的东西。不是所有人都真的在听什么——有些人戴着 AirPods，什么也没播放，只是让那个白色的小东西卡在耳廓里，像一块沉默的盾牌。
 
@@ -21,6 +23,8 @@ tags:
 
 ## 沉默的量化
 
+![沉默的量化](https://image.echohaoran.top/my-blog/illust_20260620_airpods_1.png)
+
 数据比感受更惊心。2019 年的一项研究发现，普通美国人每天说出的单词数量比智能手机时代之前减少了 28%。2019 年啊——那还是疫情之前，远程办公普及之前，AI 接管对话之前。
 
 如今四成四的美国人使用蓝牙或无线耳机，只有不到四分之一的人还在用有线耳机。耳机已经从一种偶尔使用的配件，变成了许多人每天佩戴数小时的"体外器官"。
@@ -30,6 +34,8 @@ tags:
 耳机让人与人之间多了一道透明的墙。你可以看见对方，但你不确定他是否"在场"。
 
 ## 隔离的闭环
+
+![隔离的闭环](https://image.echohaoran.top/my-blog/illust_20260620_airpods_2.png)
 
 这不仅仅是感觉。有研究证实了这种感觉。
 
@@ -42,6 +48,8 @@ tags:
 苏塞克斯大学的 Gillian Sandstrom 博士写了一本关于社会连接的新书。她的研究反复证实：与陌生人的随意闲聊——在咖啡店排队时的一句评论，在电梯里的一句问候——会让人感到更幸福、更有归属感。但这些对话正在消失，因为越来越多的人戴着耳机，从一开始就关闭了对话的可能性。
 
 ## 泡泡里的世界
+
+![泡泡里的世界](https://image.echohaoran.top/my-blog/illust_20260620_airpods_3.png)
 
 AirPods 还改变了我们与空间的关系。
 

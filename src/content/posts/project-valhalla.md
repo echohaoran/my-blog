@@ -4,7 +4,7 @@ published: "2026-06-20T23:55:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260620_1.png/my-blog/cover_20260620_2.png/my-blog/cover_20260620_3.png/my-blog/cover_20260620_4.png/my-blog/cover_20260620_5.png"
+image: "https://image.echohaoran.top/my-blog/cover_20260620_5.png"
 tags:
   - "News"
 ---
@@ -12,6 +12,8 @@ tags:
 # Project Valhalla十年的等待
 
 ## 你每天付出的"装箱税"
+
+![你每天付出的装箱税](https://image.echohaoran.top/my-blog/illust_20260620_valhalla_0.png)
 
 写 Java 的人，多半有过这样的瞬间：盯着一个 `List<Integer>` 发呆，心里隐隐发毛。一个 int 只有 4 字节，包进 Integer 之后，对象头 12–16 字节，对齐填充再来几字节，一个数字活活吃掉 20+ 字节。这还不是最糟的。数组里存着几十万个 Integer，每个都指向堆上各自的对象——GC 扫描它们，CPU 在它们之间跳来跳去，缓存行里塞满了毫无用处的指针而非数据本身。
 
@@ -26,6 +28,10 @@ Optional 是另一个重灾区。一个 `OptionalInt`，你只是想表达"可�
 Project Valhalla 用十年时间，把这个决策推翻了。
 
 ## 去身份化：Valhalla 改变了什么
+
+![去身份化：Valhalla 改变了什么](https://image.echohaoran.top/my-blog/illust_20260620_valhalla_1.png)
+
+![这对你的代码意味着什么](https://image.echohaoran.top/my-blog/illust_20260620_valhalla_2.png)
 
 Valhalla 的核心概念是"无身份的值类型"(identity-free value types)，在 Java 术语里叫"原始类"(primitive classes)。一个原始类的实例没有对象身份——它没有"我是谁"这个概念，只是一堆比特。你没法对它做 == 比较(除了按位比较)，没法用它做 synchronized 锁，没法把它传给需要 identity 的 API(System.identityHashCode 之类)。作为交换，它获得了和 int 一样的内存布局。
 
@@ -58,6 +64,8 @@ primitive class Point {
 这是自 Java 5 引入泛型以来，JVM 类型系统最大的一次手术。
 
 ## 这对你的代码意味着什么
+
+![十年磨一剑](https://image.echohaoran.top/my-blog/illust_20260620_valhalla_3.png)
 
 JDK 28 是第一个完整包含 Valhalla 特性的发行版。你不需要等一个"再一个十年"。升级 JDK，写一个 `primitive class`，剩下的交给 JVM。
 
