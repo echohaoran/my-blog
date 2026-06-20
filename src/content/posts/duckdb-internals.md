@@ -19,7 +19,8 @@ DuckDB，2019 年从 CWI 阿姆斯特丹的一个研究项目起步，到今天�
 
 ## 嵌入式架构：最快的查询是不用传输的查询
 
-![嵌入式架构](https://image.echohaoran.top/my-blog/illust_20260620_duckdb_0.png)
+![嵌入式架构](https://image.echohaoran.top/my-blog/xh_illust_20260620_duckdb_0.png)
+
 
 DuckDB 和其他数据库最本质的区别，不在算法，不在存储格式，而在架构。
 
@@ -35,7 +36,8 @@ DuckDB 直接绕过了这个问题。它跑在你的进程里，数据就在本�
 
 ## 列式压缩与 ZoneMaps：存储本身就在加速
 
-![列式压缩与 ZoneMaps](https://image.echohaoran.top/my-blog/illust_20260620_duckdb_1.png)
+![列式压缩ZoneMap](https://image.echohaoran.top/my-blog/xh_illust_20260620_duckdb_1.png)
+
 
 分析查询和事务查询有根本不同的访问模式。事务查询说"给我用户 42 的记录"，分析查询说"给我三月份所有用户的平均消费"。后者需要扫描大量行，但只关心少数列。
 
@@ -47,7 +49,8 @@ DuckDB 直接绕过了这个问题。它跑在你的进程里，数据就在本�
 
 ## 优化器：1 毫秒内的精妙决策
 
-![优化器：1 毫秒内的精妙决策](https://image.echohaoran.top/my-blog/illust_20260620_duckdb_2.png)
+![毫秒优化器](https://image.echohaoran.top/my-blog/xh_illust_20260620_duckdb_2.png)
+
 
 SQL 是一条声明式语言——你说"我想要什么"，不说"怎么得到"。把"想要什么"翻译成"怎么得到"，是优化器的职责。
 
@@ -66,7 +69,8 @@ DuckDB 的 SQL 处理管线分为四步：
 
 ## 写在后面：这只是冰山一角
 
-![写在后面：冰山一角](https://image.echohaoran.top/my-blog/illust_20260620_duckdb_3.png)
+![冰山一角](https://image.echohaoran.top/my-blog/xh_illust_20260620_duckdb_3.png)
+
 
 Part 1 覆盖的是 SQL 从文本到优化后的执行计划的完整链路：解析 -> 绑定 -> 规划 -> 优化。你看到的是一个跑在你进程里的数仓，没有网络开销，用列式压缩和 ZoneMaps 在存储层加速，用一套精干的优化器在毫秒级完成查询改写。
 

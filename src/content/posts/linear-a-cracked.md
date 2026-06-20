@@ -11,7 +11,8 @@ tags:
 
 ## 三千六百年前的密码
 
-![三千六百年前的密码](https://image.echohaoran.top/my-blog/illust_20260620_linear_0.png)
+![三千六百年前的密码](https://image.echohaoran.top/my-blog/xh_illust_20260620_linear_0.png)
+
 
 公元前1800年到1450年之间，克里特岛的米诺斯文明用一种奇特的文字在泥板上记账、祈祷、记录祭祀。这些符号刻在黏土上，笔画简洁，像是一排排抽象的小人、眼睛、谷物和波浪。学者们称之为"线形文字A"（Linear A）。
 
@@ -23,7 +24,8 @@ tags:
 
 ## 哈德逊河谷来的破译者
 
-![哈德逊河谷来的破译者](https://image.echohaoran.top/my-blog/illust_20260620_linear_1.png)
+![AI破译者](https://image.echohaoran.top/my-blog/xh_illust_20260620_linear_1.png)
+
 
 汤姆·迪·米诺（Tom Di Mino）住在纽约北部的哈德逊河谷，职业是AI工程师，业余身份是语言学家。他从18岁开始自学古典历史、古代语言和语言学，多年来一直对线形文字A保持着浓厚的兴趣。
 
@@ -37,7 +39,8 @@ tags:
 
 ## 一种更古老的闪米特语言
 
-![一种更古老的闪米特语言](https://image.echohaoran.top/my-blog/illust_20260620_linear_2.png)
+![闪米特语起源](https://image.echohaoran.top/my-blog/xh_illust_20260620_linear_2.png)
+
 
 迪·米诺相信，线形文字A记录的不是希腊语，也不是某个孤立语言，而是一种已经灭绝的闪米特语——圣经希伯来语的远古前身。
 
