@@ -11,7 +11,8 @@ tags:
 
 ## 3.25 亿美元完成最后一笔收购
 
-![3.25亿收购](https://image.echohaoran.top/my-blog/xh_illust_20260620_hyundai_0.png)
+![现代收购波士顿动力](https://image.echohaoran.top/my-blog/ip_illust_20260620_hyundai_0.png)
+
 
 
 
@@ -23,7 +24,8 @@ tags:
 
 ## 一个人的退场，是另一个人的入场
 
-![软银退场现代入场](https://image.echohaoran.top/my-blog/xh_illust_20260620_hyundai_1.png)
+![一个人的退场，是另一个人的入场](https://image.echohaoran.top/my-blog/ip_illust_20260620_hyundai_1.png)
+
 
 
 软银脱手波士顿动力，说到底是一次战略聚焦。孙正义显然更愿意把子弹留给 Stargate，那个赌上整个集团未来命运的 AI 算力棋局。波士顿动力虽然是全球最酷的机器人公司之一，但它的商业化路径走得并不快，和软银当下急迫的 AI 布局不在一个节奏上。
@@ -34,7 +36,8 @@ tags:
 
 ## 机器人的战场，不止现代一个人
 
-![机器人赛道竞争](https://image.echohaoran.top/my-blog/xh_illust_20260620_hyundai_2.png)
+![机器人赛道](https://image.echohaoran.top/my-blog/ip_illust_20260620_hyundai_2.png)
+
 
 
 当下全球人形机器人赛道的温度，已经不能用"热"来形容了。现代波士顿动力这条线之外，特斯拉也在以自己的方式推进。它把弗里蒙特工厂的部分产线腾出来，转向 Optimus 人形机器人的生产。两家公司的路径不同：特斯拉偏重通用制造场景的规模化复制，现代则依托汽车工业的垂直整合能力，但终点是同一个。
@@ -45,7 +48,8 @@ tags:
 
 ## 机器人行业的转折点到了吗？
 
-![转折点](https://image.echohaoran.top/my-blog/xh_illust_20260620_hyundai_3.png)
+![转折点](https://image.echohaoran.top/my-blog/ip_illust_20260620_hyundai_3.png)
+
 
 2026 年的这个夏天，一笔交易透露出行业的关键信号：大型工业集团开始认真了，财务投资人正在离场，技术积累正在向工程化能力转化。
 

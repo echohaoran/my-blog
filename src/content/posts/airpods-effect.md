@@ -11,7 +11,8 @@ tags:
 
 ## 耳机里的孤岛
 
-![耳机孤岛](https://image.echohaoran.top/my-blog/xh_illust_20260620_airpods_0.png)
+![耳机孤岛](https://image.echohaoran.top/my-blog/ip_illust_20260620_airpods_0.png)
+
 
 
 刚从德国飞回美国那几天，我注意到一件事。机场里、地铁上、咖啡馆中，几乎每个人的耳朵里都塞着白色的东西。不是所有人都真的在听什么——有些人戴着 AirPods，什么也没播放，只是让那个白色的小东西卡在耳廓里，像一块沉默的盾牌。
@@ -24,7 +25,8 @@ tags:
 
 ## 沉默的量化
 
-![28%的沉默](https://image.echohaoran.top/my-blog/xh_illust_20260620_airpods_1.png)
+![28%沉默](https://image.echohaoran.top/my-blog/ip_illust_20260620_airpods_1.png)
+
 
 
 数据比感受更惊心。2019 年的一项研究发现，普通美国人每天说出的单词数量比智能手机时代之前减少了 28%。2019 年啊——那还是疫情之前，远程办公普及之前，AI 接管对话之前。
@@ -37,7 +39,8 @@ tags:
 
 ## 隔离的闭环
 
-![透明墙](https://image.echohaoran.top/my-blog/xh_illust_20260620_airpods_2.png)
+![透明墙](https://image.echohaoran.top/my-blog/ip_illust_20260620_airpods_2.png)
+
 
 
 这不仅仅是感觉。有研究证实了这种感觉。
@@ -52,7 +55,8 @@ tags:
 
 ## 泡泡里的世界
 
-![泡泡里的世界](https://image.echohaoran.top/my-blog/xh_illust_20260620_airpods_3.png)
+![泡泡世界](https://image.echohaoran.top/my-blog/ip_illust_20260620_airpods_3.png)
+
 
 
 AirPods 还改变了我们与空间的关系。
