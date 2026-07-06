@@ -35,7 +35,7 @@
     "@tailwindcss/typography": "^0.5.19",
     "@types/react": "^19.2.14",
     "@types/react-dom": "^19.2.3",
-    "astro": "^6.1.9",
+    "astro": "^6.4.2",
     "astro-expressive-code": "^0.41.6",
     "astro-icon": "^1.1.5",
     "feed": "^5.2.1",
