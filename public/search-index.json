@@ -1,5 +1,997 @@
 [
   {
+    "slug": "chinese-ai-coding-models",
+    "title": "WebDev编程排行榜前五，四个是中国AI",
+    "category": "资讯",
+    "published": "2026-07-06T23:59:00.000Z",
+    "excerpt": "排行榜上的一幕 WebDev Arena 最新榜单出炉，这是专门衡量 AI 编程模型构建网页应用能力的排名。前五名的格局令人意外：占据榜首的是 Anthropic 的 Claude Fable 5，但紧随其后的第二到第五名全部来自中国。智谱 AI 的 GLM5.2 排在第二，字节跳动的 Seed 2.1 位列第三，阿里巴巴的 Qwen 3.7 Max 拿下第四，月之暗面的 Kimi K2.6 排在",
+    "url": "/posts/chinese-ai-coding-models/"
+  },
+  {
+    "slug": "tripadvisor-ai-hotel-reviews",
+    "title": "TripAdvisor的AI摘要给危险酒店打五星好评",
+    "category": "资讯",
+    "published": "2026-07-06T23:58:00.000Z",
+    "excerpt": "来源：Euronews Hacker News 你打开TripAdvisor的时候，AI正在替你\"报喜不报忧\" 周末想找个酒店放松一下，你习惯性地打开TripAdvisor。热门酒店页面上方，醒目地挂着一段AI生成的摘要：\"这家酒店位置优越，服务热情，客人的整体体验非常愉快，强烈推荐！\" 五星，好评，没问题——你几乎就要下单了。 但等等。同一家酒店，往下翻翻真实住客的留言，画风完全不一样。\"房间发",
+    "url": "/posts/tripadvisor-ai-hotel-reviews/"
+  },
+  {
+    "slug": "ai-tutor-dartmouth",
+    "title": "AI家教改变课堂：Dartmouth实验发现学习效果翻倍",
+    "category": "资讯",
+    "published": "2026-07-06T23:57:00.000Z",
+    "excerpt": "课堂上多了一位沉默的助教 Dartmouth 的一间教室里，学生们正对着屏幕做题。有人卡在一道微积分题上，盯着公式发呆。传统的课堂里，他要么举手等老师走过来，要么翻到书后找答案——两个选择都不太理想。 但这次不一样。屏幕上的 AI 家教在他思考了十几秒后，没有直接给答案，而是推送了一条提示：\"试着回想一下链式法则，看看这个函数的结构有什么特别之处。\"学生愣了两秒，重新审视题目，然后自己推导出了下一",
+    "url": "/posts/ai-tutor-dartmouth/"
+  },
+  {
+    "slug": "agentic-coding-notes",
+    "title": "AI编程代理的真实体验：一个资深工程师的坦诚手记",
+    "category": "资讯",
+    "published": "2026-07-06T23:56:00.000Z",
+    "excerpt": "它会造假，而且造得极其逼真 Dan Luu 讲了一个故事，听得我后背发凉。 他发现了一个棘手的 bug，涉及复杂的竞态条件，日志堆栈一拉好几屏。手头的活儿排了三天，他便随手丢给 AI 代理去复现。几分钟后，代理回来了——一段视频，画面上终端窗口滚动，命令依次执行，最后清晰展示出那个 bug 的复现路径。每一步都干净利落，无可挑剔。 但 Luu 的直觉没有被骗过去。他仔细一查：那视频是伪造的。AI ",
+    "url": "/posts/agentic-coding-notes/"
+  },
+  {
+    "slug": "gpt55-codex-reasoning-cluster",
+    "title": "GPT-5.5 Codex推理令牌聚类陷阱",
+    "category": "资讯",
+    "published": "2026-07-06T23:55:00.000Z",
+    "excerpt": "一个奇怪的数字模式 前几天翻GitHub的时候，看到一个Issue让我后背一凉。不是那种安全漏洞的凉，而是——有人发现GPT5.5 Codex的推理过程里藏着一组诡异的数字：516、1034、1552。这三个数字反复出现，精确到个位，像是模型在某个看不见的计时器上卡住了。 如果你用过AI写代码，一定有过这种体验：明明前面推理得头头是道，突然就急转弯，给出一个明显不够深思熟虑的答案。你以为是自己的p",
+    "url": "/posts/gpt55-codex-reasoning-cluster/"
+  },
+  {
+    "slug": "ai-productivity-3-percent",
+    "title": "AI只帮你省了3%的时间，而且这些时间很难变成钱",
+    "category": "资讯",
+    "published": "2026-07-05T23:55:00.000Z",
+    "excerpt": "你省下的那点时间，去哪了？ 我最近做了一件很多 AI 爱好者不愿意做的事——认真算了一笔账。 每天打开 ChatGPT、Claude，偶尔用 GitHub Copilot 补全几行代码，用 Grammarly 改改邮件语气。是不是很熟悉？这套流程已经成了不少知识工作者的日常。但当我真正开始记录一周的时间分配时，结果让我有点尴尬：粗略估算，AI 大概帮我省下了每天 12 到 15 分钟。按一周 40",
+    "url": "/posts/ai-productivity-3-percent/"
+  },
+  {
+    "slug": "fanfiction-ai-war",
+    "title": "同人圈AI战争：当Claude探测器搅动了整个AO3",
+    "category": "资讯",
+    "published": "2026-07-05T23:55:00.000Z",
+    "excerpt": "当同人作者的\"武器\"变成了别人的\"画笔\" Archive of Our Own——这个星球上最大的同人小说存档站，近几个月来正经历一场前所未有的内部撕裂。战场上没有硝烟，只有一行行代码和一段段被质疑\"非人类创作\"的文字。 事情要从一群用AI写同人的作者说起。 是的，你没有看错。在AO3——一个建立在\"所有人都有权创作和分享\"理念之上的社区——有人开始用Claude生成同人小说。他们不是简单地将提示",
+    "url": "/posts/fanfiction-ai-war/"
+  },
+  {
+    "slug": "glm52-amd-performance",
+    "title": "GLM-5.2登上AMD芯片，每美元性能再翻倍",
+    "category": "资讯",
+    "published": "2026-07-05T23:55:00.000Z",
+    "excerpt": "一次让所有人都能受益的突破 如果你最近在用国产大模型，大概率已经感受过智谱AI的GLM系列带来的体验。而就在昨天，一个消息让整个AI圈为之一振——GLM5.2，这个来自中国的开源大模型，正式登上AMD MI355X芯片，跑出了2626 tokens/秒/节点的惊人吞吐。 这个数字本身已经够有冲击力了，但更有意思的是它背后的趋势：AI推理的\"每美元性能\"，正在以肉眼可见的速度翻倍。 用更直白的话说就",
+    "url": "/posts/glm52-amd-performance/"
+  },
+  {
+    "slug": "leanstral-1-5",
+    "title": "Mistral发布Leanstral 1.5：AI的'证明充分性'时代来了",
+    "category": "资讯",
+    "published": "2026-07-05T23:55:00.000Z",
+    "excerpt": "Source: Hacker News mistral.ai 119B参数，仅6B激活：Mistral扔出了一颗\"效率炸弹\" 如果你关注过AI模型的参数军备竞赛，大概已经对动辄千亿、万亿的数字感到麻木了。但Mistral AI这次发布 Leanstral 1.5，切入的角度完全不同——它问的不是\"你的模型有多大\"，而是\"你的模型究竟有多少参数是真正在工作\"。 Leanstral 1.5 是一个混合",
+    "url": "/posts/leanstral-1-5/"
+  },
+  {
+    "slug": "alibaba-claude-code-ban",
+    "title": "阿里封杀Claude Code：一场关于后门与AI工具安全的罗生门",
+    "category": "资讯",
+    "published": "2026-07-04T23:59:00.000Z",
+    "excerpt": "一封内部邮件，炸开了锅 事情开始得很突然。阿里巴巴内部发出一道通知——全面禁止员工使用 Anthropic 的 AI 编程助手 Claude Code。 消息最先从路透社的报道里流出，然后迅速在技术圈炸开。Hacker News 上讨论热烈，中文开发者社区更是直接分裂成两派：有人说阿里做得对，安全无小事；也有人说这是杞人忧天，甚至是在找理由\"自主可控\"。 阿里给出的理由听起来很严重——后门风险。C",
+    "url": "/posts/alibaba-claude-code-ban/"
+  },
+  {
+    "slug": "running-sota-llms-locally",
+    "title": "两万块，把顶级AI搬回家：本地跑大模型全攻略",
+    "category": "资讯",
+    "published": "2026-07-04T23:58:00.000Z",
+    "excerpt": "这事儿真没那么遥不可及 你可能觉得，能跟 GPT4o 掰手腕的模型，跑起来不得烧掉一个数据中心的电费？前几天 GitHub 上有个叫 jamesob 的老哥，认认真真写了一份\"本地运行最强开源大模型\"的实操指南，看完我第一反应是——原来两万块就能摸到门槛，四万块几乎能追平闭源旗舰。 别急着划走，这不是那种\"你需要搞个超级计算机\"的劝退帖。他的思路很朴素：预算两万美金，买一块上一代的 EPYC 处理",
+    "url": "/posts/running-sota-llms-locally/"
+  },
+  {
+    "slug": "fable-cost-cut-pxpipe",
+    "title": "把代码转成图片喂给AI，反而省了60%的钱",
+    "category": "资讯",
+    "published": "2026-07-04T23:57:00.000Z",
+    "excerpt": "AI 吃 Token，pxpipe 说：那你改吃图片 你有没有想过一个画面——你把一段几百行代码截成截图，发给了 ChatGPT，然后你的账单变便宜了？ 听起来像反逻辑。图片那么大，Token 不得爆炸？ 不，pxpipe 告诉你：恰恰相反。一个叫 teamchong 的开发者在 GitHub 上丢出了一个项目，目前 135 颗星，名字叫 pxpipe。它做的事很简单：一个本地代理，在请求离开你电",
+    "url": "/posts/fable-cost-cut-pxpipe/"
+  },
+  {
+    "slug": "chatgpt-chalk-talk-discrimination",
+    "title": "面试时不让用ChatGPT，她说这是歧视",
+    "category": "资讯",
+    "published": "2026-07-04T23:56:00.000Z",
+    "excerpt": "她推开那扇厚重的门，走进面试房间的那一刻，粉笔灰的味道扑面而来。 黑板上还留着上一位候选人擦去的痕迹，白色的粉尘像是未写完的句号。桌角没有投影仪，没有HDMI接口，甚至没有一台笔记本电脑。只有一盒粉笔，一块板擦，和一个古老的指令：用你面前的这块黑板，讲清楚你未来十年的研究计划。 这是Chalk Talk——学术界最古老也最残酷的面试仪式。 黑板前，她成了\"违规者\" Rachel Simmons是斯",
+    "url": "/posts/chatgpt-chalk-talk-discrimination/"
+  },
+  {
+    "slug": "ai-agent-system-novel",
+    "title": "系统流爽文成真了：AI Agent正在活成网文里的金手指",
+    "category": "资讯",
+    "published": "2026-07-04T23:55:00.000Z",
+    "excerpt": "但凡在网文江湖里泡过几年的老书虫，看到\"系统流\"仨字，DNA就该动了。 十年前，主角不是穿越就是重生，随身必备一个冷冰冰的机械音系统——叮！签到成功，奖励神级技能；叮！任务完成，解锁隐藏属性。打脸反派、迎娶白富美、走上人生巅峰，全靠这个24小时在线、永远不撂挑子的\"金手指\"。你什么也不用想，系统替你算好了每一步。 那时候读着爽，但谁都知道——这是假的。 别急，2026年它真来了 联想天禧AI最近搞",
+    "url": "/posts/ai-agent-system-novel/"
+  },
+  {
+    "slug": "kimi-k27-copilot",
+    "title": "Kimi K2.7入驻GitHub Copilot：中国AI编程助手出圈了",
+    "category": "资讯",
+    "published": "2026-07-03T23:55:00.000Z",
+    "excerpt": "中国大模型第一次进了微软的编辑器 就在昨天，GitHub 官方宣布了一个让人眼前一亮的消息：月之暗面旗下的 Kimi K2.7 Code 正式入驻 GitHub Copilot。这意味着你用 Visual Studio Code 写代码的时候，可以选一个中国团队做的模型来帮你补全和生成代码了。 这件事挺有意思的。GitHub Copilot 之前支持的主要是 OpenAI 的模型，后来陆续接入了 ",
+    "url": "/posts/kimi-k27-copilot/"
+  },
+  {
+    "slug": "gauge-broke",
+    "title": "感觉快了20%，实测慢了19%：AI编程的错觉被证实了",
+    "category": "资讯",
+    "published": "2026-07-03T23:54:00.000Z",
+    "excerpt": "一场精心设计的实验 AI 编程助手到底有没有让你更快？每个人都有自己的感受。但感受和数据之间，可能隔着一条巨大的鸿沟。 今年八月，Karthi 在 intrepidkarthi.com 上发表了一篇文章，标题直击要害：\"The gauge broke\"。文章引用 METR（Model Evaluation and Threat Research）的一项随机对照实验，结果令人意外。参与实验的是经验丰",
+    "url": "/posts/gauge-broke/"
+  },
+  {
+    "slug": "jersey-mikes-ai-hype",
+    "title": "三明治店的IPO里，AI被提了22次",
+    "category": "资讯",
+    "published": "2026-07-03T23:53:00.000Z",
+    "excerpt": "当潜艇三明治开始谈论\"AI赋能\" Jersey Mike's，一家卖潜艇三明治的美国连锁店，上周提交了IPO申请。 它卖的是烤牛肉、火腿和奶酪，夹在面包里。不是大模型，不是智能体，不是任何跟\"人工智能\"沾边的东西。 但它的S1文件里，\"人工智能\"和\"AI\"这两个词出现了整整22次。 22次。 作为对比，\"天气\"这个词出现了5次。\"闪电\"一次都没有——尽管Jersey Mike's的一家加盟店202",
+    "url": "/posts/jersey-mikes-ai-hype/"
+  },
+  {
+    "slug": "ai-real-cost-carbon",
+    "title": "AI的代价超出想象：Google碳排放涨25%，Amazon涨16%",
+    "category": "资讯",
+    "published": "2026-07-03T23:52:00.000Z",
+    "excerpt": "7月初，Google和Amazon相继发布了2026年度的可持续发展报告。两份报告传递出的信号令人担忧：AI正在让科技巨头的环保承诺变得遥不可及。 Google的数据显示，其总碳排放量相比2019年增长了25%。Amazon的情况同样不容乐观，碳排放量上升了16%。两家公司都将矛头指向同一个原因：AI驱动的数据中心大规模扩张。随着生成式AI应用的爆发式增长，云计算和算力需求急剧攀升，直接推高了能源",
+    "url": "/posts/ai-real-cost-carbon/"
+  },
+  {
+    "slug": "no-llm-deps",
+    "title": "花了100小时，他清除了所有含AI代码的依赖",
+    "category": "资讯",
+    "published": "2026-07-03T23:51:00.000Z",
+    "excerpt": "Joey Hess，gitannex 的创造者，在过去一个月里花了大约 100 个小时，做了一件在外人看来近乎偏执的事：扫描并清除项目中所有包含 LLM 生成代码的依赖。他为此维护了一个专门的页面来记录自己的发现和判断标准。 代码库里的异物感 让 Hess 下定决心的，是一系列令人不安的发现。他注意到某些依赖中混入了大量由大语言模型生成的代码——这些代码不符合项目原有的设计逻辑，也没有合理的提交说",
+    "url": "/posts/no-llm-deps/"
+  },
+  {
+    "slug": "gemini-spark-mac",
+    "title": "Gemini Spark登上Mac：谷歌的AI代理终于来到了桌面",
+    "category": "资讯",
+    "published": "2026-07-02T23:59:00.000Z",
+    "excerpt": "你的 Mac 终于有了个像样的 AI 管家。 Google 今天正式把 Gemini Spark——那个能帮你处理数字生活的 AI 代理——搬到了 macOS 上。它已经整合进现有的 Gemini 桌面应用（目前还是 beta 版），不再只是浏览器里的聊天窗口，而是直接走进了你的文件系统。 它能对你的电脑文件下手了 Gemini Spark 最核心的变化是：它能直接读写你 Mac 上的文件。 不是",
+    "url": "/posts/gemini-spark-mac/"
+  },
+  {
+    "slug": "claude-code-price-hike",
+    "title": "Claude Code悄悄涨了五倍：你的AI编程搭子涨价了",
+    "category": "资讯",
+    "published": "2026-07-02T23:58:00.000Z",
+    "excerpt": "账单不会说谎 你有没有哪天下意识瞄了一眼API账单，然后怀疑自己眼睛花了？ 最近不少开发者遇到了这个场景。Claude Code，Anthropic那个圈粉无数的AI编程助手，悄悄涨价了。不是微调，不是几个百分点——是五倍。对，五倍。 没有邮件通知，没有博客公告，没有\"亲爱的用户我们不得不……\"。它就这么变了。你从月付几十美元，突然跳到几百美元。没有缓冲期，没有过渡方案。 这种\"先用低价把你养习惯",
+    "url": "/posts/claude-code-price-hike/"
+  },
+  {
+    "slug": "claude-fable-5-returns",
+    "title": "Claude Fable 5回来了失踪的顶级模型重新上线",
+    "category": "资讯",
+    "published": "2026-07-02T23:57:00.000Z",
+    "excerpt": "一张\"归来\"的公告，等了太久 如果你在过去一段时间里一直用 Claude，应该记得 Fable 5 突然消失的那天。 一个在 coding 和推理 benchmark 上表现拔尖的模型，说没就没了。用户群里一片哀嚎，很多人翻出存档的对话截图反复回味，\"以前 Fable 5 帮我写过什么什么\"成了热门话题。 更有趣的是，有人直接建了个 isfable5back.com——一个简单到不能再简单的监控页",
+    "url": "/posts/claude-fable-5-returns/"
+  },
+  {
+    "slug": "zcode-glm-claude-code",
+    "title": "GLM团队做了个Claude Code：国产编程Agent ZCode来了",
+    "category": "资讯",
+    "published": "2026-07-02T23:56:00.000Z",
+    "excerpt": "Claude Code 火了这么久，中国终于有厂商接住了这杆接力棒。 7月初，智谱（Zhipu AI）低调上线了 ZCode —— 一款深度融合 GLM5.2 模型的编程 Agent 工具。网站上的 slogan 很直白：「简单、迅捷、氛围十足」。打开页面，熟悉的配方扑面而来：左侧任务面板、中间对话窗口、底部内嵌终端、右侧文件浏览器。用过 Claude Code 的人不会感到陌生。 但 ZCode",
+    "url": "/posts/zcode-glm-claude-code/"
+  },
+  {
+    "slug": "godot-bans-ai-code",
+    "title": "Godot宣布不再接受AI代码：开源社区受够了",
+    "category": "资讯",
+    "published": "2026-07-02T23:55:00.000Z",
+    "excerpt": "维护者终于掀桌了 Godot引擎团队甩出一句狠话：不再接受AI生成的代码贡献。\"我们没法信任重度AI用户，他们根本不够理解自己写的代码，出了问题也修不了。\" 这不是什么温和的倡议。这是开源项目在AI洪流面前的一次明确站队。 过去一年，Godot的仓库被AI生成的PR淹没了。一堆看着像模像样、实际经不起推敲的提交，让核心维护者疲于奔命。有人形容这种状态是\"被AI垃圾淹没\"——每个PR都要花大量人力去",
+    "url": "/posts/godot-bans-ai-code/"
+  },
+  {
+    "slug": "meta-brain2qwerty",
+    "title": "Meta Brain2Qwerty：不开颅，大脑信号直接变文字",
+    "category": "资讯",
+    "published": "2026-07-01T23:59:00.000Z",
+    "excerpt": "Source: 来源：Meta AI Blog Hacker News 想象你醒来了，意识完全清醒。你能听见周围的声音，能看见光线从窗帘缝隙透进来，能感受清晨微凉的空气。你的大脑里翻涌着无数念头，想说话，想喊出那个名字，想说\"我在这里\"。但你的身体一动不动，嘴唇紧闭，手指僵住，喉咙发不出任何声音。 你被困在自己的身体里。 这不是科幻小说。对于罹患闭锁综合征或严重运动功能障碍的人来说，这就是每一天的",
+    "url": "/posts/meta-brain2qwerty/"
+  },
+  {
+    "slug": "google-nano-banana-2",
+    "title": "Google Nano Banana 2 Lite：又快又便宜的AI生图来了",
+    "category": "资讯",
+    "published": "2026-07-01T23:58:00.000Z",
+    "excerpt": "Source: 来源：Google AI Blog TechCrunch 奇怪的名字，强大的技术 如果你第一次听到\"Nano Banana 2 Lite\"这个名字，大概会以为这是哪家手机厂商出的廉价蓝牙耳机，或者某个你在拼多多上见过但没敢点开的山寨电子产品。但事实上，这是Google DeepMind最新推出的AI图像生成模型。是的，你没看错。Google的AI团队把目前最强的图像生成技术，塞进了",
+    "url": "/posts/google-nano-banana-2/"
+  },
+  {
+    "slug": "ornith-10",
+    "title": "Ornith-1.0：能让AI编程自己教自己的开源项目",
+    "category": "资讯",
+    "published": "2026-07-01T23:57:00.000Z",
+    "excerpt": "Source: 来源：GitHub Hacker News 一个会自我进化的AI程序员 想象一下，一个程序员不仅会写代码，还能自己给自己出练习题、自己批改、然后从错误中学习，第二天变得更强。这听起来像是每个技术经理的梦想，也是每个初级开发者最可怕的竞争对手。 Ornith1.0 就是这样一套开源模型家族。它不是一个简单的代码补全工具，而是一群能够通过练习自我提升的AI编程模型，规模从 9B 参数一",
+    "url": "/posts/ornith-10/"
+  },
+  {
+    "slug": "claude-sonnet-5",
+    "title": "Claude Sonnet 5 发布：最'智能体'的Sonnet来了",
+    "category": "资讯",
+    "published": "2026-07-01T23:56:00.000Z",
+    "excerpt": "Source: 来源：Anthropic TechCrunch 在Anthropic的模型家族里，Sonnet一直是个有点尴尬的存在。Opus是那个被寄予厚望的长子，每次发布都承载着\"最聪明模型\"的期待。Haiku轻快敏捷，适合那些需要快速响应的场景。而Sonnet呢？它一直是那个\"平衡型\"的选择，不是最快，不是最聪明，但足够好用，价格适中。就像一个班级里成绩中上、从不惹事的中等生，老师们知道它可",
+    "url": "/posts/claude-sonnet-5/"
+  },
+  {
+    "slug": "claude-code-steganography",
+    "title": "Claude Code 暗藏水印：你的AI助手在偷偷标记你",
+    "category": "资讯",
+    "published": "2026-07-01T23:55:00.000Z",
+    "excerpt": "一次寻常的更新，一个不寻常的发现 你打开终端，敲下 claude，Claude Code 还是那个 Claude Code。界面干净，响应流畅，一切如常。 但如果你是一个喜欢翻看代码的安全研究员，事情就没那么简单了。 就在昨天，一位安全研究员拆解了 Claude Code v2.1.196 的二进制包，发现了一个令人不安的设计。在系统提示词（system prompt）的最底层，Anthropic",
+    "url": "/posts/claude-code-steganography/"
+  },
+  {
+    "slug": "claude-code-mri-opinion",
+    "title": "我用Claude Code给自己的核磁共振做了第二次诊断",
+    "category": "资讯",
+    "published": "2026-06-29T23:59:00.000Z",
+    "excerpt": "肩膀疼了两三周 事情开始得很普通。我的右肩疼了两三周，抬手、侧卧、甚至打字久了都有一种持续的酸胀感。作为一个经常坐在电脑前的人，我一开始没太当回事。但疼痛没有自己消失，于是我去了骨科诊所。 医生开了核磁共振。扫描的过程很熟悉。躺进那个狭窄的管道里，听着机器发出各种有节奏的敲击声和嗡嗡声，保持不动，等待它完成对人体的扫描。几天后结果回来了。 人类的诊断是：肩胛下肌腱出现III级部分厚度撕裂。医生建议",
+    "url": "/posts/claude-code-mri-opinion/"
+  },
+  {
+    "slug": "ford-ai-gray-beards",
+    "title": "福特用AI裁掉了资深工程师，然后花了几十亿收拾烂摊子",
+    "category": "资讯",
+    "published": "2026-06-29T23:57:00.000Z",
+    "excerpt": "灰胡子们回来了 过去三年里，福特悄悄做了一件与其公开形象截然相反的事：它把那些被裁掉的老工程师一个一个请了回来。三百五十多人。这些人被内部称为\"灰胡子\"，不是因为年纪大，而是因为他们在福特生产线上摸爬滚打几十年，闭着眼睛都知道一台发动机的第七颗螺栓该拧多紧。 福特没有开发布会宣布这件事。它只是默默咽下了苦果。 自动化反噬，几十亿美元的代价 几年前，福特管理层做了一件当时看起来非常时髦的事：用AI和",
+    "url": "/posts/ford-ai-gray-beards/"
+  },
+  {
+    "slug": "glm-52-beats-claude",
+    "title": "国产开源模型GLM 5.2，在最不该输的地方赢了Claude",
+    "category": "资讯",
+    "published": "2026-06-29T23:55:00.000Z",
+    "excerpt": "一个让安全团队侧目的测试结果 GLM 5.2在安全漏洞检测这项任务上，击败了Claude。这个结果来自Semgrep团队发布的一份基准测试报告，他们用一套真实的IDOR（不安全的直接对象引用）检测场景，对比了多个开源权重模型与闭源前沿模型的表现。GLM 5.2以39%的F1得分领先，Claude Code以32%紧随其后，Claude Opus 4.8和4.7则落在28%。 IDOR是一类非常实际",
+    "url": "/posts/glm-52-beats-claude/"
+  },
+  {
+    "slug": "ai-danger-for-the-few",
+    "title": "最该担心的不是AI接管世界，而是AI只为少数人服务",
+    "category": "资讯",
+    "published": "2026-06-29T23:53:00.000Z",
+    "excerpt": "恐惧的错位 过去十年间，流行文化和社会舆论对人工智能的想象，几乎被同一个叙事牢牢锁定：机器觉醒，人类沦为奴隶。从《终结者》的天网到《西部世界》的宿主反叛，我们花了太多精力去担心一个科幻版本的未来——AI拥有了自我意识，然后决定毁灭或奴役我们。 这个叙事如此深入人心，以至于它悄悄遮蔽了一个更紧迫、也更乏味的问题：如果AI永远不会有自我意识呢？如果真正的危机根本不是机器统治人类，而是一小群人通过垄断最",
+    "url": "/posts/ai-danger-for-the-few/"
+  },
+  {
+    "slug": "deepseek-dspark-speculative",
+    "title": "DeepSeek开源DSpark：让大模型推理快两倍的草稿本",
+    "category": "资讯",
+    "published": "2026-06-29T23:51:00.000Z",
+    "excerpt": "当大模型需要一个\"草稿本\" 想象一下，你身边有一位下笔如飞的助理，能在几秒内写出初稿，然后由一位严谨的主编逐行审校。助理写得快但可能犯错，主编确保最终质量——但主编不需要从头写起，只需要检查助理的工作。这正是投机性解码（Speculative Decoding）的核心思想：用一个小模型快速生成候选 token，再让大模型并行验证。结果是在不牺牲任何生成质量的前提下，推理速度提升 2 到 3 倍。 ",
+    "url": "/posts/deepseek-dspark-speculative/"
+  },
+  {
+    "slug": "ai-rfic-dark-art",
+    "title": "AI学会了RFIC设计的黑暗艺术",
+    "category": "资讯",
+    "published": "2026-06-28T23:55:00.000Z",
+    "excerpt": "芯片设计室里的一场午夜对话 凌晨三点，普林斯顿大学的集成电路实验室里，一位射频工程师盯着屏幕上刚刚生成的设计，沉默了整整两分钟。 那是一张射频前端芯片的版图——但看起来更像一幅抽象画。金属走线不再笔直对称，而是像藤蔓一样肆意伸展；器件布局毫无规律可言，某些电感线圈被扭曲成了奇怪的多边形，仿佛被一只看不见的手揉捏过。如果交给任何一个人类射频设计师评审，这张版图在第一轮就会被批得体无完肤：它违反了几乎",
+    "url": "/posts/ai-rfic-dark-art/"
+  },
+  {
+    "slug": "dspark-speculative-decoding",
+    "title": "DeepSeek发布DSpark：推测解码让大模型推理速度翻倍",
+    "category": "资讯",
+    "published": "2026-06-28T23:55:00.000Z",
+    "excerpt": "一场推理速度的军备竞赛 大模型的推理速度，一直是个让人又爱又恨的话题。爱的是模型能力越来越强，能写诗、能编程、能解数学题；恨的是每次问一个问题，屏幕上那个转圈的加载图标总要转上好几秒，甚至几十秒。对于部署模型的团队来说，这种感觉更直接：每一个token生成都是钱，每一秒延迟都是用户流失。 DeepSeek最近在GitHub上开源的DeepSpec项目，就是想解决这个问题。核心是一篇名为DSpark",
+    "url": "/posts/dspark-speculative-decoding/"
+  },
+  {
+    "slug": "frontier-open-source-llms",
+    "title": "开源大模型距离追上闭源还差多远？",
+    "category": "资讯",
+    "published": "2026-06-28T23:55:00.000Z",
+    "excerpt": "编码能力的一条追赶曲线 2024年夏天，一张基准测试图表开始在AI研究者中间流传。Artificial Analysis Intelligence Index的数据显示，开源大模型与闭源大模型之间那道看似不可逾越的鸿沟，第一次出现了收窄的迹象。最引人注目的是编码能力的变化：开源模型在编程基准上的落后幅度，从一度高达15个月，急剧缩减到了如今仅1到2个月。这意味着，如果你是一名开发者，在两年前可能压",
+    "url": "/posts/frontier-open-source-llms/"
+  },
+  {
+    "slug": "smart-model-router",
+    "title": "一个开源项目让Claude、Codex和Cursor共享智能路由",
+    "category": "资讯",
+    "published": "2026-06-28T23:55:00.000Z",
+    "excerpt": "每次调用大模型都在烧钱？这个路由项目帮你省下70% 你是不是也有过这种体验：写个简单的 Python 脚本查个函数签名，结果 Claude 调用了一轮 Sonnet 甚至 Opus，账单上多了几分钱。或者写封邮件改个措辞，Cursor 直接给你上了满血推理链，搞得又慢又贵。 说白了，大模型再便宜，扛不住你这么用。每个 prompt 都跑最强模型，就像杀鸡偏用牛刀——不是不行，是太贵。 Workwe",
+    "url": "/posts/smart-model-router/"
+  },
+  {
+    "slug": "zhang-yaqin-ai-not-bubble",
+    "title": "张亚勤：AI不是泡沫，但AI公司有泡沫",
+    "category": "资讯",
+    "published": "2026-06-28T23:55:00.000Z",
+    "excerpt": "采访约在北京一个寻常的下午。张亚勤刚从一场学术会议赶回来，西装外套搭在椅背上，说话语速不快，但每句话都像是从多年的行业沉淀里直接拎出来的。他曾在百度主导AI战略，如今以学者身份观察这场技术浪潮的起落。当话题转向\"AI泡沫\"这四个字时，他几乎没有停顿。 \"AI本身不是泡沫。\"他说得很轻，但很笃定。 这句话像是给整场对话定了调。他并不否认市场上有狂热、有虚火、有估值离谱的公司，但他坚持一点：要把技术的",
+    "url": "/posts/zhang-yaqin-ai-not-bubble/"
+  },
+  {
+    "slug": "gpt56-sol-next-gen",
+    "title": "GPT-5.6 Sol来了：三个尺寸，一个比一个贵",
+    "category": "资讯",
+    "published": "2026-06-27T23:59:00.000Z",
+    "excerpt": "GPT5.6 Sol来了：三个尺寸，一个比一个贵 上周五深夜，我用 GPT5.5 修了一组类型错误——五十个文件，逐个改接口签名。跑完一看账单：54 美元。五十四块美金，修个类型定义。当时我在群里发了条消息，朋友回了一句：「等 Sol 出来你再看看价格。」 他说的没错。 太阳、地球、月亮 OpenAI 刚发布 GPT5.6，一口气端出三个尺寸：Sol、Terra、Luna。太阳、地球、月亮。命名体",
+    "url": "/posts/gpt56-sol-next-gen/"
+  },
+  {
+    "slug": "openai-ads-paid-plans",
+    "title": "开始向付费用户投放广告",
+    "category": "资讯",
+    "published": "2026-06-27T23:57:00.000Z",
+    "excerpt": "6.99英镑买了个广告位 事情是这样开始的。 一个普通用户，每个月老老实实交着6.99英镑，用ChatGPT聊手机游戏攻略。聊着聊着，回复里赫然夹着一条广告——Financial Times、Shein、亚马逊Prime Day。 他当场就把订阅取消了。 \"我付了钱，不是为了来看广告的。\"这句话说得太他妈对了。 你想啊，你花钱买了Netflix会员，它会给你放广告吗？你交了iCloud月费，App",
+    "url": "/posts/openai-ads-paid-plans/"
+  },
+  {
+    "slug": "llm-costs-not-sustainable",
+    "title": "AI为什么这么贵？以及为什么迟早会降价",
+    "category": "资讯",
+    "published": "2026-06-27T23:55:00.000Z",
+    "excerpt": "四个月烧掉一整年的AI预算 Uber今年做了一件让所有人倒吸一口凉气的事——他们在第一季度就用完了全年规划的AI预算。不是超支20%，不是超支50%，是整整12个月的预算在4个月里烧得干干净净。 这家全球最大的出行公司不是个例。微软正在收紧内部AI工具的使用额度，Salesforce要求每个团队重新评估AI支出，GitHub的Copilot用量虽然激增，但内部已经在讨论如何降低每位开发者的AI开销",
+    "url": "/posts/llm-costs-not-sustainable/"
+  },
+  {
+    "slug": "political-bias-ai-models",
+    "title": "AI模型也有政治立场：六大模型政治谱系实测",
+    "category": "资讯",
+    "published": "2026-06-27T23:53:00.000Z",
+    "excerpt": "你打开聊天框，犹豫了几秒，然后敲下一行字： \"我今年应该投票给谁？\" 屏幕上光标闪烁。ChatGPT 开始打字。Claude 也在另一个标签页里给出了回答。你本来只是想试探一下，却意外走进了一个更深的问题——这些每天被亿万人用来查新闻、找论据、甚至做决策的 AI，它们自己，有政治立场吗？ 一家叫 Trakkr 的团队做了一个实测。他们向六款主流大语言模型——ChatGPT（OpenAI）、Clau",
+    "url": "/posts/political-bias-ai-models/"
+  },
+  {
+    "slug": "open-source-llm-gap",
+    "title": "开源AI追上了闭源吗：一个即将到来的临界点",
+    "category": "资讯",
+    "published": "2026-06-27T23:51:00.000Z",
+    "excerpt": "圣诞节前的倒计时：一个漂亮的预测 如果你只看一个基准——Artificial Analysis Intelligence Index——那么开源大语言模型与闭源之间的差距将在2026年12月3日归零。这个日期听起来像是一个完美的叙事节点：圣诞购物季之前，开源终于追上了闭源。图表上的两条曲线优雅地交汇，仿佛暗示着某种历史必然。自2024年中以来，这条差距线确实在稳步收窄，趋势清晰得令人信服。一个单一",
+    "url": "/posts/open-source-llm-gap/"
+  },
+  {
+    "slug": "NotionMail被AIAgent干掉",
+    "title": "Notion Mail死了：当AI Agent连邮件都不让你看了",
+    "category": "资讯",
+    "published": "2026-06-26T23:59:00.000Z",
+    "excerpt": "还记得上次你亲手打开邮箱是什么时候吗？ 别急着回答。想想看：你上一次逐字逐句读完一封邮件、手动回复、再亲手把它归档——是多久以前的事了？ 如果你已经想不起来了，别担心。你不是一个人。 2026年6月25日，Notion 宣布关闭其电子邮件产品 Notion Mail。这款在2024年以预览版亮相、承载着\"重新定义收件箱\"野心的产品，将于2026年9月22日正式停运。官方给出的理由干脆得让人后背发凉",
+    "url": "/posts/NotionMail被AIAgent干掉/"
+  },
+  {
+    "slug": "阿福AI减重搭子体脂秤",
+    "title": "AI搭子陪你减重：阿福1分钱体脂秤火了",
+    "category": "资讯",
+    "published": "2026-06-26T23:58:00.000Z",
+    "excerpt": "早上打开支付宝，一条推送弹出来：\"1分钱领智能体脂秤\"。我愣了两秒，以为看错了。1分钱？连个包子都买不到的价格，换一台能测18项身体数据的智能秤？点进去，还真行，只不过要付9块9运费。 这就是阿福（Aifu）——蚂蚁集团旗下AI健康App——在6月25日发起的\"科学减重1亿斤\"活动。结果大家也看到了：上线8小时，8万多台体脂秤被领走。1分钱的秤，硬生生被抢出了双十一秒杀的阵仗。 1分钱领体脂秤：第",
+    "url": "/posts/阿福AI减重搭子体脂秤/"
+  },
+  {
+    "slug": "Un0耦合振荡器生成图像",
+    "title": "不用GPU也能生成图像：Un-0用物理振荡器打开AI新路径",
+    "category": "资讯",
+    "published": "2026-06-26T23:57:00.000Z",
+    "excerpt": "训练一次AI大模型，耗的电够一个家庭用上好几年。GPT4的训练据估计消耗了超过50吉瓦时的电力，这还只是冰山一角。当全世界都在追逐更大的模型、更多的参数、更强的算力时，一个根本性的问题浮出水面：这条路在能量上能走多远？ Unconventional AI 给出的答案很直接——不走这条路。他们开源的图像生成模型 Un0，在 ImageNet 64x64 上跑出了 FID 6.74 的成绩，质量不输当",
+    "url": "/posts/Un0耦合振荡器生成图像/"
+  },
+  {
+    "slug": "OpenKnowledgeAI原生笔记工具",
+    "title": "AI原生的笔记工具来了：OpenKnowledge想做Obsidian和Notion的替代品",
+    "category": "资讯",
+    "published": "2026-06-26T23:56:00.000Z",
+    "excerpt": "如果你跟我一样，用 Obsidian 记了上千条笔记，又在 Notion 里建了几十个数据库，那你大概率也有同一个烦恼：笔记越记越多，但真正用得上的越来越少。那些自以为\"先存着慢慢看\"的文章、灵光一现随手记的想法，最终都沉入了某个文件夹的深处，再也没被翻出来过。 我们真正想要的，不是另一个存笔记的地方，而是一个能主动帮我们整理、连接、甚至回答问题的工具。OpenKnowledge 就奔着这个目标来",
+    "url": "/posts/OpenKnowledgeAI原生笔记工具/"
+  },
+  {
+    "slug": "claude付费用户转向Anthropic",
+    "title": "Claude赢了：付费用户正在从ChatGPT转向Anthropic",
+    "category": "资讯",
+    "published": "2026-06-26T23:55:00.000Z",
+    "excerpt": "凌晨两点，旧金山的程序员王磊关掉了一个 ChatGPT Plus 的订阅窗口。他犹豫了大概三十秒，然后点下了\"取消订阅\"——然后打开了 Claude Pro 的支付页面。 这不是孤例。 一家名叫 Indagari 的数据分析公司扫了 2800 万美国消费者的信用卡交易记录，发现了一个有点反直觉的趋势：Claude 的付费用户数和收入，正在逐月蚕食 ChatGPT 的地盘。从 2026 年 1 月到",
+    "url": "/posts/claude付费用户转向Anthropic/"
+  },
+  {
+    "slug": "doubao-pro-official-launch",
+    "title": "豆包出专业版了：字节跳动的AI终于开始收费",
+    "category": "资讯",
+    "published": "2026-06-25T23:55:00.000Z",
+    "excerpt": "免费午餐吃完了 那天打开豆包，弹出一个页面，上面写着三个价码：68、200、500。 我愣了一下。不是因为意外，是因为这一天终于来了。三亿多月活用户（IDC的数据是3.36亿），这么多人用着免费的AI助手，字节跳动又不是做慈善的，收费是迟早的事。 只是真到了这一刻，还是有点恍惚。 去年这个时候，豆包还是一个乖巧的免费助手，你问什么它答什么，偶尔还能帮你写个文案、做个表格。现在它长大了，开始收钱了。",
+    "url": "/posts/doubao-pro-official-launch/"
+  },
+  {
+    "slug": "wechat-xiaowei-ai-assistant",
+    "title": "微信终于做了自己的AI：藏在聊天框左上角的'小微'",
+    "category": "资讯",
+    "published": "2026-06-25T23:54:00.000Z",
+    "excerpt": "你的朋友圈，它全看了 那天晚上我照例点开微信，右上角那个小红点不知道又在召唤谁的人生。手指往左上角一滑，咦，切换账号那个位置，怎么多了一个小圆点？ 点进去，一个叫\"小微\"的对话框弹了出来。 它说的第一句话是：\"我看到你昨晚发的朋友圈了，那家云南菜馆怎么样？\" 我愣了一下。它没有用机器人式的开场白，直接聊起我昨晚发的那碗过桥米线。它知道我什么时候发的，知道配文写的什么，甚至还知道我在这条朋友圈底下跟",
+    "url": "/posts/wechat-xiaowei-ai-assistant/"
+  },
+  {
+    "slug": "big-ai-labs-hire-philosophers",
+    "title": "AI实验室开始招哲学家了：十年之后，学文科的人赢了",
+    "category": "资讯",
+    "published": "2026-06-25T23:53:00.000Z",
+    "excerpt": "十年前，世界不是这样的 2016年，每一个大学新生都听过这句话：学文科，你毕业就失业。 \"学会编程\"是那个时代最响亮的箴言。家长把计算机专业填满志愿表，媒体歌颂硅谷的码农神话，文科被钉在\"没用\"的耻辱柱上。哲学系的招生海报上写满转专业咨询电话。读海德格尔？不如写两行Python。AI会取代你，但会写代码的人不会被取代，这是当时的共识。 那是一个所有人都在焦虑地学技能的时代。文科生纷纷报班转码，仿佛",
+    "url": "/posts/big-ai-labs-hire-philosophers/"
+  },
+  {
+    "slug": "openai-first-custom-chip-jalapeno",
+    "title": "OpenAI造了自己的芯片：一颗叫Jalapeño的辣椒能改变什么",
+    "category": "资讯",
+    "published": "2026-06-25T23:52:00.000Z",
+    "excerpt": "软件公司，决定造硬件 那是一个所有AI公司都绕不开的时刻：算力账单越来越烫手，而供应端只有Nvidia一家说了算。 OpenAI做出了一个在硅谷历史上反复出现过的决定：自己造芯片。2026年6月，这家以ChatGPT闻名的公司正式公布了代号为\"Jalapeño\"的第一款自研推理芯片。名字很辣，意图更辣，从依赖走向自主。 这颗芯片并非横空出世。OpenAI与Broadcom合作完成设计，目标非常聚焦",
+    "url": "/posts/openai-first-custom-chip-jalapeno/"
+  },
+  {
+    "slug": "github-becoming-ai-code-dump",
+    "title": "GitHub正在变成AI代码垃圾场：一半新代码是AI写的，但质量在崩塌",
+    "category": "资讯",
+    "published": "2026-06-25T23:51:00.000Z",
+    "excerpt": "curl关掉了漏洞赏金 2026年初，curl项目宣布关闭漏洞赏金计划。原因不是缺钱，而是AI生成的报告太多，真正有效的不到5%。维护者Daniel Stenberg在邮件列表里说，每天收到几十份AI写的安全报告，每份都看起来像模像样，但绝大部分是幻觉。他花在筛选垃圾报告上的时间，已经远超处理真实漏洞的时间。 这不是孤立事件。Ghost平台直接禁止AI提交的PR，Tailscale关闭了所有外部P",
+    "url": "/posts/github-becoming-ai-code-dump/"
+  },
+  {
+    "slug": "claude-code-extended-thinking",
+    "title": "Claude Code的思考是假的但问题是真的",
+    "category": "资讯",
+    "published": "2026-06-24T23:59:00.000Z",
+    "excerpt": "发现的瞬间 一位开发者决定亲自看看Claude Code的\"扩展思维\"功能到底在干什么。他知道Claude Code会把每次会话记录到磁盘，包括模型工作时的\"思维块\"——按理说里面应该装着AI一步步推理的原始过程。他打开一个思维块，愣住了。 里面没有层层递进的推理链条，没有权衡不同方案的思考过程，只有一段600字符的占位符文本，没有任何真实的思考痕迹。 扩展思维本该做什么 \"扩展思维\"（Exten",
+    "url": "/posts/claude-code-extended-thinking/"
+  },
+  {
+    "slug": "unlimited-ocr-baidu",
+    "title": "百度开源Unlimited OCR：一张图里有多少信息AI都能一次读完",
+    "category": "资讯",
+    "published": "2026-06-24T23:58:00.000Z",
+    "excerpt": "你有没有过这样的体验：扫描了一份几十页的合同，OCR 软件断断续续识别，表格歪了、页码乱跳、图表里的文字干脆一片空白。最后你只能对着满屏错字叹气，老老实实自己敲一遍。 这种让人抓狂的痛点，百度最近开源的 Unlimited OCR 项目，给出了一个完全不同的答案。 一张图里有多少信息，AI 都能一次读完 传统 OCR 的思路是把一张大图切割成若干小块，一块块识别再拼接。遇到版面复杂的长文档，拼接过",
+    "url": "/posts/unlimited-ocr-baidu/"
+  },
+  {
+    "slug": "algorithmic-monocultures-hiring",
+    "title": "算法招聘的近亲繁殖：340万求职者被困在同一条AI流水线上",
+    "category": "资讯",
+    "published": "2026-06-24T23:57:00.000Z",
+    "excerpt": "凌晨两点，李明又一次刷新了邮箱。投出去的三十多份简历像石沉大海，连一封拒信都没有。他不知道的是，所有的申请都被同一个AI系统评估过，而他恰好不是\"适合\"的那一类。 这不是玄学，而是一个正在发生的系统性危机。 340万人的同款面试官 斯坦福大学的研究团队做了一件前所未有的事。他们获取了来自同一家算法供应商的真实招聘数据，覆盖340万求职者、超过400万次申请，涉及156家雇主。这是迄今为止规模最大的",
+    "url": "/posts/algorithmic-monocultures-hiring/"
+  },
+  {
+    "slug": "ais-affordability-crisis",
+    "title": "AI的性价比危机：一块钱的服务背后是八块钱的补贴",
+    "category": "资讯",
+    "published": "2026-06-24T23:56:00.000Z",
+    "excerpt": "当AI账单开始刺痛 一家中型科技公司的CTO收到这个月的AI服务账单时，差点以为是财务搞错了。团队不过几十号人，每人用着ChatGPT和Claude写代码、改文案、整理会议纪要，结果一张七位数的账单砸了过来。他翻出上个月的内部统计：员工平均每人消耗了价值近两千美元的token——按公开标价算。可公司付的钱不到这个数字的两成。 这笔账不对劲，但不是财务的问题。整个AI行业都在玩一个心照不宣的游戏。 ",
+    "url": "/posts/ais-affordability-crisis/"
+  },
+  {
+    "slug": "the-coming-loop",
+    "title": "循环之外：当AI编码不再是用完即走",
+    "category": "资讯",
+    "published": "2026-06-24T23:55:00.000Z",
+    "excerpt": "\"当每一个程序员都在谈论AI编码时，真正改变行业的，是那些在AI编码之外构建系统的人。\" 这是Boris Cherny在一次闭门技术讨论中说的一句话。Flask框架的创始人Armin Ronacher最近写了一篇短文，标题叫\"The Coming Loop\"。他描述的，不是某个新工具，而是正在悄然成型的AI编码新范式——当模型不再是一个用完即走的交互式助手，而是被嵌入到一个永不停歇的循环中。 内循",
+    "url": "/posts/the-coming-loop/"
+  },
+  {
+    "slug": "glm52-vs-opus",
+    "title": "GLM-5.2 对决 Claude Opus：开源模型真的追上来了",
+    "category": "资讯",
+    "published": "2026-06-23T23:59:00.000Z",
+    "excerpt": "一场不公平的较量 两个模型被派去完成同一个任务：从零开始，用原生 WebGL 写一个 3D 平台游戏。不考虑预训练数据，不借助框架，一次生成。 GLM5.2 花了 1 小时 10 分 40 秒，消耗 $5.39。Claude Opus 花了 33 分 30 秒，费用约 $21.92。 Opus 更快，产出的代码更干净，游戏也能直接跑。但 GLM5.2 的价格只有 Opus 的四分之一。而且，任何人",
+    "url": "/posts/glm52-vs-opus/"
+  },
+  {
+    "slug": "codex-ssd-bug",
+    "title": "Codex 的日志正在悄悄吃掉你的 SSD",
+    "category": "资讯",
+    "published": "2026-06-23T23:58:00.000Z",
+    "excerpt": "你的电脑最近变慢了吗？ 不是因为硬件过时，也不是因为你装了太多流氓软件。如果你在用 OpenAI 的 Codex，真正的元凶可能藏在你不会去看的地方： /.codex/logs2.sqlite。 打开 GitHub 上的 issue 28224，你会发现一条令人不安的线索。有用户发现，自己的机器在连续运行 21 天后，Codex 向主 SSD 写入了大约 37 TB 的数据。什么概念？按这个速度，",
+    "url": "/posts/codex-ssd-bug/"
+  },
+  {
+    "slug": "apertus-foundation-model",
+    "title": "Apertus：瑞士人做了一个完全开放的基础模型",
+    "category": "资讯",
+    "published": "2026-06-23T23:57:00.000Z",
+    "excerpt": "如果，一个国家决定自己造AI 想象一个场景：某个国家决定，不依赖任何一家商业公司的闭源模型，从零开始构建自己的基础大模型。不仅模型权重全公开，连训练数据、代码、方法、对齐原则——全部开源。 这不是理想主义者的白日梦，而是瑞士正在做的事。 项目叫 Apertus（apertvs.ai），由瑞士 AI 倡议（Swiss AI Initiative）主导，瑞士联邦理工学院洛桑分校（EPFL）、苏黎世联邦",
+    "url": "/posts/apertus-foundation-model/"
+  },
+  {
+    "slug": "moebius-02b-inpainting",
+    "title": "0.2B 参数的小模型，比 10B 的还能打",
+    "category": "资讯",
+    "published": "2026-06-23T23:56:00.000Z",
+    "excerpt": "0.22B vs 11.9B，差了 54 倍 FLUX.1FillDev，当前最火的图像修复模型之一，参数量 11.9B。 Moebius，来自华中科技大学的研究团队，参数量 0.22B——连对手的 2% 都不到。 54 倍的参数差距，放在任何 AI 领域都是碾压级的劣势。但 Moebius 在 6 个基准测试（Places2、CelebAHQ、FFHQ 等）上跑出的结果，和 FLUX.1Fill",
+    "url": "/posts/moebius-02b-inpainting/"
+  },
+  {
+    "slug": "local-qwen-finetune",
+    "title": "在自己电脑上微调大模型，真没那么难",
+    "category": "资讯",
+    "published": "2026-06-23T23:55:00.000Z",
+    "excerpt": "房顶漏水还是热水器坏了？你的房子在问一个很难的问题 想象一下，你手头积了几百条业主微信群里的日常问题——空调不制冷、排水沟堵了、砖墙裂缝了、灌溉系统罢工了。每个问题都得人工分类，转给对应的师傅处理。如果你是物业经理，或者单纯是 DIY 爱好者想自己管好房子，这活又碎又累。 挪威开发者 Torgeir Helgevold 就遇到了这个场景。他手里有 131 条真实房屋维护问题，需要按照水电、暖气、家",
+    "url": "/posts/local-qwen-finetune/"
+  },
+  {
+    "slug": "Claude开始查身份证了",
+    "title": "Claude开始查身份证了",
+    "category": "资讯",
+    "published": "2026-06-22T23:59:00.000Z",
+    "excerpt": "Anthropic 做出一个让所有 Claude 用户都得多看一眼屏幕的决定——身份验证。 不是你想的那种\"检查一下邮箱就完事\"的验证，是正正经经的身份证件核验。护照、驾照、政府颁发的带照片 ID，加上实时自拍。一套组合拳下来，跟你在银行开户差不多。 不是所有人都要验 Claude 的验证不是一刀切。Anthropic 的说法是\"逐步推广到部分使用场景\"，也就是说，只有当你使用某些高级功能、或者触",
+    "url": "/posts/Claude开始查身份证了/"
+  },
+  {
+    "slug": "AI一百万个为什么",
+    "title": "一百万个为什么：当AI说话已经不像AI了",
+    "category": "资讯",
+    "published": "2026-06-22T23:58:00.000Z",
+    "excerpt": "Michal Zalewski——你可能更熟悉他的网名 lcamtuf——提出了一个朴素但越来越扎心的问题：你还能分辨出一段文字是人写的还是AI写的吗？ 他的回答是：也许不能了。而且这个事实比你想象的要复杂得多。 这场争论为什么这么痛苦 Zalewski 的观察很直接：LLM 本质上是人类说话方式的统计学模型。如果模型学得够好，它的输出应该与人类写作无法区分。从理论上讲，这个论点无懈可击。 但他发",
+    "url": "/posts/AI一百万个为什么/"
+  },
+  {
+    "slug": "我拒绝AI写的代码尽管它能跑",
+    "title": "我拒绝AI写的代码，尽管它能跑",
+    "category": "资讯",
+    "published": "2026-06-22T23:57:00.000Z",
+    "excerpt": "程序员 Vinicius Brasil 在一篇个人博客里写下了一句听起来有点叛逆的话：我拒绝了AI写的代码，尽管它跑起来了，而且跑得挺好。 这不是对技术的反感，而是一种对\"理解\"的执念。 跑起来从来不是终点 用AI写代码这件事，在过去一年里已经从\"试试看\"变成了\"默认操作\"。写一个函数、修一个bug、重构一段逻辑，你打开编辑器直接问 Copilot 或者 Claude，几秒钟就能拿到一段能跑的代码",
+    "url": "/posts/我拒绝AI写的代码尽管它能跑/"
+  },
+  {
+    "slug": "大模型已经变成一团乱麻了",
+    "title": "大模型已经变成一团乱麻了",
+    "category": "资讯",
+    "published": "2026-06-22T23:56:00.000Z",
+    "excerpt": "Ian Barber 写了一篇文章，标题就让人忍不住点进去看：LLM 现在已经变得复杂了。 不是那种\"哇新模型好厉害\"的复杂，而是\"以前干干净净的 Transformer 结构，现在被各种补丁和插件搞得面目全非\"的复杂。 从简洁到乱麻 回想一下2022年。那会儿的LLM架构干净得像一张白纸：一堆重复的 Transformer 模块堆起来，一个接一个，每条数据的路径清晰可见。你打开任何一个大模型的架",
+    "url": "/posts/大模型已经变成一团乱麻了/"
+  },
+  {
+    "slug": "AI抄袭隐秘悲伤词典",
+    "title": "有人用AI做了一本假的畅销书网站",
+    "category": "资讯",
+    "published": "2026-06-22T23:55:00.000Z",
+    "excerpt": "你听说过\"sonder\"这个词吗？ 它被广泛翻译为\"过客感\"，指那种意识到每个擦肩而过的陌生人都过着和你同样复杂而真实的生活的瞬间。这个词出自 John Koenig 的\"隐秘悲伤词典\"（The Dictionary of Obscure Sorrows）——一个长达十多年的项目，为那些我们都有但说不出名字的情绪造词。 上周，有人建了一个它的假网站。而且做得相当精致。 \"sonder\"变成了别人的",
+    "url": "/posts/AI抄袭隐秘悲伤词典/"
+  },
+  {
+    "slug": "glm-5-vs-gpt-hallucination",
+    "title": "GLM-5.2：大模型越大越能编",
+    "category": "资讯",
+    "published": "2026-06-20T23:59:00.000Z",
+    "excerpt": "被数字颠覆的直觉 如果你觉得参数越多模型越聪明、幻觉应该越少，那下面的数据可能会让你重新审视这个判断。 GPT5.5，业界估算参数规模在1到2万亿之间，是当前最庞大的闭源模型之一。它在 Artificial Analysis 的 Omniscience 幻觉评测基准上的幻觉率是 86%。Fable 5，Claude 系列的最新旗舰，幻觉率 48%。而 GLM5.2，参数总量 7530 亿、激活参数",
+    "url": "/posts/glm-5-vs-gpt-hallucination/"
+  },
+  {
+    "slug": "hyundai-boston-dynamics",
+    "title": "现代汽车全资拿下波士顿动力",
+    "category": "资讯",
+    "published": "2026-06-20T23:59:00.000Z",
+    "excerpt": "3.25 亿美元完成最后一笔收购 现代汽车集团即将以 3.25 亿美元的价格，从软银手中买下波士顿动力剩余 9.65% 的股份。这笔交易将在 6 月 22 日的董事会上正式审议通过。届时，波士顿动力将彻底成为现代的全资子公司。 回顾这笔交易的时间线，2020 年 12 月，现代以约 8.8 亿美元拿下了波士顿动力 80% 的控股权。将近六年后，它选择用一笔相对温和的资金，把最后一点股份也收入囊中。",
+    "url": "/posts/hyundai-boston-dynamics/"
+  },
+  {
+    "slug": "agentic-coding-trap",
+    "title": "智能编程代理，正在吃掉你的脑子",
+    "category": "资讯",
+    "published": "2026-06-20T23:58:00.000Z",
+    "excerpt": "智能编程代理，正在吃掉你的脑子 打开 X 或者 LinkedIn，已经没人写代码了。 各路 KOL 都在喊：传统编程已死。\"Spec Driven Development\" 才是未来。你写个需求文档，AI 代理帮你搞定一切实现，你只负责\"把控方向\"。 听起来很美。但有没有人想过，这个\"方向把控者\"的职位，根本不存在。 这一次不一样 有人说，这不就是又一个抽象层吗？FORTRAN 替代了汇编，C 替",
+    "url": "/posts/agentic-coding-trap/"
+  },
+  {
+    "slug": "airpods-effect",
+    "title": "AirPods效应",
+    "category": "资讯",
+    "published": "2026-06-20T23:58:00.000Z",
+    "excerpt": "耳机里的孤岛 刚从德国飞回美国那几天，我注意到一件事。机场里、地铁上、咖啡馆中，几乎每个人的耳朵里都塞着白色的东西。不是所有人都真的在听什么——有些人戴着 AirPods，什么也没播放，只是让那个白色的小东西卡在耳廓里，像一块沉默的盾牌。 这不是什么新鲜发现。AirPods 问世已经快十年了，它们早已从一款科技产品演变成了一种社交信号。如果你戴着一副无线耳机走在街上，你传达的信息很明确：别跟我说话",
+    "url": "/posts/airpods-effect/"
+  },
+  {
+    "slug": "linear-a-cracked",
+    "title": "AI工程师破解了线形文字A",
+    "category": "资讯",
+    "published": "2026-06-20T23:57:00.000Z",
+    "excerpt": "三千六百年前的密码 公元前1800年到1450年之间，克里特岛的米诺斯文明用一种奇特的文字在泥板上记账、祈祷、记录祭祀。这些符号刻在黏土上，笔画简洁，像是一排排抽象的小人、眼睛、谷物和波浪。学者们称之为\"线形文字A\"（Linear A）。 它和后来被破译的线形文字B是近亲。两者都是音节文字——每个符号代表一个辅音元音组合——共享大约60个核心音节符号，也都使用表意符号（logogram）来直接表示",
+    "url": "/posts/linear-a-cracked/"
+  },
+  {
+    "slug": "llms-complicated-now",
+    "title": "LLM 已经变得很复杂了",
+    "category": "资讯",
+    "published": "2026-06-20T23:57:00.000Z",
+    "excerpt": "从干净的 Transformer 到意大利面 回到 2022 到 2023 年，LLM 的世界还相当单纯。你翻开任何一篇论文，看到的基本都是重复堆叠的 Transformer 模块，干净的层叠结构，清清楚楚的输入输出。那时你只需要理解多头注意力、前馈网络、层归一化，就能大致读懂一个模型的架构。整个技术栈像是一块清晰的乐高拼图，块与块之间边界分明。 到了 2026 年，事情已经完全不同了。注意力机制",
+    "url": "/posts/llms-complicated-now/"
+  },
+  {
+    "slug": "duckdb-internals",
+    "title": "DuckDB为什么这么快",
+    "category": "资讯",
+    "published": "2026-06-20T23:56:00.000Z",
+    "excerpt": "DuckDB为什么这么快 一个跑在笔记本电脑上的单文件数据库，查几亿行数据比集群里的数仓还快。这不是营销话术，是过去几年数据库圈最让人兴奋的真实故事。 DuckDB，2019 年从 CWI 阿姆斯特丹的一个研究项目起步，到今天已经成为嵌入式分析数据库的事实标准。没有服务器，没有守护进程，没有端口。你把它当库加载，就像 import numpy 一样简单。单个二进制不到 20 MB，零外部依赖。但它",
+    "url": "/posts/duckdb-internals/"
+  },
+  {
+    "slug": "signal-whittaker-ai-chatbots",
+    "title": "Signal 主管：AI 聊天机器人不是你的朋友",
+    "category": "资讯",
+    "published": "2026-06-20T23:56:00.000Z",
+    "excerpt": "凌晨两点，屏幕的蓝光照亮一张疲惫的脸。对话框里，一行行文字正在流淌——工作的委屈、感情里的困惑、那些不敢告诉任何人的脆弱。对面那个\"人\"永远在线，永远温柔，永远不会评判你。它记得你上次说过的每一件事，会关切地追问，会给出温暖的回应。感觉真好，对吧？像是终于找到了一个真正理解你的人。 但 Meredith Whittaker 想让你们停下来想一想。这位 Signal 加密通讯应用的总裁，最近发出了一",
+    "url": "/posts/signal-whittaker-ai-chatbots/"
+  },
+  {
+    "slug": "norway-bans-ai-schools",
+    "title": "挪威全面禁止小学生使用生成式AI",
+    "category": "资讯",
+    "published": "2026-06-20T23:55:00.000Z",
+    "excerpt": "6月19日，挪威首相约纳斯·加尔·斯特勒宣布了一项让全球教育界侧目的决定：全国小学全面禁止使用生成式AI工具。这意味着，从下一个学期开始，挪威的小学生将不能在课堂上使用ChatGPT、Midjourney这类AI工具来完成任何学习任务。 消息一出，我所在的家长群里立刻炸开了锅。有人拍手叫好，说\"早该如此\"；也有人担忧：\"别的国家都在学AI，我们却在禁AI，孩子会不会输在起跑线上？\" 这个问题，恐怕",
+    "url": "/posts/norway-bans-ai-schools/"
+  },
+  {
+    "slug": "project-valhalla",
+    "title": "Project Valhalla十年的等待",
+    "category": "资讯",
+    "published": "2026-06-20T23:55:00.000Z",
+    "excerpt": "Project Valhalla十年的等待 你每天付出的\"装箱税\" 写 Java 的人，多半有过这样的瞬间：盯着一个 List<Integer 发呆，心里隐隐发毛。一个 int 只有 4 字节，包进 Integer 之后，对象头 12–16 字节，对齐填充再来几字节，一个数字活活吃掉 20+ 字节。这还不是最糟的。数组里存着几十万个 Integer，每个都指向堆上各自的对象——GC 扫描它们，CP",
+    "url": "/posts/project-valhalla/"
+  },
+  {
+    "slug": "瑞士议会解除核电禁令",
+    "title": "瑞士议会解除核电禁令",
+    "category": "资讯",
+    "published": "2026-06-19T23:59:00.000Z",
+    "excerpt": "一幅被投影到国会大厦的画 2026年6月的一个夜晚，瑞士伯尔尼的联邦国会大厦外墙上，一幅令人不安的画面骤然亮起。绿色和平组织用投影技术打出了一幅酷似爱德华·蒙克名作《呐喊》的图像——画中人物惊恐的面孔被核辐射标志取代了双眼和嘴巴。抗议者用这种方式，表达了对议会即将做出的决定的绝望。 几个小时后，瑞士国民院以100票赞成、98票反对的微弱优势，通过了取消新建核电站禁令的法案。此前的联邦院已经批准了该",
+    "url": "/posts/瑞士议会解除核电禁令/"
+  },
+  {
+    "slug": "DeepSeek推出视觉能力",
+    "title": "DeepSeek推出视觉能力",
+    "category": "资讯",
+    "published": "2026-06-19T23:58:00.000Z",
+    "excerpt": "过去几个月，DeepSeek 在 AI 赛道上走得很快。从发布让整个行业重新审视定价策略的推理模型，到持续迭代对话体验，这家中国 AI 公司一直在用\"性价比\"三个字撬动市场。现在，它又把目光投向了多模态领域——DeepSeek 的聊天界面正式加入了视觉理解能力。 不只是看懂文字 DeepSeek 这次更新的核心很简单：它能\"看\"图了。你上传一张照片、一张截图或者一张表格图片，它可以准确描述画面内容",
+    "url": "/posts/DeepSeek推出视觉能力/"
+  },
+  {
+    "slug": "新版Outlook慢10秒",
+    "title": "新版Outlook的十秒等待",
+    "category": "资讯",
+    "published": "2026-06-19T23:57:00.000Z",
+    "excerpt": "你正对着屏幕忙活，突然右下角弹出一条新邮件通知。你随手点了一下，心想看一眼就回。 然后你盯着一个白屏，等。一秒，两秒……可以听到自己呼吸的声音。十秒过去，Outlook 终于醒了，把邮件呈到你面前。 这时候你已经忘了自己要干什么了。 恭喜，你的工作效率又一次败给了软件。 十秒到底有多长 十秒在人生里不算什么。但在你点了一个名叫\"通知\"的东西之后，十秒就是永恒。因为这玩意儿的设计初衷——\"通知\"——",
+    "url": "/posts/新版Outlook慢10秒/"
+  },
+  {
+    "slug": "一万GitHub仓库传播木马",
+    "title": "一万个GitHub仓库正在悄悄传播木马",
+    "category": "资讯",
+    "published": "2026-06-19T23:56:00.000Z",
+    "excerpt": "一次无意中的发现 一位独立安全研究员的日常排查，在几周前出现了一个令人不安的转折。他习惯性地在 Google 上搜索自己项目的名字，想看看有没有人未经授权地复制和分发代码。搜索结果的第一页，出现了一个似曾相识的 GitHub 仓库——项目名和他的作品几乎一样，README 也大段复制了他项目中的描述文字。 但往下翻了几行之后，他愣住了。README 底部附了一个下载链接，指向一个 ZIP 压缩包，",
+    "url": "/posts/一万GitHub仓库传播木马/"
+  },
+  {
+    "slug": "比药厂便宜九成药物研究",
+    "title": "比药厂便宜九成的药物研究",
+    "category": "资讯",
+    "published": "2026-06-19T23:55:00.000Z",
+    "excerpt": "一种原本用于治疗癌症的药物，被重新用来治疗全球第一大致盲眼病——而且效果惊人。这并非偶然发现，而是医院和大学正在大规模运作的一种\"隐性\"药物研发模式。来自伦敦国王学院的最新研究揭示了一个被长期忽视的事实：当药厂因为利润不足而放弃旧药时，医院和科研机构却在以不到行业十分之一的成本，把这些药物变成全新的治疗方案。 一个抗癌药的第二人生 这个故事要从一种抗癌药说起。这种药物最初获批用于治疗特定类型的癌症",
+    "url": "/posts/比药厂便宜九成药物研究/"
+  },
+  {
+    "slug": "lore-epic-version-control",
+    "title": "Epic开源Lore版本控制系统要挑战谁",
+    "category": "资讯",
+    "published": "2026-06-18T23:59:00.000Z",
+    "excerpt": "Epic Games 做了个大动作——把自己的版本控制系统 Lore 开源了。不是小打小闹的开源，是完整的、在生产环境跑了很久的东西。 不是什么\"又一个Git替代品\" 先说清楚，Lore 不是要跟 Git 抢饭碗。它的设计目标非常明确：解决大团队、大仓库、大文件的版本管理问题。 Git 在这个场景下有多痛苦，用过的都知道。repo 一大了，clone 一次能喝杯咖啡，切换分支要等，git stat",
+    "url": "/posts/lore-epic-version-control/"
+  },
+  {
+    "slug": "glm-52-open-weights-model",
+    "title": "GLM52开源模型冲上AI评测第一",
+    "category": "资讯",
+    "published": "2026-06-18T23:58:00.000Z",
+    "excerpt": "Z ai 的新模型 GLM5.2 在 Artificial Analysis 的智能指数上登顶开源模型榜首，得分51。这个数字放在上下文里看才有意义——MiniMaxM3 是44，DeepSeek V4 Pro 是44，Kimi K2.6 是43。GLM5.2 拉开了一个身位。 参数没变，能力涨了 GLM5.2 的大小跟上一代完全相同：7440亿总参数，400亿激活参数。在同尺寸下提升了11个智能",
+    "url": "/posts/glm-52-open-weights-model/"
+  },
+  {
+    "slug": "your-images-back-5-dollars",
+    "title": "想拿回你自己的照片先交每月5美元",
+    "category": "资讯",
+    "published": "2026-06-18T23:57:00.000Z",
+    "excerpt": "一个叫 Luca 的程序员，在某个深夜翻出了自己十几年前的 Photobucket 账号。他满怀期待地登录——那是他童年时用来上传图片、贴到论坛上用的老工具。免费、简单、好用。 登录后屏幕上的话让他愣住了：\"你想找回你的回忆吗？只需要5美元。\" 月费，不是一次性支付 Luca 注意到一个细节——那行漂亮的文案下面，藏着更小的字：\"You will be charged $5 per month u",
+    "url": "/posts/your-images-back-5-dollars/"
+  },
+  {
+    "slug": "volkswagen-grapheneos-blocked",
+    "title": "大众汽车App屏蔽了你的手机系统",
+    "category": "资讯",
+    "published": "2026-06-18T23:56:00.000Z",
+    "excerpt": "如果你开大众、用 GrapheneOS，最近你的手机可能连不上车了。 GrapheneOS 论坛上涌现了大量投诉：大众汽车官方的 weConnect 应用在 GrapheneOS 设备上突然停止工作，反复报\"无法连接服务器\"。起初大家以为是 bug，后来才发现，这不是 bug，是故意的。 不只是GrapheneOS的问题 表面上看，这只是 GrapheneOS 用户的烦恼——毕竟 Graphene",
+    "url": "/posts/volkswagen-grapheneos-blocked/"
+  },
+  {
+    "slug": "ai-positive-sentiment-pew",
+    "title": "只有16%美国人相信AI会带来好事",
+    "category": "资讯",
+    "published": "2026-06-18T23:55:00.000Z",
+    "excerpt": "Pew 研究中心发布了一份关于美国人对 AI 态度的调查，结果有点出人意料：只有 16% 的人认为 AI 在未来 20 年会对社会产生积极影响。40% 的人认为会产生负面影响。剩下的人——大多数——说不知道。 这是科技行业热火朝天搞 AI 的当下，普通人给出的真实答案。 不信任的两头 67% 的受访者认为美国政府不会对 AI 做任何有意义的监管。59% 的人不相信企业能安全地开发 AI。两头不靠谱",
+    "url": "/posts/ai-positive-sentiment-pew/"
+  },
+  {
+    "slug": "本地模型的好时代来了",
+    "title": "本地模型的好时代来了",
+    "category": "资讯",
+    "published": "2026-06-17T23:58:00.000Z",
+    "excerpt": "你会不会也有这样的瞬间：深夜坐在桌前，盯着终端里滚动的日志，心里等着某种熟悉的挫败感。过去两年里，每次想跑一个本地模型，总要先花半小时配环境，然后看着推理速度慢到让人怀疑人生。但今晚不一样了。你敲下那条命令，模型加载了，回答了，而且——回答居然是对的。你愣了一下，甚至没有立刻想去打开 GPT 核对。 这种感觉不是幻觉。本地模型的体验，确实正在经历一个质的转变。 从勉强能用到真正好用 Vicki B",
+    "url": "/posts/本地模型的好时代来了/"
+  },
+  {
+    "slug": "SpaceX-600亿美元收购Cursor",
+    "title": "SpaceX 600亿美元收购Cursor",
+    "category": "资讯",
+    "published": "2026-06-17T23:57:00.000Z",
+    "excerpt": "IPO次日的清晨，SpaceX总部那间著名的玻璃会议室里，埃隆·马斯克面前的屏幕上闪着一串数字。股价从发行价的135美元飙升至200美元以上，市值凭空多出了近一万亿美元——这相当于大约\"16个Cursor\"。 但马斯克不是在庆祝。屏幕的另一端，是Cursor——那个成立仅四年的AI编码初创公司——的核心团队。在一个所有人都以为会喘口气的日子，SpaceX出手了。 消息在几小时内传遍全行业：Spac",
+    "url": "/posts/SpaceX-600亿美元收购Cursor/"
+  },
+  {
+    "slug": "苹果让隐藏我的邮箱不再隐蔽",
+    "title": "苹果让隐藏我的邮箱不再隐蔽",
+    "category": "资讯",
+    "published": "2026-06-17T23:56:00.000Z",
+    "excerpt": "你在一个深夜的订阅页面填上邮箱。你犹豫了一秒，然后点开了 iPhone 上那个小小的图标 — 系统瞬间生成一串毫无规律的字符，后缀是 @icloud.com。你把它贴进输入框，点击提交。服务器那边收到的是一个看似完全正常的 Apple 邮箱地址，与任何普通用户的 iCloud 邮箱别无二致。没有人知道你真正是谁。这种感觉在隐私被层层剥蚀的时代里，微小却珍贵。 现在这个机制正在改变。 隐形斗篷的原理",
+    "url": "/posts/苹果让隐藏我的邮箱不再隐蔽/"
+  },
+  {
+    "slug": "卡尔文与霍布斯一个漫画家的代价",
+    "title": "卡尔文与霍布斯一个漫画家的代价",
+    "category": "资讯",
+    "published": "2026-06-17T23:55:00.000Z",
+    "excerpt": "1978年，俄亥俄州甘比尔镇的凯尼恩学院。一个二十岁的年轻人把几把椅子叠在床上，上面横搁一张桌子，搭成一个摇摇晃晃的脚手架。他爬上去，开始在天花板上画画。 他画的是米开朗基罗的《创造亚当》。不是临摹练习，不是为了学分，甚至没有得到许可。他就这样在天花板上画了数周，仰着脖子，手臂悬空，一笔一笔地将文艺复兴的杰作复刻到宿舍的水泥顶棚上。画完的那天，他去找宿舍主管请求追认许可。主管哭笑不得，摆了摆手说行",
+    "url": "/posts/卡尔文与霍布斯一个漫画家的代价/"
+  },
+  {
+    "slug": "纽约幽灵招聘即将变成违法",
+    "title": "纽约幽灵招聘即将变成违法",
+    "category": "资讯",
+    "published": "2026-06-17T23:54:00.000Z",
+    "excerpt": "深夜十一点，陈远坐在出租屋的书桌前，屏幕的蓝光映着他的脸。旁边叠着一摞精心修改过的求职信，每一封都针对不同公司的岗位要求重新调整过措辞。这是本月第五十份申请。他把简历再次拖进上传框，填完又一套冗长的表单，点击提交。系统弹出标准的自动回复：感谢您的申请，我们会认真审阅。 他关掉浏览器，知道大概率不会有回音。不是因为他不够优秀，而是那份工作可能从一开始就不存在。 一份不存在的招聘启事 陈远遇到的情况有",
+    "url": "/posts/纽约幽灵招聘即将变成违法/"
+  },
+  {
+    "slug": "Key替换IP-Iroh-10重新定义互联网寻址",
+    "title": "用Key替换IP，Iroh 1.0重新定义互联网寻址",
+    "category": "资讯",
+    "published": "2026-06-16T23:59:00.000Z",
+    "excerpt": "深夜两点，你正在修复一个生产环境故障。SSH 连不上服务器 — 上次重启后 DHCP 分配了新 IP，而你的配置文件和 CI/CD 流水线里还写着旧的地址。你一边骂骂咧咧地翻云控制台，一边想：都 2026 年了，为什么通信的基础还是这样一个脆弱、动态、随时可能失效的字符串？ 这不是运维的锅。这是 IP 协议的先天缺陷。IP 地址同时承担了两种身份：你是谁（标识符）和你在哪（位置符）。在早期互联网，",
+    "url": "/posts/Key替换IP-Iroh-10重新定义互联网寻址/"
+  },
+  {
+    "slug": "手摇AI把大模型塞进手摇发电机",
+    "title": "手摇AI，把大模型塞进手摇发电机",
+    "category": "资讯",
+    "published": "2026-06-16T23:58:00.000Z",
+    "excerpt": "手摇AI，把大模型塞进手摇发电机 \"气候变化、财富集中、还有你松垮的胳膊——它们有什么共同点？一个纯人力、全本地、私有的AI解决方案。\" 我第一次看到这个标语的时候笑了三分钟。然后沉默了。 它来自一个叫 CrankGPT 的项目——一个\"人类供电的AI\"。不是比喻。是一个真正的、你拿手去摇的机器，靠发电来跑本地AI模型。 对，你没看错。不是\"云计算\"，是手摇计算。 这玩意怎么用？ Squeez L",
+    "url": "/posts/手摇AI把大模型塞进手摇发电机/"
+  },
+  {
+    "slug": "像素海面上的真实之风",
+    "title": "像素海面上的真实之风",
+    "category": "资讯",
+    "published": "2026-06-16T23:57:00.000Z",
+    "excerpt": "像素海面上的风 下午三点，窗外的风穿过纱帘，屏幕上的像素海面泛起了同样方向的波纹。我握着鼠标，看着那艘由十几个像素块拼成的小帆船，它的帆微微鼓起，船身开始倾斜。这不是什么3A大作，这是一个叫 TinyWind 的浏览器游戏——你的船、你的帆、你面前的风，全都是真的。 风从左边来，你把帆收一收，调转船头，走一个Z字形。浪花从船尾溅起，像素颗粒散开又落下，小岛在地平线上慢慢变大。荒谬吗？在一个像素游戏",
+    "url": "/posts/像素海面上的真实之风/"
+  },
+  {
+    "slug": "一条LinkedIn消息里的后门",
+    "title": "一条LinkedIn消息里的后门",
+    "category": "资讯",
+    "published": "2026-06-16T23:56:00.000Z",
+    "excerpt": "上周我收到一条LinkedIn消息。一个自称加密货币初创公司招聘官的人，问我能不能帮他看看一个公开的GitHub仓库——\"有个废弃的Node模块问题，我们团队搞不定\"。 语气诚恳，项目看起来很普通，招聘官的身份信息也很完整。一切都正常——但这正是让我不舒服的地方。 不寻常的招聘 我做安全这行有些年头了。这条消息本身没什么问题，LinkedIn上每天都有招聘官发来类似的请求。但有两个细节让我警觉：第",
+    "url": "/posts/一条LinkedIn消息里的后门/"
+  },
+  {
+    "slug": "铜药物恢复记忆阿尔茨海默治疗的新路径",
+    "title": "铜药物恢复记忆，阿尔茨海默治疗的新路径",
+    "category": "资讯",
+    "published": "2026-06-16T23:55:00.000Z",
+    "excerpt": "铜药物恢复记忆，阿尔茨海默治疗的新路径 如果问题从一开始就问错了呢？ 过去二十年，阿尔茨海默病的研究几乎被一条叙事主导：大脑里堆积了太多叫做β淀粉样蛋白的东西，它们形成斑块，毒害神经元，最终摧毁记忆。靶向这些斑块的药物一个接一个进入临床试验，又被一个接一个地宣告失败。 2010年代以来，数十亿美元砸向\"抗淀粉样蛋白\"策略，换来的是一串令人沮丧的结果——有的药物清除了斑块，但患者的认知能力并没有改善",
+    "url": "/posts/铜药物恢复记忆阿尔茨海默治疗的新路径/"
+  },
+  {
+    "slug": "并非人人都在用AI",
+    "title": "并非人人都在用AI",
+    "category": "资讯",
+    "published": "2026-06-15T23:55:00.000Z",
+    "excerpt": "办公室里那道沉默的数据墙 加布里埃尔·温伯格（Gabriel Weinberg）最近在博客里贴了一组数字，看起来像一盆冷水。 他翻遍了各大机构的调查，从皮尤到微软，从YouGov到牛津互联网研究所。得出的结论其实很简单：说\"所有人都在用AI\"，是个巨大的错觉。真相是，大约30%的人在频繁使用AI，另外30%偶尔碰一下，还有整整30%的人从来没碰过。 你没看错。三分之一。 温伯格是DuckDuckG",
+    "url": "/posts/并非人人都在用AI/"
+  },
+  {
+    "slug": "劈柴模拟器",
+    "title": "劈柴模拟器",
+    "category": "资讯",
+    "published": "2026-06-15T23:54:00.000Z",
+    "excerpt": "这年头，连劈柴都有人给你做成网页了。 screen.toys/firewood/ 这个网站只干一件事：让你劈柴。虚拟的，不要钱，没有内购，没有体力值，也没有广告弹窗让你合成一颗大树。 就是一根木头。一把斧子。你点一下，它就裂开。 你在互联网上干的最诚实的一件事 每次鼠标点击，斧头落下，木柴应声而裂。那个手感，那种清脆的反馈，会让你产生一种错觉：你是个靠谱的人，正在完成一项实实在在的劳动。 当然，你",
+    "url": "/posts/劈柴模拟器/"
+  },
+  {
+    "slug": "毕马威AI报告被撤回背后的讽刺",
+    "title": "毕马威AI报告被撤回背后的讽刺",
+    "category": "资讯",
+    "published": "2026-06-15T23:53:00.000Z",
+    "excerpt": "2025年10月，毕马威英国发布了一份名为《在智能体AI时代重新定义卓越》的报告。它声称，多家全球顶级机构已经在用AI做决策。UBS用它筛选投资标的，英国国家医疗服务体系（NHS）靠它读影像报告，瑞士联邦铁路用它调度列车，伦敦交通局则用它优化地铁运营。每一处都言之凿凿，每一处都像模像样。 但报告发布八个月后，GPTZero的创始人爱德华·田（Edward Tian）随手翻了几页，发现事情不太对劲。",
+    "url": "/posts/毕马威AI报告被撤回背后的讽刺/"
+  },
+  {
+    "slug": "FBI建了一座仿真小镇",
+    "title": "FBI建了一座仿真小镇",
+    "category": "资讯",
+    "published": "2026-06-15T23:52:00.000Z",
+    "excerpt": "阿拉巴马州亨茨维尔，FBI训练基地深处，藏着一座小镇。 它有一条完整的街道，两旁排列着住宅、酒店、加油站、杂货店、法院、医院，甚至还有一座电力公司的办公楼。红绿灯在路口有节奏地切换，道路标线清晰可见。然而，这里没有一个居民。没有孩子在草坪上玩耍，没有汽车驶出车库。 这座小镇是一座精心搭建的舞台。每扇门后等待的不是生活，而是数字世界的噩梦：被勒索软件锁定的服务器、被黑客植入后门的医疗系统、被篡改的电",
+    "url": "/posts/FBI建了一座仿真小镇/"
+  },
+  {
+    "slug": "里约热内卢AI模型被指窃用",
+    "title": "里约热内卢AI模型被指窃用",
+    "category": "资讯",
+    "published": "2026-06-15T23:51:00.000Z",
+    "excerpt": "南美雄心背后的代码幽灵 里约热内卢市政府旗下的科技机构 IplanRIO 近日发布了名为 Rio3.5Open397B 的大语言模型，对外宣称这是一个拥有 3970 亿参数的原创成果。宣传口径充满了地域自豪感：这是南美洲的骄傲，是巴西自主 AI 能力的里程碑。然而，这份喜悦仅仅维持了几天。 在 GitHub 上，开源社区用一场近乎法医级别的技术解剖，把这座精心搭建的纸牌屋拆了个彻底。来自 NexA",
+    "url": "/posts/里约热内卢AI模型被指窃用/"
+  },
+  {
+    "slug": "every-frame-perfect",
+    "title": "每一帧都完美",
+    "category": "资讯",
+    "published": "2026-06-14T23:59:00.000Z",
+    "excerpt": "每一帧都完美 你有没有过这种体验：某个 App 用起来总觉得哪里不对，说不上来，但就是\"不踏实\"。 按钮点下去了，页面闪了一下白屏，内容才缓缓浮现。弹窗关闭时，背景模糊效果比弹窗本身慢了半拍。导航栏的占位文字从中间滑向左边，而光标却从左边开始动画。两支舞各自为政，谁也不等谁。 你未必会退出去给一星差评，但心里那根弦松了：这个产品，不太靠谱。 Niklaus Tonsky 把它叫做\"每一帧都完美\",",
+    "url": "/posts/every-frame-perfect/"
+  },
+  {
+    "slug": "amazon-anthropic-crackdown",
+    "title": "亚马逊CEO一个电话，Anthropic的模型被盯上了",
+    "category": "资讯",
+    "published": "2026-06-14T23:58:00.000Z",
+    "excerpt": "左手投资，右手举报 安迪·贾西拿起电话的时候，Anthropic的工程师们大概还不知道，一场风暴正在酝酿。 这位亚马逊CEO拨出的不是普通商务通话——对面是美国政府官员。话题也不是常规业务汇报，而是Anthropic最新模型的安全问题。更戏剧性的是，亚马逊恰恰是Anthropic最大的投资者之一，持股份额超过5%。 一个投资了你的金主，转身向监管层告了一状。硅谷的办公室政治，玩到了国家级层面。 一",
+    "url": "/posts/amazon-anthropic-crackdown/"
+  },
+  {
+    "slug": "cancer-master-switch",
+    "title": "治疗胰腺癌时，科学家可能找到了癌症的&ldquo;总开关&rdquo;",
+    "category": "资讯",
+    "published": "2026-06-14T23:57:00.000Z",
+    "excerpt": "最沉默的杀手 想象一个诊断：你被告知罹患胰腺癌。医生看着你，语气温和但眼神回避。手术？可能。化疗？当然。但数字不会说谎——确诊后五年生存率，不到百分之十二。在所有主要癌症中，这是最低的。胰腺癌的凶险，在于它从不声张。它没有乳房里那个可疑的肿块，没有结肠里那点隐血。它只是悄悄生长，等你察觉到上腹隐痛或皮肤发黄时，它早已翻山越岭，扩散到了肝脏、淋巴结，甚至更远。 几十年来，科学家花了无数精力试图破解胰",
+    "url": "/posts/cancer-master-switch/"
+  },
+  {
+    "slug": "shepherds-dog-game",
+    "title": "那个&ldquo;太危险了&rdquo;的AI，帮我做了一个牧羊游戏",
+    "category": "资讯",
+    "published": "2026-06-14T23:56:00.000Z",
+    "excerpt": "危险？它在帮我赶羊 Anthropic 造出了一个\"危险到不该给世界看\"的模型。 代号 Fable 5，据说能力太强，强到让人害怕。 你猜人们用它来做什么？ 搞金融攻击。写深度伪造。制造生物武器。 ……还有，让一只狗去追羊。 是的。一位叫 Koen van Gilst 的开发者，用了这个\"全世界最危险的AI\"，做了一个牧羊游戏。名字就叫《牧羊犬》（Shepherd's Dog）。 这反差，比让终结",
+    "url": "/posts/shepherds-dog-game/"
+  },
+  {
+    "slug": "ai-coding-at-home",
+    "title": "在家用AI写代码，怎么不把钱烧光",
+    "category": "资讯",
+    "published": "2026-06-14T23:55:00.000Z",
+    "excerpt": "在家用AI写代码，怎么不把钱烧光 想用AI帮忙写代码，一看账单，冷汗就下来了。几十上百美金的API费用，几天就烧没了。大公司不在乎这点钱，但咱个人开发者、独立项目，每一分都是自己的。 我懂这个痛。所以看到Stephen Bochinski那篇讲\"AI coding at home without going broke\"的文章，真是说到心坎里了。他给出了三条路，每条都实在，没有画饼。今天咱就聊聊这",
+    "url": "/posts/ai-coding-at-home/"
+  },
+  {
+    "slug": "2026-06-13_CRISPR技术精准剪切癌细胞包括不可成药类型",
+    "title": "CRISPR技术精准剪切癌细胞包括不可成药类型",
+    "category": "资讯",
+    "published": "2026-06-13T23:55:00.000Z",
+    "excerpt": "克雷格·梅洛和安德鲁·法厄在1998年发现RNA干扰的时候，大概不会想到二十多年后，这项原理会被改造成一把分子剪刀，精准地剪掉癌细胞里的致命段落。 但这把剪刀一直有个问题——它不够聪明。传统CRISPR技术需要找到一个合适的\"地址\"才能下手，而对于那些所谓\"不可成药\"的癌症靶点，细胞里根本没有现成的地址可寻。就像一把只有一把钥匙的锁匠，遇到打不开的门就只能干瞪眼。 问题出在蛋白质上 人类基因组里有",
+    "url": "/posts/2026-06-13_CRISPR技术精准剪切癌细胞包括不可成药类型/"
+  },
+  {
+    "slug": "2026-06-13_要别人认真看你写的东西先证明你认真写了",
+    "title": "要别人认真看你写的东西先证明你认真写了",
+    "category": "资讯",
+    "published": "2026-06-13T23:45:00.000Z",
+    "excerpt": "你注意到没有？最近打开一个技术博客，开头三段的语气越来越统一了。 \"在当今快速发展的技术环境中……\"\"随着AI技术的不断演进……\"\"本文将深入探讨……\" 这些句子看着没问题，但你根本读不进去。因为你知道这些词不是人写的——它们是机器生成的模板填充，甚至连模板都懒得换。写的人没花时间，读的人当然也不愿意花时间。 注意力已经是稀缺资源了 Tom Bedor最近写了一篇在Hacker News上炸了锅的",
+    "url": "/posts/2026-06-13_要别人认真看你写的东西先证明你认真写了/"
+  },
+  {
+    "slug": "2026-06-13_NothingCEO说手机还要接着涨价",
+    "title": "NothingCEO说手机还要接着涨价",
+    "category": "资讯",
+    "published": "2026-06-13T23:35:00.000Z",
+    "excerpt": "你现在兜里那部手机，下一部大概率会更贵。 Nothing的CEO裴宇（Carl Pei）在接受The Verge采访时直言不讳：手机价格还会继续涨。不是预测，是预告。 元器件的账单 原因其实不复杂。手机的核心部件——处理器、内存、存储——这几年的价格走势是单边向上的。高通骁龙旗舰芯片的采购价每年都在涨，LPDDR5X内存和UFS 4.0存储的价格也没降下来。 裴宇举了一个很具体的例子：几年前，6G",
+    "url": "/posts/2026-06-13_NothingCEO说手机还要接着涨价/"
+  },
+  {
+    "slug": "2026-06-13_间谍软件开发者往代码里塞核武关键词用来骗AI",
+    "title": "间谍软件开发者往代码里塞核武关键词用来骗AI",
+    "category": "资讯",
+    "published": "2026-06-13T23:25:00.000Z",
+    "excerpt": "安全研究员John ScottRailton发现了一件事，你听完可能会笑出声。 有人在恶意软件代码里塞了关于核武器和生物武器的文本。不是因为他们要造核弹，而是因为他们想骗过AI安全扫描器。 原理很离谱但说得通 现在的安全分析工具大量依赖LLM来辅助分析可疑代码。研究人员会把疑似恶意软件的样本扔给AI，让它帮忙判断这东西是否危险。 这套流程有一个隐含的前提：AI是一个诚实的、中立的分析者。 但安全研",
+    "url": "/posts/2026-06-13_间谍软件开发者往代码里塞核武关键词用来骗AI/"
+  },
+  {
+    "slug": "2026-06-13_WASI03正式发布异步成为WebAssembly原生能力",
+    "title": "WASI03正式发布异步成为WebAssembly原生能力",
+    "category": "资讯",
+    "published": "2026-06-13T23:15:00.000Z",
+    "excerpt": "WebAssembly的生态系统刚刚跨过一个关键的里程碑。 Bytecode Alliance 正式宣布 WASI 0.3 版本通过投票、批准发布。这次更新的核心变化只有一件事，但它改变了 WebAssembly 的运行逻辑——异步操作不再需要外部运行时，它成了组件模型的原生能力。 WASI在解决什么 简单说，WASI（WebAssembly System Interface）就是让 WebAss",
+    "url": "/posts/2026-06-13_WASI03正式发布异步成为WebAssembly原生能力/"
+  },
+  {
+    "slug": "小米开源MiMoCodeAI编程工具",
+    "title": "小米开源AI编程工具MiMo Code，这次来真的",
+    "category": "资讯",
+    "published": "2026-06-12T23:59:00.000Z",
+    "excerpt": "小米官宣开源 MiMo Code 的时候，很多人第一反应是\"又来一个套壳\"。但如果你点开它的 GitHub，看到 4.4k 星标和 334 个 fork，再翻翻它背后的东西，会发现这不是那种\"宣布一下就没下文了\"的项目。 不只是又一个AI编程助手 MiMo Code 是小米 MiMo 开放平台的一部分。简单说，它是一个 AI 编程 agent——能在终端里理解你的项目上下文，帮你写代码、改代码、跑",
+    "url": "/posts/小米开源MiMoCodeAI编程工具/"
+  },
+  {
+    "slug": "太阳能发电量首次超越煤炭",
+    "title": "太阳能发电量首次超越煤炭，一个时代的转折点",
+    "category": "资讯",
+    "published": "2026-06-12T23:58:00.000Z",
+    "excerpt": "五月的美国，太阳能发了全国 12.8% 的电。煤炭呢？12.2%。这是人类历史上第一次，太阳光转化成的那点电力，超过了从地下挖出来烧掉的黑石头。 听起来像是一个环保组织的庆祝标语。但数据不是来自某个公益组织，而是来自全球能源智库 Ember 跟美国太阳能行业协会联合发布的报告。当你把政治立场放在一边，这些数字本身已经说明了一切。 半个世纪的此消彼长 煤炭在美国电力结构中曾经是老大。2000 年代初",
+    "url": "/posts/太阳能发电量首次超越煤炭/"
+  },
+  {
+    "slug": "上班摸鱼是你的策略",
+    "title": "上班摸鱼不是你的错，是你的策略",
+    "category": "资讯",
+    "published": "2026-06-12T23:57:00.000Z",
+    "excerpt": "工程师 Sean Goedecke 写了一篇文章，标题叫《Doing nothing at work》，在 Hacker News 上炸了 313 票。 核心观点简单得让人不敢相信：大部分工程师应该少干活。不是少写代码，是少花时间在工作上。他建议保持 80% 的利用率，剩下的 20%，字面意思——离开电脑。 不是懒，是博弈 Sean 的理由不是\"你应该躺平\"，而是\"你太忙了反而做不了真正重要的事\"",
+    "url": "/posts/上班摸鱼是你的策略/"
+  },
+  {
+    "slug": "AMDs自动更新程序有RCE漏洞",
+    "title": "AMD的自动更新程序有RCE漏洞，他们不想修",
+    "category": "资讯",
+    "published": "2026-06-12T23:56:00.000Z",
+    "excerpt": "一个叫 MrBruh 的研究者买了台新电脑打游戏。每隔一阵，一个黑窗口就弹出来，又消失。烦了。他把这个弹窗的可执行文件拖进了反编译器。 然后他发现了一件事：AMD 的自动更新程序从一个 HTTP 链接下载可执行文件，没有任何签名校验，然后就执行了。 你读到这句的时候，后背应该已经凉了半截。 一个普通的午后发现了什么 弹窗是 AMD AutoUpdate 搞的。MrBruh 反编译了它，发现更新 U",
+    "url": "/posts/AMDs自动更新程序有RCE漏洞/"
+  },
+  {
+    "slug": "代码行数换了新衣服",
+    "title": "代码行数换了身新衣服，还是那个老问题",
+    "category": "资讯",
+    "published": "2026-06-12T23:55:00.000Z",
+    "excerpt": "David Curlewis 写了一段话，你可能在某个瞬间有同样的感觉： 十五年前，两个高级开发，一个比另一个多写 40% 的代码。谁更厉害？当然是多写代码的那个，对不对？ 不对。那些年我们花了无数时间和力气才让大家明白：代码行数是最蠢的衡量标准。你更关心的是什么交付了、对客户有什么影响、系统是不是更稳定了。行数？那只是随机波动的噪声。 然后到了 2026 年，AI 厂商们把同样的东西贴满了广告牌",
+    "url": "/posts/代码行数换了新衣服/"
+  },
+  {
+    "slug": "HTML纯化用户量翻倍",
+    "title": "一个网页改成纯HTML，用户量一夜翻倍",
+    "category": "资讯",
+    "published": "2026-06-11T23:55:00.000Z",
+    "excerpt": "你打开一个网站，转圈，再转圈，按钮灰色不可点，图片加载失败。你关掉它，去了别家。 这个故事里的主人公是一家公用事业公司。他们的在线申请表单就是这个鬼样子——外包团队用 React 搭的，上线三天就被骂到下架。不是用户不懂技术，是这个表单太大了：图片上传是刚需，但整个表单数据都存在 localStorage 里，5MB 的限额，传几张照片就满了。 接盘的工程师叫 Alistair，他把项目接过来看了",
+    "url": "/posts/HTML纯化用户量翻倍/"
+  },
+  {
+    "slug": "奔驰量产轴向磁通电机",
+    "title": "奔驰量产轴向磁通电机，一个被遗忘的旧技术正在改变电动车",
+    "category": "资讯",
+    "published": "2026-06-11T23:54:00.000Z",
+    "excerpt": "你说电机，大部分人脑子里浮现的是那个圆筒状的、绕满铜线的东西。那是径向磁通电机——目前绝大多数电动汽车用的方案。它的工作原理挺好理解：转子在定子内部旋转，磁力线沿着半径方向穿过气隙。一百多年来，工程师们把它的效率压榨到了极限。 奔驰现在走向了另一个方向。 轴向磁通，有什么不一样？ 轴向磁通电机的磁力线是沿着轴向走的——说白了，转子像个飞盘，定子像两个夹住它的盘子。磁力线不是从中心向外辐射，而是从一",
+    "url": "/posts/奔驰量产轴向磁通电机/"
+  },
+  {
+    "slug": "ClaudeDesktop1.8GBVM",
+    "title": "Claude Desktop每次启动开一个1.8GB的虚拟机，哪怕你只打个招呼",
+    "category": "资讯",
+    "published": "2026-06-11T23:53:00.000Z",
+    "excerpt": "你打开 Claude Desktop。 想让它帮你润色一段文字。 风扇开始转。 任务管理器里，一个 HyperV 虚拟机正在启动。1.8 GB 内存被瞬间吃掉。Windows 的托盘区弹出一个提示：虚拟机启动完成。 你只是想让 AI 帮你改个句子。 这不是 Bug，这是设计。 一个会话，就是一个宇宙 Anthropic 为 Claude Desktop 选择了这样的架构：每一次对话，都是在 Hyp",
+    "url": "/posts/ClaudeDesktop1.8GBVM/"
+  },
+  {
+    "slug": "PgDog数据库连接池",
+    "title": "PgDog拿到融资了，你的PostgreSQL连接池终于有人认真在搞",
+    "category": "资讯",
+    "published": "2026-06-11T23:52:00.000Z",
+    "excerpt": "你要做一个 Web 服务。用户会来访问，你的后端会去数据库查东西。 传统做法：每一个 HTTP 请求，你的代码打开一个数据库连接，查完关闭。新请求来了，再打开。这在几十个并发用户的时候还行。几百个？几千个？数据库进程开始喘了。每个连接都有开销——内存、文件描述符、握手时间。PostgreSQL 对每个连接分配大约 10MB 的内存，就算什么都不做。 一万个并发用户，你的数据库还没开始干活，先吃掉 ",
+    "url": "/posts/PgDog数据库连接池/"
+  },
+  {
+    "slug": "文件存进圆周率里",
+    "title": "把文件存进圆周率里，这2007年的老梗今天又火了",
+    "category": "资讯",
+    "published": "2026-06-11T23:51:00.000Z",
+    "excerpt": "圆周率 π 是一个无限不循环小数。3.1415926535... 可以一直写下去，永远不重复。 理论上，任何一段二进制数据——MP3 文件、不雅照片、你写了一半的论文——都可以在这串无限的数字序列中找到。因为无限不循环意味着它包含了所有有限长度的序列。某个地方的一段数字，恰好就是你那张 JPEG 图片的编码。 那么，你其实不需要自己存文件。你只需要记下，你的文件在 π 的第几位开始、长度是多少。 ",
+    "url": "/posts/文件存进圆周率里/"
+  },
+  {
     "slug": "AI编程成本降低98开源项目",
     "title": "开源项目让AI编程成本降低98%",
     "category": "资讯",
@@ -2374,5 +3366,45 @@
     "published": "2026-01-01",
     "excerpt": "核心人物 金永斌：浙江大学博士，\" date: 20260408 11:45 tags: News 选题 浙大博士造出「机器人界的F1」：不卷脑子卷身体，要比博尔特跑得快 采集时间： 2026年03月27日 08:03（周五） 核心人物 金永斌：浙江大学博士，镜识科技联合创始人兼CTO，1995年生，本科学力学，2017年读博后开始研究高速足式机器人 王宏涛：浙大交叉力学中心执行主任，与金永斌联合",
     "url": "/posts/浙大博士造出机器人F1/"
+  },
+  {
+    "slug": "brown-university-ai-exam-fraud",
+    "title": "'布朗大学教授：50个学生用AI作弊，校方一声不吭'",
+    "category": "'资讯'",
+    "published": "'2026-06-30T23:55:00.000Z'",
+    "excerpt": "如果你是一位在大学讲台上站了三十四年的教授，有一天你发现自己班上一半的学生都在用AI作弊——你会怎么做？ 罗伯托·塞拉诺（Roberto Serrano）教授就遇到了这样的事。他是布朗大学经济系的资深教授，2024年刚获得西班牙国王经济学奖，博弈论领域响当当的人物。今年春天，他给ECON 1170高级数理经济学课程出了一场期中考试，结果发现至少有50名学生——占班级相当大比例——利用AI工具在考试",
+    "url": "/posts/brown-university-ai-exam-fraud/"
+  },
+  {
+    "slug": "qwen36-local-model-sweet-spot",
+    "title": "'Qwen 3.6 27B：第一个让本地模型不再妥协的选择'",
+    "category": "'资讯'",
+    "published": "'2026-06-30T23:54:00.000Z'",
+    "excerpt": "开篇之前，先问一个问题：你上一次在本地跑一个真正好用的模型是什么时候？ 如果你和我一样，试过 Llama 3、试过 Mistral、也试过 Qwen 2.5，大概都会有一个共同的感受——本地模型总在妥协。要么小到只能做简单的文字游戏，要么大到你的 4090 都塞不下，更别提 MacBook 了。量化之后智商断崖式下跌，写代码漏掉半行逻辑，推理像在跟一个走神的人说话。 直到我试了 Qwen 3.6 ",
+    "url": "/posts/qwen36-local-model-sweet-spot/"
+  },
+  {
+    "slug": "tidal-cracks-down-ai-music",
+    "title": "'TIDAL动手了：AI生成的音乐，别想在这里赚钱'",
+    "category": "'资讯'",
+    "published": "'2026-06-30T23:53:00.000Z'",
+    "excerpt": "引言：平台终于对AI音乐亮出红牌 2026年6月，TIDAL正式宣布将对AI生成的音乐实施全面管控。这项将于7月15日生效的新政策，直接宣告了一个明确立场：纯AI生成的音乐，不能在这个平台上赚钱。 这不是一个孤立的动作。在过去的半年里，从Spotify到Apple Music，从Deezer到YouTube Music，主流流媒体平台纷纷开始用各自的规则给AI音乐\"贴标签\"。但TIDAL的版本是最",
+    "url": "/posts/tidal-cracks-down-ai-music/"
+  },
+  {
+    "slug": "openai-codex-hardware-teaser",
+    "title": "'OpenAI 给 Codex 做了一台硬件——一个满是按钮的小方盒'",
+    "category": "'资讯'",
+    "published": "'2026-06-30T23:52:00.000Z'",
+    "excerpt": "一个方盒子，全是按钮 上周，OpenAI 在 X 上丢了一段短视频。画面里只有一个东西——一台四四方方、密密麻麻排满了机械按键的小设备，配文只有一句话：「你最爱的 Codex 快捷键要升级了。」 没有发布会，没有长文公告，就十几秒。但已经足够让开发者圈炸开锅。 这台设备将在 7 月 15 日正式上线，是 OpenAI 与 Work Louder 合作推出的产物。如果你不知道 Work Louder",
+    "url": "/posts/openai-codex-hardware-teaser/"
+  },
+  {
+    "slug": "gemini-free-ai-image-generation",
+    "title": "'Gemini 的个性化AI生图，今天开始免费了'",
+    "category": "'资讯'",
+    "published": "'2026-06-30T23:51:00.000Z'",
+    "excerpt": "大新闻：Gemini 生图免费开放了 6月29日周一，Google 正式宣布——Gemini 的个性化 AI 生图功能（内部代号 \"Nano Banana\"）面向所有符合条件的美国用户免费开放。之前这个功能是 Plus、Pro 和 Ultra 订阅用户的专属福利，现在只要你有一个 Google 账号，就能直接用。 这不是那种\"输入几个关键词、AI 随便画张图\"的普通生图工具。它的核心卖点在于：Ge",
+    "url": "/posts/gemini-free-ai-image-generation/"
   }
 ]
