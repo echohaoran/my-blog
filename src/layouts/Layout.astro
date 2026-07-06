@@ -193,30 +193,8 @@ const enableComments = siteYaml.features.comments
 				  media={favicon.theme && `(prefers-color-scheme: ${favicon.theme})`}
 			/>
 		))}
-<ClientRouter />
-			<style is:inline>
-				/* Header responsive utilities - attribute selector to avoid CSS minifier stripping */
-				@media (min-width: 640px) {
-					[class*="sm:flex"] { display: flex; }
-					[class*="sm:hidden"] { display: none; }
-				}
-				@media (min-width: 768px) {
-					[class*="md:block"] { display: block; }
-					[class*="md:flex"] { display: flex; }
-					[class*="md:grid"] { display: grid; }
-					[class*="md:hidden"] { display: none; }
-					[class*="md:flex-row"] { flex-direction: row; }
-					[class*="md:items-center"] { align-items: center; }
-					[class*="md:justify-between"] { justify-content: space-between; }
-				}
-				@media (min-width: 1024px) {
-					[class*="lg:flex"] { display: flex; }
-					[class*="lg:hidden"] { display: none; }
-					[class*="lg:left-12"] { left: 3rem; }
-					[class*="lg:right-12"] { right: 3rem; }
-				}
-			</style>
-		</head>
+		<ClientRouter />
+	</head>
 <body class="antialiased min-h-screen flex flex-col bg-slate-50 dark:bg-[#030303] text-neutral-900 dark:text-white transition-colors duration-300 selection:bg-neutral-900 selection:text-white dark:selection:bg-white dark:selection:text-black">
 		<!-- Cursor Follower -->
 		<div id="cursor-follower" class="fixed pointer-events-none z-[9999] w-[300px] h-[300px] rounded-full opacity-0 transition-opacity duration-500" style="background: radial-gradient(circle, var(--cursor-1) 0%, var(--cursor-2) 40%, transparent 70%); filter: blur(60px); transform: translate(-50%, -50%);"></div>
@@ -310,6 +288,26 @@ const enableComments = siteYaml.features.comments
 					var isDark = theme === 'dark' || (theme === 'system' && window.matchMedia('(prefers-color-scheme: dark)').matches);
 					document.documentElement.classList.toggle('dark', isDark);
 				});
+
+				// ===== Responsive header: show/hide based on viewport =====
+				function initHeaders() {
+					var w = window.innerWidth;
+					var mobileHeader = document.querySelector('header.fixed.top-0');
+					var desktopHeaders = document.querySelectorAll('header.fixed.hidden');
+					if (mobileHeader) {
+						mobileHeader.style.display = w < 768 ? 'block' : 'none';
+					}
+					desktopHeaders.forEach(function(el) {
+						var isLeft = el.classList.contains('left-6');
+						var isRight = el.classList.contains('right-6');
+						if (isLeft || isRight) {
+							el.style.display = w >= 768 ? 'flex' : 'none';
+						}
+					});
+				}
+				initHeaders();
+				window.addEventListener('resize', initHeaders);
+				document.addEventListener('astro:after-swap', initHeaders);
 			</script>
 
 			<!-- Giscus comments loader -->
