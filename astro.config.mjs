@@ -1,4 +1,4 @@
-import react from "@astrojs/react";
+/* Build timestamp: 1783320551 */import react from "@astrojs/react";
 import { pluginCollapsibleSections } from "@expressive-code/plugin-collapsible-sections";
 import { pluginLineNumbers } from "@expressive-code/plugin-line-numbers";
 import yaml from "@rollup/plugin-yaml";
