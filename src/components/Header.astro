@@ -61,41 +61,30 @@ const initial = siteTitle.charAt(0).toUpperCase();
 </header>
 
 <!-- Mobile Header -->
-<header class="fixed top-4 left-1/2 -translate-x-1/2 z-50 md:hidden w-max max-w-[95vw]">
-	<nav class="flex items-center gap-1 rounded-full border border-neutral-200/50 bg-white/60 p-1.5 backdrop-blur-md shadow-sm dark:border-white/10 dark:bg-neutral-900/60 transition-all hover:bg-white/80 dark:hover:bg-neutral-900/80 px-2">
-		<a class="flex items-center gap-2 mr-1 px-2 py-1.5 rounded-full transition-colors hover:bg-neutral-100 dark:hover:bg-white/5" href="/">
-			<div class="relative h-6 w-6 flex-shrink-0 overflow-hidden rounded-full border border-neutral-200 dark:border-white/10">
-				<img src={avatar} alt={siteTitle} class="object-cover w-full h-full" />
-			</div>
-			<span class="text-sm font-semibold text-neutral-900 dark:text-white whitespace-nowrap">{initial}</span>
-		</a>
-		<div class="h-4 w-[1px] bg-neutral-200 dark:bg-white/10 mx-1"></div>
-		<div class="flex items-center gap-1">
-			{links.map((link) => (
-				<a
-					class="relative px-3 py-1.5 text-sm font-medium transition-colors text-neutral-500 hover:text-neutral-900 dark:text-neutral-400 dark:hover:text-white"
-					href={link.url}
-				>{link.name}</a>
-			))}
-		</div>
-		<div class="h-4 w-[1px] bg-neutral-200 dark:bg-white/10 mx-1"></div>
-		<div class="pl-1">
-			<button class="theme-toggle rounded-full p-2 text-neutral-500 hover:bg-neutral-100 dark:hover:bg-neutral-800 transition-colors cursor-pointer" aria-label="Toggle theme">
+	<header class="fixed top-0 left-0 right-0 z-50 md:hidden">
+		<div class="flex items-center justify-between px-4 py-3">
+			<!-- Left: Logo -->
+			<a class="flex items-center gap-2 rounded-full bg-white/60 backdrop-blur-md border border-neutral-200/50 px-3 py-1.5 shadow-sm dark:border-white/10 dark:bg-neutral-900/60" href="/">
+				<div class="relative h-6 w-6 flex-shrink-0 overflow-hidden rounded-full border border-neutral-200 dark:border-white/10">
+					<img src={avatar} alt={siteTitle} class="object-cover w-full h-full" />
+				</div>
+				<span class="text-sm font-semibold text-neutral-900 dark:text-white whitespace-nowrap">{siteTitle}</span>
+			</a>
+			<!-- Right: Theme toggle -->
+			<button class="theme-toggle rounded-full p-2 text-neutral-500 bg-white/60 backdrop-blur-md border border-neutral-200/50 shadow-sm dark:border-white/10 dark:bg-neutral-900/60 cursor-pointer" aria-label="Toggle theme">
 				<svg class="h-5 w-5 block dark:hidden" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
 					<circle cx="12" cy="12" r="4"></circle>
-					<path d="M12 2v2"></path>
-					<path d="M12 20v2"></path>
-					<path d="m4.93 4.93 1.41 1.41"></path>
-					<path d="m17.66 17.66 1.41 1.41"></path>
-					<path d="M2 12h2"></path>
-					<path d="M20 12h2"></path>
-					<path d="m6.34 17.66-1.41 1.41"></path>
-					<path d="m19.07 4.93-1.41 1.41"></path>
+					<path d="M12 2v2"></path><path d="M12 20v2"></path><path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path><path d="M2 12h2"></path><path d="M20 12h2"></path><path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path>
 				</svg>
 				<svg class="h-5 w-5 hidden dark:block" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
 					<path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"></path>
 				</svg>
 			</button>
 		</div>
-</nav>
-	</header>
+		<!-- Bottom nav bar -->
+		<nav class="flex items-center justify-center gap-1 mx-4 rounded-full border border-neutral-200/50 bg-white/60 p-1.5 backdrop-blur-md shadow-sm dark:border-white/10 dark:bg-neutral-900/60">
+			{links.map((link) => (
+				<a class="relative px-4 py-1.5 text-sm font-medium transition-colors text-neutral-500 hover:text-neutral-900 dark:text-neutral-400 dark:hover:text-white" href={link.url}>{link.name}</a>
+))}
+			</nav>
+		</header>
