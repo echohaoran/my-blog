@@ -196,12 +196,8 @@ const enableComments = siteYaml.features.comments
 		<ClientRouter />
 	</head>
 <body class="antialiased min-h-screen flex flex-col bg-slate-50 dark:bg-[#030303] text-neutral-900 dark:text-white transition-colors duration-300 selection:bg-neutral-900 selection:text-white dark:selection:bg-white dark:selection:text-black">
-<style is:global>
-				:root { --cursor-1: rgba(255, 240, 0, 0.15); --cursor-2: rgba(255, 240, 0, 0.06); }
-				.dark { --cursor-1: rgba(168, 130, 255, 0.15); --cursor-2: rgba(168, 130, 255, 0.06); }
-			</style>
-			<!-- Cursor Follower -->
-			<div id="cursor-follower" class="fixed pointer-events-none z-[9999] w-[300px] h-[300px] rounded-full opacity-0 transition-opacity duration-500" style="background: radial-gradient(circle, var(--cursor-1) 0%, var(--cursor-2) 40%, transparent 70%); filter: blur(60px); transform: translate(-50%, -50%);"></div>
+		<!-- Cursor Follower -->
+		<div id="cursor-follower" class="fixed pointer-events-none z-[9999] w-[300px] h-[300px] rounded-full opacity-0 transition-opacity duration-500" style="background: radial-gradient(circle, var(--cursor-1) 0%, var(--cursor-2) 40%, transparent 70%); filter: blur(60px); transform: translate(-50%, -50%);"></div>
 
 			<Header links={links} siteTitle={siteConfig.title} avatar={profileConfig.avatar} />
 
@@ -213,6 +209,25 @@ const enableComments = siteYaml.features.comments
 			<Footer />
 
 <script is:inline>
+				// ===== Copy button for code blocks =====
+				document.addEventListener('click', function(e) {
+					var btn = e.target.closest('.copy-btn');
+					if (!btn) return;
+					var codeBlock = btn.closest('.expressive-code');
+					if (!codeBlock) return;
+					var codeElement = codeBlock.querySelector('code');
+					if (!codeElement) return;
+					var text = codeElement.innerText;
+					navigator.clipboard.writeText(text).then(function() {
+						btn.classList.add('success');
+						btn.querySelector('.rhine-copy-text') && (btn.querySelector('.rhine-copy-text').textContent = 'COPIED!');
+						setTimeout(function() {
+							btn.classList.remove('success');
+							btn.querySelector('.rhine-copy-text') && (btn.querySelector('.rhine-copy-text').textContent = 'COPY');
+						}, 2000);
+					});
+				});
+
 				// ===== Theme toggle (event delegation - survives view transitions) =====
 				document.addEventListener('click', function(e) {
 					var btn = e.target.closest('.theme-toggle');
