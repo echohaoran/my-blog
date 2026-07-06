@@ -193,30 +193,30 @@ const enableComments = siteYaml.features.comments
 				  media={favicon.theme && `(prefers-color-scheme: ${favicon.theme})`}
 			/>
 		))}
-		<ClientRouter />
-		<style is:inline>
-			/* Header responsive utilities - ensure md:hidden works */
-			@media (min-width: 640px) {
-				.sm\:flex { display: flex; }
-				.sm\:hidden { display: none; }
-			}
-			@media (min-width: 768px) {
-				.md\:block { display: block; }
-				.md\:flex { display: flex; }
-				.md\:grid { display: grid; }
-				.md\:hidden { display: none; }
-				.md\:flex-row { flex-direction: row; }
-				.md\:items-center { align-items: center; }
-				.md\:justify-between { justify-content: space-between; }
-			}
-			@media (min-width: 1024px) {
-				.lg\:flex { display: flex; }
-				.lg\:hidden { display: none; }
-				.lg\:left-12 { left: 3rem; }
-				.lg\:right-12 { right: 3rem; }
-			}
-		</style>
-	</head>
+<ClientRouter />
+			<style is:inline>
+				/* Header responsive utilities - attribute selector to avoid CSS minifier stripping */
+				@media (min-width: 640px) {
+					[class*="sm:flex"] { display: flex; }
+					[class*="sm:hidden"] { display: none; }
+				}
+				@media (min-width: 768px) {
+					[class*="md:block"] { display: block; }
+					[class*="md:flex"] { display: flex; }
+					[class*="md:grid"] { display: grid; }
+					[class*="md:hidden"] { display: none; }
+					[class*="md:flex-row"] { flex-direction: row; }
+					[class*="md:items-center"] { align-items: center; }
+					[class*="md:justify-between"] { justify-content: space-between; }
+				}
+				@media (min-width: 1024px) {
+					[class*="lg:flex"] { display: flex; }
+					[class*="lg:hidden"] { display: none; }
+					[class*="lg:left-12"] { left: 3rem; }
+					[class*="lg:right-12"] { right: 3rem; }
+				}
+			</style>
+		</head>
 <body class="antialiased min-h-screen flex flex-col bg-slate-50 dark:bg-[#030303] text-neutral-900 dark:text-white transition-colors duration-300 selection:bg-neutral-900 selection:text-white dark:selection:bg-white dark:selection:text-black">
 		<!-- Cursor Follower -->
 		<div id="cursor-follower" class="fixed pointer-events-none z-[9999] w-[300px] h-[300px] rounded-full opacity-0 transition-opacity duration-500" style="background: radial-gradient(circle, var(--cursor-1) 0%, var(--cursor-2) 40%, transparent 70%); filter: blur(60px); transform: translate(-50%, -50%);"></div>

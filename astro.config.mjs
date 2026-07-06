@@ -115,7 +115,7 @@ export default defineConfig({
         },
         }), 
         compress({
-        CSS: isCI,
+        CSS: true,
         HTML: isCI,
         Image: false,
         JavaScript: isCI,

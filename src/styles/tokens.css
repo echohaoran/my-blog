@@ -85,23 +85,23 @@
   }
 }
 
-/* Header responsive utilities (outside @layer base to prevent Tailwind tree-shaking) */
+/* Header responsive utilities - use attribute selector to avoid CSS minifier stripping */
 @media (min-width: 640px) {
-  .sm\:flex { display: flex; }
-  .sm\:hidden { display: none; }
+  [class*="sm:flex"] { display: flex; }
+  [class*="sm:hidden"] { display: none; }
 }
 @media (min-width: 768px) {
-  .md\:block { display: block; }
-  .md\:flex { display: flex; }
-  .md\:grid { display: grid; }
-  .md\:hidden { display: none; }
-  .md\:flex-row { flex-direction: row; }
-  .md\:items-center { align-items: center; }
-  .md\:justify-between { justify-content: space-between; }
+  [class*="md:block"] { display: block; }
+  [class*="md:flex"] { display: flex; }
+  [class*="md:grid"] { display: grid; }
+  [class*="md:hidden"] { display: none; }
+  [class*="md:flex-row"] { flex-direction: row; }
+  [class*="md:items-center"] { align-items: center; }
+  [class*="md:justify-between"] { justify-content: space-between; }
 }
 @media (min-width: 1024px) {
-  .lg\:flex { display: flex; }
-  .lg\:hidden { display: none; }
-  .lg\:left-12 { left: 3rem; }
-  .lg\:right-12 { right: 3rem; }
+  [class*="lg:flex"] { display: flex; }
+  [class*="lg:hidden"] { display: none; }
+  [class*="lg:left-12"] { left: 3rem; }
+  [class*="lg:right-12"] { right: 3rem; }
 }
