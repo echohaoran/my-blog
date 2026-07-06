@@ -45,7 +45,7 @@ profile:
 nav:
           # 页面顶部/侧边栏的导航链接，可以增删或改名
           # 左侧为显示名称，右侧为链接路径
-  - Home: "/"
+  - Blog: "/blog/"
   - Archive: "/archive/"
   - series: "/seri/"
   - links: "/links/"

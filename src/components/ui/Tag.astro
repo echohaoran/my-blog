@@ -6,16 +6,15 @@ interface Props {
 
 const { variant = "default", class: className = "" } = Astro.props;
 
-const baseStyles =
-	"px-2 py-0.5 text-[11px] font-mono font-bold rounded-sm uppercase tracking-widest transition-all duration-300 inline-block";
+const baseStyles = "inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-medium transition-colors";
 
 const variants = {
-	default: "bg-lt-border text-lt-ink",
-	accent: "bg-lt-accent text-white",
-	dark: "bg-lt-ink text-lt-bg",
-	outline: "border border-lt-ink text-lt-ink hover:bg-lt-ink hover:text-lt-bg",
+	default: "bg-neutral-100 text-neutral-700 dark:bg-neutral-800 dark:text-neutral-300",
+	accent: "bg-neutral-900 text-white dark:bg-white dark:text-neutral-950",
+	dark: "bg-neutral-900 text-white dark:bg-white dark:text-neutral-900",
+	outline: "border border-neutral-200 text-neutral-600 hover:bg-neutral-50 dark:border-white/10 dark:text-neutral-400 dark:hover:bg-white/5",
 };
 ---
 <span class:list={[baseStyles, variants[variant], className]}>
-    <slot />
+	<slot />
 </span>

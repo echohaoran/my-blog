@@ -1,37 +1,77 @@
 ---
-import ArchiveHeader from "@components/pages/ArchiveHeader.astro";
-import ArchivePanel from "@components/pages/ArchivePanel";
 import { siteConfig } from "../config";
 import I18nKey from "../i18n/i18nKey";
 import { i18n } from "../i18n/translation";
-// SideDrawer import removed.
 import Layout from "../layouts/Layout.astro";
 import { getSortedPosts } from "../utils/content-utils";
-import "../styles/cepato.css";
 
 const sortedPosts = await getSortedPosts();
 
-const navItems = [
-	{ label: "Home", href: "/" },
-	{ label: "Archive", href: "/archive" },
-	{ label: "Friends", href: "/links" },
-	{ label: "About", href: "/about" },
-];
-
 const archiveLabel = i18n(I18nKey.archive);
 const pageTitle = `${archiveLabel} - ${siteConfig.title}`;
-const metaDescription = `${siteConfig.title} ${archiveLabel} - ${sortedPosts.length} records`;
+
+// Group by year → month
+const grouped: Map<string, Map<string, typeof sortedPosts>> = new Map();
+for (const post of sortedPosts) {
+	const d = post.data.published;
+	const year = d.getFullYear().toString();
+	const month = String(d.getMonth() + 1).padStart(2, '0');
+	if (!grouped.has(year)) grouped.set(year, new Map());
+	const months = grouped.get(year)!;
+	if (!months.has(month)) months.set(month, []);
+	months.get(month)!.push(post);
+}
+const years = Array.from(grouped.keys()).sort((a, b) => parseInt(b) - parseInt(a));
+
+const monthNames = ['一月','二月','三月','四月','五月','六月','七月','八月','九月','十月','十一月','十二月'];
 ---
 
-<Layout title={pageTitle} description={metaDescription}>
-	<div class="py-12 md:py-16 flex flex-col items-center gap-0 overflow-x-hidden pt-14">
+<Layout title={pageTitle} description={`${siteConfig.title} ${archiveLabel} - ${sortedPosts.length} records`}>
+	<div class="min-h-screen pt-24 pb-20 px-6">
+		<div class="max-w-4xl mx-auto">
+			<div class="mb-12">
+				<h1 class="text-4xl font-bold tracking-tight text-neutral-900 dark:text-white">{archiveLabel}</h1>
+				<p class="mt-2 text-neutral-500 dark:text-neutral-400">{sortedPosts.length} records</p>
+			</div>
 
-		<ArchiveHeader
-			title={i18n(I18nKey.archive)}
-			count={sortedPosts.length}
-			variant="dark"
-		/>
-
-		<ArchivePanel client:load sortedPosts={sortedPosts} />
+			<div class="space-y-16">
+				{years.map(year => {
+					const months = grouped.get(year)!;
+					const monthKeys = Array.from(months.keys()).sort((a, b) => parseInt(b) - parseInt(a));
+					return (
+						<section>
+							<h2 class="text-3xl font-bold text-neutral-900 dark:text-white mb-8">{year}</h2>
+							<div class="space-y-10">
+								{monthKeys.map(month => {
+									const posts = months.get(month)!;
+									return (
+										<div>
+											<h3 class="text-lg font-semibold text-neutral-500 dark:text-neutral-400 mb-3">
+												{monthNames[parseInt(month) - 1]}
+												<span class="ml-2 text-sm font-normal text-neutral-400 dark:text-neutral-500">({posts.length})</span>
+											</h3>
+											<div class="space-y-2">
+												{posts.map(post => (
+													<article class="group">
+														<a href={`/posts/${post.slug}/`} class="flex items-baseline gap-4">
+															<time class="text-sm text-neutral-400 dark:text-neutral-500 shrink-0 w-12 tabular-nums">
+																{String(post.data.published.getMonth() + 1).padStart(2, '0')}/{String(post.data.published.getDate()).padStart(2, '0')}
+															</time>
+															<span class="text-base font-medium text-neutral-700 dark:text-neutral-300 group-hover:text-neutral-900 dark:group-hover:text-white transition-colors">
+																{post.data.title}
+															</span>
+														</a>
+													</article>
+												))}
+											</div>
+										</div>
+									);
+								})}
+							</div>
+						</section>
+					);
+				})}
+			</div>
+		</div>
 	</div>
 </Layout>

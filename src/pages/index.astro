@@ -1,0 +1,246 @@
+---
+import { profileConfig, siteConfig } from "../config";
+import Layout from "../layouts/Layout.astro";
+import { getSortedPosts } from "../utils/content-utils";
+import { categories as taxonomyCategories } from "../data/taxonomies";
+
+const latestPosts = (await getSortedPosts()).slice(0, 5);
+
+const topics = [
+	{ name: "AI & LLM", icon: "🧠", desc: "大模型、Prompt Engineering、Agent、MCP", count: "160+" },
+	{ name: "Linux & 运维", icon: "🐧", desc: "系统管理、容器化、网络、脚本", count: "80+" },
+	{ name: "自托管服务", icon: "🏗️", desc: "Nextcloud、Jellyfin、Bitwarden 等部署", count: "40+" },
+	{ name: "桌面与工具", icon: "🛠️", desc: "Windows、浏览器、开发工具效率", count: "50+" },
+];
+
+// Top 6 categories by count
+const categories = taxonomyCategories
+	.sort((a, b) => b.count - a.count)
+	.slice(0, 6)
+	.map(cat => ({
+		name: cat.name,
+		slug: cat.name,
+		desc: getCatDesc(cat.name),
+		count: cat.count,
+	}));
+
+function getCatDesc(name: string): string {
+	const map: Record<string, string> = {
+		"资讯": "每日AI/科技新闻速览",
+		"Linux命令系列": "Linux命令行实战教程",
+		"OpenClaw": "Claude Code CLI 配置与使用",
+		"AI核心基础": "LLM、Prompt、Agent 基础",
+		"Python学习": "Python 编程入门与实战",
+		"阿里CoPaw": "阿里巴巴 Agent 平台教程",
+		"Dify平台": "开源AI工作流平台使用指南",
+		"系统管理": "服务器运维与系统管理",
+		"Windows技巧": "Windows 效率技巧合集",
+		"运维脚本": "自动化运维脚本集合",
+		"Ollama本地模型": "本地 LLM 部署指南",
+	};
+	return map[name] || "文章合集";
+}---
+
+<Layout description={`${profileConfig.name} 的个人技术博客 — ${siteConfig.subtitle}`}>
+	<div class="min-h-screen">
+		<!-- Hero Section -->
+		<section class="relative flex min-h-[70vh] flex-col items-center justify-center text-center px-6">
+			<div class="relative z-10 mb-6">
+				<span class="inline-flex items-center gap-2 rounded-full border border-neutral-200 bg-white/50 px-4 py-1.5 text-xs font-medium text-neutral-600 backdrop-blur-md dark:border-white/10 dark:bg-white/5 dark:text-neutral-400">
+					<span class="relative flex h-2 w-2">
+						<span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75"></span>
+						<span class="relative inline-flex h-2 w-2 rounded-full bg-emerald-500"></span>
+					</span>
+					{profileConfig.bio}
+				</span>
+			</div>
+			<div class="relative z-10 mb-8 h-28 w-28 overflow-hidden rounded-full border-2 border-neutral-200 shadow-xl dark:border-white/10">
+				<img src={profileConfig.avatar} alt={profileConfig.name} class="object-cover w-full h-full" />
+			</div>
+			<div class="relative z-10 space-y-6">
+				<h1 class="text-4xl font-bold tracking-tight text-neutral-900 dark:text-white md:text-6xl">{profileConfig.name}</h1>
+				<p class="text-xl text-neutral-500 dark:text-neutral-400 max-w-2xl mx-auto">{siteConfig.subtitle}</p>
+				<div class="flex flex-wrap justify-center gap-4 pt-4">
+					<a href="/blog/" class="inline-flex items-center justify-center rounded-full bg-neutral-900 px-8 py-3 text-sm font-medium text-white transition-all hover:bg-neutral-800 dark:bg-white dark:text-neutral-950 dark:hover:bg-neutral-100">
+						浏览博客 →
+					</a>
+					<a href="/about/" class="inline-flex items-center justify-center rounded-full border border-neutral-200 px-8 py-3 text-sm font-medium text-neutral-900 transition-all hover:border-neutral-300 hover:bg-neutral-50 dark:border-white/20 dark:text-white dark:hover:border-white/40 dark:hover:bg-white/5">
+						关于我
+					</a>
+				</div>
+			</div>
+		</section>
+
+		<!-- 文章分类 Section -->
+		<section class="px-6 pb-20">
+			<div class="max-w-6xl mx-auto">
+				<div class="text-center mb-12">
+					<h2 class="text-3xl font-bold tracking-tight text-neutral-900 dark:text-white">文章分类</h2>
+					<p class="mt-2 text-neutral-500 dark:text-neutral-400">按主题探索 426+ 篇文章</p>
+				</div>
+<div class="grid gap-6 md:grid-cols-3">
+						{categories.map(cat => (
+							<a href={`/categories/${encodeURIComponent(cat.slug)}/`}
+							   class="group rounded-xl border border-neutral-200 bg-white p-8 shadow-sm transition-all hover:shadow-md dark:border-white/10 dark:bg-neutral-900/50 dark:shadow-none">
+								<div class="flex flex-col gap-3">
+									<h3 class="text-xl font-semibold text-neutral-900 dark:text-white group-hover:text-neutral-600 dark:group-hover:text-neutral-300 transition-colors">
+										{cat.name}
+									</h3>
+									<p class="text-sm text-neutral-500 dark:text-neutral-400">{cat.desc}</p>
+									<span class="text-xs text-neutral-400 dark:text-neutral-500">{cat.count} 篇</span>
+								</div>
+							</a>
+						))}
+					</div>
+					<div class="mt-8 text-center">
+						<a href="/seri/" class="inline-flex items-center justify-center rounded-full border border-neutral-200 px-8 py-3 text-sm font-medium text-neutral-900 transition-all hover:border-neutral-300 hover:bg-neutral-50 dark:border-white/20 dark:text-white dark:hover:border-white/40 dark:hover:bg-white/5">
+							查看更多 →
+						</a>
+					</div>
+			</div>
+		</section>
+
+		<!-- 技术栈 / 主题 Section -->
+		<section class="px-6 pb-20 bg-white/50 dark:bg-white/[0.02] py-20">
+			<div class="max-w-6xl mx-auto">
+				<div class="text-center mb-12">
+					<h2 class="text-3xl font-bold tracking-tight text-neutral-900 dark:text-white">技术栈与话题</h2>
+					<p class="mt-2 text-neutral-500 dark:text-neutral-400">长期关注的领域</p>
+				</div>
+<div class="grid gap-6 md:grid-cols-2">
+						{topics.map(topic => (
+							<a href="/blog/" class="group rounded-xl border border-neutral-200 bg-white p-8 shadow-sm transition-all hover:shadow-md dark:border-white/10 dark:bg-neutral-900/50 dark:shadow-none">
+								<div class="flex items-start justify-between gap-4">
+									<div class="text-3xl mb-2">{topic.icon}</div>
+									<span class="text-neutral-300 dark:text-neutral-600 group-hover:text-neutral-500 dark:group-hover:text-neutral-400 group-hover:translate-x-1 transition-all text-xl shrink-0 mt-2">→</span>
+								</div>
+								<h3 class="text-lg font-semibold text-neutral-900 dark:text-white group-hover:text-neutral-600 dark:group-hover:text-neutral-300 transition-colors mb-2">{topic.name}</h3>
+								<p class="text-sm text-neutral-500 dark:text-neutral-400 leading-relaxed">{topic.desc}</p>
+								<p class="text-xs text-neutral-400 dark:text-neutral-500 mt-3 pt-3 border-t border-neutral-100 dark:border-neutral-800">{topic.count} 篇</p>
+							</a>
+						))}
+					</div>
+</div>
+			</section>
+
+			<!-- 作品 Section -->
+			<section class="px-6 py-20">
+				<div class="max-w-6xl mx-auto">
+					<div class="text-center mb-12">
+						<h2 class="text-3xl font-bold tracking-tight text-neutral-900 dark:text-white">作品</h2>
+						<p class="mt-2 text-neutral-500 dark:text-neutral-400">开源项目</p>
+					</div>
+<div class="grid gap-6 md:grid-cols-2">
+							<!-- Qi_Baishi -->
+							<a href="https://github.com/echohaoran/Qi_Baishi" target="_blank" rel="noopener" class="group rounded-xl border border-neutral-200 bg-white shadow-sm transition-all hover:shadow-md dark:border-white/10 dark:bg-neutral-900/50 dark:shadow-none">
+								<div class="p-6">
+									<div class="flex items-center gap-3 mb-4">
+										<img src="https://raw.githubusercontent.com/echohaoran/Qi_Baishi/main/assets/readme/logo-rounded.png" alt="白石 Logo" class="w-12 h-12 rounded-xl object-cover shrink-0" />
+										<div class="min-w-0 flex-1">
+											<div class="flex items-center justify-between">
+												<h3 class="text-base font-semibold text-neutral-900 dark:text-white group-hover:text-neutral-600 dark:group-hover:text-neutral-300 transition-colors">白石 BaiShi</h3>
+												<span class="text-neutral-300 dark:text-neutral-600 group-hover:text-neutral-500 dark:group-hover:text-neutral-400 group-hover:translate-x-1 transition-all shrink-0 ml-2">→</span>
+											</div>
+											<p class="text-xs text-neutral-400 dark:text-neutral-500">v0.1.4 · 本地桌面应用 · Tauri 2 · Rust</p>
+										</div>
+									</div>
+									<ul class="text-sm text-neutral-600 dark:text-neutral-300 leading-relaxed space-y-1 mb-4 list-disc pl-4">
+										<li>文生文、文生图、图生图、多图融合</li>
+										<li>灵感墙收集创作素材，历史管理回溯版本</li>
+										<li>Rust + Axum 后端，本地 SQLite 持久化</li>
+										<li>预设管理 + 第三方 API 转发</li>
+									</ul>
+									<div class="flex flex-wrap gap-1.5">
+										<span class="rounded px-2 py-0.5 text-[10px] font-mono bg-neutral-100 text-neutral-500 dark:bg-white/5 dark:text-neutral-400">Tauri</span>
+										<span class="rounded px-2 py-0.5 text-[10px] font-mono bg-neutral-100 text-neutral-500 dark:bg-white/5 dark:text-neutral-400">Rust</span>
+										<span class="rounded px-2 py-0.5 text-[10px] font-mono bg-neutral-100 text-neutral-500 dark:bg-white/5 dark:text-neutral-400">SQLite</span>
+										<span class="rounded px-2 py-0.5 text-[10px] font-mono bg-neutral-100 text-neutral-500 dark:bg-white/5 dark:text-neutral-400">GPL v3</span>
+									</div>
+								</div>
+							</a>
+							<!-- Chaos_Builder -->
+							<a href="https://github.com/echohaoran/Chaos_Builder" target="_blank" rel="noopener" class="group rounded-xl border border-neutral-200 bg-white shadow-sm transition-all hover:shadow-md dark:border-white/10 dark:bg-neutral-900/50 dark:shadow-none">
+								<div class="p-6">
+									<div class="flex items-center gap-3 mb-4">
+										<img src="https://raw.githubusercontent.com/echohaoran/Chaos_Builder/main/frontend/assets/logo/logo.png" alt="ChaosBuilder Logo" class="w-12 h-12 rounded-xl object-cover shrink-0" />
+										<div class="min-w-0 flex-1">
+											<div class="flex items-center justify-between">
+												<h3 class="text-base font-semibold text-neutral-900 dark:text-white group-hover:text-neutral-600 dark:group-hover:text-neutral-300 transition-colors">Chaos Builder</h3>
+												<span class="text-neutral-300 dark:text-neutral-600 group-hover:text-neutral-500 dark:group-hover:text-neutral-400 group-hover:translate-x-1 transition-all shrink-0 ml-2">→</span>
+											</div>
+											<p class="text-xs text-neutral-400 dark:text-neutral-500">⭐ 1 · Web 应用 · Node.js · Docker</p>
+										</div>
+									</div>
+									<ul class="text-sm text-neutral-600 dark:text-neutral-300 leading-relaxed space-y-1 mb-4 list-disc pl-4">
+										<li>多供应商：Agnes/PPIO/OpenAI/Anthropic/Seedream/ComfyUI</li>
+										<li>文生图、图生图、多图参考、预设风格</li>
+										<li>用户注册登录、云端历史同步、管理员后台</li>
+										<li>Docker Compose 一键部署，自托管 / SaaS</li>
+									</ul>
+									<div class="flex flex-wrap gap-1.5">
+										<span class="rounded px-2 py-0.5 text-[10px] font-mono bg-neutral-100 text-neutral-500 dark:bg-white/5 dark:text-neutral-400">Node.js</span>
+										<span class="rounded px-2 py-0.5 text-[10px] font-mono bg-neutral-100 text-neutral-500 dark:bg-white/5 dark:text-neutral-400">Docker</span>
+										<span class="rounded px-2 py-0.5 text-[10px] font-mono bg-neutral-100 text-neutral-500 dark:bg-white/5 dark:text-neutral-400">SaaS</span>
+										<span class="rounded px-2 py-0.5 text-[10px] font-mono bg-neutral-100 text-neutral-500 dark:bg-white/5 dark:text-neutral-400">GPL v3</span>
+									<span class="rounded px-2 py-0.5 text-[10px] font-mono bg-neutral-100 text-neutral-500 dark:bg-white/5 dark:text-neutral-400">GPL v3</span>
+								</div>
+							</div>
+						</a>
+					</div>
+				</div>
+			</section>
+
+			<!-- 最新文章 Section -->
+		<section class="px-6 py-20">
+			<div class="max-w-4xl mx-auto">
+				<div class="flex items-center justify-between mb-12">
+					<div>
+						<h2 class="text-3xl font-bold tracking-tight text-neutral-900 dark:text-white">最新文章</h2>
+						<p class="mt-2 text-neutral-500 dark:text-neutral-400">最近更新的内容</p>
+					</div>
+					<a href="/blog/" class="text-sm font-medium text-neutral-600 hover:text-neutral-900 dark:text-neutral-400 dark:hover:text-white transition-colors">
+						查看全部 →
+					</a>
+				</div>
+				<div class="space-y-6">
+					{latestPosts.map(post => (
+						<article class="group">
+							<a href={`/posts/${post.slug}/`} class="block">
+								<div class="flex flex-col gap-1">
+									<div class="flex items-center gap-2 text-sm text-neutral-400 dark:text-neutral-500">
+										<time datetime={post.data.published.toISOString().split('T')[0]}>
+											{post.data.published.toLocaleDateString('zh-CN', { year: 'numeric', month: '2-digit', day: '2-digit' })}
+										</time>
+										{post.data.category && (
+											<>
+												<span class="text-neutral-300 dark:text-neutral-600">/</span>
+												<span class="text-neutral-500 dark:text-neutral-400">{post.data.category}</span>
+											</>
+										)}
+									</div>
+									<h3 class="text-lg font-medium text-neutral-700 dark:text-neutral-300 group-hover:text-neutral-900 dark:group-hover:text-white transition-colors">
+										{post.data.title}
+									</h3>
+								</div>
+							</a>
+						</article>
+					))}
+				</div>
+			</div>
+		</section>
+
+		<!-- CTA Section -->
+		<section class="px-6 pb-24">
+			<div class="max-w-xl mx-auto text-center">
+				<div class="rounded-xl border border-neutral-200 bg-white/50 p-10 dark:border-white/10 dark:bg-white/[0.02]">
+					<h2 class="text-2xl font-bold tracking-tight text-neutral-900 dark:text-white mb-4">探索更多</h2>
+					<p class="text-neutral-500 dark:text-neutral-400 mb-8">426+ 篇文章，覆盖 AI、Linux、自托管与开发工具</p>
+					<div class="flex flex-wrap justify-center gap-4">
+						<a href="/blog/" class="inline-flex items-center justify-center rounded-full bg-neutral-900 px-8 py-3 text-sm font-medium text-white transition-all hover:bg-neutral-800 dark:bg-white dark:text-neutral-950 dark:hover:bg-neutral-100">浏览全部文章</a>
+						<a href="/archive/" class="inline-flex items-center justify-center rounded-full border border-neutral-200 px-8 py-3 text-sm font-medium text-neutral-900 transition-all hover:border-neutral-300 hover:bg-neutral-50 dark:border-white/20 dark:text-white dark:hover:border-white/40 dark:hover:bg-white/5">按时间归档</a>
+					</div>
+				</div>
+			</div>
+		</section>
+	</div>
+</Layout>

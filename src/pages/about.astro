@@ -1,57 +1,195 @@
 ---
-import { getEntry, render } from "astro:content";
-import Markdown from "../components/post/Markdown.astro";
-import ArchiveHeader from "@components/pages/ArchiveHeader.astro";
-import Comments from "../components/post/Comments.astro";
-import I18nKey from "../i18n/i18nKey";
-import { i18n } from "../i18n/translation";
-import Layout from "../layouts/Layout.astro";
 import { profileConfig, siteConfig } from "../config";
-import "../styles/cepato.css";
+import Layout from "../layouts/Layout.astro";
+import { getSortedPosts } from "../utils/content-utils";
+import { categories as taxonomyCategories } from "../data/taxonomies";
 
-const aboutLonetrail = await getEntry("spec", "about-lonetrail");
+const allPosts = await getSortedPosts();
+const totalPosts = allPosts.length;
 
-interface Section {
-	title: string;
-	Content: Awaited<ReturnType<typeof render>>["Content"];
-}
+const topCategories = taxonomyCategories
+	.sort((a, b) => b.count - a.count)
+	.slice(0, 8);
 
-const sections: Section[] = [];
-if (aboutLonetrail) {
-	const { Content } = await render(aboutLonetrail);
-	sections.push({ title: aboutLonetrail.data.title, Content });
-}
-
-const aboutLabel = i18n(I18nKey.about);
-const pageTitle = `${aboutLabel} - ${siteConfig.title}`;
-const metaDescription = `${profileConfig.name} / ${siteConfig.title} - ${siteConfig.subtitle}`;
+const pageTitle = `关于 - ${siteConfig.title}`;
 ---
-<Layout title={pageTitle} description={metaDescription}>
-    <div class="py-12 md:py-16 flex flex-col items-center gap-0 overflow-x-hidden pt-14">
 
-        <ArchiveHeader
-            title={i18n(I18nKey.about)}
-            count={sections.length}
-            variant="dark"
-        />
+<Layout title={pageTitle} description={`${profileConfig.name} - ${profileConfig.bio}`}>
+	<div class="min-h-screen pt-24 pb-20 px-6">
+		<div class="max-w-2xl mx-auto">
 
-        {sections.length > 0 ? sections.map(({ title, Content }) => (
-            <div class="relative w-full max-w-[840px] bg-lt-bg paper-texture shadow-2xl px-6 md:px-16 py-12 border-b border-lt-border/30">
-                {title && <h1 class="text-3xl md:text-4xl font-bold font-sans text-lt-ink mb-2">{title}</h1>}
-                <div class="prose custom-md dark:prose-invert max-w-none">
-                    <Markdown>
-                        <Content />
-                    </Markdown>
-                </div>
-            </div>
-        )) : (
-            <div class="relative w-full max-w-[840px] bg-lt-bg paper-texture shadow-2xl px-6 md:px-16 py-12">
-                <h1 class="text-3xl font-bold font-sans text-lt-ink mb-4">{i18n(I18nKey.about)}</h1>
-                <p class="text-lt-muted">Create content in <code>src/content/spec/</code></p>
-            </div>
-        )}
+			<!-- 个人介绍 -->
+			<section class="mb-20">
+				<div class="mb-8">
+					<img src={profileConfig.avatar} alt={profileConfig.name} class="w-20 h-20 rounded-full border border-neutral-200 dark:border-white/10 object-cover" />
+				</div>
+				<h1 class="text-3xl font-bold tracking-tight text-neutral-900 dark:text-white mb-2">{profileConfig.name}</h1>
+				<p class="text-lg text-neutral-500 dark:text-neutral-400 italic mb-10">"{profileConfig.bio}"</p>
 
-        <Comments />
+<div class="prose prose-neutral dark:prose-invert max-w-none text-base leading-relaxed space-y-6">
+					<p>
+						我是 Echo HaoRan，一名热爱技术的内容创作者和全栈探索者。这个博客是我从 2024 年开始持续更新的技术笔记，目前已经积累了 <strong>{totalPosts} 篇文章</strong>，覆盖 AI 技术栈、Linux 运维、自托管服务等多个领域。
+					</p>
 
-    </div>
+					<h3 class="text-base font-semibold text-neutral-900 dark:text-white mt-10 mb-3">技术之路</h3>
+					<p>
+						我的技术之路从电脑城装机员起步，先后担任过基础架构工程师、基础设施运维，于一线大厂旗下负责华为云外包业务。内容涉及服务器管理、容器化部署、监控体系搭建。后来深度投入 AI 领域，从大模型 API 调用到 Agent 开发，从 Prompt Engineering 到 MCP 协议，从 Dify 工作流到本地 Ollama 部署，一路实践一路记录。
+					</p>
+
+					<h3 class="text-base font-semibold text-neutral-900 dark:text-white mt-10 mb-3">Vibe Coding & 个人 Agent 体系</h3>
+					<p>
+						近年来，我将主要精力投入到了 <strong>Vibe Coding</strong> —— 一种用自然语言驱动开发、在松弛状态下与 AI 对话式构建产品的全新工作方式。
+					</p>
+					<p>
+						我搭建了自己的 <strong>个人 AI Agent 体系</strong>。通过让多个 AI Agent 分工协作——有的负责需求规划，有的负责编码实现，有的负责代码审查，有的负责自动部署——实现了从单一任务到复杂项目的自动化闭环。这种 <strong>多 Agent 编排</strong> 让 AI 不再只是一个代码补全工具，而是一个真正的工程协作团队。
+					</p>
+					<p>
+						同时，我也在探索 <strong>大模型后训练</strong>（Post-Training）。从 SFT 微调让模型理解特定领域知识，到 RLHF 对齐让模型符合人类偏好，再到通过 MCP 协议扩展模型能力边界——这些技术让 AI 不再是黑箱，而是可以定制和优化的工具。
+					</p>
+					<p>
+						我相信 AI 时代的核心竞争力不在于写出多精妙的代码，而在于如何用思想和对话精准地驱动 Agent 协作，让想法以最快的速度变成可用的产品。
+					</p>
+
+					<h3 class="text-base font-semibold text-neutral-900 dark:text-white mt-10 mb-3">开源作品</h3>
+<p>
+					除了写博客，我还正在开发多个开源项目：<a href="https://github.com/echohaoran/Qi_Baishi" target="_blank" class="underline underline-offset-2">白石 BaiShi</a>（基于 Tauri + Rust 的本地创作工作台）、<a href="https://github.com/echohaoran/Chaos_Builder" target="_blank" class="underline underline-offset-2">Chaos Builder</a>（多供应商 AI 图像生成 Web 应用）等——更多项目可在 <a href="https://github.com/echohaoran" target="_blank" class="underline underline-offset-2">GitHub 主页</a> 查看。我不追求完美的代码，只构建能解决问题的 MVP。
+				</p>
+				</div>
+
+				<div class="mt-10 p-6 border border-neutral-200 dark:border-neutral-800 text-center">
+					<p class="text-sm font-semibold text-neutral-500 dark:text-neutral-400 uppercase tracking-wider mb-2">新时代来临</p>
+					<p class="text-xl font-bold text-neutral-900 dark:text-white">Code is cheap. Show me the talk.</p>
+				</div>
+
+				<div class="flex flex-wrap gap-4 mt-10">
+					<a href="https://github.com/echohaoran" target="_blank" rel="noopener" class="inline-flex items-center justify-center rounded-full border border-neutral-200 px-6 py-2.5 text-sm font-medium text-neutral-700 transition-colors hover:bg-neutral-50 hover:text-neutral-900 dark:border-white/20 dark:text-neutral-300 dark:hover:bg-white/5 dark:hover:text-white">
+						GitHub →
+					</a>
+					<a href="mailto:echohaoran@gmail.com" class="inline-flex items-center justify-center rounded-full border border-neutral-200 px-6 py-2.5 text-sm font-medium text-neutral-700 transition-colors hover:bg-neutral-50 hover:text-neutral-900 dark:border-white/20 dark:text-neutral-300 dark:hover:bg-white/5 dark:hover:text-white">
+						echohaoran@gmail.com
+					</a>
+					<a href="https://t.me/Echohaoran1130" target="_blank" rel="noopener" class="inline-flex items-center justify-center rounded-full border border-neutral-200 px-6 py-2.5 text-sm font-medium text-neutral-700 transition-colors hover:bg-neutral-50 hover:text-neutral-900 dark:border-white/20 dark:text-neutral-300 dark:hover:bg-white/5 dark:hover:text-white">
+						Telegram
+					</a>
+				</div>
+			</section>
+
+			<hr class="border-neutral-200 dark:border-neutral-800 mb-20" />
+
+			<!-- 我的工作流 -->
+			<section class="mb-20">
+				<h2 class="text-2xl font-bold tracking-tight text-neutral-900 dark:text-white mb-2">我的 Vibe Coding 工作流</h2>
+				<p class="text-sm text-neutral-400 dark:text-neutral-500 mb-8">从想法到上线，一种松弛但高效的 AI 协作方式</p>
+
+				<div class="space-y-8">
+					<div>
+						<h3 class="text-base font-semibold text-neutral-900 dark:text-white mb-1">1. 发现摩擦，形成想法</h3>
+						<p class="text-sm text-neutral-500 dark:text-neutral-400 leading-relaxed">生活中的每一个"不顺手"都是灵感来源。无论是想批量处理文件、同步多平台内容，还是给博客加一个新功能——我习惯先把痛点写进 Obsidian，形成一个模糊的需求描述。</p>
+					</div>
+					<div>
+						<h3 class="text-base font-semibold text-neutral-900 dark:text-white mb-1">2. 用自然语言向 AI 描述</h3>
+						<p class="text-sm text-neutral-500 dark:text-neutral-400 leading-relaxed">打开 Harness，用一段自然语言描述我想要什么。不需要 UML 图，不需要技术方案，就像跟同事聊天一样。AI 会自己拆解任务、选择技术栈、生成初版代码。</p>
+					</div>
+					<div>
+						<h3 class="text-base font-semibold text-neutral-900 dark:text-white mb-1">3. 迭代与对话式调试</h3>
+						<p class="text-sm text-neutral-500 dark:text-neutral-400 leading-relaxed">看到初版后，我会提出反馈："这个按钮太大了""数据加载太慢了""能不能换个配色方案"。AI 根据反馈持续修改。这个过程可能循环 5-10 轮，但每一轮都是对话而非编码。</p>
+					</div>
+					<div>
+						<h3 class="text-base font-semibold text-neutral-900 dark:text-white mb-1">4. 最小可行发布</h3>
+						<p class="text-sm text-neutral-500 dark:text-neutral-400 leading-relaxed">功能 OK 了就部署。我常用的部署方式包括 Cloudflare Pages（静态）、Vercel（前端）、Zeabur 或 Docker Compose（全栈）。上线后再根据实际使用反馈继续迭代。</p>
+					</div>
+					<div>
+						<h3 class="text-base font-semibold text-neutral-900 dark:text-white mb-1">5. 复盘 → 固化 → 复利</h3>
+						<p class="text-sm text-neutral-500 dark:text-neutral-400 leading-relaxed">每次做完一个项目，我会把学到的 Prompt 技巧、踩过的坑、有效的配置记录下来，沉淀到 Obsidian 知识库中。下次再做类似的事情，直接从知识库调取经验——这就是我理解的「知识复利」。</p>
+					</div>
+				</div>
+			</section>
+
+			<hr class="border-neutral-200 dark:border-neutral-800 mb-20" />
+
+			<!-- 技术能力 -->
+			<section class="mb-20">
+				<h2 class="text-2xl font-bold tracking-tight text-neutral-900 dark:text-white mb-2">工具箱</h2>
+				<p class="text-sm text-neutral-400 dark:text-neutral-500 mb-8">我日常高频使用的工具与技术</p>
+
+				<div class="space-y-8">
+					<div>
+						<h3 class="text-base font-semibold text-neutral-900 dark:text-white mb-1">AI 编程代理</h3>
+						<p class="text-sm text-neutral-500 dark:text-neutral-400 leading-relaxed"><strong>Harness</strong>（本地 AI 编程环境）、Claude Code、Cursor。通过 Prompt Engineering 和 MCP 协议，让 AI 从代码补全助手升级为全流程协作者。</p>
+					</div>
+					<div>
+						<h3 class="text-base font-semibold text-neutral-900 dark:text-white mb-1">Vibe Coding 理念</h3>
+						<p class="text-sm text-neutral-500 dark:text-neutral-400 leading-relaxed">用自然语言驱动开发，在松弛状态下与 AI 对话式构建产品。不纠结技术细节，专注产品体验和用户价值。相信 AI 时代「会用 AI 比会写代码更重要」。</p>
+					</div>
+					<div>
+						<h3 class="text-base font-semibold text-neutral-900 dark:text-white mb-1">知识与工作流管理</h3>
+						<p class="text-sm text-neutral-500 dark:text-neutral-400 leading-relaxed">Obsidian 双链笔记 + Dataview 插件构建知识库，Raycast 提升日常效率。通过 SOP（标准操作流程）固化工作流，让每一次经验沉淀为下一次的起点。</p>
+					</div>
+					<div>
+						<h3 class="text-base font-semibold text-neutral-900 dark:text-white mb-1">部署与自托管</h3>
+						<p class="text-sm text-neutral-500 dark:text-neutral-400 leading-relaxed">Cloudflare Pages / Vercel / Zeabur 部署前端，Docker Compose 部署全栈。自托管 Nextcloud、Jellyfin、Bitwarden 等服务，注重数据隐私与自主可控。</p>
+					</div>
+				</div>
+			</section>
+
+			<hr class="border-neutral-200 dark:border-neutral-800 mb-20" />
+
+			<!-- 写作领域 -->
+			<section class="mb-20">
+				<h2 class="text-2xl font-bold tracking-tight text-neutral-900 dark:text-white mb-2">写作领域</h2>
+				<p class="text-sm text-neutral-400 dark:text-neutral-500 mb-8">按文章数排序的主要分类</p>
+
+				<div class="space-y-5">
+					{topCategories.map((cat, idx) => (
+						<div class="flex items-baseline gap-4 group">
+							<span class="text-xs text-neutral-300 dark:text-neutral-600 font-mono w-6 shrink-0 tabular-nums">{String(idx + 1).padStart(2, '0')}</span>
+							<div class="flex-1 min-w-0 flex items-baseline justify-between">
+								<a href={`/categories/${encodeURIComponent(cat.name)}/`} class="text-base font-medium text-neutral-700 dark:text-neutral-300 group-hover:text-neutral-900 dark:group-hover:text-white transition-colors">{cat.name}</a>
+								<span class="text-sm text-neutral-400 dark:text-neutral-500 shrink-0 ml-4">{cat.count} 篇</span>
+							</div>
+						</div>
+					))}
+				</div>
+
+				<div class="mt-8">
+					<a href="/blog/" class="text-sm font-medium text-neutral-600 hover:text-neutral-900 dark:text-neutral-400 dark:hover:text-white transition-colors underline underline-offset-2">
+						浏览全部 426 篇文章 →
+					</a>
+				</div>
+			</section>
+
+			<hr class="border-neutral-200 dark:border-neutral-800 mb-20" />
+
+			<!-- 开源项目 -->
+			<section class="mb-20">
+				<h2 class="text-2xl font-bold tracking-tight text-neutral-900 dark:text-white mb-2">开源项目</h2>
+				<p class="text-sm text-neutral-400 dark:text-neutral-500 mb-8">用 Vibe Coding 方式构建的 Side Projects</p>
+
+				<div class="space-y-10">
+					<div>
+						<h3 class="text-lg font-semibold text-neutral-900 dark:text-white mb-1">
+							<a href="https://github.com/echohaoran/Qi_Baishi" target="_blank" rel="noopener" class="hover:underline underline-offset-4">白石 BaiShi</a>
+							<span class="ml-2 text-xs font-normal text-neutral-400 dark:text-neutral-500">v0.1.4</span>
+						</h3>
+						<p class="text-sm text-neutral-500 dark:text-neutral-400 leading-relaxed mb-1">本地优先的中文创作工作台，面向自媒体创作者、营销和设计师。整合文生文、文生图、图生图、多图融合、灵感墙与历史管理。</p>
+						<p class="text-xs text-neutral-400 dark:text-neutral-500">Tauri 2 · Rust + Axum · SQLite · 全部通过 Harness + Claude Code 构建</p>
+					</div>
+					<div>
+						<h3 class="text-lg font-semibold text-neutral-900 dark:text-white mb-1">
+							<a href="https://github.com/echohaoran/Chaos_Builder" target="_blank" rel="noopener" class="hover:underline underline-offset-4">Chaos Builder</a>
+						</h3>
+						<p class="text-sm text-neutral-500 dark:text-neutral-400 leading-relaxed mb-1">多供应商 AI 图像生成 Web 应用，支持自托管 / SaaS 部署，用户注册登录、云端历史同步、管理员后台。</p>
+						<p class="text-xs text-neutral-400 dark:text-neutral-500">Node.js · Docker · 多供应商（Agnes / PPIO / OpenAI / Anthropic / Seedream）</p>
+					</div>
+				</div>
+
+				<div class="mt-6">
+					<a href="https://github.com/echohaoran" target="_blank" rel="noopener" class="text-sm font-medium text-neutral-600 hover:text-neutral-900 dark:text-neutral-400 dark:hover:text-white transition-colors underline underline-offset-2">
+						前往 GitHub 仓库查看更多项目 →
+					</a>
+				</div>
+			</section>
+
+		</div>
+	</div>
 </Layout>
