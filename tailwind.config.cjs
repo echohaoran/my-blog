@@ -2,6 +2,14 @@
 const defaultTheme = require("tailwindcss/defaultTheme")
 module.exports = {
   content: ["./src/**/*.{astro,html,js,jsx,md,mdx,svelte,ts,tsx,vue,mjs}"],
+  safelist: [
+    { pattern: /^(md|lg|sm|xl):/ },
+    "hidden",
+    "dark:hidden",
+    "md:hidden",
+    "lg:hidden",
+    "sm:hidden",
+  ],
   darkMode: "class",
   theme: {
     extend: {

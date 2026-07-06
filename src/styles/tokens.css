@@ -84,3 +84,24 @@
     color: var(--selection-text);
   }
 }
+
+/* Header responsive utilities (outside @layer base to prevent Tailwind tree-shaking) */
+@media (min-width: 640px) {
+  .sm\:flex { display: flex; }
+  .sm\:hidden { display: none; }
+}
+@media (min-width: 768px) {
+  .md\:block { display: block; }
+  .md\:flex { display: flex; }
+  .md\:grid { display: grid; }
+  .md\:hidden { display: none; }
+  .md\:flex-row { flex-direction: row; }
+  .md\:items-center { align-items: center; }
+  .md\:justify-between { justify-content: space-between; }
+}
+@media (min-width: 1024px) {
+  .lg\:flex { display: flex; }
+  .lg\:hidden { display: none; }
+  .lg\:left-12 { left: 3rem; }
+  .lg\:right-12 { right: 3rem; }
+}
