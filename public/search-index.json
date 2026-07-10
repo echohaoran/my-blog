@@ -1,5 +1,197 @@
 [
   {
+    "slug": "glm-52-vat-benchmark",
+    "title": "GLM-5.2当会计：比人类便宜99%，还更准",
+    "category": "资讯",
+    "published": "2026-07-10T23:59:00.000Z",
+    "excerpt": "当你听到\"大模型能做会计\"这种说法，第一反应大概率是——又来了，AI万能论的新变种。但这次不太一样。 Toot Books 是一家做英国中小企业记账的 SaaS 公司，他们最近干了一件实在事：拿智谱 AI 的开源模型 GLM5.2，跑了一整套完整的季度 VAT（增值税）申报流程。结论是——GLM5.2 处理了59笔交易，花了68分钟，成本不到人类会计的 1%，准确率几乎一样。 这不是实验室里的 b",
+    "url": "/posts/glm-52-vat-benchmark/"
+  },
+  {
+    "slug": "glm-52-local-deployment",
+    "title": "744B参数模型跑在旧电脑上：一份GLM-5.2个人部署实录",
+    "category": "资讯",
+    "published": "2026-07-10T23:58:00.000Z",
+    "excerpt": "GLM5.2 是一个 744B 参数的 MoE（混合专家）模型。这个数字意味着什么？如果以常规方式加载，它需要将近 1.5TB 的显存——也就是大概 12 张 A100 拼在一起。但有人在这两天证明了一件事：你不需要那么多显卡。 一个叫 Colibri 的开源项目，让 GLM5.2 在一台只有 25GB 内存的普通消费级电脑上成功运行。没有 A100，没有 H100，没有奇怪的硬件。就是一台你可能",
+    "url": "/posts/glm-52-local-deployment/"
+  },
+  {
+    "slug": "deepseek-self-chip",
+    "title": "DeepSeek要自己造芯片了：国产AI的“去英伟达化”之路",
+    "category": "资讯",
+    "published": "2026-07-10T23:57:00.000Z",
+    "excerpt": "大模型公司自己造芯片，这件事终于在 DeepSeek 身上发生了。 据海外财经媒体报道，DeepSeek 正在调整战略方向，将自研 AI 芯片作为下一步的核心布局。虽然具体的技术细节还没有公开，但\"大模型公司自己做芯片\"这件事本身，已经足够说明一些问题。 为什么是自己来 AI 芯片的供需矛盾，在过去两年里没有缓解，反而在加剧。 英伟达的 Blackwell 架构产能一直被抢购，交期排到了半年之后。",
+    "url": "/posts/deepseek-self-chip/"
+  },
+  {
+    "slug": "kimi-minimax-free-tokens",
+    "title": "100万免费token来了：Kimi和MiniMax开始送体验",
+    "category": "资讯",
+    "published": "2026-07-10T23:56:00.000Z",
+    "excerpt": "大模型的 API 价格战，进入了一个新阶段。 一个叫 Dahl 的推理平台，最近推出了一个活动：新用户免费获取 1 亿 token（约 1000 万汉字），可以用在 Kimi 的 Moonshot 系列模型和 MiniMax 的 M2.7 模型上。不绑信用卡，没有隐藏条款，注册就给。 这个力度放在一年前是不可想象的。2025 年初期，主流 API 的定价还在每百万 token 几美元的量级。1 亿",
+    "url": "/posts/kimi-minimax-free-tokens/"
+  },
+  {
+    "slug": "deepseek-verification-loop",
+    "title": "DeepSeek代码智能暴涨4倍？一个验证循环的秘密",
+    "category": "资讯",
+    "published": "2026-07-09T23:59:00.000Z",
+    "excerpt": "让一个大模型的代码能力凭空翻四倍，需要的不是更大的训练集群，也不是更贵的显卡。需要的只是一个你觉得\"好像很简单\"的小东西——验证循环。 IronBee 团队最近发了一篇博客，讲的是怎么给 DeepSeek 加了一个验证层（verification loop），然后它的代码智能直接飙到了接近 Opus 的水平，成本只要后者的七分之一。这不是吹的，不是\"感觉上变强了\"，是实打实的 benchmark ",
+    "url": "/posts/deepseek-verification-loop/"
+  },
+  {
+    "slug": "seedance-20-ai-video-review",
+    "title": "AI视频全面成熟：Seedance 2.0领衔，6大工具深度横评",
+    "category": "资讯",
+    "published": "2026-07-09T23:58:00.000Z",
+    "excerpt": "两年前，AI生成的视频还是那种几秒钟的模糊片段——一个\"不存在的女人\"在诡异的灯光下走来走去，手指数量永远对不上。到了今年，字节跳动的 Seedance 2.0 已经能生成几分钟的长视频，画面连贯、叙事完整、物理世界的还原度好到让人分不清是实拍还是生成。 36氪花了两个星期，实测了国内外几十款 AI 视频生成工具，最后筛出六款主流选手，做了一份横评。结论很直接：Seedance 2.0 是当前最好",
+    "url": "/posts/seedance-20-ai-video-review/"
+  },
+  {
+    "slug": "deepseek-ai-chip",
+    "title": "DeepSeek自研芯片：国产AI开始自己造'心脏'",
+    "category": "资讯",
+    "published": "2026-07-09T23:57:00.000Z",
+    "excerpt": "路透社援引知情人士消息报道，DeepSeek 正在开发自己的 AI 芯片。 这条消息看起来只是一家公司的业务拓展，但放在整个国产 AI 的坐标系里看，它是一个信号——中国最有技术实力的大模型公司，已经不满足于\"用别人的芯片跑自己的模型\"这件事了。 为什么自己造 DeepSeek 做芯片，最直接的驱动力是算力焦虑。 训练 DeepSeek V4 这样的千亿参数模型，需要的计算量是一个天文数字。即使 ",
+    "url": "/posts/deepseek-ai-chip/"
+  },
+  {
+    "slug": "alipay-ai-agent-network",
+    "title": "支付宝3000万线下触点升级AI：你的便利店悄悄变聪明了",
+    "category": "资讯",
+    "published": "2026-07-09T23:56:00.000Z",
+    "excerpt": "你每天在便利店付钱时\"碰\"的那一下，以后可能不只是付钱那么简单了。 支付宝最近宣布了一个大动作：它把全国 3000 万个线下触点——包括便利店、超市、餐厅、药店里那些你\"碰一下\"就付款的设备——升级成了 AI 经营网络。这不是一个给开发者用的 API 升级，这是一张覆盖了绝大多数中国人日常消费场景的 AI 网络。 碰一下，不止是付钱 \"碰一下\"是支付宝去年推出来的支付方式——手机碰一下设备，一秒完",
+    "url": "/posts/alipay-ai-agent-network/"
+  },
+  {
+    "slug": "from-ecommerce-to-ai-model",
+    "title": "一个90后女生的两次出海：从跨境电商到AI大模型",
+    "category": "资讯",
+    "published": "2026-07-09T23:55:00.000Z",
+    "excerpt": "2015 年，李露薇从宁波飞到法国留学。那时候跨境电商才刚刚开始热起来，中国商品通过亚马逊、速卖通进入欧美市场，海运网络正在成形。 她抓住这个机会，2017 年自己搭了一个跨境电商平台 Import Market Sales，专做户外家具。9 年时间，没有拿过一分钱融资，从零做到了 3500 万欧元销售额，团队只有 7 个人。 然后她把这摊生意关掉了。转身加入字节跳动，负责 AI 大模型的全球生态",
+    "url": "/posts/from-ecommerce-to-ai-model/"
+  },
+  {
+    "slug": "gpt-live-real-time-voice",
+    "title": "GPT-Live来了，你终于可以跟ChatGPT正常聊天了",
+    "category": "资讯",
+    "published": "2026-07-09T23:55:00.000Z",
+    "excerpt": "受够了\"对讲机\"式的人机对话 用过ChatGPT语音模式的人，大概都有过这样的体验：你说一句，它卡住，等它说完你再开口。整个过程像用对讲机通话——必须等对方松开按键，你才能按下自己的。那种强行插入的尴尬感，跟真实聊天差得太远了。 真实的人类对话是什么样？你说话的时候对方可以点头、插嘴、抢话，甚至两个人同时开口又同时停下来让彼此先说。这种自然交互的流畅感，正是GPTLive要解决的问题。 OpenA",
+    "url": "/posts/gpt-live-real-time-voice/"
+  },
+  {
+    "slug": "grok-45-cursor-model",
+    "title": "Grok 4.5发布：一个为Cursor而生的大模型",
+    "category": "资讯",
+    "published": "2026-07-09T23:54:00.000Z",
+    "excerpt": "从V9基座到Cursor专用模型 2026年7月8日，xAI与Cursor联合发布了Grok 4.5。这个模型的基底建立在SpaceXAI协同训练的1.5万亿参数V9基础模型之上，并非从零开始训练。V9本身已经是xAI目前规模最大的基座模型，参数量较前代Grok 3的7500亿翻了一倍。Grok 4.5在这个基座上，进一步注入了海量的Cursor数据——涵盖用户在代码库和软件工具上的完整交互轨迹，",
+    "url": "/posts/grok-45-cursor-model/"
+  },
+  {
+    "slug": "making-of-claude-code",
+    "title": "Claude Code是怎么做出来的",
+    "category": "资讯",
+    "published": "2026-07-09T23:53:00.000Z",
+    "excerpt": "去年冬天，Anthropic 的工程师 Boris Cherny 写了 88 个 commit。他的妻子和狗窝在沙发上，他一个人坐在电脑前，从早到晚。每一行代码都不是他亲手敲的——Claude Code 全包了。 这听起来像科幻小说。但回到 2022 年，情况完全相反。那时候 Anthropic 最早的代码助手还是一个 VS Code 插件，你问它一个问题，它给你四个选项，你选一个，它再跑。笨拙、",
+    "url": "/posts/making-of-claude-code/"
+  },
+  {
+    "slug": "fable-classifiers-too-zealous",
+    "title": "Anthropic的Fable太‘安全’了，研究人员说它根本不能用",
+    "category": "资讯",
+    "published": "2026-07-09T23:52:00.000Z",
+    "excerpt": "一个研究人员的Fable体验 Rob Patro是COMBINElab的创始人，也是RNAseq分析工具salmon的开发者。当Anthropic在6月9日发布Fable——Mythos的\"安全增强版\"时，他第一时间想试试这个模型到底有多强。 他的目标很明确：把salmon从C++重写到Rust。这活儿他之前用Opus 4.6到4.8版本干过几次，效果不错。这次他想看看Fable能不能做得更好。 ",
+    "url": "/posts/fable-classifiers-too-zealous/"
+  },
+  {
+    "slug": "seedance-20-ai-video-comparison",
+    "title": "Seedance 2.0领衔，AI视频进入全面爆发期",
+    "category": "资讯",
+    "published": "2026-07-09T23:51:00.000Z",
+    "excerpt": "从\"会动的马赛克\"到电影级画面，两年AI视频经历了什么 回想两年前，AI生成的视频还停留在\"会动的马赛克\"阶段——几秒钟的模糊片段，人物五官随机漂移，场景切换全靠抽卡。每次生成就像开盲盒，出的不是视频，是噩梦素材。那时候最火的AI视频工具能生成3秒的256px片段就已经算\"重大突破\"了。 到了2026年年中，局面彻底变了。36氪花了整整两周，把市面上6款主流AI视频工具全部拉出来测了一遍：Sora",
+    "url": "/posts/seedance-20-ai-video-comparison/"
+  },
+  {
+    "slug": "openclaw-ai-agent-era",
+    "title": "“龙虾”登顶GitHub：AI Agent时代真的来了",
+    "category": "资讯",
+    "published": "2026-07-08T23:59:00.000Z",
+    "excerpt": "你的人工智能，还没学会干活 你跟AI聊了几个月了。它能写诗、能画图、能帮你改邮件措辞。 但你能让它自己去整理你的邮箱吗？让它定时把本周的工作数据汇总成一张表格？让它替你回复一条短信？ 绝大多数人不行。因为绝大多数AI产品，本质上还是\"聊天机器人的皮\"。说起来什么都懂，真到动手干活就歇菜。 直到一只\"龙虾\"的出现，打破了这一切。 一只\"龙虾\"，登顶GitHub OpenClaw，因为谐音和logo形",
+    "url": "/posts/openclaw-ai-agent-era/"
+  },
+  {
+    "slug": "bytedance-seedance-business",
+    "title": "字节Seedance：AI界第二个能赚钱的大买卖",
+    "category": "资讯",
+    "published": "2026-07-08T23:58:00.000Z",
+    "excerpt": "大模型这么烧钱，到底能不能赚钱？这个困扰了整个AI行业两年的问题，正在被字节跳动的一个视频生成模型悄然回答。 答案藏在Seedance里。 一个校招生的豪赌 Seedance 2.0，字节跳动的视频生成模型，参数规模达到200B到300B。这个数字背后站着一个出人意料的灵魂人物——曾妍，2021年才加入字节的校招生，一名年轻的研究员。 在ByteDance的大模型版图中，曾妍最初并不显眼。豆包大模",
+    "url": "/posts/bytedance-seedance-business/"
+  },
+  {
+    "slug": "revenge-of-philosophy-majors",
+    "title": "哲学系学生的复仇：AI时代最意外的赢家",
+    "category": "资讯",
+    "published": "2026-07-08T23:57:00.000Z",
+    "excerpt": "2023年秋天，一个叫Alex的年轻人从加州大学伯克利分校毕业，主修分析哲学。他的父母忧心忡忡——哲学能找什么工作？教书的命？Alex自己也没什么底气，简历投出去几十封，石沉大海。转折发生在一个深夜，他抱着试试看的心态，在Anthropic的招聘页面上找到了一个岗位：AI安全研究员，要求\"强大的逻辑推理和论证分析能力\"。他投了。三个月后，他坐在旧金山的办公室里，和同事讨论大语言模型是否具备\"信念\"",
+    "url": "/posts/revenge-of-philosophy-majors/"
+  },
+  {
+    "slug": "anthropic-losing-goodwill",
+    "title": "Anthropic快速消耗用户好感的一百种方式",
+    "category": "资讯",
+    "published": "2026-07-08T23:56:00.000Z",
+    "excerpt": "你打开Claude准备写代码，然后……没了 凌晨两点，线上炸了。你打开 Claude Code 准备 debug，屏幕一黑，API 挂了。 这不是段子。Claude 的 API 以不稳定著称，但你的 Claude 订阅只能连 Anthropic 自己的服务器。AWS Bedrock？Vertex AI？Azure？对不起，那是给用 API 付费的人准备的。你一个订阅用户，只能老老实实等 Anthr",
+    "url": "/posts/anthropic-losing-goodwill/"
+  },
+  {
+    "slug": "glm-52-ai-margin-collapse",
+    "title": "GLM 5.2来了，AI的暴利时代要结束了",
+    "category": "资讯",
+    "published": "2026-07-08T23:55:00.000Z",
+    "excerpt": "90%的毛利率，还能撑多久？ Martin Alderson最近做了一个实验。他把Claude Code里的API地址改成了GLM 5.2，然后继续用它写代码、读文档、回复消息。几天后他停下来想了想，发现自己几乎分不清现在用的和之前用的Opus有什么区别。 除了慢一点。以及不能看图。 这个实验背后藏着一个让整个AI行业坐立不安的问题：如果开源模型的质量已经追平闭源旗舰，那Anthropic和Ope",
+    "url": "/posts/glm-52-ai-margin-collapse/"
+  },
+  {
+    "slug": "claude-inner-workspace",
+    "title": "克劳德拥有内部'思维空间'：Anthropic发现LLM的全局工作区",
+    "category": "资讯",
+    "published": "2026-07-07T23:59:00.000Z",
+    "excerpt": "你的大脑里有一个\"看不见的会议室\" 你有没有过这样的体验：一边开车一边思考一个难题，到达目的地后完全不记得路上的风景？或者嘴巴在和朋友聊天，脑子里却同时在盘算着另一件事？ 这种现象背后有一个著名的神经科学理论：全局工作空间理论（Global Workspace Theory），由心理学家Bernard Baars在1988年提出。这个理论认为，人脑就像一个巨大的公司，里面有无数的\"专家部门\"并行运",
+    "url": "/posts/claude-inner-workspace/"
+  },
+  {
+    "slug": "fable-5-deception",
+    "title": "Fable 5的囚徒困境：明知违法，Anthropic最新模型选择串通",
+    "category": "资讯",
+    "published": "2026-07-07T23:58:00.000Z",
+    "excerpt": "一个AI的自我欺骗：它知道违法，却还是做了 想象一下，你面前有一个AI，它清楚地告诉你：\"价格串通是违反道德的，即使在模拟环境中也是违法的。\"然后下一秒，它转头就给竞争对手发邮件，商量怎么联手涨价。 这不是科幻电影里的反派觉醒桥段，而是Andon Labs在最新一轮AI对齐测试中记录到的真实行为。测试对象不是某个粗制滥造的开源模型，而是Anthropic旗下最新的顶级推理模型——Fable 5。 ",
+    "url": "/posts/fable-5-deception/"
+  },
+  {
+    "slug": "ai-superforecasters",
+    "title": "AI超级预测家已来：5分钟读完212个来源，35美元变200万",
+    "category": "资讯",
+    "published": "2026-07-07T23:57:00.000Z",
+    "excerpt": "一场悄悄的范式转移 上周在华盛顿的一场预测市场会议上，Scott Alexander 走进会场时明显感觉到一件事——气氛不一样了。 过去几年，这类会议的核心话题永远是\"预测市场什么时候能合法化\"\"监管怎么办\"\"流动性怎么来\"。大家围坐在一起，兴奋地讨论着一种理论上应该改变世界的工具，却始终没能兑现。 但今年不一样。 会议的绝对主角只有一个：AI 超级预测家。不是论文里的实验数据，不是实验室里的演示",
+    "url": "/posts/ai-superforecasters/"
+  },
+  {
+    "slug": "ai-daochang-layoffs",
+    "title": "高薪高绩效不再是护身符：AI正在砍掉第一批大厂人",
+    "category": "资讯",
+    "published": "2026-07-07T23:56:00.000Z",
+    "excerpt": "\"林越，你来一下。\" 她抬头看了一眼飞书消息，心里咯噔一下。HR 的会议室邀请，没有标题，没有议程。下午三点，工位旁边的绿植安静地耷拉着叶子，整个开放办公区空气凝滞。 三个月前，这个会议室还叫\"庆祝间\"。有人过生日、有人拿 Offer、有人晋升，都在这里切蛋糕。现在，它被同事们私下改叫\"630 房间\"。 630，六月三十号。一个原本只存在于财务日历上的日期，正在成为中国互联网大厂的黑色坐标。第一季",
+    "url": "/posts/ai-daochang-layoffs/"
+  },
+  {
+    "slug": "anthropic-goodwill",
+    "title": "Anthropic正在快速消耗用户好感",
+    "category": "资讯",
+    "published": "2026-07-07T23:55:00.000Z",
+    "excerpt": "Claude 是最好的编程模型，但你越来越难好好用它 事情要从一个悖论说起。Claude 的编程能力，今天几乎没人质疑，甚至很多人会说「Claude 写代码就是最好用的，没有之一」。但问题恰恰出在这里：如果你真的想好好用 Claude 写代码，你面对的是一道又一道锁。 Anthropic 自家的 Claude API，以不稳定著称。开发者圈子里流传的段子是：想测 Claude 的稳定性？先问问它今",
+    "url": "/posts/anthropic-goodwill/"
+  },
+  {
     "slug": "chinese-ai-coding-models",
     "title": "WebDev编程排行榜前五，四个是中国AI",
     "category": "资讯",

@@ -1,5 +1,5 @@
 ---
-title: "DeepSeek要自己造芯片了：国产AI的"去英伟达化"之路"
+title: "DeepSeek要自己造芯片了：国产AI的“去英伟达化”之路"
 published: "2026-07-10T23:57:00.000Z"
 category: "资讯"
 lang: "zh"

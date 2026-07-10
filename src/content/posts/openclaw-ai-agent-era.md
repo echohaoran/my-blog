@@ -1,5 +1,5 @@
 ---
-title: ""龙虾"登顶GitHub：AI Agent时代真的来了"
+title: "“龙虾”登顶GitHub：AI Agent时代真的来了"
 published: "2026-07-08T23:59:00.000Z"
 category: "资讯"
 lang: "zh"

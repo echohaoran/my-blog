@@ -72,6 +72,7 @@ export default defineConfig({
     integrations: [react(), icon({}), expressiveCode({
         themes: ["github-dark"],
         useVariableFonts: true,
+        langs: ["bash", "css", "html", "json", "markdown", "toml", "yaml", "diff", "dockerfile", "nginx", "python", "javascript", "typescript", "tsx", "jsx", "shellsession", "terminal", "output", "cron", "sql", "ini", "powershell"],
         plugins: [
             pluginCollapsibleSections(),
             pluginLineNumbers(),
