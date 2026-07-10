@@ -71,6 +71,45 @@ function getCatDesc(name: string): string {
 			</div>
 		</section>
 
+		<!-- 最新文章 Section -->
+		<section class="px-6 py-20" style="order: -1;">
+			<div class="max-w-4xl mx-auto">
+				<div class="flex items-center justify-between mb-12">
+					<div>
+						<h2 class="text-3xl font-bold tracking-tight text-neutral-900 dark:text-white">最新文章</h2>
+						<p class="mt-2 text-neutral-500 dark:text-neutral-400">最近更新的内容</p>
+					</div>
+					<a href="/blog/" class="text-sm font-medium text-neutral-600 hover:text-neutral-900 dark:text-neutral-400 dark:hover:text-white transition-colors">
+						查看全部 →
+					</a>
+				</div>
+				<div class="space-y-6">
+					{latestPosts.map(post => (
+						<article class="group">
+							<a href={`/posts/${post.slug}/`} class="block">
+								<div class="flex flex-col gap-1">
+									<div class="flex items-center gap-2 text-sm text-neutral-400 dark:text-neutral-500">
+										<time datetime={post.data.published.toISOString().split('T')[0]}>
+											{post.data.published.toLocaleDateString('zh-CN', { year: 'numeric', month: '2-digit', day: '2-digit' })}
+										</time>
+										{post.data.category && (
+											<>
+												<span class="text-neutral-300 dark:text-neutral-600">/</span>
+												<span class="text-neutral-500 dark:text-neutral-400">{post.data.category}</span>
+											</>
+										)}
+									</div>
+									<h3 class="text-lg font-medium text-neutral-700 dark:text-neutral-300 group-hover:text-neutral-900 dark:group-hover:text-white transition-colors">
+										{post.data.title}
+									</h3>
+								</div>
+							</a>
+						</article>
+					))}
+				</div>
+			</div>
+		</section>
+
 		<!-- 文章分类 Section -->
 		<section class="px-6 pb-20">
 			<div class="max-w-6xl mx-auto">
@@ -188,46 +227,7 @@ function getCatDesc(name: string): string {
 						</a>
 					</div>
 				</div>
-			</section>
-
-			<!-- 最新文章 Section -->
-		<section class="px-6 py-20">
-			<div class="max-w-4xl mx-auto">
-				<div class="flex items-center justify-between mb-12">
-					<div>
-						<h2 class="text-3xl font-bold tracking-tight text-neutral-900 dark:text-white">最新文章</h2>
-						<p class="mt-2 text-neutral-500 dark:text-neutral-400">最近更新的内容</p>
-					</div>
-					<a href="/blog/" class="text-sm font-medium text-neutral-600 hover:text-neutral-900 dark:text-neutral-400 dark:hover:text-white transition-colors">
-						查看全部 →
-					</a>
-				</div>
-				<div class="space-y-6">
-					{latestPosts.map(post => (
-						<article class="group">
-							<a href={`/posts/${post.slug}/`} class="block">
-								<div class="flex flex-col gap-1">
-									<div class="flex items-center gap-2 text-sm text-neutral-400 dark:text-neutral-500">
-										<time datetime={post.data.published.toISOString().split('T')[0]}>
-											{post.data.published.toLocaleDateString('zh-CN', { year: 'numeric', month: '2-digit', day: '2-digit' })}
-										</time>
-										{post.data.category && (
-											<>
-												<span class="text-neutral-300 dark:text-neutral-600">/</span>
-												<span class="text-neutral-500 dark:text-neutral-400">{post.data.category}</span>
-											</>
-										)}
-									</div>
-									<h3 class="text-lg font-medium text-neutral-700 dark:text-neutral-300 group-hover:text-neutral-900 dark:group-hover:text-white transition-colors">
-										{post.data.title}
-									</h3>
-								</div>
-							</a>
-						</article>
-					))}
-				</div>
-			</div>
-		</section>
+</section>
 
 		<!-- CTA Section -->
 		<section class="px-6 pb-24">
