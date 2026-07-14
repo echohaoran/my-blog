@@ -206,27 +206,105 @@ const enableComments = siteYaml.features.comments
 				<PostHog />
 			</main>
 
-			<Footer />
+				<Footer />
 
-<script is:inline>
-				// ===== Copy button for code blocks =====
-				document.addEventListener('click', function(e) {
-					var btn = e.target.closest('.copy-btn');
-					if (!btn) return;
-					var codeBlock = btn.closest('.expressive-code');
-					if (!codeBlock) return;
-					var codeElement = codeBlock.querySelector('code');
-					if (!codeElement) return;
-					var text = codeElement.innerText;
-					navigator.clipboard.writeText(text).then(function() {
-						btn.classList.add('success');
-						btn.querySelector('.rhine-copy-text') && (btn.querySelector('.rhine-copy-text').textContent = 'COPIED!');
-						setTimeout(function() {
-							btn.classList.remove('success');
-							btn.querySelector('.rhine-copy-text') && (btn.querySelector('.rhine-copy-text').textContent = 'COPY');
-						}, 2000);
+			<!-- Copy Toast -->
+			<div id="copy-toast" class="fixed bottom-6 right-6 z-[9999] bg-neutral-900 dark:bg-white text-white dark:text-neutral-900 px-4 py-2.5 rounded-xl shadow-lg select-none" style="opacity: 0; transform: translateY(8px); transition: opacity 0.3s ease, transform 0.3s ease; pointer-events: none;">
+				<div class="toast-title text-sm font-semibold">Copied</div>
+				<div class="toast-sub text-xs opacity-70">Copied to clipboard</div>
+			</div>
+
+	<script is:inline>
+					// ===== Copy button for code blocks =====
+					document.addEventListener('click', function(e) {
+						var btn = e.target.closest('.copy-btn');
+						if (!btn) return;
+						var codeBlock = btn.closest('.expressive-code');
+						if (!codeBlock) return;
+						var codeElement = codeBlock.querySelector('code');
+						if (!codeElement) return;
+						var text = codeElement.innerText;
+						navigator.clipboard.writeText(text).then(function() {
+							btn.classList.add('success');
+							btn.querySelector('.rhine-copy-text') && (btn.querySelector('.rhine-copy-text').textContent = 'COPIED!');
+							setTimeout(function() {
+								btn.classList.remove('success');
+								btn.querySelector('.rhine-copy-text') && (btn.querySelector('.rhine-copy-text').textContent = 'COPY');
+							}, 2000);
+						});
 					});
-				});
+
+						// ===== Title & Content copy buttons (event delegation) =====
+						document.addEventListener('click', function(e) {
+							var titleBtn = e.target.closest('.title-copy-btn');
+							if (titleBtn) {
+								var title = document.querySelector('article h1');
+								if (title) {
+									copyWithToast(title.innerText, '标题已复制');
+								}
+								return;
+							}
+							var contentBtn = e.target.closest('.content-copy-btn');
+							if (contentBtn) {
+								var contentEl = document.querySelector('.prose.custom-md.max-w-none');
+								if (contentEl) {
+									var clone = contentEl.cloneNode(true);
+									// Remove anchor link icons for clean paste
+									var anchors = clone.querySelectorAll('a.anchor');
+									anchors.forEach(function(a) { a.remove(); });
+									// Remove any stray copy buttons inside
+									var strayBtns = clone.querySelectorAll('.content-copy-btn, .title-copy-btn, .copy-btn');
+									strayBtns.forEach(function(b) { b.remove(); });
+									var html = clone.innerHTML;
+									var text = clone.innerText;
+									copyRichWithToast(html, text, '全文已复制');
+								}
+								return;
+							}
+						});
+
+						function copyWithToast(text, label) {
+							navigator.clipboard.writeText(text).then(function() {
+								showToast(label);
+							})['catch'](function() {});
+						}
+
+						function copyRichWithToast(html, text, label) {
+							try {
+								var item = new ClipboardItem({
+									'text/html': new Blob([html], {type: 'text/html'}),
+									'text/plain': new Blob([text], {type: 'text/plain'})
+								});
+								navigator.clipboard.write([item]).then(function() {
+									showToast(label);
+								})['catch'](function() {
+									// Fallback to plain text if ClipboardItem not supported
+									navigator.clipboard.writeText(text).then(function() {
+										showToast(label);
+									})['catch'](function() {});
+								});
+							} catch(e) {
+								// Fallback for browsers that don't support ClipboardItem
+								navigator.clipboard.writeText(text).then(function() {
+									showToast(label);
+								})['catch'](function() {});
+							}
+						}
+
+						function showToast(label) {
+							var toast = document.getElementById('copy-toast');
+							if (!toast) return;
+							var titleEl = toast.querySelector('.toast-title');
+							var subEl = toast.querySelector('.toast-sub');
+							if (titleEl) titleEl.textContent = label;
+							if (subEl) subEl.textContent = '已复制到剪贴板';
+							toast.style.opacity = '1';
+							toast.style.transform = 'translateY(0)';
+							setTimeout(function() {
+								toast.style.opacity = '0';
+								toast.style.transform = 'translateY(8px)';
+							}, 2000);
+						}
 
 				// ===== Theme toggle (event delegation - survives view transitions) =====
 				document.addEventListener('click', function(e) {

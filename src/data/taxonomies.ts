@@ -62,7 +62,7 @@ export const tags: TaxonomyItem[] = [
 export const categories: TaxonomyItem[] = [
   {
     "name": "资讯",
-    "count": 246
+    "count": 265
   },
   {
     "name": "Linux命令系列",
