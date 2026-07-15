@@ -4,7 +4,7 @@ published: "2026-07-15T09:00:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260715_4.png"
+image: "https://image.echohaoran.top/my-blog/07-15_cover_4_claude.png"
 tags:
   - "Claude"
   - "Anthropic"
