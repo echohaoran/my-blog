@@ -1,4 +1,5 @@
 ---
+image: "https://image.echohaoran.top/my-blog/cover_20260716_5.png"
 title: xAI 开源 Grok Build：一个用 Rust 打造的终端 AI 编码代理
 published: 2026-07-16T00:00:00.000Z
 category: 资讯

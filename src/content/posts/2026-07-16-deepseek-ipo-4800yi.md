@@ -1,4 +1,5 @@
 ---
+image: "https://image.echohaoran.top/my-blog/cover_20260716_2.png"
 title: "DeepSeek冲刺A股：4800亿估值背后的野心与赌注"
 published: 2026-07-16T00:00:00.000Z
 category: 资讯

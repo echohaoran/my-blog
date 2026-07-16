@@ -1,4 +1,5 @@
 ---
+image: "https://image.echohaoran.top/my-blog/cover_20260716_4.png"
 title: 字节跳动入局物理AI：从无人物流到自动驾驶的隐秘布局
 published: 2026-07-16T00:00:00.000Z
 category: 资讯

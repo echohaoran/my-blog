@@ -1,4 +1,5 @@
 ---
+image: "https://image.echohaoran.top/my-blog/cover_20260716_1.png"
 title: "国行苹果AI终过备案，阿里千问成幕后底座"
 published: 2026-07-16T00:00:00.000Z
 category: 资讯
