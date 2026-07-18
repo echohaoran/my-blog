@@ -255,6 +255,14 @@ const enableComments = siteYaml.features.comments
 									// Remove any stray copy buttons inside
 									var strayBtns = clone.querySelectorAll('.content-copy-btn, .title-copy-btn, .copy-btn');
 									strayBtns.forEach(function(b) { b.remove(); });
+									// Convert relative image paths to absolute URLs for clipboard
+									var images = clone.querySelectorAll('img');
+									images.forEach(function(img) {
+										var src = img.getAttribute('src');
+										if (src && src.startsWith('/')) {
+											img.setAttribute('src', window.location.origin + src);
+										}
+									});
 									var html = clone.innerHTML;
 									var text = clone.innerText;
 									copyRichWithToast(html, text, '全文已复制');
