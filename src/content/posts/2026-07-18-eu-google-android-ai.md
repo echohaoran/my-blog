@@ -15,7 +15,7 @@ tags:
 
 ## 一场监管风暴席卷Android生态
 
-![illustration](https://image.echohaoran.top/my-blog/illus_20260718_eu-google-android-ai_1.png)
+![illustration](https://image.echohaoran.top/my-blog/illus_20260718_1_1.png)
 
 
 布鲁塞尔的官员们终于亮出了底牌。欧盟正式要求谷歌向竞争对手开放Android系统的核心功能,包括麦克风、摄像头、屏幕以及其他系统级接口。这一决定基于《数字市场法》(DMA),被多方媒体评为该法案实施以来最具分量的执法行动之一。
@@ -23,7 +23,7 @@ tags:
 ChatGPT、Claude等第三方AI助手将获得与Gemini完全相同的系统级访问权限。这意味着未来在Android手机上,用户可以自由选择默认AI助手,而不再被谷歌自家产品锁定。谷歌还必须在2027年前向竞争对手开放搜索数据共享。
 
 
-![illustration](https://image.echohaoran.top/my-blog/illus_20260718_eu-google-android-ai_2.png)
+![illustration](https://image.echohaoran.top/my-blog/illus_20260718_1_2.png)
 
 The Verge、Reuters、CNET、纽约时报均在7月18日独立报道了这一消息。欧盟的这一裁决,标志着移动操作系统竞争格局即将发生根本性转变。
 
@@ -31,7 +31,7 @@ The Verge、Reuters、CNET、纽约时报均在7月18日独立报道了这一消
 
 谷歌并非束手就擒。过去数年间,这家科技巨头一直在与欧盟的监管要求进行博弈。谷歌方面的核心论据是:开放系统级接口可能损害用户安全和隐私保护。毕竟,麦克风和摄像头属于最敏感的硬件资源,一旦被第三方应用滥用,后果不堪设想。
 
-![illustration](https://image.echohaoran.top/my-blog/illus_20260718_eu-google-android-ai_3.png)
+![illustration](https://image.echohaoran.top/my-blog/illus_20260718_1_3.png)
 
 
 但欧盟的立场十分明确。DMA将谷歌、苹果等大型平台认定为"守门人",要求它们不得利用平台优势排挤竞争对手。在AI时代,操作系统层面的垄断尤其危险,因为它直接决定了用户能用哪个AI助手、能获得什么样的服务。

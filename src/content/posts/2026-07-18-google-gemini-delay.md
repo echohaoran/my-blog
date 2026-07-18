@@ -14,7 +14,7 @@ tags:
 
 ## 又一次跳票，硅谷最尴尬的AI模型
 
-![illustration](https://image.echohaoran.top/my-blog/illus_20260718_google-gemini-delay_1.png)
+![illustration](https://image.echohaoran.top/my-blog/illus_20260718_3_1.png)
 
 
 七月十七日，本该是Google向世界展示Gemini 3.5 Pro的日子。然而就在发布前几个小时，内部一纸通知让一切戛然而止。Bloomberg率先爆出消息：这款被寄予厚望的模型再次推迟。原因是编码性能未达到内部设定的基准线，工程师们反复测试后给出的结论是"还不够好"。
@@ -22,7 +22,7 @@ tags:
 这已经不是第一次了。从最初的发布窗口算起，Gemini 3.5 Pro已经第三次错过deadline。每一次推迟都伴随着内部团队的焦虑，前两次的延迟甚至引发了团队内部的摩擦和工程师的不满情绪。
 
 
-![illustration](https://image.echohaoran.top/my-blog/illus_20260718_google-gemini-delay_2.png)
+![illustration](https://image.echohaoran.top/my-blog/illus_20260718_3_2.png)
 
 当天，OpenAI的GPT-5.6如约上线，在代码生成和逻辑推理方面展示了令人印象深刻的表现。一边是新模型高调亮相，一边是老对手反复跳槽。市场的对比来得如此直白，甚至不需要任何评论。
 
@@ -30,7 +30,7 @@ tags:
 
 消息传出后，Alphabet股价应声下跌。市场数据显示，这家科技巨头的市值在短短几个小时内蒸发了大约两千亿美元。虽然Alphabet的广告业务依然稳固，但投资者对AI赛道的信心显然在动摇。
 
-![illustration](https://image.echohaoran.top/my-blog/illus_20260718_google-gemini-delay_3.png)
+![illustration](https://image.echohaoran.top/my-blog/illus_20260718_3_3.png)
 
 
 华尔街的担忧并非空穴来风。在过去两年里，Google在大模型竞赛中的表现屡屡让人失望。从Gemini初代的图片生成争议，到如今3.5版本的反复推迟，每一次失误都在消耗着市场对这家搜索巨头AI能力的信任。

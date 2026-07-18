@@ -15,7 +15,7 @@ tags:
 
 ## 一笔可能改写AI格局的交易
 
-![illustration](https://image.echohaoran.top/my-blog/illus_20260718_meta-anthropic-compute_1.png)
+![illustration](https://image.echohaoran.top/my-blog/illus_20260718_4_1.png)
 
 
 纽约时报在7月18日率先披露,Meta正在与Anthropic就一项高达100亿美元的AI算力租赁协议进行谈判。这将是AI基础设施领域有史以来最大的交易之一。Anthropic计划租用Meta旗下庞大AI基础设施的一部分,用于模型训练和推理服务。
@@ -23,7 +23,7 @@ tags:
 这个消息并非孤证。路透社、CNDC、CNN均在同一天独立确认了这一谈判的存在。多家媒体交叉验证表明,这笔交易已经进入了实质性讨论阶段,双方正在就具体的算力规模和租期条款进行磋商。
 
 
-![illustration](https://image.echohaoran.top/my-blog/illus_20260718_meta-anthropic-compute_2.png)
+![illustration](https://image.echohaoran.top/my-blog/illus_20260718_4_2.png)
 
 对于Meta而言,这笔交易意味着其过去数年斥巨资建设的AI数据中心终于找到了商业化的出口。扎克伯格曾承诺投入数百亿美元用于AI基础设施建设,而现在这些投资正在以另一种方式产生回报。
 
@@ -31,7 +31,7 @@ tags:
 
 Meta在AI算力基础设施上的投入堪称疯狂。过去两年间,这家社交媒体巨头在全球范围内疯狂扩建数据中心,采购了数以万计的H100和B200 GPU。这些算力资源最初完全服务于Meta自家的Llama系列模型训练和社交媒体推荐系统。
 
-![illustration](https://image.echohaoran.top/my-blog/illus_20260718_meta-anthropic-compute_3.png)
+![illustration](https://image.echohaoran.top/my-blog/illus_20260718_4_3.png)
 
 
 但Meta的AI基础设施规模已经远超自身需求。将闲置算力出租给其他AI公司,不仅能回收部分建设成本,还能将Meta打造为AI行业的"水电煤"供应商。这种商业模式的转变,标志着Meta从AI模型竞争者向AI基础设施提供商的身份迁移。
