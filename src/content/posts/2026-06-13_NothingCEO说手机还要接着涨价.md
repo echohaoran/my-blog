@@ -4,7 +4,7 @@ published: "2026-06-13T23:35:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/illustrations-20260613/nothing-price-01.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illustrations-20260613/nothing-price-01.png"
 tags:
   - "News"
 ---
@@ -19,7 +19,7 @@ Nothing的CEO裴宇（Carl Pei）在接受The Verge采访时直言不讳：手�
 
 裴宇举了一个很具体的例子：几年前，6GB内存还是旗舰机的标准配置；现在起步就是12GB，甚至16GB。内存翻了两倍，价格当然不可能原地踏步。再加上256G存储已成起步容量，这些零部件的成本单独看不多，加起来就是一笔可观的数字。
 
-![元器件堆叠成本攀升](https://image.echohaoran.top/my-blog/illustrations-20260613/nothing-price-02.png)
+![元器件堆叠成本攀升](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illustrations-20260613/nothing-price-02.png)
 
 ## 不是单个厂家的选择
 
@@ -37,6 +37,6 @@ Nothing的CEO裴宇（Carl Pei）在接受The Verge采访时直言不讳：手�
 
 手机市场正在经历一次温和的分层：向上是越来越贵的旗舰，向下是越来越能打的中端。
 
-![旗舰与中端的分岔路](https://image.echohaoran.top/my-blog/illustrations-20260613/nothing-price-03.png)
+![旗舰与中端的分岔路](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illustrations-20260613/nothing-price-03.png)
 
 *来源：The Verge | Hacker News

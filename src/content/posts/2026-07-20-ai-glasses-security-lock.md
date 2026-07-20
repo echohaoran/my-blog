@@ -4,14 +4,14 @@ published: 2026-07-20T09:00:00.000Z
 category: 资讯
 lang: zh
 draft: false
-image: /images/2026-07-20/cover_20260720_3.png
+image: https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260720_3.png
 tags: [Meta, AI眼镜, 隐私, Ray-Ban]
 ---
 
 ## 裁判头顶的微型镜头，照亮了一场全民隐私恐慌
 
 
-![illustration](/images/2026-07-20/illus_20260720_3_1.png)
+![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illus_20260720_3_1.png)
 
 
 FIFA世界杯赛场上，主裁判头顶的微型摄像头让球迷们看得大呼过瘾，越位回放、犯规特写，每一个争议判罚都无所遁形。可当同样的微型镜头从赛场移到普通人的鼻梁上时，事情就变了味。
@@ -22,7 +22,7 @@ Meta旗下Ray-Ban Meta智能眼镜自上市以来，累计销量已突破900万�
 
 
 
-![illustration](/images/2026-07-20/illus_20260720_3_2.png)
+![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illus_20260720_3_2.png)
 
 ## 被钻掉的灯珠与被偷走的卧室画面
 
@@ -33,7 +33,7 @@ Meta旗下Ray-Ban Meta智能眼镜自上市以来，累计销量已突破900万�
 2026年3月，美国加利福尼亚州联邦法院正式受理了针对Meta的集体诉讼，指控其在智能眼镜的隐私保护设计和用户数据处理上存在严重过失。
 
 
-![illustration](/images/2026-07-20/illus_20260720_3_3.png)
+![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illus_20260720_3_3.png)
 
 
 ## 从纽约法院禁令到硬件级封锁

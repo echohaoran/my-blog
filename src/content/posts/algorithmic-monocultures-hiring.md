@@ -4,7 +4,7 @@ published: "2026-06-24T23:57:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260624_3.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260624_3.png"
 tags:
   - ""
 ---
@@ -15,7 +15,7 @@ tags:
 
 ## 340万人的同款面试官
 
-![](https://image.echohaoran.top/my-blog/xh_illust_20260624_algorithmic-hiring_9.png)
+![](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260624_algorithmic-hiring_9.png)
 
 斯坦福大学的研究团队做了一件前所未有的事。他们获取了来自同一家算法供应商的真实招聘数据，覆盖340万求职者、超过400万次申请，涉及156家雇主。这是迄今为止规模最大的算法招聘实证研究。
 
@@ -23,7 +23,7 @@ tags:
 
 ## 什么是算法单一栽培
 
-![](https://image.echohaoran.top/my-blog/xh_illust_20260624_algorithmic-hiring_10.png)
+![](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260624_algorithmic-hiring_10.png)
 
 研究提出了一个关键概念：算法单一栽培（Algorithmic Monoculture）。在农业领域，单一栽培指大面积种植同一个品种的作物，一旦有病虫害就会全军覆没。在招聘领域，当所有公司都向同一家AI服务商购买筛选工具时，同样的逻辑开始运作。
 
@@ -31,7 +31,7 @@ tags:
 
 ## 谁在被系统性地忽略
 
-![](https://image.echohaoran.top/my-blog/xh_illust_20260624_algorithmic-hiring_11.png)
+![](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260624_algorithmic-hiring_11.png)
 
 研究显示，如果按受推荐比例最高的群体标准来计算，仅亚裔求职者就有近29000份本应通过的申请被遗漏。约三成的黑人求职者至少申请过一个对他们不利的职位。但问题远比统计数字更尖锐。
 
@@ -39,7 +39,7 @@ tags:
 
 ## 我们能做什么
 
-![](https://image.echohaoran.top/my-blog/xh_illust_20260624_algorithmic-hiring_12.png)
+![](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260624_algorithmic-hiring_12.png)
 
 研究者建议，对算法招聘工具的审计应具体到每一个职位，而不能只看供应商的整体表现。一个对"软件工程师"岗位表现良好的模型，可能对"市场专员"岗位存在系统性偏差。同样，同一个模型对不同区域、不同学历层次的候选人也可能得出截然不同的结论。
 

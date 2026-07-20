@@ -4,14 +4,14 @@ published: "2026-06-27T23:57:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260627_2.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260627_2.png"
 tags:
   - "News"
 ---
 
 ## 6.99英镑买了个广告位
 
-![6.99英镑买了个广告位](https://image.echohaoran.top/my-blog/xh_illust_20260627_openai-ads-paid_1.png)
+![6.99英镑买了个广告位](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260627_openai-ads-paid_1.png)
 
 事情是这样开始的。
 
@@ -27,7 +27,7 @@ tags:
 
 ## "免广告"现在是付费特权了？
 
-![免广告现在是付费特权了](https://image.echohaoran.top/my-blog/xh_illust_20260627_openai-ads-paid_2.png)
+![免广告现在是付费特权了](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260627_openai-ads-paid_2.png)
 
 有人翻出了OpenAI的定价页面。
 
@@ -43,7 +43,7 @@ tags:
 
 ## 900万用户，50万在付钱，IPO在招手
 
-![900万用户50万在付钱IPO在招手](https://image.echohaoran.top/my-blog/xh_illust_20260627_openai-ads-paid_3.png)
+![900万用户50万在付钱IPO在招手](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260627_openai-ads-paid_3.png)
 
 OpenAI现在有9亿用户，其中5000万是付费用户。
 
@@ -59,7 +59,7 @@ OpenAI现在有9亿用户，其中5000万是付费用户。
 
 ## Anthropic在笑，用户在跑
 
-![Anthropic在笑用户在跑](https://image.echohaoran.top/my-blog/xh_illust_20260627_openai-ads-paid_4.png)
+![Anthropic在笑用户在跑](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260627_openai-ads-paid_4.png)
 
 有意思的是，Anthropic专门拍了个广告，嘲讽OpenAI在聊天里插广告。
 

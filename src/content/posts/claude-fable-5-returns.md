@@ -4,14 +4,14 @@ published: "2026-07-02T23:57:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260702_3.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260702_3.png"
 tags:
   - "News"
 ---
 
 ## 一张"归来"的公告，等了太久
 
-![一张"归来"的公告，等了太久](https://image.echohaoran.top/my-blog/xh_illust_20260702_claude-fable-5-returns_sec0.png)
+![一张"归来"的公告，等了太久](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260702_claude-fable-5-returns_sec0.png)
 
 如果你在过去一段时间里一直用 Claude，应该记得 Fable 5 突然消失的那天。
 
@@ -25,7 +25,7 @@ tags:
 
 ## Fable 5 是什么？为什么大家这么惦记？
 
-![Fable 5 是什么？为什么大家这么惦记？](https://image.echohaoran.top/my-blog/xh_illust_20260702_claude-fable-5-returns_sec1.png)
+![Fable 5 是什么？为什么大家这么惦记？](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260702_claude-fable-5-returns_sec1.png)
 
 Fable 5 是 Anthropic 旗下最先进的推理模型之一。在它被限制之前，已经在多项编程和逻辑推理测试中交出了令人印象深刻的表现。
 
@@ -35,7 +35,7 @@ Fable 5 是 Anthropic 旗下最先进的推理模型之一。在它被限制之�
 
 ## 访问恢复了，但体验有没有变化？
 
-![访问恢复了，但体验有没有变化？](https://image.echohaoran.top/my-blog/xh_illust_20260702_claude-fable-5-returns_sec2.png)
+![访问恢复了，但体验有没有变化？](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260702_claude-fable-5-returns_sec2.png)
 
 根据官方公告，Fable 5 现在可以通过 **claude.ai** 和 **API** 正常使用。之前拥有访问权限的用户可以直接找回熟悉的体验。
 
@@ -47,7 +47,7 @@ TechCrunch 也在报道中提到，这次解禁是美国商务部调整出口管
 
 ## 小彩蛋与新的开始
 
-![小彩蛋与新的开始](https://image.echohaoran.top/my-blog/xh_illust_20260702_claude-fable-5-returns_sec3.png)
+![小彩蛋与新的开始](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260702_claude-fable-5-returns_sec3.png)
 
 那个 isfable5back.com 的页面，大概可以安心退役了。
 

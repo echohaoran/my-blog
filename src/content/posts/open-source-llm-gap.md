@@ -4,14 +4,14 @@ published: "2026-06-27T23:51:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260627_5.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260627_5.png"
 tags:
   - "News"
 ---
 
 ## 圣诞节前的倒计时：一个漂亮的预测
 
-![圣诞节前的倒计时](https://image.echohaoran.top/my-blog/xh_illust_20260627_open-source-llm_1.png)
+![圣诞节前的倒计时](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260627_open-source-llm_1.png)
 
 如果你只看一个基准——Artificial Analysis Intelligence Index——那么开源大语言模型与闭源之间的差距将在2026年12月3日归零。这个日期听起来像是一个完美的叙事节点：圣诞购物季之前，开源终于追上了闭源。图表上的两条曲线优雅地交汇，仿佛暗示着某种历史必然。自2024年中以来，这条差距线确实在稳步收窄，趋势清晰得令人信服。一个单一指标给出了一个漂亮的答案：快了，真的快了。
 
@@ -19,7 +19,7 @@ tags:
 
 ## 十八面镜子：当衡量本身成为发现
 
-![十八面镜子](https://image.echohaoran.top/my-blog/xh_illust_20260627_open-source-llm_2.png)
+![十八面镜子](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260627_open-source-llm_2.png)
 
 问题在于，衡量大语言模型质量这件事，本身就充满了陷阱。研究人员在18个不同的基准测试上持续追踪开源与闭源的差距，结果呈现出一幅远为复杂的图景。把这18条差距曲线叠在一起看，平均值是一条几乎水平的线，稳定在大约五个月的滞后——从2024年到今天，没有收窄，也没有扩大。那个朝着零冲刺的信号，只是一面镜子的反射。另外十七面镜子各自映照出不同的现实。
 
@@ -27,7 +27,7 @@ tags:
 
 ## 数学、推理与看不见的裂缝
 
-![数学推理与看不见的裂缝](https://image.echohaoran.top/my-blog/xh_illust_20260627_open-source-llm_3.png)
+![数学推理与看不见的裂缝](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260627_open-source-llm_3.png)
 
 但编码以外的故事截然不同。在数学推理、复杂逻辑、多步骤规划这些基准上，开源与闭源的差距不仅没有缩小，反而呈现温和扩大的趋势。这些领域不依赖于大量公开可用的训练数据和社区贡献的微调策略。它们更依赖核心算法突破、大规模算力投入，以及——不妨直说——那些还没有被充分复现的技术秘密。
 
@@ -35,7 +35,7 @@ tags:
 
 ## 技术的真相往往藏在追问里
 
-![技术的真相藏在追问里](https://image.echohaoran.top/my-blog/xh_illust_20260627_open-source-llm_4.png)
+![技术的真相藏在追问里](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260627_open-source-llm_4.png)
 
 单一基准给出确定性，多样基准给出复杂性。在AI领域，后者更接近真相。2026年底的那个"临界点"——如果只关注编码能力——或许真的会成为现实。但技术从来不是一条曲线就能概括的。当你说"开源追上了闭源"的时候，你需要先回答一个更难的问题：你说的"追上"是针对什么？编码、推理、知识广度，还是某种综合能力的加权平均？
 

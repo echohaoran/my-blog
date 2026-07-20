@@ -4,7 +4,7 @@ published: "2026-07-09T23:57:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260709_3.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260709_3.png"
 tags:
   - "News"
 ---
@@ -15,7 +15,7 @@ tags:
 
 ## 为什么自己造
 
-![插图](https://image.echohaoran.top/my-blog/xh_illust_20260709_chip_0.png)
+![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260709_chip_0.png)
 
 DeepSeek 做芯片，最直接的驱动力是算力焦虑。
 
@@ -27,7 +27,7 @@ DeepSeek 做芯片，最直接的驱动力是算力焦虑。
 
 ## 这条路上已经有人在走了
 
-![插图](https://image.echohaoran.top/my-blog/xh_illust_20260709_chip_1.png)
+![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260709_chip_1.png)
 
 DeepSeek 不是第一个走这条路的大模型公司。
 
@@ -37,7 +37,7 @@ DeepSeek 的特点是"轻":它不像百度或者华为那样有庞大的硬件�
 
 ## 芯片自研的真正意义
 
-![插图](https://image.echohaoran.top/my-blog/xh_illust_20260709_chip_2.png)
+![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260709_chip_2.png)
 
 这件事最值得关注的，不是 DeepSeek 能不能做成芯片。而是"从用芯片到造芯片"这个趋势本身。
 

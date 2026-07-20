@@ -9,7 +9,7 @@ tags:
 ---
 
 
-![cover](https://image.echohaoran.top/my-blog/cover_20260612_1.png)
+![cover](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260612_1.png)
 
 小米官宣开源 MiMo Code 的时候，很多人第一反应是"又来一个套壳"。但如果你点开它的 GitHub，看到 4.4k 星标和 334 个 fork，再翻翻它背后的东西，会发现这不是那种"宣布一下就没下文了"的项目。
 

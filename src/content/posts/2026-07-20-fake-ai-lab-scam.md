@@ -4,14 +4,14 @@ published: 2026-07-20T08:00:00.000Z
 category: 资讯
 lang: zh
 draft: false
-image: /images/2026-07-20/cover_20260720_4.png
+image: https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260720_4.png
 tags: [AI骗局, Basalt Labs, Monolith, 开源]
 ---
 
 ## 空降的"世界第一"：全网沸腾
 
 
-![illustration](/images/2026-07-20/illus_20260720_4_1.png)
+![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illus_20260720_4_1.png)
 
 
 7月18日，一个名为Basalt Labs的神秘AI实验室突然现身，发布了号称全球最强的开源大模型Monolith-1.0。数据炸裂：1.6万亿参数MoE架构，每token激活495亿参数；HLE工具辅助测试99.44%，GPQA Diamond 95.9%，MMLU-Pro 96.2%，AIME 2025超90%，每一项都碾压此前所有公开模型。
@@ -22,7 +22,7 @@ tags: [AI骗局, Basalt Labs, Monolith, 开源]
 
 
 
-![illustration](/images/2026-07-20/illus_20260720_4_2.png)
+![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illus_20260720_4_2.png)
 
 ## 第一道裂缝：Hugging Face上的诡异仓库
 
@@ -33,7 +33,7 @@ tags: [AI骗局, Basalt Labs, Monolith, 开源]
 真相已经呼之欲出：所谓的Monolith-1.0在线版，不过是一个套了DeepSeek API的壳。
 
 
-![illustration](/images/2026-07-20/illus_20260720_4_3.png)
+![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illus_20260720_4_3.png)
 
 
 ## 廉价GPU上的"全球最强"：一个人的骗局

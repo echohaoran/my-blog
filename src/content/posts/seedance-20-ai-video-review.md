@@ -4,7 +4,7 @@ published: "2026-07-09T23:58:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260709_2.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260709_2.png"
 tags:
   - "News"
 ---
@@ -15,7 +15,7 @@ tags:
 
 ## 从'能用'到'导演思维'
 
-![插图](https://image.echohaoran.top/my-blog/xh_illust_20260709_seedance_0.png)
+![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260709_seedance_0.png)
 
 Seedance 2.0 最大的突破，不是像素更多了或者帧率更高了，而是它开始有"导演思维"了。
 
@@ -27,7 +27,7 @@ Seedance 2.0 支持图、文、音、视四维输入。你可以传一段视频�
 
 ## 主体迁移：争议最大的功能
 
-![插图](https://image.echohaoran.top/my-blog/xh_illust_20260709_seedance_1.png)
+![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260709_seedance_1.png)
 
 Seedance 2.0 有个功能引起了不小的风波——主体迁移。简单说，你可以把自己的照片"迁移"到另一个视频里的角色身上，角色怎么做动作、怎么做表情，你都跟着做。
 
@@ -39,7 +39,7 @@ Seedance 2.0 有个功能引起了不小的风波——主体迁移。简单说�
 
 ## 国产工具的差异化路线
 
-![插图](https://image.echohaoran.top/my-blog/xh_illust_20260709_seedance_2.png)
+![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260709_seedance_2.png)
 
 Seedance 2.0 占据顶端，但其他国产工具也在自己的赛道上跑出了节奏。
 
@@ -49,7 +49,7 @@ Seedance 2.0 占据顶端，但其他国产工具也在自己的赛道上跑出�
 
 ## AI视频面临的新问题
 
-![插图](https://image.echohaoran.top/my-blog/xh_illust_20260709_seedance_3.png)
+![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260709_seedance_3.png)
 
 一个不太被提及但很重要的问题：算力消耗。Seedance 2.0 的效果这么好，代价是极其恐怖的算力需求。字节跳动自己都不得不在豆包等大流量入口上阉割功能——不是不想给你用，是真的撑不住。
 

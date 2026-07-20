@@ -4,7 +4,7 @@ published: "2026-07-16T04:45:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260716_2.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260716_2.png"
 tags:
   - "AI应用"
   - "字节"
@@ -18,7 +18,7 @@ tags:
 ## 聊天去微信，购物去淘宝，AI呢
 
 
-![illustration](https://image.echohaoran.top/my-blog/illus_20260716_2_1.png)
+![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illus_20260716_2_1.png)
 移动互联网时代的国民级应用都有一种特征：扎根于用户决策底层逻辑的偏好。聊天就去微信，购物就去淘宝，理财去支付宝，刷短视频就去抖音。这种偏好让应用拥有旁人望尘莫及的壁垒。
 
 但AI时代的用户心智更难培养。AI应用的工具属性非常明显，用户往往是"哪家好用就用哪家"，没有跨App的迁移成本。社交属性的缺位，也让AI应用无法利用社交关系"锁"住用户。
@@ -28,7 +28,7 @@ tags:
 ## 一条新路：先找国民级场景
 
 
-![illustration](https://image.echohaoran.top/my-blog/illus_20260716_2_2.png)
+![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illus_20260716_2_2.png)
 也有AI应用摸索出了一些门道。经验之一是先找到一个"国民级场景"，依靠专业性集中资源重点突破。
 
 蚂蚁阿福就是一个值得观察的样本。它专攻AI健康，瞄准体检、体重管理等全民刚需。6月初启动"科学减重1亿斤"活动，用户能看到全国用户的减重总量，持续打卡还能获得红包。还上线了"一分钱领体脂秤"活动，不到一周体脂秤领取量超100万台。
@@ -40,7 +40,7 @@ tags:
 ## 谁能笑到最后
 
 
-![illustration](https://image.echohaoran.top/my-blog/illus_20260716_2_3.png)
+![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illus_20260716_2_3.png)
 字节的"大豆包"和腾讯的"微信Agent"，一个走"AI的工具化"路线，一个走"工具的AI化"路线，本质上都是超级App在AI时代的升级。
 
 豆包App以chatbot起家，接入了抖音短视频、电商、飞书、汽水音乐等板块，聚拢了字节麾下最能打的几员大将。微信Agent则早在去年11月就预告了将推出AI智能体，近期开始加速，外界普遍猜测下半年全面铺开。
@@ -50,5 +50,5 @@ tags:
 移动互联网时代的历史告诉我们：当新锐公司百舸争流的时候，PC时代的大公司行动稍慢就被广泛质疑。但几年后硝烟散尽，行业的主导者或许依然是那些熟悉的名字。AI时代的剧本，也许正在重演。
 
 
-![portrait cover](https://image.echohaoran.top/my-blog/cover_20260716_2_portrait.png)
+![portrait cover](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260716_2_portrait.png)
 *来源：字母榜（36氪）*

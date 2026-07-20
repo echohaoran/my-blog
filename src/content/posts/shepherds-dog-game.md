@@ -4,14 +4,14 @@ published: "2026-06-14T23:56:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260614_4.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260614_4.png"
 tags:
   - "News"
 ---
 
 ## 危险？它在帮我赶羊
 
-![危险？它在帮我赶羊](https://image.echohaoran.top/my-blog/illustrations-20260614/01-危险它在帮我赶羊.png)
+![危险？它在帮我赶羊](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illustrations-20260614/01-危险它在帮我赶羊.png)
 
 
 
@@ -31,7 +31,7 @@ Anthropic 造出了一个"危险到不该给世界看"的模型。
 
 ## 一个心愿，等了多年
 
-![一个心愿，等了多年](https://image.echohaoran.top/my-blog/illustrations-20260614/02-一个心愿等了多年.png)
+![一个心愿，等了多年](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illustrations-20260614/02-一个心愿等了多年.png)
 
 
 
@@ -49,7 +49,7 @@ Koen 想做一个牧羊游戏很久了。
 
 ## 一次生成，45分钟，两万行
 
-![一次生成，45分钟，两万行](https://image.echohaoran.top/my-blog/illustrations-20260614/03-一次生成45分钟两万行.png)
+![一次生成，45分钟，两万行](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illustrations-20260614/03-一次生成45分钟两万行.png)
 
 
 
@@ -73,7 +73,7 @@ Koen 说了一句意味深长的话："这是第一次，一个AI模型能一次
 
 ## 所以，到底谁更危险？
 
-![所以，到底谁更危险？](https://image.echohaoran.top/my-blog/illustrations-20260614/04-所以到底谁更危险.png)
+![所以，到底谁更危险？](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illustrations-20260614/04-所以到底谁更危险.png)
 
 
 

@@ -4,7 +4,7 @@ published: "2026-07-16T04:39:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260716_4.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260716_4.png"
 tags:
   - "具身智能"
   - "机器人"
@@ -17,7 +17,7 @@ tags:
 ## 90后创始人撑起半边天
 
 
-![illustration](https://image.echohaoran.top/my-blog/illus_20260716_4_1.png)
+![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illus_20260716_4_1.png)
 具身智能行业的创始人画像很有意思：普遍出身顶尖高校，深耕工科领域，80后与90后的年轻人是创业主力军。
 
 宇树科技的王兴兴出生于1990年，2016年从上海大学毕业，短暂入职大疆后几个月就选择离职创业。他主攻四足机器人，2017年推出首款产品"Laikago"，成为国内最早的商业化四足机器人之一。目前王兴兴持有宇树科技33.36%股份，以420亿元估值计算，身价已超140亿元。
@@ -29,7 +29,7 @@ tags:
 ## 商业化这条最难的路
 
 
-![illustration](https://image.echohaoran.top/my-blog/illus_20260716_4_2.png)
+![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illus_20260716_4_2.png)
 但技术热并不等于商业通。以优必选为例，公司近年来在具身智能领域动作颇多，收入却主要来源于物流、教育等行业的非具身智能机器人。2025年非具身智能业务收入占比仍达58.9%，且公司尚未实现盈利。
 
 宇树科技在上交所的二轮问询中坦言，人形机器人产品主要应用于科研教育领域。云迹科技的服务机器人已部署至超3万家酒店及100家医疗机构，但这些场景的商业路径已经基本成型，随着竞争者增多，压力只会越来越大。
@@ -39,7 +39,7 @@ tags:
 ## 资本催熟的隐忧
 
 
-![illustration](https://image.echohaoran.top/my-blog/illus_20260716_4_3.png)
+![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illus_20260716_4_3.png)
 半年935亿的融资规模意味着什么？意味着大量资金涌入一个尚未跑通商业闭环的行业。
 
 二级市场上，优必选、越疆已在港股上市，宇树科技、云深处等公司正推进IPO流程，智元机器人、千寻智能等独角兽也传出IPO计划。行业资本化进程全面提速，但商业化落地仍是全行业亟待破解的新难题。
@@ -49,5 +49,5 @@ tags:
 率先跑通可持续商业化路径的企业将在未来的行业竞争中取得先机，但这条路上注定会有不少先烈。千亿资本砸下去，市场等的不是下一个王兴兴，而是第一个真正赚到钱的具身智能公司。
 
 
-![portrait cover](https://image.echohaoran.top/my-blog/cover_20260716_4_portrait.png)
+![portrait cover](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260716_4_portrait.png)
 *来源：达摩财经（36氪）*

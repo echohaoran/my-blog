@@ -4,13 +4,13 @@ published: "2026-07-05T23:55:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260705_3.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260705_3.png"
 tags:
   - "News"
 ---
 ## 当同人作者的"武器"变成了别人的"画笔"
 
-![fanfiction illustration 0](https://image.echohaoran.top/my-blog/xh_illust_20260705_fanfiction_sec0.png)
+![fanfiction illustration 0](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260705_fanfiction_sec0.png)
 
 Archive of Our Own——这个星球上最大的同人小说存档站，近几个月来正经历一场前所未有的内部撕裂。战场上没有硝烟，只有一行行代码和一段段被质疑"非人类创作"的文字。
 
@@ -24,7 +24,7 @@ Archive of Our Own——这个星球上最大的同人小说存档站，近几�
 
 ## 一个建立在"remix"之上的社区，遇见了终极remixer
 
-![fanfiction illustration 1](https://image.echohaoran.top/my-blog/xh_illust_20260705_fanfiction_sec1.png)
+![fanfiction illustration 1](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260705_fanfiction_sec1.png)
 
 这里存在一个令人无法忽视的讽刺。
 
@@ -38,7 +38,7 @@ Archive of Our Own——这个星球上最大的同人小说存档站，近几�
 
 ## AO3的规则困境：理想与执行之间的鸿沟
 
-![fanfiction illustration 2](https://image.echohaoran.top/my-blog/xh_illust_20260705_fanfiction_sec2.png)
+![fanfiction illustration 2](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260705_fanfiction_sec2.png)
 
 AO3的管理方——OTW（Organization for Transformative Works）——早已在服务条款中表态：禁止AI生成内容。但在这个拥有超过1200万篇作品的巨型平台上，执行几乎是不可能的。
 
@@ -50,7 +50,7 @@ AO3的管理方——OTW（Organization for Transformative Works）——早已�
 
 ## 更大图景里的这枚碎片
 
-![fanfiction illustration 3](https://image.echohaoran.top/my-blog/xh_illust_20260705_fanfiction_sec3.png)
+![fanfiction illustration 3](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260705_fanfiction_sec3.png)
 
 这场AO3内部的风波，其实是整个人类创意产业在AI时代阵痛的缩影。
 

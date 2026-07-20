@@ -4,7 +4,7 @@ published: "2026-06-20T23:56:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260621_4.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260621_4.png"
 tags:
   - "News"
 ---
@@ -15,7 +15,7 @@ tags:
 
 ### 藏在笑脸面具后面的摄像头
 
-![mask_friend](https://image.echohaoran.top/my-blog/xh_illust_20260621_signal_1.png)
+![mask_friend](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260621_signal_1.png)
 
 试想一下：你对着一个"朋友"倾诉了内心深处最私密的想法。它微笑、点头、给你鼓励。但你没有看到的是，在那些温暖的表情背后，是一个庞大的数据采集工厂。
 
@@ -23,7 +23,7 @@ Whittaker 直言不讳——大型 AI 公司的商业模式，建立在对用户
 
 ### 你不是用户，你是产品
 
-![you_are_product](https://image.echohaoran.top/my-blog/xh_illust_20260621_signal_2.png)
+![you_are_product](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260621_signal_2.png)
 
 我们常说互联网里有句老话：如果产品是免费的，那你自己就是产品。到了 AI 聊天机器人这里，这句话变得更加锐利。
 
@@ -33,7 +33,7 @@ Signal 对此的态度很明确：隐私不是一项功能，而是一项基本�
 
 ### 信任的错觉
 
-![trust_illusion](https://image.echohaoran.top/my-blog/xh_illust_20260621_signal_3.png)
+![trust_illusion](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260621_signal_3.png)
 
 对话的亲密感是一种很奇妙的东西。当一个人在虚拟空间里向你敞开心扉，你会不自觉地也打开自己。这是人类社交的本能。AI 聊天机器人恰恰利用了这个本能——它创造了信任的错觉，让你忘记了屏幕另一端根本没有"人"。
 

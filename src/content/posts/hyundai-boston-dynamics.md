@@ -4,14 +4,14 @@ published: "2026-06-20T23:59:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260620_1.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260620_1.png"
 tags:
   - "News"
 ---
 
 ## 3.25 亿美元完成最后一笔收购
 
-![现代收购波士顿动力](https://image.echohaoran.top/my-blog/ip_illust_20260620_hyundai_0.png)
+![现代收购波士顿动力](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/ip_illust_20260620_hyundai_0.png)
 
 
 
@@ -25,7 +25,7 @@ tags:
 
 ## 一个人的退场，是另一个人的入场
 
-![软银退场](https://image.echohaoran.top/my-blog/ip_illust_20260620_hyundai_1.png)
+![软银退场](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/ip_illust_20260620_hyundai_1.png)
 
 
 
@@ -38,7 +38,7 @@ tags:
 
 ## 机器人的战场，不止现代一个人
 
-![机器人赛道](https://image.echohaoran.top/my-blog/ip_illust_20260620_hyundai_2.png)
+![机器人赛道](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/ip_illust_20260620_hyundai_2.png)
 
 
 
@@ -51,7 +51,7 @@ tags:
 
 ## 机器人行业的转折点到了吗？
 
-![转折点](https://image.echohaoran.top/my-blog/ip_illust_20260620_hyundai_3.png)
+![转折点](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/ip_illust_20260620_hyundai_3.png)
 
 
 

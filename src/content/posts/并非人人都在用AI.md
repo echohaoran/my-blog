@@ -4,14 +4,14 @@ published: "2026-06-15T23:55:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260615_1.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260615_1.png"
 tags:
   - "News"
 ---
 
 ## 办公室里那道沉默的数据墙
 
-![沉默的三分之一](https://image.echohaoran.top/my-blog/illustrations-20260615/art1_sec0.png)
+![沉默的三分之一](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illustrations-20260615/art1_sec0.png)
 
 加布里埃尔·温伯格（Gabriel Weinberg）最近在博客里贴了一组数字，看起来像一盆冷水。
 
@@ -23,7 +23,7 @@ tags:
 
 ## 连Gen Z的曲线都平了
 
-![曲线不动了](https://image.echohaoran.top/my-blog/illustrations-20260615/art1_sec1.png)
+![曲线不动了](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illustrations-20260615/art1_sec1.png)
 
 最反直觉的数据来自皮尤。
 
@@ -35,7 +35,7 @@ tags:
 
 ## 微软的九十分钟
 
-![九十分钟的门槛](https://image.echohaoran.top/my-blog/illustrations-20260615/art1_sec2.png)
+![九十分钟的门槛](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illustrations-20260615/art1_sec2.png)
 
 微软的统计更具体。他们把"活跃用户"定义为每个月用AI工具超过90分钟的人。按这个标准，美国适龄劳动人口里，只有大约30%够格。
 
@@ -47,7 +47,7 @@ tags:
 
 ## 舆论正在微妙地转向
 
-![情绪在转变](https://image.echohaoran.top/my-blog/illustrations-20260615/art1_sec3.png)
+![情绪在转变](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illustrations-20260615/art1_sec3.png)
 
 与此同时，公众对AI的态度也在变化。
 

@@ -4,14 +4,14 @@ published: '2026-06-30T23:53:00.000Z'
 category: '资讯'
 lang: 'zh'
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260630_3.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260630_3.png"
 tags:
   - 'News'
 ---
 
 ## 引言：平台终于对AI音乐亮出红牌
 
-![引言：平台终于对AI音乐亮出红牌](https://image.echohaoran.top/my-blog/xh_illust_20260630_tidal-ai_sec0.png)
+![引言：平台终于对AI音乐亮出红牌](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260630_tidal-ai_sec0.png)
 
 2026年6月，TIDAL正式宣布将对AI生成的音乐实施全面管控。这项将于7月15日生效的新政策，直接宣告了一个明确立场：**纯AI生成的音乐，不能在这个平台上赚钱。**
 
@@ -19,7 +19,7 @@ tags:
 
 ## TIDAL的"三板斧"：标签、禁变现、自动移除
 
-![TIDAL的"三板斧"：标签、禁变现、自动移除](https://image.echohaoran.top/my-blog/xh_illust_20260630_tidal-ai_sec1.png)
+![TIDAL的"三板斧"：标签、禁变现、自动移除](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260630_tidal-ai_sec1.png)
 
 TIDAL的新政策包含三条核心规则：
 
@@ -33,7 +33,7 @@ TIDAL强调，这份政策是一份"活文档"(living document)，将根据技�
 
 ## 行业全景：流媒体平台的AI军备竞赛
 
-![行业全景：流媒体平台的AI军备竞赛](https://image.echohaoran.top/my-blog/xh_illust_20260630_tidal-ai_sec2.png)
+![行业全景：流媒体平台的AI军备竞赛](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260630_tidal-ai_sec2.png)
 
 TIDAL并不是第一个吃螃蟹的平台，但它无疑是最强硬的一个。让我们看看其他玩家的动作：
 
@@ -48,7 +48,7 @@ TIDAL并不是第一个吃螃蟹的平台，但它无疑是最强硬的一个。
 
 ## 断掉经济激励，真能挡住AI音乐的洪流吗？
 
-![断掉经济激励，真能挡住AI音乐的洪流吗？](https://image.echohaoran.top/my-blog/xh_illust_20260630_tidal-ai_sec3.png)
+![断掉经济激励，真能挡住AI音乐的洪流吗？](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260630_tidal-ai_sec3.png)
 
 回到TIDAL政策的核心逻辑：**通过切断经济回报来改变创作动机。**
 
@@ -64,7 +64,7 @@ TIDAL的思路很直接：如果你是为了钱而做AI音乐，那在这里你�
 
 ## 对音乐人和听众意味着什么
 
-![对音乐人和听众意味着什么](https://image.echohaoran.top/my-blog/xh_illust_20260630_tidal-ai_sec4.png)
+![对音乐人和听众意味着什么](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260630_tidal-ai_sec4.png)
 
 **对真人音乐人来说**，这是一道曙光。过去两年，独立音乐人的最大焦虑之一就是："我花几个月做出来的原创，凭什么和一个AI几秒钟生成的曲子在一个池子里竞争？"TIDAL的AI标签和变现限制，至少在平台上创造了一个区分空间。更重要的是，反冒充条款为知名艺人提供了直接的法律保护之外的平台级防御。
 
@@ -74,7 +74,7 @@ TIDAL的思路很直接：如果你是为了钱而做AI音乐，那在这里你�
 
 ## 写在最后
 
-![写在最后](https://image.echohaoran.top/my-blog/xh_illust_20260630_tidal-ai_sec5.png)
+![写在最后](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260630_tidal-ai_sec5.png)
 
 44%的新上传是AI音乐。这个数字本身就说明了一切——内容平台已经没有选择，必须建立规则。TIDAL选择了最硬的一条路：标记它，不付费它，冒充者就移除它。
 

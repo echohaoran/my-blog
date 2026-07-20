@@ -4,7 +4,7 @@ published: "2026-07-01T23:56:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260701_2.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260701_2.png"
 tags:
   - "News"
 ---
@@ -18,7 +18,7 @@ Claude Sonnet 5来了，而Anthropic给它贴上了一个前所未有的标签�
 
 ## 一次跨越式的升级
 
-![illustration](https://image.echohaoran.top/my-blog/xh_illust_20260701_claude-s5_sec0.png)
+![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260701_claude-s5_sec0.png)
 
 （插图建议：一个阶梯上Sonnet跳升了一级，几乎与Opus齐平）
 
@@ -30,7 +30,7 @@ Claude Sonnet 5的表现已经接近Opus 4.8，而相较于上一代的Sonnet 4.
 
 ## "自己动手"的AI意味着什么
 
-![illustration](https://image.echohaoran.top/my-blog/xh_illust_20260701_claude-s5_sec1.png)
+![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260701_claude-s5_sec1.png)
 
 （插图建议：AI代理在浏览器和终端中自主操作，屏幕上一个接一个的任务被自动完成）
 
@@ -44,7 +44,7 @@ Claude Sonnet 5的表现已经接近Opus 4.8，而相较于上一代的Sonnet 4.
 
 ## 价格上的惊喜
 
-![illustration](https://image.echohaoran.top/my-blog/xh_illust_20260701_claude-s5_sec2.png)
+![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260701_claude-s5_sec2.png)
 
 （插图建议：天平两端分别放着"能力"与"价格"的砝码，两者保持着微妙的平衡）
 
@@ -58,7 +58,7 @@ Sonnet 5引入了极具攻击性的促销定价：在2026年8月31日之前，�
 
 ## 谁会从中受益
 
-![illustration](https://image.echohaoran.top/my-blog/xh_illust_20260701_claude-s5_sec3.png)
+![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260701_claude-s5_sec3.png)
 
 Claude Sonnet 5已经向所有用户开放，免费版、Pro版、Max版、Team版、企业版，以及Claude Code全部可用。这意味着任何人都可以立刻上手体验它的"智能体"能力。
 
@@ -70,7 +70,7 @@ Claude Sonnet 5已经向所有用户开放，免费版、Pro版、Max版、Team�
 
 ## 一个正在模糊的分界线
 
-![illustration](https://image.echohaoran.top/my-blog/xh_illust_20260701_claude-s5_sec4.png)
+![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260701_claude-s5_sec4.png)
 
 站在今天回看，一个有趣的问题正在浮现：Sonnet和Opus之间的界限还清晰吗？
 

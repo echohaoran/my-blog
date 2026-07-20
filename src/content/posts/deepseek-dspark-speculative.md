@@ -4,14 +4,14 @@ published: "2026-06-29T23:51:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260629_5.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260629_5.png"
 tags:
   - "News"
 ---
 
 ## 当大模型需要一个"草稿本"
 
-![当大模型需要一个"草稿本"](https://image.echohaoran.top/my-blog/xh_illust_20260629_dspark_1.png)
+![当大模型需要一个"草稿本"](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260629_dspark_1.png)
 
 想象一下，你身边有一位下笔如飞的助理，能在几秒内写出初稿，然后由一位严谨的主编逐行审校。助理写得快但可能犯错，主编确保最终质量——但主编不需要从头写起，只需要检查助理的工作。这正是投机性解码（Speculative Decoding）的核心思想：用一个小模型快速生成候选 token，再让大模型并行验证。结果是在不牺牲任何生成质量的前提下，推理速度提升 2 到 3 倍。
 
@@ -19,7 +19,7 @@ tags:
 
 ## DSpark 与 DeepSpec：一套完整的提案
 
-![DSpark 与 DeepSpec：一套完整的提案](https://image.echohaoran.top/my-blog/xh_illust_20260629_dspark_2.png)
+![DSpark 与 DeepSpec：一套完整的提案](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260629_dspark_2.png)
 
 DeepSeek AI 开源了 DeepSpec 项目，这是一个面向投机性解码的端到端工具链，包含数据准备、训练代码、评估脚本以及已发布的模型权重。DSpark 是 DeepSpec 框架中的三种草稿模型算法之一，与 DFlash 和 Eagle3 并列。
 
@@ -29,7 +29,7 @@ DeepSpec 项目本身也体现了完整工程化的思路：从零开始准备�
 
 ## 开源生态中的一环
 
-![开源生态中的一环](https://image.echohaoran.top/my-blog/xh_illust_20260629_dspark_3.png)
+![开源生态中的一环](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260629_dspark_3.png)
 
 DeepSpec 采用 MIT 许可协议发布，同时构建在多个开源项目之上，包括 SpecForge（Apache-2.0）、DFlash（MIT）、Qwen3 和 Gemma。这种层层堆叠的开放模式，降低了开发者上手投机性解码的门槛——不需要从论文复现实验，下载权重和代码即可开始推理加速。
 
@@ -37,7 +37,7 @@ DeepSpec 采用 MIT 许可协议发布，同时构建在多个开源项目之上
 
 ## 推理加速意味着什么
 
-![推理加速意味着什么](https://image.echohaoran.top/my-blog/xh_illust_20260629_dspark_4.png)
+![推理加速意味着什么](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260629_dspark_4.png)
 
 DeepSeek 在开源社区一直以积极开放著称，从 DeepSeek-R1 到 DeepSeek-V3，每一次发布都推动着大模型技术朝着更普惠的方向发展。DSpark 和 DeepSpec 的发布，延续了这一路线：让已经很强的大模型跑得更快、更便宜。
 

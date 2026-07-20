@@ -4,7 +4,7 @@ published: "2026-07-11T23:56:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260711_2.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260711_2.png"
 tags:
   - "News"
   - "AI"
@@ -19,7 +19,7 @@ GLM-5.2用68分钟干完了这件事，花了2.73美元。最后算出来的结�
 
 ## 一个不留情面的测试
 
-![插图](https://image.echohaoran.top/my-blog/xh_illust_20260711_vat_sec0.png)
+![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260711_vat_sec0.png)
 
 这不是智谱官方做的PR宣传。测试团队来自Vineyard Finance——一家真实的英国小企业，以及Toot博客的技术作者Adam Kurkiewicz。他们拿真实的季度账本做了对照实验：人类会计已经完成并核验过的原始申报表作为标准答案，然后让GLM-5.2从头走一遍流程。
 
@@ -29,7 +29,7 @@ GLM-5.2用68分钟干完了这件事，花了2.73美元。最后算出来的结�
 
 ## 到底省在哪
 
-![插图](https://image.echohaoran.top/my-blog/xh_illust_20260711_vat_sec1.png)
+![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260711_vat_sec1.png)
 
 把这个数字放在真实场景里看：英国有超过500万家中小企业，每季度都要做VAT申报。一家外部会计事务所的收费在1000到2800美元之间，而GLM-5.2的原始token成本是2.73美元。费用差距大约是三个数量级。
 
@@ -39,7 +39,7 @@ GLM-5.2用68分钟干完了这件事，花了2.73美元。最后算出来的结�
 
 ## 开源的二次冲击
 
-![插图](https://image.echohaoran.top/my-blog/xh_illust_20260711_vat_sec2.png)
+![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260711_vat_sec2.png)
 
 GLM-5.2是智谱AI的开源模型。这意味着任何人都可以在自己的服务器上部署这个VAT申报能力，不需要按次付费给任何云服务商。2.73美元的token成本是基于自部署的价格，如果走智谱的云端API，费用会高一些，但仍然远低于人工。
 

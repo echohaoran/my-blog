@@ -4,14 +4,14 @@ published: "2026-06-25T23:55:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260625_1.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260625_1.png"
 tags:
   - "News"
 ---
 
 ## 免费午餐吃完了
 
-![免费午餐吃完了](https://image.echohaoran.top/my-blog/xh_illust_20260625_doubao_1.png)
+![免费午餐吃完了](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260625_doubao_1.png)
 
 那天打开豆包，弹出一个页面，上面写着三个价码：68、200、500。
 
@@ -23,7 +23,7 @@ tags:
 
 ## 它不再只是聊天框了
 
-![它不再只是聊天框了](https://image.echohaoran.top/my-blog/xh_illust_20260625_doubao_2.png)
+![它不再只是聊天框了](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260625_doubao_2.png)
 
 核心升级叫"办公任务模式"。名字听着普通，但试了一下，发现这玩意儿已经不是我们熟悉的那个AI了。
 
@@ -35,7 +35,7 @@ tags:
 
 ## 性能说话
 
-![性能说话](https://image.echohaoran.top/my-blog/xh_illust_20260625_doubao_3.png)
+![性能说话](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260625_doubao_3.png)
 
 豆包2.1 Pro这个模型，字节公布的数据很有意思：编程能力追平了Claude Opus 4.7，SciCode（科学代码基准）上居然超过了GPT-5.5。
 
@@ -47,7 +47,7 @@ tags:
 
 ## 一件值得注意的事
 
-![一件值得注意的事](https://image.echohaoran.top/my-blog/xh_illust_20260625_doubao_4.png)
+![一件值得注意的事](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260625_doubao_4.png)
 
 豆包这次收费，不只是字节跳动自己的一个商业决策。它是中国AI行业的一个信号：免费时代正在悄悄退场。
 

@@ -4,7 +4,7 @@ published: "2026-07-04T23:55:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260704_5.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260704_5.png"
 tags:
   - "News"
 ---
@@ -17,7 +17,7 @@ tags:
 
 ## 别急，2026年它真来了
 
-![别急，2026年它真来了](https://image.echohaoran.top/my-blog/xh_illust_20260704_system-novel_sec0.png)
+![别急，2026年它真来了](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260704_system-novel_sec0.png)
 
 联想天禧AI最近搞了部定制短剧，叫《我的AI搭档之"禧"从天降》。剧情简单粗暴：社畜叶天，被领导PUA、被扣奖金、被质疑能力，日子过得跟踩了狗屎似的。然后——"叮"的一声，他意外获得了天禧AI助手。
 
@@ -27,7 +27,7 @@ tags:
 
 ## 系统流和金手指，正在从文字变成产品
 
-![系统流和金手指，正在从文字变成产品](https://image.echohaoran.top/my-blog/xh_illust_20260704_system-novel_sec1.png)
+![系统流和金手指，正在从文字变成产品](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260704_system-novel_sec1.png)
 
 过去的"系统"，本质上是一个**万能工具包**：能记住你的所有偏好、能替你规划日程、能预判需求、能在关键时刻弹出提示。这叫啥？开发者的叫法是"自主Agent"，网文读者的叫法是"系统本统"。
 
@@ -39,7 +39,7 @@ tags:
 
 ## 社畜的终极幻觉，正在被技术填平
 
-![社畜的终极幻觉，正在被技术填平](https://image.echohaoran.top/my-blog/xh_illust_20260704_system-novel_sec2.png)
+![社畜的终极幻觉，正在被技术填平](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260704_system-novel_sec2.png)
 
 叶天在短剧里说了一句话挺戳人："我只是想要一个不会嫌我烦的帮手。"
 

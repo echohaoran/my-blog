@@ -4,7 +4,7 @@ published: "2026-07-14T23:59:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260714_5.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260714_5.png"
 tags:
   - "News"
 ---
@@ -13,7 +13,7 @@ tags:
 
 ## 开源AI的十字路口
 
-![插图](https://image.echohaoran.top/my-blog/xh_illust_20260714_zhipu-open-source-ai-debate_0.png)
+![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260714_zhipu-open-source-ai-debate_0.png)
 
 2026年，AI安全早已不是实验室里的抽象议题。从华盛顿到布鲁塞尔，政策制定者都在重新审视开源权重模型的风险。更强大的模型意味着更逼真的深度伪造、更隐蔽的网络攻击，也让“开放”二字背负了前所未有的重量。
 
@@ -23,7 +23,7 @@ tags:
 
 ## 智谱的开源逻辑
 
-![插图](https://image.echohaoran.top/my-blog/xh_illust_20260714_zhipu-open-source-ai-debate_1.png)
+![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260714_zhipu-open-source-ai-debate_1.png)
 
 作为国内领先的大模型公司，智谱一直在用开源建立自己的技术叙事。从GLM系列到最新的GLM-5.2，它选择把核心模型以开源许可放出，允许用户免费下载并商用。
 
@@ -33,7 +33,7 @@ tags:
 
 ## 安全与开放的博弈
 
-![插图](https://image.echohaoran.top/my-blog/xh_illust_20260714_zhipu-open-source-ai-debate_2.png)
+![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260714_zhipu-open-source-ai-debate_2.png)
 
 当然，理想与现实之间仍有缝隙。开源模型被滥用的案例从未消失，监管机构要求责任主体更清晰也无可厚非。如何在鼓励创新与防范风险之间画出一条可执行的线，是全球AI产业共同面对的考题。
 

@@ -4,14 +4,14 @@ published: "2026-07-07T23:59:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260707_1.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260707_1.png"
 tags:
   - "News"
 ---
 
 ## 你的大脑里有一个"看不见的会议室"
 
-![Illustration 1](https://image.echohaoran.top/my-blog/xh_illust_20260707_ciw_0.png)
+![Illustration 1](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260707_ciw_0.png)
 
 你有没有过这样的体验：一边开车一边思考一个难题，到达目的地后完全不记得路上的风景？或者嘴巴在和朋友聊天，脑子里却同时在盘算着另一件事？
 
@@ -25,7 +25,7 @@ tags:
 
 ## 研究人员发现了一个叫"J空间"的东西
 
-![Illustration 2](https://image.echohaoran.top/my-blog/xh_illust_20260707_ciw_1.png)
+![Illustration 2](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260707_ciw_1.png)
 
 Anthropic的研究团队使用了一种叫做雅可比矩阵（Jacobian）的数学工具，对Claude模型的内部神经网络进行了精细的"解剖"。他们在Claude的数亿个神经元激活模式中，发现了一组小而独特的神经模式集合——他们把它命名为**J空间**（J-space，取自Jacobian的首字母）。
 
@@ -37,7 +37,7 @@ Anthropic的研究团队使用了一种叫做雅可比矩阵（Jacobian）的数
 
 ## 没有J空间，Claude依然能说会道但失去了推理能力
 
-![Illustration 3](https://image.echohaoran.top/my-blog/xh_illust_20260707_ciw_2.png)
+![Illustration 3](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260707_ciw_2.png)
 
 更关键的发现是：J空间里的这些神经模式，**实际上在因果关系上影响着Claude的表现**。
 
@@ -53,7 +53,7 @@ Anthropic的研究团队使用了一种叫做雅可比矩阵（Jacobian）的数
 
 ## 这个发现意味着什么（以及不意味着什么）
 
-![Illustration 4](https://image.echohaoran.top/my-blog/xh_illust_20260707_ciw_3.png)
+![Illustration 4](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260707_ciw_3.png)
 
 这项发现最直接的意义是：大语言模型的内部运作并不是一个完全的黑箱。我们有了一种方法，可以"看到"模型在说什么、在想什么。
 

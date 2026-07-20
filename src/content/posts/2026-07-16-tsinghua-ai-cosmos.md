@@ -4,7 +4,7 @@ published: "2026-07-16T04:56:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260716_5.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260716_5.png"
 tags:
   - "AI教育"
   - "清华"
@@ -17,7 +17,7 @@ tags:
 ## 一个对话流，串联所有学习动作
 
 
-![illustration](https://image.echohaoran.top/my-blog/illus_20260716_5_1.png)
+![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illus_20260716_5_1.png)
 AI Cosmos有多个功能板块：设定伴学角色、邀请在线好友、操作互动黑板、运行互动实验、观看互动视频、生成互动讲义。更重要的是，这些原本在不同界面的动作，都可以在一个对话流中自由唤起。
 
 以凸透镜成像为例。输入"帮我做个讲解凸透镜成像的互动视频"后，教学科研助手、物理导师、特效助手等多个智能体轮番登场，一步步问清需求。系统会生成模拟实验，你可以动手调节参数运行实验，然后系统会生成多个场景的可视化互动视频讲解。
@@ -29,7 +29,7 @@ AI Cosmos有多个功能板块：设定伴学角色、邀请在线好友、操�
 ## 千人千面的讲法
 
 
-![illustration](https://image.echohaoran.top/my-blog/illus_20260716_5_2.png)
+![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illus_20260716_5_2.png)
 AI Cosmos的团队强调，视频讲解在同一个知识点下也有千人千面的讲法。它不是把一套内容复制给所有人，而是在努力让知识以更适合你的方式被理解。
 
 此前市面上已有不少可视化视频讲解题目的教育产品，比如VideoTutor。ChatGPT、百度、Gemini等也推出了交互式图表与可视化工具，均试图让学习从"被动观看"走向"主动探索"。
@@ -41,7 +41,7 @@ AI Cosmos的团队强调，视频讲解在同一个知识点下也有千人千�
 ## 走进教师的日常
 
 
-![illustration](https://image.echohaoran.top/my-blog/illus_20260716_5_3.png)
+![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illus_20260716_5_3.png)
 昨日宣布的新一轮产品升级，让AI Cosmos进一步走入教师的日常。新推出的"云课堂"功能，从备课到教学复盘一站式全打通。
 
 老师有两种选择：直接输入课程主题，系统检索资料、整合权威内容快速搭建通用课程；或者给AI一份素材，它解析后便可以构建专属课堂。启动云课堂后，系统会自动生成逻辑清晰的课程大纲，并将多人多智能体研讨、多学科虚拟实验室、多模态交互视频等核心能力自动嵌入对应章节。
@@ -51,5 +51,5 @@ AI教育赛道从来不缺故事，但大多数产品只是把传统课堂搬到
 当学习不再是被动接受信息，而是主动探索和操作，教育的形态也许真的会被重新定义。
 
 
-![portrait cover](https://image.echohaoran.top/my-blog/cover_20260716_5_portrait.png)
+![portrait cover](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260716_5_portrait.png)
 *来源：多知网（36氪）*

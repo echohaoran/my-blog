@@ -4,7 +4,7 @@ published: "2026-06-20T23:55:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260621_5.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260621_5.png"
 tags:
   - "News"
 ---
@@ -17,7 +17,7 @@ tags:
 
 ## 当AI比老师更有耐心
 
-![ai_teacher](https://image.echohaoran.top/my-blog/xh_illust_20260621_norway_1.png)
+![ai_teacher](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260621_norway_1.png)
 
 我朋友老张的儿子今年上小学四年级，上周刚经历了一次"AI辅导"的冲击。数学作业里有一道分数加减法，孩子不会，老张也不会教，情急之下打开了ChatGPT。AI不仅给出了答案，还一步步写出了解题过程，语气亲切，不管问多少遍都不发脾气。
 
@@ -29,7 +29,7 @@ tags:
 
 ## 学习的摩擦力
 
-![learning_friction](https://image.echohaoran.top/my-blog/xh_illust_20260621_norway_2.png)
+![learning_friction](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260621_norway_2.png)
 
 挪威的禁令不是一刀切。高中阶段的学生并没有被完全禁用，而是限制了使用范围：可以在特定的研究性学习或编程课上使用AI工具，日常作业仍然不允许。这种区分背后，是对不同年龄段认知发展规律的理解。
 
@@ -41,7 +41,7 @@ tags:
 
 ## 全世界的两难
 
-![global_dilemma](https://image.echohaoran.top/my-blog/xh_illust_20260621_norway_3.png)
+![global_dilemma](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260621_norway_3.png)
 
 挪威并不是唯一一个在AI和教育之间挣扎的国家。
 

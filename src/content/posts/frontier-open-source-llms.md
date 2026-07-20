@@ -4,14 +4,14 @@ published: "2026-06-28T23:55:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260628_2.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260628_2.png"
 tags:
   - "News"
 ---
 
 ## 编码能力的一条追赶曲线
 
-![编码追赶曲线](https://image.echohaoran.top/my-blog/xh_illust_20260628_openllm_01.png)
+![编码追赶曲线](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260628_openllm_01.png)
 
 2024年夏天，一张基准测试图表开始在AI研究者中间流传。Artificial Analysis Intelligence Index的数据显示，开源大模型与闭源大模型之间那道看似不可逾越的鸿沟，第一次出现了收窄的迹象。最引人注目的是编码能力的变化：开源模型在编程基准上的落后幅度，从一度高达15个月，急剧缩减到了如今仅1到2个月。这意味着，如果你是一名开发者，在两年前可能压根不会考虑用开源模型写生产代码，但今天这件事已经变得相当现实。
 
@@ -19,7 +19,7 @@ tags:
 
 ## 五个数字背后的十八张面孔
 
-![五个数字十八张面孔](https://image.echohaoran.top/my-blog/xh_illust_20260628_openllm_02.png)
+![五个数字十八张面孔](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260628_openllm_02.png)
 
 18项不同的基准测试，构成了一个复杂的拼图。Artificial Analysis Intelligence Index综合了这些测试的结果，给出了一个平均数字：开源模型整体落后闭源模型约5个月。这个数字看起来不算太糟，仅仅半年的差距，似乎再等一等就能追上。然而，平均值掩盖了一个关键事实——在某些维度上，差距非但没有缩小，反而在扩大。
 
@@ -27,7 +27,7 @@ tags:
 
 ## 同一条数据，两种结局
 
-![同数据两种结局](https://image.echohaoran.top/my-blog/xh_illust_20260628_openllm_03.png)
+![同数据两种结局](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260628_openllm_03.png)
 
 同样一批基准数字，用不同的方式解读，会得出截然不同的预测。如果你采用线性外推的逻辑，将编码能力追赶的趋势套用到所有维度上，你会得到一个令人兴奋的结论：开源模型将在2026年圣诞节前后全面追平闭源。这个时间点恰好踩中了无数人的心理预期——似乎每个关于AI的重大转折，都发生在某个节日前夕。
 
@@ -35,7 +35,7 @@ tags:
 
 ## 一个测量难题的水下冰山
 
-![测量难题水下冰山](https://image.echohaoran.top/my-blog/xh_illust_20260628_openllm_04.png)
+![测量难题水下冰山](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260628_openllm_04.png)
 
 为什么不同基准之间的差异如此之大？答案出乎意料地朴素：我们其实还没有找到测量大模型能力的完美方法。现有的基准测试各有侧重，各有盲区。有的测试对训练数据泄露特别敏感，有的测试覆盖的场景过于狭窄，有的测试本身就在不断被更新的模型"刷榜"。一个人写代码的能力和解决数学问题的能力，本质上并不是同一件事，但我们常常用一个简单的总分来概括它们。
 
@@ -43,7 +43,7 @@ tags:
 
 ## 等待一个更诚实的答案
 
-![等待诚实的答案](https://image.echohaoran.top/my-blog/xh_illust_20260628_openllm_05.png)
+![等待诚实的答案](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260628_openllm_05.png)
 
 开源社区在过去两年里创造了惊人的速度。从无人问津到几乎追平编码能力，这本身就是一场值得记录的技术迁徙。但技术世界不喜欢模糊的答案，企业决策者需要明确的信号来决定百万美元的采购方向，开发者需要清晰的路线图来选择技术栈。
 

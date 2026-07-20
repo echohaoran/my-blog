@@ -4,14 +4,14 @@ published: "2026-06-28T23:55:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260628_3.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260628_3.png"
 tags:
   - "News"
 ---
 
 ## 每次调用大模型都在烧钱？这个路由项目帮你省下70%
 
-![每次调用都烧钱](https://image.echohaoran.top/my-blog/xh_illust_20260628_router_01.png)
+![每次调用都烧钱](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260628_router_01.png)
 
 你是不是也有过这种体验：写个简单的 Python 脚本查个函数签名，结果 Claude 调用了一轮 Sonnet 甚至 Opus，账单上多了几分钱。或者写封邮件改个措辞，Cursor 直接给你上了满血推理链，搞得又慢又贵。
 
@@ -21,7 +21,7 @@ Workweave/router 这个开源项目就是来解决这个问题的。它的思路
 
 ## 换一行代码，省一半的钱
 
-![换一行代码省一半钱](https://image.echohaoran.top/my-blog/xh_illust_20260628_router_02.png)
+![换一行代码省一半钱](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260628_router_02.png)
 
 这个工具用起来简单到离谱。你不需要改任何工作流，也不需要重构代码。只要把你的 API endpoint 指向路由服务就行。剩下的，它自己判断。
 
@@ -31,7 +31,7 @@ Workweave/router 这个开源项目就是来解决这个问题的。它的思路
 
 ## 开源社区的敏锐嗅觉
 
-![开源社区敏锐嗅觉](https://image.echohaoran.top/my-blog/xh_illust_20260628_router_03.png)
+![开源社区敏锐嗅觉](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260628_router_03.png)
 
 项目目前已经在 GitHub 上获得了 458 个 star，活跃度不低，136 个分支、463 次提交，说明团队一直在打磨。更值得关注的是，仓库里有一个 `.claude/skills` 目录，说明它已经和 Claude 的技能系统深度整合了。
 

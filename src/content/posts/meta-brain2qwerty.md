@@ -4,7 +4,7 @@ published: "2026-07-01T23:59:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260701_5.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260701_5.png"
 tags:
   - "News"
 ---
@@ -19,7 +19,7 @@ Source: *来源：Meta AI Blog | Hacker News*
 
 ## 一次真正的跨越
 
-![illustration](https://image.echohaoran.top/my-blog/xh_illust_20260701_brain2qwerty_sec0.png)
+![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260701_brain2qwerty_sec0.png)
 
 在Brain2Qwerty之前，非侵入式脑机接口领域一直有一个令人沮丧的事实：脑电图（EEG）头盔能捕捉到的信号太模糊了，就像在大雨中隔着毛玻璃看远处的人影。过去最好的非侵入式系统，单词识别准确率大约在8%左右。换句话说，几乎等于猜。
 
@@ -29,7 +29,7 @@ Meta这次发布的是Brain2Qwerty的第二代版本。它使用的不是EEG，�
 
 ## 大脑到文字，中间发生了什么
 
-![illustration](https://image.echohaoran.top/my-blog/xh_illust_20260701_brain2qwerty_sec1.png)
+![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260701_brain2qwerty_sec1.png)
 
 这项技术背后的思路并不复杂得无法理解，但它实现的难度却超出想象。九名志愿者每人戴着头盔录制了大约十小时的数据，总共积累了约两万两千个句子的脑信号。他们在脑中默念句子，MEG设备捕捉他们的神经活动模式。
 
@@ -41,7 +41,7 @@ Meta已经发布了完整的训练代码。BCBL（巴斯克认知、大脑与语
 
 ## 不开颅，意味着什么
 
-![illustration](https://image.echohaoran.top/my-blog/xh_illust_20260701_brain2qwerty_sec2.png)
+![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260701_brain2qwerty_sec2.png)
 
 如果脑机接口必须开颅手术才能工作，那么它无论多么强大，都很难成为普惠技术。手术有风险，有成本，有术后照护的负担。它注定只能服务于最极端的病例。但如果一台设备像头盔一样戴上就能用，它的使用场景会彻底改变。
 
@@ -51,7 +51,7 @@ Meta已经发布了完整的训练代码。BCBL（巴斯克认知、大脑与语
 
 ## 声音被夺走的人，终于有了另一种发声方式
 
-![illustration](https://image.echohaoran.top/my-blog/xh_illust_20260701_brain2qwerty_sec3.png)
+![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260701_brain2qwerty_sec3.png)
 
 站在人类的角度看，Brain2Qwerty最重要的价值也许不是准确率数字，而是它重新定义了一种可能。当一个人不能动、不能说话，他依然可以是一个有思想、有情感、有故事的人。过去我们只能猜测他在想什么，现在技术开始真正去"听"。
 

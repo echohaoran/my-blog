@@ -4,14 +4,14 @@ published: "2026-06-29T23:59:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260629_1.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260629_1.png"
 tags:
   - "News"
 ---
 
 ## 肩膀疼了两三周
 
-![肩膀疼了两三周](https://image.echohaoran.top/my-blog/xh_illust_20260629_claude-mri_1.png)
+![肩膀疼了两三周](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260629_claude-mri_1.png)
 
 事情开始得很普通。我的右肩疼了两三周，抬手、侧卧、甚至打字久了都有一种持续的酸胀感。作为一个经常坐在电脑前的人，我一开始没太当回事。但疼痛没有自己消失，于是我去了骨科诊所。
 
@@ -23,7 +23,7 @@ tags:
 
 ## 把DICOM丢给Opus 4.8
 
-![把DICOM丢给Opus 4.8](https://image.echohaoran.top/my-blog/xh_illust_20260629_claude-mri_2.png)
+![把DICOM丢给Opus 4.8](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260629_claude-mri_2.png)
 
 核磁共振的原始数据是DICOM格式，总共266MB，散落在上百个文件里。这是医学影像的行业标准格式，通常只有放射科医生用专门的PACS系统来查看。但DICOM说到底也是结构化数据，而我能调用的工具是Claude Code，背后是Anthropic最新的Opus 4.8模型，跑在xhigh模式下。
 
@@ -43,7 +43,7 @@ tags:
 
 ## 让AI自己跟自己辩论
 
-![让AI自己跟自己辩论](https://image.echohaoran.top/my-blog/xh_illust_20260629_claude-mri_3.png)
+![让AI自己跟自己辩论](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260629_claude-mri_3.png)
 
 一个AI说撕裂，一个人也说撕裂，但这两个说法不是独立的，因为人的诊断在前，AI的输出时间在后。我真正需要的是让两个系统互相检验，而不是顺序执行。
 
@@ -59,7 +59,7 @@ GPT 5.5 Pro还顺手指出了两个让我更不安的问题。第一，冲击波
 
 ## 我们愿意信任AI到什么程度
 
-![我们愿意信任AI到什么程度](https://image.echohaoran.top/my-blog/xh_illust_20260629_claude-mri_4.png)
+![我们愿意信任AI到什么程度](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260629_claude-mri_4.png)
 
 文章末尾有一段话让我想了很久。作者说，也许再经过几代模型，我们就能像信任AI帮我们校对邮件那样，信任它来评估MRI了。这句话说得很克制，但背后的含义很深。
 

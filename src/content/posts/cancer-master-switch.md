@@ -4,14 +4,14 @@ published: "2026-06-14T23:57:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260614_3.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260614_3.png"
 tags:
   - "News"
 ---
 
 ## 最沉默的杀手
 
-![最沉默的杀手](https://image.echohaoran.top/my-blog/illustrations-20260614/01-最沉默的杀手.png)
+![最沉默的杀手](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illustrations-20260614/01-最沉默的杀手.png)
 
 
 
@@ -24,7 +24,7 @@ tags:
 
 ## 意外来自最不可能的地方
 
-![意外来自最不可能的地方](https://image.echohaoran.top/my-blog/illustrations-20260614/02-意外发现.png)
+![意外来自最不可能的地方](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illustrations-20260614/02-意外发现.png)
 
 
 
@@ -41,7 +41,7 @@ tags:
 
 ## "总开关"是什么
 
-!["总开关"是什么](https://image.echohaoran.top/my-blog/illustrations-20260614/03-总开关是什么.png)
+!["总开关"是什么](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illustrations-20260614/03-总开关是什么.png)
 
 研究团队用了一系列精致的分子生物学实验追踪这条线索。他们发现，TGF-β并非"总开关"本身，而是它的引信。当癌细胞内部的TGF-β信号被激活时，它会上调一个叫做**DDR1**的蛋白质。
 
@@ -59,7 +59,7 @@ DDR1做的事情，直指这个核心。
 
 ## 谨慎的乐观
 
-![谨慎的乐观](https://image.echohaoran.top/my-blog/illustrations-20260614/04-谨慎的乐观.png)
+![谨慎的乐观](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illustrations-20260614/04-谨慎的乐观.png)
 
 
 

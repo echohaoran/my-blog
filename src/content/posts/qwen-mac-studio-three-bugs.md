@@ -4,7 +4,7 @@ published: "2026-07-13T23:58:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260713_2.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260713_2.png"
 tags:
   - "AI"
   - "Local LLM"
@@ -21,7 +21,7 @@ Andryo Marzuki在陪产假期间冲动下单了一台M3 Mac Studio Ultra（96GB�
 
 ## 为什么换掉DS4 Flash？不是它差，是不合适
 
-![插图](https://image.echohaoran.top/my-blog/xh_illust_20260713_qwen-mac_0.png)
+![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260713_qwen-mac_0.png)
 
 DS4 Flash是antirez的实验项目，能把大模型塞进消费级硬件。Marzuki一开始就用的它，而且承认它工程上很精彩。但对他的工作流来说，有个致命问题：上下文超过5万token后，每次追问都要等3到5分钟才出第一个token。
 
@@ -31,7 +31,7 @@ DS4 Flash是antirez的实验项目，能把大模型塞进消费级硬件。Marz
 
 ## 真正的硬仗：三个藏在缓存里的bug
 
-![插图](https://image.echohaoran.top/my-blog/xh_illust_20260713_qwen-mac_1.png)
+![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260713_qwen-mac_1.png)
 
 换成Qwen只是第一步。真正让模型可用的，是修复rapid-mlx分支里三个彼此掩盖的bug。他把修复后的fork叫做qMLX。
 
@@ -45,7 +45,7 @@ DS4 Flash是antirez的实验项目，能把大模型塞进消费级硬件。Marz
 
 ## 修好之后的体验，完全是两回事
 
-![插图](https://image.echohaoran.top/my-blog/xh_illust_20260713_qwen-mac_2.png)
+![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260713_qwen-mac_2.png)
 
 同一串对话，以前每轮都冷填3万token，修复后从3万增长到5万多token，每一轮几乎都是cache hit：prefill只剩几十到一千多个新token，耗时从分钟降到秒级。
 
@@ -57,7 +57,7 @@ Marzuki还做了一个诚实对比：同样32k token的重复prompt，不开缓�
 
 ## 这对你我有什么意义
 
-![插图](https://image.echohaoran.top/my-blog/xh_illust_20260713_qwen-mac_3.png)
+![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260713_qwen-mac_3.png)
 
 qMLX现在已经开源在GitHub上，但它不是魔法。Marzuki自己也说清楚：它只在M3 Ultra 96GB这台机器上测过，没有跑过减配版Ultra，也没有跑过其他内存配置。里面甚至还有一个过于保守的内存guard，默认被他关掉了，因为会误报可用空间。
 

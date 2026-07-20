@@ -4,12 +4,12 @@ published: "2026-06-11T23:53:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260611_3.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260611_3.png"
 tags:
   - "News"
 ---
 
-![cover](https://image.echohaoran.top/my-blog/cover_20260611_3.png)
+![cover](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260611_3.png)
 
 
 你打开 Claude Desktop。

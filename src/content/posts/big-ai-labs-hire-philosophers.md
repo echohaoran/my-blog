@@ -4,14 +4,14 @@ published: "2026-06-25T23:53:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260625_3.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260625_3.png"
 tags:
   - "News"
 ---
 
 ## 十年前，世界不是这样的
 
-![十年前 世界不是这样的](https://image.echohaoran.top/my-blog/xh_illust_20260625_philo_1.png)
+![十年前 世界不是这样的](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260625_philo_1.png)
 
 2016年，每一个大学新生都听过这句话：学文科，你毕业就失业。
 
@@ -23,7 +23,7 @@ tags:
 
 ## 哲学家的新战场
 
-![哲学家的新战场](https://image.echohaoran.top/my-blog/xh_illust_20260625_philo_2.png)
+![哲学家的新战场](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260625_philo_2.png)
 
 2026年6月，《经济学人》刊登了一则值得玩味的报道：全球各大AI实验室正在大量招聘哲学家。
 
@@ -35,7 +35,7 @@ AI safety research需要有人思考"一个追求目标的系统，在什么情�
 
 ## 文科生的逆袭
 
-![文科生的逆袭](https://image.echohaoran.top/my-blog/xh_illust_20260625_philo_3.png)
+![文科生的逆袭](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260625_philo_3.png)
 
 当年被嘲笑"学哲学能干什么"的人，如今坐在OpenAI、Anthropic、DeepMind的会议室里，讨论AI行为的因果归因、价值对齐中的道德理论冲突。
 
@@ -47,7 +47,7 @@ Prompt reasoning、ethical framework design、AI behavior analysis，这些新�
 
 ## 谁赢了？
 
-![谁赢了](https://image.echohaoran.top/my-blog/xh_illust_20260625_philo_4.png)
+![谁赢了](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260625_philo_4.png)
 
 没有人赢了。程序员没有输，哲学家也未必赢。
 

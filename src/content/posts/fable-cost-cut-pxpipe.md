@@ -4,14 +4,14 @@ published: "2026-07-04T23:57:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260704_3.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260704_3.png"
 tags:
   - "News"
 ---
 
 ## AI 吃 Token，pxpipe 说：那你改吃图片
 
-![AI 吃 Token，pxpipe 说：那你改吃图片](https://image.echohaoran.top/my-blog/xh_illust_20260704_pxpipe_sec0.png)
+![AI 吃 Token，pxpipe 说：那你改吃图片](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260704_pxpipe_sec0.png)
 
 你有没有想过一个画面——你把一段几百行代码截成截图，发给了 ChatGPT，然后你的账单变便宜了？
 
@@ -23,7 +23,7 @@ tags:
 
 ## 为什么一张图比一段文字更省 Token
 
-![为什么一张图比一段文字更省 Token](https://image.echohaoran.top/my-blog/xh_illust_20260704_pxpipe_sec1.png)
+![为什么一张图比一段文字更省 Token](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260704_pxpipe_sec1.png)
 
 这里藏着一个很少人认真想过的数学事实。
 
@@ -37,7 +37,7 @@ pxpipe 的测算结果是：在图片模式下，每图片-Token 可以承载约
 
 ## 本地代理，悄无声息地偷懒
 
-![本地代理，悄无声息地偷懒](https://image.echohaoran.top/my-blog/xh_illust_20260704_pxpipe_sec2.png)
+![本地代理，悄无声息地偷懒](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260704_pxpipe_sec2.png)
 
 技术实现并不花哨。pxpipe 跑在你本地，作为一个中间人，拦截发往 Claude Code 的请求。它用启发式规则判断哪些内容属于"高密度、低信息熵"的区块——典型的比如屎山代码、长长的 JSON 响应、重复的系统指令——然后把这些东西渲染成 PNG，替换掉原始文本。
 

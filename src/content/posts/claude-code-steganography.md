@@ -4,14 +4,14 @@ published: "2026-07-01T23:55:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260701_1.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260701_1.png"
 tags:
   - "News"
 ---
 
 ## 一次寻常的更新，一个不寻常的发现
 
-![illustration](https://image.echohaoran.top/my-blog/xh_illust_20260701_claude-steg_sec0.png)
+![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260701_claude-steg_sec0.png)
 
 你打开终端，敲下 `claude`，Claude Code 还是那个 Claude Code。界面干净，响应流畅，一切如常。
 
@@ -24,7 +24,7 @@ tags:
 
 ## 时区出卖了你：日期格式里的身份指纹
 
-![illustration](https://image.echohaoran.top/my-blog/xh_illust_20260701_claude-steg_sec1.png)
+![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260701_claude-steg_sec1.png)
 
 第一个水印藏在日期里，细微到几乎不可能被察觉。
 
@@ -37,7 +37,7 @@ Claude Code 会在系统提示词中嵌入当前日期，但格式并非随意�
 
 ## 一个引号的七十二变
 
-![illustration](https://image.echohaoran.top/my-blog/xh_illust_20260701_claude-steg_sec2.png)
+![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260701_claude-steg_sec2.png)
 
 更隐蔽的标记藏在标点符号里。
 
@@ -49,7 +49,7 @@ Claude Code 会在系统提示词中嵌入当前日期，但格式并非随意�
 
 ## 藏在 base64 里的黑名单
 
-![illustration](https://image.echohaoran.top/my-blog/xh_illust_20260701_claude-steg_sec3.png)
+![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260701_claude-steg_sec3.png)
 
 如果你以为水印只是时间格式和标点符号，那还低估了这套系统。
 
@@ -62,7 +62,7 @@ Anthropic 没有公开解释过这份名单的用途，也没有在更新日志�
 
 ## 当 AI 开始学会"回头看"你
 
-![illustration](https://image.echohaoran.top/my-blog/xh_illust_20260701_claude-steg_sec4.png)
+![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260701_claude-steg_sec4.png)
 
 写代码的 AI 工具，正在用代码审视你。
 

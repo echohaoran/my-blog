@@ -4,7 +4,7 @@ published: "2026-07-05T23:55:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260705_2.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260705_2.png"
 tags:
   - "News"
 ---
@@ -12,7 +12,7 @@ _Source: Hacker News | mistral.ai_
 
 ## 119B参数，仅6B激活：Mistral扔出了一颗"效率炸弹"
 
-![leanstral illustration 0](https://image.echohaoran.top/my-blog/xh_illust_20260705_leanstral_sec0.png)
+![leanstral illustration 0](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260705_leanstral_sec0.png)
 
 如果你关注过AI模型的参数军备竞赛，大概已经对动辄千亿、万亿的数字感到麻木了。但Mistral AI这次发布 Leanstral 1.5，切入的角度完全不同——它问的不是"你的模型有多大"，而是"你的模型究竟有多少参数是真正在工作"。
 
@@ -22,7 +22,7 @@ Leanstral 1.5 是一个混合专家（MoE）模型，总参数量高达119B，�
 
 ## "Proof Abundance"：不是更便宜的AI，是AI使用方式的范式转移
 
-![leanstral illustration 1](https://image.echohaoran.top/my-blog/xh_illust_20260705_leanstral_sec1.png)
+![leanstral illustration 1](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260705_leanstral_sec1.png)
 
 Mistral 这篇文章的核心不是卖模型，而是在推出一个概念——**"Proof Abundance"（证明充分性）**。
 
@@ -36,7 +36,7 @@ Mistral 管这叫 "Proof Abundance for All"——让每个人都能负担得起"
 
 ## 技术底色：为什么效率才是真正的护城河
 
-![leanstral illustration 2](https://image.echohaoran.top/my-blog/xh_illust_20260705_leanstral_sec2.png)
+![leanstral illustration 2](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260705_leanstral_sec2.png)
 
 Leanstral 1.5 已经在 HuggingFace 上开源，模型名 mistralai/Leanstral-1.5-119B-A6B。
 
@@ -50,7 +50,7 @@ Leanstral 1.5 已经在 HuggingFace 上开源，模型名 mistralai/Leanstral-1.
 
 ## 普通用户能感知到什么？
 
-![leanstral illustration 3](https://image.echohaoran.top/my-blog/xh_illust_20260705_leanstral_sec3.png)
+![leanstral illustration 3](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260705_leanstral_sec3.png)
 
 对于不关心架构细节的用户来说，Leanstral 1.5 带来的变化其实非常具体。
 

@@ -4,14 +4,14 @@ published: "2026-06-28T23:55:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260628_1.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260628_1.png"
 tags:
   - "News"
 ---
 
 ## 一场推理速度的军备竞赛
 
-![推理速度的军备竞赛](https://image.echohaoran.top/my-blog/xh_illust_20260628_dspark_01.png)
+![推理速度的军备竞赛](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260628_dspark_01.png)
 
 大模型的推理速度，一直是个让人又爱又恨的话题。爱的是模型能力越来越强，能写诗、能编程、能解数学题；恨的是每次问一个问题，屏幕上那个转圈的加载图标总要转上好几秒，甚至几十秒。对于部署模型的团队来说，这种感觉更直接：每一个token生成都是钱，每一秒延迟都是用户流失。
 
@@ -19,7 +19,7 @@ DeepSeek最近在GitHub上开源的DeepSpec项目，就是想解决这个问题�
 
 ## 用一个小模型给大模型当"前锋"
 
-![小模型当前锋](https://image.echohaoran.top/my-blog/xh_illust_20260628_dspark_02.png)
+![小模型当前锋](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260628_dspark_02.png)
 
 传统的自回归生成，是一块砖一块砖地砌墙。大模型每生成一个词，都要从头计算一次，跑完整条网络，然后吐出一个token。这个过程没法并行，计算资源用得不少，效率却不高。一块GPU在那里全速运转，结果每秒才生成几十个token，想想都觉得奢侈。
 
@@ -27,7 +27,7 @@ DSpark的思路很巧妙：既然大模型跑得慢，那能不能先让一个�
 
 ## 把猜词游戏玩到极致
 
-![猜词游戏极致](https://image.echohaoran.top/my-blog/xh_illust_20260628_dspark_03.png)
+![猜词游戏极致](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260628_dspark_03.png)
 
 DSpark的另一个亮点，是它对猜测质量的优化。推测解码的效果，很大程度上取决于小模型能不能猜准大模型的意图。如果小模型猜得乱七八糟，大模型审核时发现全是错的，那不但没加速，反而赔掉了生成候选token的时间。这就像那个实习生交上来的稿子语法不通、逻辑混乱，总编辑全给打回去，比从零开始写还慢。
 
@@ -35,7 +35,7 @@ DeepSeek在训练这个"前锋"小模型上下了不少功夫，让它能更好�
 
 ## 开源社区的共鸣
 
-![开源社区共鸣](https://image.echohaoran.top/my-blog/xh_illust_20260628_dspark_04.png)
+![开源社区共鸣](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260628_dspark_04.png)
 
 DSpark在技术社区引起的反响，某种程度上反映了这个方向的重要性。GitHub上的DeepSpec仓库在短短几天内就获得了超过一千颗星，讨论区里挤满了来自全球的开发者。有人问实现细节，有人贴自己的测试数据，还有人已经开始尝试把DSpark集成到自己的推理框架里。
 

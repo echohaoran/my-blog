@@ -4,7 +4,7 @@ published: "2026-07-02T23:56:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260702_2.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260702_2.png"
 tags:
   - "News"
 ---
@@ -17,7 +17,7 @@ Claude Code 火了这么久，中国终于有厂商接住了这杆接力棒。
 
 ## Claude Code 有了国产对手
 
-![Claude Code 有了国产对手](https://image.echohaoran.top/my-blog/xh_illust_20260702_zcode-glm-claude-code_sec0.png)
+![Claude Code 有了国产对手](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260702_zcode-glm-claude-code_sec0.png)
 
 Claude Code 这款产品在海外开发者社区的热度，从年初一直烧到年中。Anthropic 把这套东西做成了终端里的编程助手——你在终端里敲一句自然语言指令，Claude 就能规划任务、读代码、写代码、调 bug，整个流程行云流水。
 
@@ -31,7 +31,7 @@ ZCode 就是冲着这个空白来的。
 
 ## 不只是 IDE 皮肤，是多 Agent 协作
 
-![不只是 IDE 皮肤，是多 Agent 协作](https://image.echohaoran.top/my-blog/xh_illust_20260702_zcode-glm-claude-code_sec1.png)
+![不只是 IDE 皮肤，是多 Agent 协作](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260702_zcode-glm-claude-code_sec1.png)
 
 如果只看界面截图，ZCode 和 Claude Code 确实很像。但深入使用会发现，两者的工作流设计有本质区别。
 
@@ -43,7 +43,7 @@ ZCode 的界面里，任务面板会清晰展示每个 Agent 的状态、分配�
 
 ## 做了很多 Claude Code 不愿意做的事
 
-![做了很多 Claude Code 不愿意做的事](https://image.echohaoran.top/my-blog/xh_illust_20260702_zcode-glm-claude-code_sec2.png)
+![做了很多 Claude Code 不愿意做的事](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260702_zcode-glm-claude-code_sec2.png)
 
 讲真，ZCode 的可贵之处在于它做了很多「Claude Code 不愿意做」的事情。
 
@@ -57,7 +57,7 @@ Linux 支持这件事值得单独说。Claude Code 的 Linux 版本体验一言�
 
 ## 生态卡位战，刚开了个头
 
-![生态卡位战，刚开了个头](https://image.echohaoran.top/my-blog/xh_illust_20260702_zcode-glm-claude-code_sec3.png)
+![生态卡位战，刚开了个头](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260702_zcode-glm-claude-code_sec3.png)
 
 ZCode 的出现标志着中国 AI 编程工具进入了一个新阶段。
 

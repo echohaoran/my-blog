@@ -4,7 +4,7 @@ published: "2026-06-18T23:55:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260618_5.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260618_5.png"
 tags:
   - "News"
 ---
@@ -15,7 +15,7 @@ Pew 研究中心发布了一份关于美国人对 AI 态度的调查，结果有
 
 ## 不信任的两头
 
-![不信任的两头](https://image.echohaoran.top/my-blog/illustrations-20260618/ai-positive-sentiment-pew_illus_09.png)
+![不信任的两头](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illustrations-20260618/ai-positive-sentiment-pew_illus_09.png)
 
 67% 的受访者认为美国政府不会对 AI 做任何有意义的监管。59% 的人不相信企业能安全地开发 AI。两头不靠谱——政府不管，企业不可信——那 AI 的未来交给谁？
 
@@ -23,7 +23,7 @@ Pew 研究中心发布了一份关于美国人对 AI 态度的调查，结果有
 
 ## 一边用一边骂
 
-![还有一半人完全不用](https://image.echohaoran.top/my-blog/illustrations-20260618/ai-positive-sentiment-pew_illus_10.png)
+![还有一半人完全不用](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illustrations-20260618/ai-positive-sentiment-pew_illus_10.png)
 
 调查的矛盾之处在于——虽然大多数人态度悲观，但使用率在飞速增长。44% 的美国成年人现在用 ChatGPT，比 2023 年翻了一倍多。Gemini 24%，Copilot 17%，Meta AI 14%，Grok 8%，Claude 6%。
 

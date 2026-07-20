@@ -4,7 +4,7 @@ published: "2026-06-13T23:15:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/illustrations-20260613/wasi-02.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illustrations-20260613/wasi-02.png"
 tags:
   - "News"
 ---
@@ -19,7 +19,7 @@ Bytecode Alliance 正式宣布 WASI 0.3 版本通过投票、批准发布。这�
 
 之前的 WASI 0.2 版本做到了让不同语言的组件可以互相调用，但有一个尴尬的限制：每个组件需要自己带一个事件循环。如果你想在同一个进程里跑两个不同语言的组件，它们各自的异步框架得自己商量谁先谁后——基本等于让两个司机同时踩油门。
 
-![两个组件各自带事件循环互相冲突](https://image.echohaoran.top/my-blog/illustrations-20260613/wasi-01.png)
+![两个组件各自带事件循环互相冲突](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illustrations-20260613/wasi-01.png)
 
 ## 0.3版本做了什么
 
@@ -40,6 +40,6 @@ WASI 0.3 拔掉了这根刺。
 
 虽然距离 WebAssembly 真正替代容器技术还有一段路，但方向越来越清晰：在云原生世界里，WASM 组件的启动时间以微秒计，比容器的毫秒级又进了一个台阶——现在差距在缩小，优势在显现。
 
-![WASM微秒 vs 容器毫秒赛跑](https://image.echohaoran.top/my-blog/illustrations-20260613/wasi-03.png)
+![WASM微秒 vs 容器毫秒赛跑](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illustrations-20260613/wasi-03.png)
 
 *来源：Bytecode Alliance | Hacker News

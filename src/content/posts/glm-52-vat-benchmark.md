@@ -4,7 +4,7 @@ published: "2026-07-10T23:59:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260710_0.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260710_0.png"
 tags:
   - "News"
 ---
@@ -17,7 +17,7 @@ Toot Books 是一家做英国中小企业记账的 SaaS 公司，他们最近干
 
 ## 定价 68 分钟，成本 0.3 英镑
 
-![插图](https://image.echohaoran.top/my-blog/xh_illust_20260710_glm52_sec0.png)
+![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260710_glm52_sec0.png)
 
 完整的测试是这样设计的：把过去一个季度的交易数据——59 笔银行流水、对应的发票和收据 PDF——原样喂给 GLM-5.2。模型自己登录会计软件，自己判断每一笔交易的类型、税率、科目，把 VAT 算好，把申报表填好。
 
@@ -29,7 +29,7 @@ Toot Books 是一家做英国中小企业记账的 SaaS 公司，他们最近干
 
 ## 为什么是 GLM-5.2，不是 GPT 或 Claude
 
-![插图](https://image.echohaoran.top/my-blog/xh_illust_20260710_glm52_sec1.png)
+![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260710_glm52_sec1.png)
 
 你可能想问：为什么要拿一个中国公司的开源模型来做这件事？
 
@@ -41,7 +41,7 @@ Toot Books 之前也试过 Claude 和 GPT 系列。得出的结论是：几个�
 
 ## 账面之后
 
-![插图](https://image.echohaoran.top/my-blog/xh_illust_20260710_glm52_sec2.png)
+![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260710_glm52_sec2.png)
 
 GLM-5.2 的这项表现，放在更大的背景里看，指向的是一个更本质的趋势：大模型正在从"聊天工具"变成"操作工具"。
 

@@ -4,7 +4,7 @@ published: "2026-07-14T23:59:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260714_4.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260714_4.png"
 tags:
   - "News"
 ---
@@ -15,7 +15,7 @@ tags:
 
 ## 一个反共识的判断
 
-![插图](https://image.echohaoran.top/my-blog/xh_illust_20260714_om-ai-physical-streaming_0.png)
+![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260714_om-ai-physical-streaming_0.png)
 
 2019年，赵天成从CMU语言技术所博士毕业。他的导师Maxine Eskenazi是对话系统的开山鼻祖，90年代做出全球第一个实用化对话智能体；他本人则在2016年率先用神经网络把延续20年的系统改造成端到端生成式模型。
 
@@ -25,7 +25,7 @@ tags:
 
 ## 五年坚守，AI赛道换了三四轮
 
-![插图](https://image.echohaoran.top/my-blog/xh_illust_20260714_om-ai-physical-streaming_1.png)
+![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260714_om-ai-physical-streaming_1.png)
 
 从文本生成到文生图，从VLA到世界模型，AI风口换了三四轮。2023年大语言模型爆火，有人拉他：「你以前不也搞语言模型，为什么不出来做？」资本和同行一次次劝他转方向、更快变现。
 
@@ -35,7 +35,7 @@ tags:
 
 ## VLX为端侧而生的流式架构
 
-![插图](https://image.echohaoran.top/my-blog/xh_illust_20260714_om-ai-physical-streaming_2.png)
+![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260714_om-ai-physical-streaming_2.png)
 
 VLX首次在端侧打通「持续感知+精准定位+行动决策」的完整物理AI闭环。Flow、Seek、Go三层不是三个独立模型，而是同一条视频流上不可分割的能力层。
 
@@ -45,7 +45,7 @@ VLX首次在端侧打通「持续感知+精准定位+行动决策」的完整物
 
 ## 当长期主义遇上产业拐点
 
-![插图](https://image.echohaoran.top/my-blog/xh_illust_20260714_om-ai-physical-streaming_3.png)
+![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260714_om-ai-physical-streaming_3.png)
 
 Om AI联汇已经形成三个闭环：模型闭环、数据闭环、商业闭环。百万级真实业务场景持续回流端侧数据，反哺模型迭代；营收以亿为单位，完成PMF验证。
 

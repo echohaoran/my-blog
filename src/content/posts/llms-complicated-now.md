@@ -4,14 +4,14 @@ published: "2026-06-20T23:57:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260621_3.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260621_3.png"
 tags:
   - "News"
 ---
 
 ## 从干净的 Transformer 到意大利面
 
-![simple_to_complex](https://image.echohaoran.top/my-blog/xh_illust_20260621_llms_1.png)
+![simple_to_complex](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260621_llms_1.png)
 
 回到 2022 到 2023 年，LLM 的世界还相当单纯。你翻开任何一篇论文，看到的基本都是重复堆叠的 Transformer 模块，干净的层叠结构，清清楚楚的输入输出。那时你只需要理解多头注意力、前馈网络、层归一化，就能大致读懂一个模型的架构。整个技术栈像是一块清晰的乐高拼图，块与块之间边界分明。
 
@@ -19,7 +19,7 @@ tags:
 
 ## 推荐系统的前车之鉴
 
-![recsys_parallel](https://image.echohaoran.top/my-blog/xh_illust_20260621_llms_2.png)
+![recsys_parallel](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260621_llms_2.png)
 
 如果你觉得这种复杂化的轨迹似曾相识，那说明你的感觉没错。推荐系统在过去十年里走过了几乎一模一样的道路：起初是简单的矩阵分解，然后是深度特征交叉，接着是海量特征工程、多目标优化、实时训练管线、模型压缩、在线学习——每一步都在引入新的复杂度，而每一层复杂度都曾被认为是"必要的优化"。
 
@@ -27,7 +27,7 @@ tags:
 
 ## 无法跳过的复杂度税
 
-![complexity_tax](https://image.echohaoran.top/my-blog/xh_illust_20260621_llms_3.png)
+![complexity_tax](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260621_llms_3.png)
 
 Karpathy 加入 Anthropic 的一个重要动机是开发自动化研究循环——这本身就是一种对当下复杂度的回应：当模型架构的细节已经多到超出单个研究者的脑容量时，你需要系统来辅助思考和探索。今天的 LLM 开发者面对的不再是"理解一个模型"这个单一任务，而是要在注意力变体、路由策略、多模态融合、分布式通信、计算效率、训练稳定性这些相互纠缠的维度之间做出权衡。
 

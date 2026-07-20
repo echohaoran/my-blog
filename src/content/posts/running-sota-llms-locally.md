@@ -4,14 +4,14 @@ published: "2026-07-04T23:58:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260704_2.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260704_2.png"
 tags:
   - "News"
 ---
 
 ## 这事儿真没那么遥不可及
 
-![这事儿真没那么遥不可及](https://image.echohaoran.top/my-blog/xh_illust_20260704_local-llm_sec0.png)
+![这事儿真没那么遥不可及](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260704_local-llm_sec0.png)
 
 你可能觉得，能跟 GPT-4o 掰手腕的模型，跑起来不得烧掉一个数据中心的电费？前几天 GitHub 上有个叫 jamesob 的老哥，认认真真写了一份"本地运行最强开源大模型"的实操指南，看完我第一反应是——原来两万块就能摸到门槛，四万块几乎能追平闭源旗舰。
 
@@ -19,7 +19,7 @@ tags:
 
 ## 打工人版本的"数据中心"
 
-![打工人版本的"数据中心"](https://image.echohaoran.top/my-blog/xh_illust_20260704_local-llm_sec1.png)
+![打工人版本的"数据中心"](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260704_local-llm_sec1.png)
 
 提到 GPU，你可能会担心显存瓶颈、通信延迟这些头疼的问题。jamesob 的方案里藏了一个巧思——他用了 c-payne 的 PCIe 交换机，让四块显卡之间能走 P2P 直连通信。说白了，就是让显卡们自己聊天，不用绕路去找 CPU 当传话筒。这一个小改动，带来的吞吐提升可不是一星半点。
 
@@ -27,7 +27,7 @@ tags:
 
 ## 本地跑模型，到底图什么？
 
-![本地跑模型，到底图什么？](https://image.echohaoran.top/my-blog/xh_illust_20260704_local-llm_sec2.png)
+![本地跑模型，到底图什么？](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260704_local-llm_sec2.png)
 
 有人可能会问：云上 API 那么便宜，干嘛自己在家里折腾硬件？说得没错，如果只是偶尔调个接口、问几个问题，云端确实省心。但本地部署的意义，在于你真正拥有了这个模型——没有 API 调用限制，没有敏感数据外泄的风险，没有厂商突然改价或下架服务的被动。
 
@@ -35,7 +35,7 @@ tags:
 
 ## 门槛已经降到了你的桌面上
 
-![门槛已经降到了你的桌面上](https://image.echohaoran.top/my-blog/xh_illust_20260704_local-llm_sec3.png)
+![门槛已经降到了你的桌面上](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260704_local-llm_sec3.png)
 
 说实话，半年前如果有人跟我说"家里攒一台机器就能跑 600B 模型"，我大概率会觉得他在吹牛。但现在开源社区把这些东西一把一把地往外掏，配置清单、Docker 镜像、推理优化技巧，全都摊在桌面上供你翻看。GitHub 上那个仓库已经攒了 270 个 star，Hacker News 上的讨论翻了 227 条，越来越多人在认真琢磨这件事。
 

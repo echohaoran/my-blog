@@ -4,14 +4,14 @@ published: 2026-07-20T07:00:00.000Z
 category: 资讯
 lang: zh
 draft: false
-image: /images/2026-07-20/cover_20260720_5.png
+image: https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260720_5.png
 tags: [Suno, AI音乐, 版权, 源码泄露]
 ---
 
 ## 一扇不该打开的门
 
 
-![illustration](/images/2026-07-20/illus_20260720_5_1.png)
+![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illus_20260720_5_1.png)
 
 
 2026年7月15日，一扇本不该打开的门被撞开了。
@@ -24,7 +24,7 @@ Suno允许用户通过文字提示生成包含旋律、歌词和人声的完整�
 
 
 
-![illustration](/images/2026-07-20/illus_20260720_5_2.png)
+![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illus_20260720_5_2.png)
 
 ## 黑箱里的真相
 
@@ -35,7 +35,7 @@ Suno允许用户通过文字提示生成包含旋律、歌词和人声的完整�
 对于一家声称数据合规的公司来说，这些代码的存在本身就构成了一个巨大的信任裂缝。外界一直怀疑AI公司训练数据的来源问题，而Suno的泄露代码第一次以源码级别的证据，将这种怀疑变成了既定事实。
 
 
-![illustration](/images/2026-07-20/illus_20260720_5_3.png)
+![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illus_20260720_5_3.png)
 
 
 ## 风暴才刚刚开始

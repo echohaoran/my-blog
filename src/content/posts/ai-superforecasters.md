@@ -4,14 +4,14 @@ published: "2026-07-07T23:57:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260707_3.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260707_3.png"
 tags:
   - "News"
 ---
 
 ## 一场悄悄的范式转移
 
-![Illustration 1](https://image.echohaoran.top/my-blog/xh_illust_20260707_aif_0.png)
+![Illustration 1](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260707_aif_0.png)
 
 上周在华盛顿的一场预测市场会议上，Scott Alexander 走进会场时明显感觉到一件事——气氛不一样了。
 
@@ -29,7 +29,7 @@ tags:
 
 ## 给大模型装上"脚手架"
 
-![Illustration 2](https://image.echohaoran.top/my-blog/xh_illust_20260707_aif_1.png)
+![Illustration 2](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260707_aif_1.png)
 
 这些 AI 超级预测家到底是怎么运作的？
 
@@ -49,7 +49,7 @@ Scott 在现场试了一个系统。他提了一个问题："到 2040 年，美�
 
 ## 预测研究界的自我预言实现
 
-![Illustration 3](https://image.echohaoran.top/my-blog/xh_illust_20260707_aif_2.png)
+![Illustration 3](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260707_aif_2.png)
 
 有趣的是，之前"画延长线"的预测研究社区——就是那群靠数学方法预测技术进展的学者——曾集体预测 AI 会在 2026-2027 年首次在通用预测任务上超越人类。
 
@@ -61,7 +61,7 @@ Scott 在现场试了一个系统。他提了一个问题："到 2040 年，美�
 
 ## 这跟你我有什么关系？
 
-![Illustration 4](https://image.echohaoran.top/my-blog/xh_illust_20260707_aif_3.png)
+![Illustration 4](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260707_aif_3.png)
 
 你可能不会亲自去 Kalshi 上交易，也不太可能成为全职超级预测家。但这件事的影响远不止于交易。
 

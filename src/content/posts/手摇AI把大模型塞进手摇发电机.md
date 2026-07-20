@@ -4,7 +4,7 @@ published: "2026-06-16T23:58:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260616_2.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260616_2.png"
 tags:
   - "News"
 ---
@@ -21,7 +21,7 @@ tags:
 
 ## 这玩意怎么用？
 
-![这玩意怎么用](https://image.echohaoran.top/my-blog/illustrations-20260616/crankgpt_illus_01.png)
+![这玩意怎么用](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illustrations-20260616/crankgpt_illus_01.png)
 
 Squeez Labs 搞出了这个东西。三种配置：
 
@@ -33,7 +33,7 @@ Squeez Labs 搞出了这个东西。三种配置：
 
 ## 认真的？
 
-![认真的](https://image.echohaoran.top/my-blog/illustrations-20260616/crankgpt_illus_02.png)
+![认真的](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illustrations-20260616/crankgpt_illus_02.png)
 
 手摇发电机确实存在。你亚马孙上一搜就有，露营用的那种。所以从技术上说，跑本地小模型不是不可能。
 
@@ -45,7 +45,7 @@ Squeez Labs 搞出了这个东西。三种配置：
 
 ## 云计算 vs 手摇计算
 
-![云计算 vs 手摇计算](https://image.echohaoran.top/my-blog/illustrations-20260616/crankgpt_illus_03.png)
+![云计算 vs 手摇计算](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illustrations-20260616/crankgpt_illus_03.png)
 
 科技行业花了几十年把一切往云上搬。数据中心吞噬着相当于整个国家的电力。GPU集群烧掉一条河的冷却水。
 
@@ -57,7 +57,7 @@ Squeez Labs 搞出了这个东西。三种配置：
 
 ## 等一下，这真有那么荒谬吗？
 
-![等一下这真有那么荒谬吗](https://image.echohaoran.top/my-blog/illustrations-20260616/crankgpt_illus_04.png)
+![等一下这真有那么荒谬吗](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illustrations-20260616/crankgpt_illus_04.png)
 
 本地AI正在回归。Llama、Mistral、Phi 这些模型在笔记本电脑上就能跑。苹果的MLX让M芯片跑模型流畅得不像话。
 
@@ -69,7 +69,7 @@ Squeez Labs 搞出了这个东西。三种配置：
 
 ## 网站设计
 
-![网站设计](https://image.echohaoran.top/my-blog/illustrations-20260616/crankgpt_illus_05.png)
+![网站设计](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illustrations-20260616/crankgpt_illus_05.png)
 
 必须提一下网站。视觉风格过度设计到让人怀疑这到底是不是恶搞。夸张的字体、戏剧性的产品宣传片、还有那种"我们正在改变世界"的科技发布会腔调。
 
@@ -77,7 +77,7 @@ Squeez Labs 搞出了这个东西。三种配置：
 
 ## 所以呢？
 
-![所以呢](https://image.echohaoran.top/my-blog/illustrations-20260616/crankgpt_illus_06.png)
+![所以呢](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illustrations-20260616/crankgpt_illus_06.png)
 
 CrankGPT 大概率是个段子。精心制作、好笑到让人转发的那种。
 

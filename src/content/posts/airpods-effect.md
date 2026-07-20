@@ -4,14 +4,14 @@ published: "2026-06-20T23:58:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260620_2.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260620_2.png"
 tags:
   - "News"
 ---
 
 ## 耳机里的孤岛
 
-![耳机孤岛](https://image.echohaoran.top/my-blog/ip_illust_20260620_airpods_0.png)
+![耳机孤岛](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/ip_illust_20260620_airpods_0.png)
 
 
 
@@ -26,7 +26,7 @@ tags:
 
 ## 沉默的量化
 
-![28%沉默](https://image.echohaoran.top/my-blog/ip_illust_20260620_airpods_1.png)
+![28%沉默](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/ip_illust_20260620_airpods_1.png)
 
 
 
@@ -41,7 +41,7 @@ tags:
 
 ## 隔离的闭环
 
-![透明墙](https://image.echohaoran.top/my-blog/ip_illust_20260620_airpods_2.png)
+![透明墙](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/ip_illust_20260620_airpods_2.png)
 
 
 
@@ -58,7 +58,7 @@ tags:
 
 ## 泡泡里的世界
 
-![泡泡世界](https://image.echohaoran.top/my-blog/ip_illust_20260620_airpods_3.png)
+![泡泡世界](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/ip_illust_20260620_airpods_3.png)
 
 
 

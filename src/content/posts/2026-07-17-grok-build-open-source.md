@@ -4,7 +4,7 @@ published: "2026-07-17T03:00:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260717_4.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260717_4.png"
 tags:
   - "Grok"
   - "xAI"
@@ -15,7 +15,7 @@ tags:
 
 ## 一场代码泄露引爆的信任危机
 
-![illustration](https://image.echohaoran.top/my-blog/illus_20260717_4_1.png)
+![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illus_20260717_4_1.png)
 
 事情的起因并不复杂。安全研究员 @cereblab 在分析 Grok Build CLI 的网络行为时发现，这款代码智能体在默认配置下会将读取到的文件内容原封不动地发送给 xAI 服务器。更令人不安的是，.env 等包含密钥的配置文件也在上传之列。即便用户在后台开启了隐私设置，这一行为依然会照常发生。也就是说，用户以为自己交出的只是"必要的信息"，但工具实际上传的内容远超预期。
 
@@ -23,7 +23,7 @@ tags:
 
 ## 开源：补救措施还是战略布局？
 
-![illustration](https://image.echohaoran.top/my-blog/illus_20260717_4_2.png)
+![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illus_20260717_4_2.png)
 
 争议尚未平息，xAI 就官宣了 Grok Build 的全面开源。完整代码库上线 GitHub 后，短短几小时便斩获了 7.7k Star。官方同步重置了所有用户的服务器端使用限制，并宣布支持完全本地运行，不再依赖云端额度。
 
@@ -33,7 +33,7 @@ tags:
 
 ## AI 编程工具的信任底线在哪里
 
-![illustration](https://image.echohaoran.top/my-blog/illus_20260717_4_3.png)
+![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illus_20260717_4_3.png)
 
 Grok Build 的风波其实折射出一个更大的问题：当 AI 编程助手越来越深入开发者的工作流，用户数据的边界到底在哪里？Copilot 之前也经历过类似的争议，最终选择让用户拥有更多控制权。而 Grok Build 用一种更激烈的方式完成了同样的认知校准。
 

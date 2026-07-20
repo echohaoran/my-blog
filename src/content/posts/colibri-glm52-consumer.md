@@ -4,7 +4,7 @@ published: "2026-07-11T23:55:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260711_1.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260711_1.png"
 tags:
   - "News"
   - "AI"
@@ -19,7 +19,7 @@ tags:
 
 ## 744B参数是怎么塞进25GB的？
 
-![插图](https://image.echohaoran.top/my-blog/xh_illust_20260711_colibri_sec0.png)
+![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260711_colibri_sec0.png)
 
 GLM-5.2有7440亿个参数，是典型的MoE（混合专家）架构。所谓MoE，就是模型内部有很多"专家模块"，每次推理只激活其中一小部分。这就像一个超级大公司，虽然有几万名员工，但处理你的请求时只需要找那三五个相关的人就够了。
 
@@ -33,7 +33,7 @@ Colibri用纯C语言实现了这一切，零外部依赖。不是Python、不是
 
 ## 省钱哲学：硬件降级，模型不降级
 
-![插图](https://image.echohaoran.top/my-blog/xh_illust_20260711_colibri_sec1.png)
+![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260711_colibri_sec1.png)
 
 部署大模型通常有两派思路：一派是"砸钱"，买A100、H100，把最贵的硬件堆在一起跑最牛的模型；另一派是"压缩"，把模型量化、蒸馏、剪枝，变成一个小模型去适配你的破电脑。
 
@@ -45,7 +45,7 @@ Colibri走的是第三条路：硬件降级，但模型不降级。
 
 ## 这件事对普通人意味着什么
 
-![插图](https://image.echohaoran.top/my-blog/xh_illust_20260711_colibri_sec2.png)
+![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260711_colibri_sec2.png)
 
 GLM-5.2是目前智谱AI最强的模型之一，在多个基准测试中与GPT-4系列不相上下。但在这个项目之前，想用GLM-5.2只有两条路：要么调用智谱的云端API（按token付费），要么自己买几块企业级显卡（花几万块）。
 
@@ -55,7 +55,7 @@ Colibri撕开了第三条口子——你可以在自己的电脑上，离线运�
 
 ## 开源社区的力量
 
-![插图](https://image.echohaoran.top/my-blog/xh_illust_20260711_colibri_sec3.png)
+![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260711_colibri_sec3.png)
 
 Colibri发布后迅速在Hacker News上拿到了将近900票。评论区里工程师们最关心的不是"能不能跑"，而是"能跑多快"。有人用Optane持久内存实现了8-10 tokens/秒，有人尝试把专家预加载到RAM磁盘上（虽然内存不够），还有人直接在树莓派上试了试——当然，速度感人。
 

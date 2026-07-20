@@ -4,7 +4,7 @@ published: "2026-06-18T23:57:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260618_3.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260618_3.png"
 tags:
   - "News"
 ---
@@ -15,7 +15,7 @@ tags:
 
 ## 月费，不是一次性支付
 
-![月费不是一次性支付](https://image.echohaoran.top/my-blog/illustrations-20260618/your-images-back-5-dollars_illus_05.png)
+![月费不是一次性支付](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illustrations-20260618/your-images-back-5-dollars_illus_05.png)
 
 Luca 注意到一个细节——那行漂亮的文案下面，藏着更小的字："You will be charged $5 per month until cancelled."不是5美元拿走，是5美元一个月，直到你主动取消。而且退款窗口只有48小时。
 
@@ -25,7 +25,7 @@ Luca 注意到一个细节——那行漂亮的文案下面，藏着更小的字
 
 ## 空的"回忆"
 
-![空回忆](https://image.echohaoran.top/my-blog/illustrations-20260618/your-images-back-5-dollars_illus_06.png)
+![空回忆](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illustrations-20260618/your-images-back-5-dollars_illus_06.png)
 
 付款确认邮件，登录成功，进入相册——空的。里面一张图片都没有。
 

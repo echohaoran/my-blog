@@ -4,7 +4,7 @@ published: "2026-07-04T23:56:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260704_4.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260704_4.png"
 tags:
   - "News"
 ---
@@ -17,7 +17,7 @@ tags:
 
 ## 黑板前，她成了"违规者"
 
-![黑板前，她成了"违规者"](https://image.echohaoran.top/my-blog/xh_illust_20260704_chalk-talk_sec0.png)
+![黑板前，她成了"违规者"](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260704_chalk-talk_sec0.png)
 
 Rachel Simmons是斯坦福大学的博士后研究员，刚刚获得了一个顶尖研究型大学的助理教授面试机会。她做了所有该做的准备：设计了精密的实验方案，推演了各种可能的质疑，甚至提前调试好了自己日常使用的AI助手。
 
@@ -29,7 +29,7 @@ Rachel Simmons是斯坦福大学的博士后研究员，刚刚获得了一个顶
 
 ## 用惯了的拐杖，抽走就是犯规
 
-![用惯了的拐杖，抽走就是犯规](https://image.echohaoran.top/my-blog/xh_illust_20260704_chalk-talk_sec1.png)
+![用惯了的拐杖，抽走就是犯规](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260704_chalk-talk_sec1.png)
 
 你想想看，这个场景太熟悉了。
 
@@ -43,7 +43,7 @@ Simmons博士的反问很轻，但很重：当AI已经无可避免地渗透进�
 
 ## 当评价标准本身，已经过时
 
-![当评价标准本身，已经过时](https://image.echohaoran.top/my-blog/xh_illust_20260704_chalk-talk_sec2.png)
+![当评价标准本身，已经过时](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260704_chalk-talk_sec2.png)
 
 一边是十几年来不变的"黑板测试"，系主任们深信只有即兴地在黑板上推演，才能看出一个人的真实水平。另一边是一个越来越依赖AI的年轻学术世代，他们用大模型做头脑风暴，用语言模型打磨写作，用AI助手构建实验原型——然后被要求在面试时"放下手机，拿起粉笔"。
 

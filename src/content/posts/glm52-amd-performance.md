@@ -4,13 +4,13 @@ published: "2026-07-05T23:55:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260705_4.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260705_4.png"
 tags:
   - "News"
 ---
 ## 一次让所有人都能受益的突破
 
-![glm52 illustration 0](https://image.echohaoran.top/my-blog/xh_illust_20260705_glm52_sec0.png)
+![glm52 illustration 0](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260705_glm52_sec0.png)
 
 如果你最近在用国产大模型，大概率已经感受过智谱AI的GLM系列带来的体验。而就在昨天，一个消息让整个AI圈为之一振——GLM-5.2，这个来自中国的开源大模型，正式登上AMD MI355X芯片，跑出了2626 tokens/秒/节点的惊人吞吐。
 
@@ -20,7 +20,7 @@ Wafer.ai联合Vercel AI Gateway和OpenRouter共同完成了这次部署。GLM-5.
 
 ## 为什么这件事值得关注？
 
-![glm52 illustration 1](https://image.echohaoran.top/my-blog/xh_illust_20260705_glm52_sec1.png)
+![glm52 illustration 1](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260705_glm52_sec1.png)
 
 过去的两年里，大模型的"军备竞赛"主要集中在训练端——谁的参数多，谁用的GPU多，谁就能抢到最多的关注。但2025年以来，风向变了。推理部署的效率，才是决定一个模型能不能真正走进千行百业的关键。
 
@@ -32,7 +32,7 @@ GLM-5.2跑在AMD芯片上这件事，意义不止于一个模型和一个硬件�
 
 ## GLM-5.2 到底有什么特别？
 
-![glm52 illustration 2](https://image.echohaoran.top/my-blog/xh_illust_20260705_glm52_sec2.png)
+![glm52 illustration 2](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260705_glm52_sec2.png)
 
 智谱AI是国内最早一批专注于大模型研发的团队，GLM系列也一直是国产开源模型的中坚力量。GLM-5.2在模型架构和训练策略上进行了多项优化，在大幅提升推理速度的同时，保持了非常高的回答质量。
 
@@ -42,7 +42,7 @@ GLM-5.2跑在AMD芯片上这件事，意义不止于一个模型和一个硬件�
 
 ## 开源的力量，正在重塑AI格局
 
-![glm52 illustration 3](https://image.echohaoran.top/my-blog/xh_illust_20260705_glm52_sec3.png)
+![glm52 illustration 3](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260705_glm52_sec3.png)
 
 GLM-5.2是开源的。这意味着任何人都可以下载、部署、商用。当这样一个高性能的模型还能以开源的方式向全世界开放，加上AMD硬件的低成本和广泛可用性，一个很有趣的局面出现了：**原本被少数巨头垄断的AI能力，正在被开源社区一点点"平民化"。**
 

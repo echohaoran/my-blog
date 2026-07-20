@@ -4,14 +4,14 @@ published: "2026-07-02T23:55:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260702_1.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260702_1.png"
 tags:
   - "News"
 ---
 
 ## 维护者终于掀桌了
 
-![维护者终于掀桌了](https://image.echohaoran.top/my-blog/xh_illust_20260702_godot-bans-ai-code_sec0.png)
+![维护者终于掀桌了](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260702_godot-bans-ai-code_sec0.png)
 
 Godot引擎团队甩出一句狠话：不再接受AI生成的代码贡献。"我们没法信任重度AI用户，他们根本不够理解自己写的代码，出了问题也修不了。"
 
@@ -21,7 +21,7 @@ Godot引擎团队甩出一句狠话：不再接受AI生成的代码贡献。"我
 
 ## "这是对人类注意力的DoS攻击"
 
-!["这是对人类注意力的DoS攻击"](https://image.echohaoran.top/my-blog/xh_illust_20260702_godot-bans-ai-code_sec1.png)
+!["这是对人类注意力的DoS攻击"](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260702_godot-bans-ai-code_sec1.png)
 
 一位Godot维护者的原话更狠："这是对人类心智的拒绝服务攻击。"
 
@@ -33,7 +33,7 @@ Godot引擎团队甩出一句狠话：不再接受AI生成的代码贡献。"我
 
 ## 猫鼠游戏已经开始
 
-![猫鼠游戏已经开始](https://image.echohaoran.top/my-blog/xh_illust_20260702_godot-bans-ai-code_sec2.png)
+![猫鼠游戏已经开始](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260702_godot-bans-ai-code_sec2.png)
 
 Godot的这个决定，把开源社区逼到了一个岔路口。
 
@@ -45,7 +45,7 @@ Godot的这个决定，把开源社区逼到了一个岔路口。
 
 ## 一个荒诞的行业悖论
 
-![一个荒诞的行业悖论](https://image.echohaoran.top/my-blog/xh_illust_20260702_godot-bans-ai-code_sec3.png)
+![一个荒诞的行业悖论](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260702_godot-bans-ai-code_sec3.png)
 
 这里有个巨大的讽刺。
 
@@ -59,7 +59,7 @@ AI公司现在的估值逻辑，建立在"所有代码都将由AI编写"这个�
 
 ## 会蔓延成运动吗？
 
-![会蔓延成运动吗？](https://image.echohaoran.top/my-blog/xh_illust_20260702_godot-bans-ai-code_sec4.png)
+![会蔓延成运动吗？](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260702_godot-bans-ai-code_sec4.png)
 
 已经有人在行动了。社区里出现了"slopfree-software-index"这类项目，维护一份拒绝AI贡献的开源软件清单。这像是一个信号：对很多项目来说，AI代码不是效率工具，而是运营负担。
 

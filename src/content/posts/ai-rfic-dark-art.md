@@ -4,14 +4,14 @@ published: "2026-06-28T23:55:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260628_4.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260628_4.png"
 tags:
   - "News"
 ---
 
 ## 芯片设计室里的一场午夜对话
 
-![芯片设计室午夜对话](https://image.echohaoran.top/my-blog/xh_illust_20260628_rfic_01.png)
+![芯片设计室午夜对话](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260628_rfic_01.png)
 
 凌晨三点，普林斯顿大学的集成电路实验室里，一位射频工程师盯着屏幕上刚刚生成的设计，沉默了整整两分钟。
 
@@ -23,7 +23,7 @@ tags:
 
 ## 为什么射频设计被视为一门"黑暗艺术"
 
-![射频设计黑暗艺术](https://image.echohaoran.top/my-blog/xh_illust_20260628_rfic_02.png)
+![射频设计黑暗艺术](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260628_rfic_02.png)
 
 数字芯片设计已经高度自动化。你写出硬件描述语言，EDA工具就能帮你完成综合、布局、布线，整个流程几乎可以一键完成。但射频芯片是另一个世界。
 
@@ -39,7 +39,7 @@ tags:
 
 ## AI走入了工程师的"暗房"
 
-![AI走入工程师暗房](https://image.echohaoran.top/my-blog/xh_illust_20260628_rfic_03.png)
+![AI走入工程师暗房](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260628_rfic_03.png)
 
 普林斯顿团队的做法，本质上是在这个"暗房"里打开了一盏新的灯。他们选择的工具不是专家系统，也不是人类工程师手写规则的尝试，而是强化学习——一种让智能体在试错中找到最优策略的方法。
 
@@ -55,7 +55,7 @@ tags:
 
 ## 当AI学会"看见"电磁场
 
-![AI看见电磁场](https://image.echohaoran.top/my-blog/xh_illust_20260628_rfic_04.png)
+![AI看见电磁场](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260628_rfic_04.png)
 
 这引出了一个更深层的问题：AI在RFIC设计中到底"学会"了什么？它是否真的理解了麦克斯韦方程组的内在结构？
 

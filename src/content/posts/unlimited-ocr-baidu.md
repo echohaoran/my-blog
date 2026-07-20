@@ -4,7 +4,7 @@ published: "2026-06-24T23:58:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260624_4.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260624_4.png"
 tags:
   - ""
 ---
@@ -15,7 +15,7 @@ tags:
 
 ## 一张图里有多少信息，AI 都能一次读完
 
-![](https://image.echohaoran.top/my-blog/xh_illust_20260624_unlimited-ocr_13.png)
+![](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260624_unlimited-ocr_13.png)
 
 传统 OCR 的思路是把一张大图切割成若干小块，一块块识别再拼接。遇到版面复杂的长文档，拼接过程就像拼一千块的拼图，只要有一块对不上，整段文字的逻辑就断了。更别提跨栏排版、图片中的文字这类老难题，传统方案往往直接放弃。
 
@@ -23,7 +23,7 @@ Unlimited OCR 的核心突破在于"one-shot long-horizon parsing"：它不再�
 
 ## 百度出品，MIT 协议开源
 
-![](https://image.echohaoran.top/my-blog/xh_illust_20260624_unlimited-ocr_14.png)
+![](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260624_unlimited-ocr_14.png)
 
 项目在 GitHub 上一经发布就获得了超过 3400 星，热度背后是社区对新一代 OCR 的期待。百度选择用 MIT 协议开源，意味着任何人都可以自由使用、修改和商用，没有授权门槛，不卡企业部署。
 
@@ -31,7 +31,7 @@ Unlimited OCR 的核心突破在于"one-shot long-horizon parsing"：它不再�
 
 ## 普通用户能拿它做什么
 
-![](https://image.echohaoran.top/my-blog/xh_illust_20260624_unlimited-ocr_15.png)
+![](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260624_unlimited-ocr_15.png)
 
 如果觉得 OCR 只是一个技术名词，那 Unlimited OCR 对普通人的意义远不止代码仓库里的几行更新。
 

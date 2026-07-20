@@ -4,7 +4,7 @@ published: "2026-06-16T23:56:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260616_4.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260616_4.png"
 tags:
   - "News"
 ---
@@ -15,7 +15,7 @@ tags:
 
 ## 不寻常的招聘
 
-![不寻常的招聘](https://image.echohaoran.top/my-blog/illustrations-20260616/linkedin_illus_01.png)
+![不寻常的招聘](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illustrations-20260616/linkedin_illus_01.png)
 
 我做安全这行有些年头了。这条消息本身没什么问题，LinkedIn上每天都有招聘官发来类似的请求。但有两个细节让我警觉：第一，对方是一家很小的加密初创公司，却在为一个跟我专业方向八竿子打不着的Node模块问题专门找人；第二，他让我去看的那个GitHub仓库，README写得条理分明，代码结构也相当规范，怎么看都不像"团队搞不定的烂摊子"。
 
@@ -25,7 +25,7 @@ tags:
 
 ## 多疑的代价是五美元
 
-![多疑的代价是五美元](https://image.echohaoran.top/my-blog/illustrations-20260616/linkedin_illus_02.png)
+![多疑的代价是五美元](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illustrations-20260616/linkedin_illus_02.png)
 
 我没有直接在本地机器上碰那个仓库。我花了五美元，开了一台一次性VPS——用完就销毁，跟它有关的所有东西都不会碰我的主力环境。
 
@@ -37,7 +37,7 @@ tags:
 
 ## 藏在测试文件里的URL
 
-![藏在测试文件里的URL](https://image.echohaoran.top/my-blog/illustrations-20260616/linkedin_illus_03.png)
+![藏在测试文件里的URL](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illustrations-20260616/linkedin_illus_03.png)
 
 后门藏在一个看似无害的位置：`app/test/index.js`。
 
@@ -53,7 +53,7 @@ tags:
 
 ## 被冒用的身份
 
-![被冒用的身份](https://image.echohaoran.top/my-blog/illustrations-20260616/linkedin_illus_04.png)
+![被冒用的身份](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illustrations-20260616/linkedin_illus_04.png)
 
 我决定演下去。我回复那位招聘官说"看起来没什么问题"，然后观察他的反应。
 
@@ -67,7 +67,7 @@ GitHub仓库的历史记录显示有39次提交，被归到一个真实开发者
 
 ## 我学到了什么
 
-![我学到了什么](https://image.echohaoran.top/my-blog/illustrations-20260616/linkedin_illus_05.png)
+![我学到了什么](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illustrations-20260616/linkedin_illus_05.png)
 
 截至我写下这篇文章时，那个仓库仍然在线，仍然可以通过`npm install`触发后门。没有任何人封锁它，GitHub也没有标记它。
 

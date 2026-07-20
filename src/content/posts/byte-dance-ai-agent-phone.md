@@ -4,7 +4,7 @@ published: "2026-07-13T23:59:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260713_1.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260713_1.png"
 tags:
   - "News"
 ---
@@ -17,7 +17,7 @@ tags:
 
 ## 手机公司都在做同一件事
 
-![插图](https://image.echohaoran.top/my-blog/xh_illust_20260713_byte-dance-phone_0.png)
+![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260713_byte-dance-phone_0.png)
 
 把大模型塞进手机里，这事手机厂商已经干了好几年了。从三星的Galaxy AI到小米的MiMo，从华为的盘古到vivo的蓝心大模型，几乎每家都在讲"端侧AI"的故事。
 
@@ -31,7 +31,7 @@ AI手机是系统里多了个语音助手，能帮你总结文章、修图、回
 
 ## 为什么是现在
 
-![插图](https://image.echohaoran.top/my-blog/xh_illust_20260713_byte-dance-phone_1.png)
+![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260713_byte-dance-phone_1.png)
 
 2026年做智能体手机，和2024年做AI手机，最大的不同是什么？
 
@@ -45,7 +45,7 @@ AI手机是系统里多了个语音助手，能帮你总结文章、修图、回
 
 ## 它的对手不只是手机厂商
 
-![插图](https://image.echohaoran.top/my-blog/xh_illust_20260713_byte-dance-phone_2.png)
+![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260713_byte-dance-phone_2.png)
 
 字节的智能体手机如果真的落地，竞争格局很有意思。
 
@@ -59,7 +59,7 @@ AI手机是系统里多了个语音助手，能帮你总结文章、修图、回
 
 ## 这款手机能不能买到
 
-![插图](https://image.echohaoran.top/my-blog/xh_illust_20260713_byte-dance-phone_3.png)
+![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260713_byte-dance-phone_3.png)
 
 从目前的信息来看，世界人工智能大会上的展示只是一个"公开展示"，离真正上市还有一段距离。
 

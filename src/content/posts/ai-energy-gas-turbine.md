@@ -4,7 +4,7 @@ published: "2026-07-13T23:55:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260713_5.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260713_5.png"
 tags:
   - "News"
 ---
@@ -17,7 +17,7 @@ AI的算力饥渴，正在以一种意想不到的方式传导到能源基础设
 
 ## 大模型吃掉的不是算力，是电
 
-![插图](https://image.echohaoran.top/my-blog/xh_illust_20260713_ai-energy_0.png)
+![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260713_ai-energy_0.png)
 
 一个粗略的估算：训练一次前沿大模型，消耗的电力大约相当于一千个中国家庭一年的用电量。推理阶段的消耗更大——每一条对话、每一次代码补全，背后都是实打实的电力支出。
 
@@ -27,7 +27,7 @@ AI的算力饥渴，正在以一种意想不到的方式传导到能源基础设
 
 ## 从芯片短缺到电力短缺
 
-![插图](https://image.echohaoran.top/my-blog/xh_illust_20260713_ai-energy_1.png)
+![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260713_ai-energy_1.png)
 
 过去两年，AI行业最大的焦虑是"买不到GPU"。英伟达的H100、B200一卡难求，算力租赁价格翻了又翻。但芯片短缺终究是个短期问题——产能跟上之后，价格会回落。
 
@@ -41,7 +41,7 @@ AI的算力饥渴，正在以一种意想不到的方式传导到能源基础设
 
 ## 中国的AI用电压力
 
-![插图](https://image.echohaoran.top/my-blog/xh_illust_20260713_ai-energy_2.png)
+![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260713_ai-energy_2.png)
 
 中国的情况稍有不同。中国的电力基础设施更有远见——早在2020年，"东数西算"工程就开始将算力向西部转移，利用西部的清洁能源和水电资源。
 
@@ -51,7 +51,7 @@ AI的算力饥渴，正在以一种意想不到的方式传导到能源基础设
 
 ## 技术上的缓冲阀
 
-![插图](https://image.echohaoran.top/my-blog/xh_illust_20260713_ai-energy_3.png)
+![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260713_ai-energy_3.png)
 
 好消息是，芯片厂商也在想办法。
 
@@ -65,7 +65,7 @@ DeepSeek正在自研的推理芯片，目标之一就是降低推理功耗。定
 
 ## 每一条AI对话背后
 
-![插图](https://image.echohaoran.top/my-blog/xh_illust_20260713_ai-energy_4.png)
+![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260713_ai-energy_4.png)
 
 下次你在聊天框里敲下一个问题，点发送，然后在几秒钟内收到回复——这个过程中，某处的燃气轮机正在轰鸣，为那一串token的生成提供着动力。
 

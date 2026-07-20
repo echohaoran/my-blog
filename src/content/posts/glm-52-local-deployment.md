@@ -4,7 +4,7 @@ published: "2026-07-10T23:58:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260710_1.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260710_1.png"
 tags:
   - "News"
 ---
@@ -15,7 +15,7 @@ GLM-5.2 是一个 744B 参数的 MoE（混合专家）模型。这个数字意�
 
 ## 全 C 语言，零依赖
 
-![插图](https://image.echohaoran.top/my-blog/xh_illust_20260710_glm52local_sec0.png)
+![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260710_glm52local_sec0.png)
 
 Colibri 的作者叫 JustVugg，他在 GitHub 上开了一个项目，核心思路非常直接：用纯 C 语言写推理代码，不做任何多余的抽象。
 
@@ -25,7 +25,7 @@ Colibri 的作者叫 JustVugg，他在 GitHub 上开了一个项目，核心思�
 
 ## 量化到什么程度了？
 
-![插图](https://image.echohaoran.top/my-blog/xh_illust_20260710_glm52local_sec1.png)
+![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260710_glm52local_sec1.png)
 
 4-bit 量化听起来是个很大的压缩比——从原始的 16-bit 或 8-bit 压到 4-bit，精度损失应该很大才对。
 
@@ -35,7 +35,7 @@ Colibri 的作者叫 JustVugg，他在 GitHub 上开了一个项目，核心思�
 
 ## 个人部署的临界点
 
-![插图](https://image.echohaoran.top/my-blog/xh_illust_20260710_glm52local_sec2.png)
+![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260710_glm52local_sec2.png)
 
 如果说 2024 年个人部署大模型还是极客玩票，那 2025 年这个事正在变成一个有实际意义的选项。
 

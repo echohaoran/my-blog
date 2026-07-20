@@ -4,7 +4,7 @@ published: "2026-07-09T23:55:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260709_5.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260709_5.png"
 tags:
   - "News"
 ---
@@ -19,7 +19,7 @@ tags:
 
 ## 第一次出海：吃了时代的红利
 
-![插图](https://image.echohaoran.top/my-blog/xh_illust_20260709_ecom2ai_0.png)
+![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260709_ecom2ai_0.png)
 
 李露薇的创业故事里最有意思的部分，是她对自己成功的归因。
 
@@ -33,7 +33,7 @@ tags:
 
 ## 摩洛哥的顿悟
 
-![插图](https://image.echohaoran.top/my-blog/xh_illust_20260709_ecom2ai_1.png)
+![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260709_ecom2ai_1.png)
 
 2025 年春天，李露薇飞了一趟摩洛哥，原本是想跟当地企业谈跨境电商的新机会。
 
@@ -45,7 +45,7 @@ tags:
 
 ## AI出海的窗口期
 
-![插图](https://image.echohaoran.top/my-blog/xh_illust_20260709_ecom2ai_2.png)
+![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260709_ecom2ai_2.png)
 
 欧洲现在的 AI 状态，跟当年跨境电商有点像——大家都知道这里有机会，但很少有人知道怎么真的"落地"。
 

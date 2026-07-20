@@ -4,7 +4,7 @@ published: "2026-07-14T09:00:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260714_8.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260714_8.png"
 tags:
   - "News"
   - "小米"
@@ -34,6 +34,6 @@ tags:
 
 98%的成功率距离人工作业合格率只差1个百分点。但最后这1个百分点，可能比前面的8个百分点更难跨越。小米的机器人"毕业"了，但"就业"的路还很长。
 
-![小米机器人](https://image.echohaoran.top/my-blog/cover_20260714_8_portrait.png)
+![小米机器人](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260714_8_portrait.png)
 
 *来源：36氪*

@@ -4,7 +4,7 @@ published: "2026-06-26T23:58:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260626_4.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260626_4.png"
 tags:
   - "News"
 ---
@@ -13,7 +13,7 @@ tags:
 
 这就是阿福（Aifu）——蚂蚁集团旗下AI健康App——在6月25日发起的"科学减重1亿斤"活动。结果大家也看到了：上线8小时，8万多台体脂秤被领走。1分钱的秤，硬生生被抢出了双十一秒杀的阵仗。
 
-![1分钱领体脂秤](https://image.echohaoran.top/my-blog/xh_illust_20260626_aifu-ai-weight-loss-companion_1.png)
+![1分钱领体脂秤](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260626_aifu-ai-weight-loss-companion_1.png)
 
 ## 1分钱领体脂秤：第一批网友已经冲了
 
@@ -25,7 +25,7 @@ tags:
 
 结果就是，8万台秤撒出去，8万个真实用户的健康数据开始回流。对阿福来说，这不是卖硬件，这是在建一个全民健康数据网络。
 
-![AI减重搭子界面](https://image.echohaoran.top/my-blog/xh_illust_20260626_aifu-ai-weight-loss-companion_2.png)
+![AI减重搭子界面](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260626_aifu-ai-weight-loss-companion_2.png)
 
 ## AI搭子：不只是计数器，是教练
 
@@ -39,7 +39,7 @@ tags:
 
 更妙的是，阿福还在规划社区减重挑战赛。一个人减重容易放弃，一群人比着减，动力完全不一样。这就像你拉了一个群跟朋友一起打卡——只不过这个群里有1亿人。
 
-![体脂秤与App联动](https://image.echohaoran.top/my-blog/xh_illust_20260626_aifu-ai-weight-loss-companion_3.png)
+![体脂秤与App联动](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260626_aifu-ai-weight-loss-companion_3.png)
 
 ## 1亿人的减重实验：AI做得到什么，做不到什么
 

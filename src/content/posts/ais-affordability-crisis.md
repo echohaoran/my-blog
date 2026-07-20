@@ -4,14 +4,14 @@ published: "2026-06-24T23:56:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260624_2.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260624_2.png"
 tags:
   - ""
 ---
 
 ## 当AI账单开始刺痛
 
-![](https://image.echohaoran.top/my-blog/xh_illust_20260624_ai-affordability_5.png)
+![](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260624_ai-affordability_5.png)
 
 一家中型科技公司的CTO收到这个月的AI服务账单时，差点以为是财务搞错了。团队不过几十号人，每人用着ChatGPT和Claude写代码、改文案、整理会议纪要，结果一张七位数的账单砸了过来。他翻出上个月的内部统计：员工平均每人消耗了价值近两千美元的token——按公开标价算。可公司付的钱不到这个数字的两成。
 
@@ -19,7 +19,7 @@ tags:
 
 ## "毒贩算法"：先免费，后收割
 
-![](https://image.echohaoran.top/my-blog/xh_illust_20260624_ai-affordability_6.png)
+![](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260624_ai-affordability_6.png)
 
 硅谷有个老笑话，管这叫"毒贩算法"——第一剂免费。AI平台如今正在大规模复制这套策略。你花200美元订阅了Anthropic的Claude Pro，以为自己在为服务付费，实际上平台在为你承担的每一块钱服务背后再贴进去三到四块。按SemiAnalysis的测算，200美元的月费订阅允许你消耗价值8000美元的token；OpenAI那边更夸张，200美元换14000美元的使用量。
 
@@ -31,7 +31,7 @@ tags:
 
 ## 六百亿的窟窿
 
-![](https://image.echohaoran.top/my-blog/xh_illust_20260624_ai-affordability_7.png)
+![](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260624_ai-affordability_7.png)
 
 2023年9月，行业分析师估算AI公司的实际营收与运营成本之间存在约2000亿美元的缺口。到2024年中，这个数字已经膨胀到6000亿。一年不到，翻了三倍。
 
@@ -41,7 +41,7 @@ tags:
 
 ## 补贴退潮的那一天
 
-![](https://image.echohaoran.top/my-blog/xh_illust_20260624_ai-affordability_8.png)
+![](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260624_ai-affordability_8.png)
 
 企业客户已经开始抱怨。当公司让全体员工接入AI工具，token成本就成了一个快速增长的黑洞。一些企业开始限制用量，要求员工申请审批才能用AI画图或者跑长上下文推理。
 

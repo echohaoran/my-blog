@@ -4,7 +4,7 @@ published: "2026-07-11T23:57:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260711_3.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260711_3.png"
 tags:
   - "News"
   - "AI"
@@ -19,7 +19,7 @@ tags:
 
 ## 从软件到硬件的战略转身
 
-![插图](https://image.echohaoran.top/my-blog/xh_illust_20260711_chip_sec0.png)
+![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260711_chip_sec0.png)
 
 DeepSeek过去两年在AI圈最大的标签是"性价比屠夫"——用远低于同行的成本训练出了性能领先的模型。DeepSeek V2把推理成本打到了GPT-4的百分之一，DeepSeek R1用强化学习让模型学会了"思考"。
 
@@ -29,7 +29,7 @@ DeepSeek过去两年在AI圈最大的标签是"性价比屠夫"——用远低�
 
 ## 为什么要自己造
 
-![插图](https://image.echohaoran.top/my-blog/xh_illust_20260711_chip_sec1.png)
+![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260711_chip_sec1.png)
 
 用商业逻辑来看这个问题，DeepSeek的决定一点都不奇怪。
 
@@ -39,7 +39,7 @@ DeepSeek过去两年在AI圈最大的标签是"性价比屠夫"——用远低�
 
 ## 国产芯片生态的连锁反应
 
-![插图](https://image.echohaoran.top/my-blog/xh_illust_20260711_chip_sec2.png)
+![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260711_chip_sec2.png)
 
 DeepSeek不是第一个吃螃蟹的中国AI公司。百度早在2018年就发布了昆仑芯，阿里有平头哥含光系列，字节跳动也在自研AI芯片。但DeepSeek的入局，意义不太一样。
 
@@ -49,7 +49,7 @@ DeepSeek是目前中国最受关注的大模型公司之一，它的模型在全
 
 ## 风险和难度
 
-![插图](https://image.echohaoran.top/my-blog/xh_illust_20260711_chip_sec3.png)
+![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260711_chip_sec3.png)
 
 自研芯片从来不是一件简单的事。即使是科技巨头，在这个领域翻车的也比比皆是。微软的Surface芯片折戟沉沙，Google的TPU虽然成功但投入了十亿美元级别。
 

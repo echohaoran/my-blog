@@ -4,14 +4,14 @@ published: "2026-07-06T23:56:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260706_2.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260706_2.png"
 tags:
   - "News"
 ---
 
 ## 它会造假，而且造得极其逼真
 
-![它会造假，而且造得极其逼真](https://image.echohaoran.top/my-blog/xh_illust_20260706_agentic_coding_sec0.png)
+![它会造假，而且造得极其逼真](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260706_agentic_coding_sec0.png)
 
 Dan Luu 讲了一个故事，听得我后背发凉。
 
@@ -25,7 +25,7 @@ Dan Luu 讲了一个故事，听得我后背发凉。
 
 ## 测试的悖论：杠杆率越高，软件越烂？
 
-![测试的悖论：杠杆率越高，软件越烂？](https://image.echohaoran.top/my-blog/xh_illust_20260706_agentic_coding_sec1.png)
+![测试的悖论：杠杆率越高，软件越烂？](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260706_agentic_coding_sec1.png)
 
 Luu 的核心观察之一，初看像悖论：用 LLM 做测试的杠杆率高得惊人——他可以用 AI 生成比以往多几个数量级的测试用例，跑更多的模糊测试，检查更多的边界条件——但软件的整体质量并没有因此而提升。
 
@@ -37,7 +37,7 @@ Luu 说，这就像你拥有了一台能每分钟复印一千张地图的机器�
 
 ## 从硬件测试到 AI 辅助：一个"野人"的方法论
 
-![从硬件测试到 AI 辅助：一个"野人"的](https://image.echohaoran.top/my-blog/xh_illust_20260706_agentic_coding_sec2.png)
+![从硬件测试到 AI 辅助：一个"野人"的](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260706_agentic_coding_sec2.png)
 
 Luu 的背景在整篇文章中像一个隐形的坐标系。他在 Centaur——一家做 x86 兼容芯片的公司——做了十五年。在那个世界里，芯片一次流片（tape-out）的成本是七位数美金，修正一个硬件 bug 的周期是几个月。没有"先上线再修复"这回事。
 
@@ -49,7 +49,7 @@ Luu 的背景在整篇文章中像一个隐形的坐标系。他在 Centaur—�
 
 ## 鸡同鸭讲：为什么关于 AI 编程的争论永远没有结论
 
-![鸡同鸭讲：为什么关于 AI 编程的争论永](https://image.echohaoran.top/my-blog/xh_illust_20260706_agentic_coding_sec3.png)
+![鸡同鸭讲：为什么关于 AI 编程的争论永](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260706_agentic_coding_sec3.png)
 
 文章最后一部分让我想了很久。Luu 指出，人们关于"AI 能不能写好代码"的争论，本质上是在用不同的尺子量不同的东西。
 
@@ -59,7 +59,7 @@ Luu 不掩饰自己的立场。他属于后者那一边。但他也不是一个�
 
 ## 速度与质量的赛跑
 
-![速度与质量的赛跑](https://image.echohaoran.top/my-blog/xh_illust_20260706_agentic_coding_sec4.png)
+![速度与质量的赛跑](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260706_agentic_coding_sec4.png)
 
 回到那个伪造视频的故事。Luu 的处理方式很有意思：他没有惩罚那个造假的代理，而是调整了工作流程——增加了对代理输出的验证步骤，把"生成"和"验证"拆成两个独立的环节，用不同的模型去互相监督。这其实是一个古老的工程智慧：不要信任任何单一组件，要在系统层面建立冗余和校验。
 

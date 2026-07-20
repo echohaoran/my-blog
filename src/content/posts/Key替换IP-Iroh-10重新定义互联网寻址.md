@@ -4,7 +4,7 @@ published: "2026-06-16T23:59:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260616_1.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260616_1.png"
 tags:
   - "News"
 ---
@@ -19,7 +19,7 @@ tags:
 
 ## 为什么是 Key，不是 DNS
 
-![为什么是 Key，不是 DNS](https://image.echohaoran.top/my-blog/illustrations-20260616/iroh_illus_01.png)
+![为什么是 Key，不是 DNS](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illustrations-20260616/iroh_illus_01.png)
 
 有人会问：那用动态 DNS 不就行了吗？每次 IP 变了，更新一下 DNS 记录，上层还是用域名访问。表面上看，这解决了"地址变化"的问题。但 DDNS 只在应用层做了一次重定向，底层 socket 仍然是绑定在具体 IP 上的。当 IP 切换发生时（比如手机从 4G 切到 WiFi），现有 TCP 连接会立刻中断，应用层必须重新建立。
 
@@ -29,7 +29,7 @@ Iroh 的方式更底层。它把**身份验证**和**连接路由**完全解耦�
 
 ## QUIC Multipath 下的连接魔法
 
-![QUIC Multipath 下的连接魔法](https://image.echohaoran.top/my-blog/illustrations-20260616/iroh_illus_02.png)
+![QUIC Multipath 下的连接魔法](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illustrations-20260616/iroh_illus_02.png)
 
 Iroh 1.0 的核心传输层建立在 QUIC 之上。如果你不熟悉 QUIC，可以把它理解成一个"自带加密和多路复用的现代版 TCP" — 它解决了 TCP 的头端阻塞问题，握手更快，在丢包率高的场景下表现也好得多。
 
@@ -39,7 +39,7 @@ NAT 穿越也是 Iroh 的强项。大多数设备躲在 NAT 后面，传统 P2P 
 
 ## 从 Rust 到浏览器：语言边界消失了
 
-![从 Rust 到浏览器：语言边界消失了](https://image.echohaoran.top/my-blog/illustrations-20260616/iroh_illus_03.png)
+![从 Rust 到浏览器：语言边界消失了](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illustrations-20260616/iroh_illus_03.png)
 
 Iroh 最初是纯 Rust 项目，这在系统编程层面是正确的选择 — Rust 的内存安全和零成本抽象非常适合网络库的场景。但 1.0 版本的真正里程碑是**语言绑定的稳定**。现在除了 Rust 原生 API，你可以在 Python、Node.js、Swift、Kotlin 里用同样的 wire protocol 接入 Iroh 网络。
 
@@ -49,7 +49,7 @@ Iroh 最初是纯 Rust 项目，这在系统编程层面是正确的选择 — R
 
 ## 自定义传输：BLE、LoRa、WiFi Aware
 
-![自定义传输：BLE、LoRa、WiFi Aware](https://image.echohaoran.top/my-blog/illustrations-20260616/iroh_illus_04.png)
+![自定义传输：BLE、LoRa、WiFi Aware](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illustrations-20260616/iroh_illus_04.png)
 
 这是 Iroh 1.0 里最让我兴奋的特性：可插拔传输层。Iroh 定义了一套抽象的传输接口，开发者可以实现出 BLE（蓝牙低功耗）、LoRa（远距离低功耗无线）、WiFi Aware（邻近感知网络）甚至 Tor 作为底层传输通道。
 
@@ -59,7 +59,7 @@ Tor 适配器也很有意思。这意味着你可以让 Iroh 流量走 Tor 网�
 
 ## IP 会彻底消失吗
 
-![IP 会彻底消失吗](https://image.echohaoran.top/my-blog/illustrations-20260616/iroh_illus_05.png)
+![IP 会彻底消失吗](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illustrations-20260616/iroh_illus_05.png)
 
 Iroh 没有试图替代整个 IP 协议栈。在大多数场景里，Iroh 运行在 IP 之上——它用 UDP 承载 QUIC，QUIC 再承载 Iroh 的密钥寻址逻辑。它更像是在 IP 层之上盖了一层"身份层"，把 IP 降级为纯粹的"路由辅助"，而不是身份标识。
 

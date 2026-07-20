@@ -4,7 +4,7 @@ published: "2026-07-01T23:57:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260701_3.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260701_3.png"
 tags:
   - "News"
 ---
@@ -12,7 +12,7 @@ Source: *来源：GitHub | Hacker News*
 
 ## 一个会自我进化的AI程序员
 
-![illustration](https://image.echohaoran.top/my-blog/xh_illust_20260701_ornith_sec0.png)
+![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260701_ornith_sec0.png)
 
 想象一下，一个程序员不仅会写代码，还能自己给自己出练习题、自己批改、然后从错误中学习，第二天变得更强。这听起来像是每个技术经理的梦想，也是每个初级开发者最可怕的竞争对手。
 
@@ -23,7 +23,7 @@ Ornith-1.0 就是这样一套开源模型家族。它不是一个简单的代码
 
 ## 练出来的能力，不是喂出来的
 
-![illustration](https://image.echohaoran.top/my-blog/xh_illust_20260701_ornith_sec1.png)
+![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260701_ornith_sec1.png)
 
 Ornith-1.0 的技术路径非常有意思。它并非从头训练一个基础模型，而是基于 Google 的 Gemma 4 和阿里巴巴的 Qwen 3.5 作为底座进行后训练。团队采用了一种名为强化学习联合优化的方法，同时优化模型的推理策略（也就是"怎么解题"）和代码执行的脚手架（也就是"解题工具"）。
 
@@ -33,7 +33,7 @@ Ornith-1.0 的技术路径非常有意思。它并非从头训练一个基础模
 
 ## 小模型，大能量
 
-![illustration](https://image.echohaoran.top/my-blog/xh_illust_20260701_ornith_sec2.png)
+![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260701_ornith_sec2.png)
 
 最亮眼的数据来自 Ornith-1.0-9B，也就是最小的那个版本。在 Terminal-Bench 2.1 测试中，它拿到了 43.1 分。作为对比，同样 9B 规模的 Qwen3.5-9B 只有 21.3 分——直接翻了一倍。
 
@@ -44,7 +44,7 @@ Ornith-1.0 的技术路径非常有意思。它并非从头训练一个基础模
 
 ## 开源的意义：不只是代码，更是思路
 
-![illustration](https://image.echohaoran.top/my-blog/xh_illust_20260701_ornith_sec3.png)
+![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260701_ornith_sec3.png)
 
 Ornith-1.0 选择 MIT 协议发布，这是一个非常重要的信号。MIT 协议几乎是最宽松的开源许可——你可以商用、修改、再分发，甚至闭源集成到自己的产品里，都不需要支付任何费用。对于一个在基准测试上能打翻不少闭源模型的系统来说，这种开放程度相当慷慨。
 
@@ -57,7 +57,7 @@ Ornith-1.0 选择 MIT 协议发布，这是一个非常重要的信号。MIT 协
 
 ## 飞鸟已至
 
-![illustration](https://image.echohaoran.top/my-blog/xh_illust_20260701_ornith_sec4.png)
+![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260701_ornith_sec4.png)
 
 Ornith 这个单词的意思是"鸟"，很贴切。它不算庞大，不算华丽，但能飞。对于一个开源编程模型来说，能飞得比很多"巨无霸"更远，这本身就是最响亮的声明。
 

@@ -4,7 +4,7 @@ published: "2026-06-26T23:56:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260626_2.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260626_2.png"
 tags:
   - "News"
 ---
@@ -15,7 +15,7 @@ tags:
 
 ## 记笔记的人都有同一个烦恼
 
-![记笔记的人都有同一个烦恼](https://image.echohaoran.top/my-blog/xh_illust_20260626_openknowledge-ai-note-taking_1.png)
+![记笔记的人都有同一个烦恼](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260626_openknowledge-ai-note-taking_1.png)
 
 个人知识管理（PKM）这个赛道，长期以来被 Obsidian、Notion、Roam Research 这几家把持。它们各有各的长处——Obsidian 的双向链接、Notion 的数据库、Roam 的大纲式笔记，每个都有一批忠实用户。但是它们都有一个共同的短板：笔记的"消费"成本太高。
 
@@ -25,7 +25,7 @@ OpenKnowledge 在这个节点出现，不是巧合。
 
 ## 当AI不是插件而是原生部分
 
-![当AI不是插件而是原生部分](https://image.echohaoran.top/my-blog/xh_illust_20260626_openknowledge-ai-note-taking_2.png)
+![当AI不是插件而是原生部分](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260626_openknowledge-ai-note-taking_2.png)
 
 很多笔记工具现在都加上了 AI 功能，但基本是"插件思维"——在已有的编辑器旁边加个对话框，或者加个"摘要生成"按钮。AI 被塞进去了，但没有改变笔记工具本身的工作方式。
 
@@ -35,7 +35,7 @@ OpenKnowledge 的做法不一样。它把自己描述为"Beautiful, AI-native ma
 
 ## LLM Wiki：你的笔记自己会回答问题
 
-![LLM Wiki：你的笔记自己会回答问题](https://image.echohaoran.top/my-blog/xh_illust_20260626_openknowledge-ai-note-taking_3.png)
+![LLM Wiki：你的笔记自己会回答问题](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260626_openknowledge-ai-note-taking_3.png)
 
 "LLM Wiki"这个概念可能是 OpenKnowledge 最有趣的地方。它不仅仅是把你写的东西存下来，而是把你的笔记变成了 AI agent 可以依赖的知识来源。
 

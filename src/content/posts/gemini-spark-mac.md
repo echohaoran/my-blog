@@ -4,7 +4,7 @@ published: "2026-07-02T23:59:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260702_5.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260702_5.png"
 tags:
   - "News"
 ---
@@ -15,7 +15,7 @@ Google 今天正式把 Gemini Spark——那个能帮你处理数字生活的 AI
 
 ## 它能对你的电脑文件下手了
 
-![它能对你的电脑文件下手了](https://image.echohaoran.top/my-blog/xh_illust_20260702_gemini-spark-mac_sec0.png)
+![它能对你的电脑文件下手了](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260702_gemini-spark-mac_sec0.png)
 
 Gemini Spark 最核心的变化是：它能直接读写你 Mac 上的文件。
 
@@ -25,7 +25,7 @@ Gemini Spark 最核心的变化是：它能直接读写你 Mac 上的文件。
 
 ## 一个代理，一堆第三方 App
 
-![一个代理，一堆第三方 App](https://image.echohaoran.top/my-blog/xh_illust_20260702_gemini-spark-mac_sec1.png)
+![一个代理，一堆第三方 App](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260702_gemini-spark-mac_sec1.png)
 
 除了文件操作，Spark 的 Agent 能力体现在它和大量第三方服务的打通上。
 
@@ -35,7 +35,7 @@ Gemini Spark 最核心的变化是：它能直接读写你 Mac 上的文件。
 
 ## 实时追踪，像个盯盘助理
 
-![实时追踪，像个盯盘助理](https://image.echohaoran.top/my-blog/xh_illust_20260702_gemini-spark-mac_sec2.png)
+![实时追踪，像个盯盘助理](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260702_gemini-spark-mac_sec2.png)
 
 Gemini Spark 还有一个很实用的功能：实时话题追踪。
 
@@ -45,7 +45,7 @@ Gemini Spark 还有一个很实用的功能：实时话题追踪。
 
 ## 自定义 MCP，自己接 App
 
-![自定义 MCP，自己接 App](https://image.echohaoran.top/my-blog/xh_illust_20260702_gemini-spark-mac_sec3.png)
+![自定义 MCP，自己接 App](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260702_gemini-spark-mac_sec3.png)
 
 Geek 们会喜欢这个：Gemini Spark 支持自定义 MCP（Model Context Protocol）。
 
@@ -55,7 +55,7 @@ Google 还预告了手机端功能：很快你可以在手机上给 Spark 派多
 
 ## 但是，门槛不低
 
-![但是，门槛不低](https://image.echohaoran.top/my-blog/xh_illust_20260702_gemini-spark-mac_sec4.png)
+![但是，门槛不低](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260702_gemini-spark-mac_sec4.png)
 
 好消息说完，泼盆冷水：目前 Gemini Spark 仅面向美国的 Google AI Ultra 订阅用户开放，其他地区和其他订阅层级暂时没戏。
 

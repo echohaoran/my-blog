@@ -4,14 +4,14 @@ published: "2026-07-02T23:58:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260702_4.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260702_4.png"
 tags:
   - "News"
 ---
 
 ## 账单不会说谎
 
-![账单不会说谎](https://image.echohaoran.top/my-blog/xh_illust_20260702_claude-code-price-hike_sec0.png)
+![账单不会说谎](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260702_claude-code-price-hike_sec0.png)
 
 你有没有哪天下意识瞄了一眼API账单，然后怀疑自己眼睛花了？
 
@@ -23,7 +23,7 @@ tags:
 
 ## 五倍是什么概念
 
-![五倍是什么概念](https://image.echohaoran.top/my-blog/xh_illust_20260702_claude-code-price-hike_sec1.png)
+![五倍是什么概念](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260702_claude-code-price-hike_sec1.png)
 
 简单算一笔账。假设你是个全职开发者，每天用Claude Code写代码、修bug、做代码审查。以前一个月的API费用可能在一百美元上下——算不上便宜，但咬咬牙还能当作生产力投资。
 
@@ -39,7 +39,7 @@ tags:
 
 ## 价格之外的暗流
 
-![价格之外的暗流](https://image.echohaoran.top/my-blog/xh_illust_20260702_claude-code-price-hike_sec2.png)
+![价格之外的暗流](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260702_claude-code-price-hike_sec2.png)
 
 这次涨价的时间点也耐人寻味。
 
@@ -53,7 +53,7 @@ tags:
 
 ## 开发者该怎么办
 
-![开发者该怎么办](https://image.echohaoran.top/my-blog/xh_illust_20260702_claude-code-price-hike_sec3.png)
+![开发者该怎么办](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260702_claude-code-price-hike_sec3.png)
 
 对于习惯了Claude Code的开发者来说，这个局面有点尴尬。
 

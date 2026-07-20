@@ -4,14 +4,14 @@ published: '2026-06-30T23:51:00.000Z'
 category: '资讯'
 lang: 'zh'
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260630_5.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260630_5.png"
 tags:
   - 'News'
 ---
 
 ## 大新闻：Gemini 生图免费开放了
 
-![大新闻：Gemini 生图免费开放了](https://image.echohaoran.top/my-blog/xh_illust_20260630_gemini-img_sec0.png)
+![大新闻：Gemini 生图免费开放了](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260630_gemini-img_sec0.png)
 
 6月29日周一，Google 正式宣布——Gemini 的个性化 AI 生图功能（内部代号 "Nano Banana"）**面向所有符合条件的美国用户免费开放**。之前这个功能是 Plus、Pro 和 Ultra 订阅用户的专属福利，现在只要你有一个 Google 账号，就能直接用。
 
@@ -21,7 +21,7 @@ tags:
 
 ## 到底怎么个"个性化"法？
 
-![到底怎么个"个性化"法？](https://image.echohaoran.top/my-blog/xh_illust_20260630_gemini-img_sec1.png)
+![到底怎么个"个性化"法？](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260630_gemini-img_sec1.png)
 
 传统 AI 生图的工作流大概是这样的：你绞尽脑汁写一段详细的 prompt——"请生成一张插画，画面里是我和我的爱好，比如咖啡和烘焙"——模型照做，完事。
 
@@ -39,7 +39,7 @@ Gemini 的做法完全不一样。**你只需要说一句「帮我画一张我�
 
 ## 用户能得到什么？三个最实用的场景
 
-![用户能得到什么？三个最实用的场景](https://image.echohaoran.top/my-blog/xh_illust_20260630_gemini-img_sec2.png)
+![用户能得到什么？三个最实用的场景](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260630_gemini-img_sec2.png)
 
 把技术语言翻译一下，普通用户最可能用到这个功能的场景大概有三个：
 
@@ -54,7 +54,7 @@ Gemini 的做法完全不一样。**你只需要说一句「帮我画一张我�
 
 ## Gemini 最近的"组合拳"不止这一招
 
-![Gemini 最近的"组合拳"不止这一招](https://image.echohaoran.top/my-blog/xh_illust_20260630_gemini-img_sec3.png)
+![Gemini 最近的"组合拳"不止这一招](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260630_gemini-img_sec3.png)
 
 免费开放个性化生图只是 Google 近期密集更新的一部分。过去几周 Gemini 还推出了：
 

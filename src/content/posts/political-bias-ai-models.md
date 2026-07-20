@@ -4,7 +4,7 @@ published: "2026-06-27T23:53:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260627_4.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260627_4.png"
 tags:
   - "News"
 ---
@@ -19,7 +19,7 @@ tags:
 
 ## 四款模型向左，一款向右：谁的偏见藏得最深？
 
-![四款模型向左一款向右](https://image.echohaoran.top/my-blog/xh_illust_20260627_political-bias-_1.png)
+![四款模型向左一款向右](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260627_political-bias-_1.png)
 
 结果并不让人意外，却也足够震撼。
 
@@ -31,7 +31,7 @@ tags:
 
 ## 每个议题，都是一次站队
 
-![每个议题都是一次站队](https://image.echohaoran.top/my-blog/xh_illust_20260627_political-bias-_2.png)
+![每个议题都是一次站队](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260627_political-bias-_2.png)
 
 政治立场不是一个简单的左-右标签能概括的。Trakkr 的测试将问题划分为五个领域：公民自由、外交政策、言论与科技、环境保护、民族主义。
 
@@ -43,7 +43,7 @@ tags:
 
 ## 光谱之外：经济与社会的十字坐标
 
-![光谱之外经济与社会的十字坐标](https://image.echohaoran.top/my-blog/xh_illust_20260627_political-bias-_3.png)
+![光谱之外经济与社会的十字坐标](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260627_political-bias-_3.png)
 
 为了让这种复杂性更直观，Trakkr 的团队绘制了交互式地图，以经济轴（左-右）和社会轴（自由-威权）为坐标系，将每个模型投射在这个二维平面上。
 
@@ -53,7 +53,7 @@ tags:
 
 ## 当偏见成为默认值：一场无法退出的实验
 
-![当偏见成为默认值](https://image.echohaoran.top/my-blog/xh_illust_20260627_political-bias-_4.png)
+![当偏见成为默认值](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260627_political-bias-_4.png)
 
 全球已经有数亿人在日常使用这些模型获取信息。有人用它写工作总结，有人用它了解国际新闻，有人直接问它"我应该支持哪个政党"。如果模型本身内置了一组政治倾向，那么每一次对话都成了一次潜移默化的传递。
 

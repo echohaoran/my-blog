@@ -4,14 +4,14 @@ published: "2026-07-06T23:55:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260706_1.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260706_1.png"
 tags:
   - "News"
 ---
 
 ## 一个奇怪的数字模式
 
-![一个奇怪的数字模式](https://image.echohaoran.top/my-blog/xh_illust_20260706_gpt55-codex_reasoning_sec0.png)
+![一个奇怪的数字模式](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260706_gpt55-codex_reasoning_sec0.png)
 
 前几天翻GitHub的时候，看到一个Issue让我后背一凉。不是那种安全漏洞的凉，而是——有人发现GPT-5.5 Codex的推理过程里藏着一组诡异的数字：516、1034、1552。这三个数字反复出现，精确到个位，像是模型在某个看不见的计时器上卡住了。
 
@@ -21,7 +21,7 @@ tags:
 
 ## 引擎盖下的玄机
 
-![引擎盖下的玄机](https://image.echohaoran.top/my-blog/xh_illust_20260706_gpt55-codex_reasoning_sec1.png)
+![引擎盖下的玄机](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260706_gpt55-codex_reasoning_sec1.png)
 
 要理解这个bug有多诡异，得先聊聊推理令牌是什么。简单说，这是OpenAI在GPT-5系列引入的一种机制：模型在回答问题之前，会先生成一段内部思考过程，相当于自己的草稿纸。这些令牌帮助模型处理复杂逻辑、多步骤推理和长上下文依赖。理论上，推理令牌越多，思考越深入，答案越可靠。
 
@@ -31,7 +31,7 @@ GitHub上这个Issue目前已经积累了相当多的讨论。开发者们分享
 
 ## 为什么大家突然在意这件事
 
-![为什么大家突然在意这件事](https://image.echohaoran.top/my-blog/xh_illust_20260706_gpt55-codex_reasoning_sec2.png)
+![为什么大家突然在意这件事](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260706_gpt55-codex_reasoning_sec2.png)
 
 说实话，AI模型的bug不新鲜。GPT系列从第一天起就在不断暴露各种边界情况。但这次不同，因为它触及了一个核心承诺：更强的推理能力。
 
@@ -43,7 +43,7 @@ GPT-5.5 Codex被宣传为"迄今为止最擅长推理的编程模型"，很多�
 
 ## 修复之外的问题
 
-![修复之外的问题](https://image.echohaoran.top/my-blog/xh_illust_20260706_gpt55-codex_reasoning_sec3.png)
+![修复之外的问题](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260706_gpt55-codex_reasoning_sec3.png)
 
 OpenAI应该会修复这个bug。可能在我写下这些文字的此刻，某个工程师已经在检查注意力头的权重分布，或者在调整推理令牌的采样策略了。但这件事让我想得更远一点。
 

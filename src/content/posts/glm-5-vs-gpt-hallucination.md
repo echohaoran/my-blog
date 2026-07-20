@@ -4,14 +4,14 @@ published: "2026-06-20T23:59:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260621_1.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260621_1.png"
 tags:
   - "News"
 ---
 
 ## 被数字颠覆的直觉
 
-![two_models](https://image.echohaoran.top/my-blog/xh_illust_20260621_glm_1.png)
+![two_models](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260621_glm_1.png)
 
 如果你觉得参数越多模型越聪明、幻觉应该越少，那下面的数据可能会让你重新审视这个判断。
 
@@ -27,7 +27,7 @@ GLM-5.2 处理同样的技术难题，只花了 12 秒、800 个 token，就准�
 
 ## 越大越会编
 
-![hallucination](https://image.echohaoran.top/my-blog/xh_illust_20260621_glm_2.png)
+![hallucination](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260621_glm_2.png)
 
 长期以来，业内主流叙事是"scaling law"——参数越多，模型的泛化能力越强，知识储备越丰富，表现也就越好。这条法则在标准 NLP 基准（MMLU、HumanEval、GSM8K 等）上确实成立，几乎从未失手。
 
@@ -41,7 +41,7 @@ GLM-5.2 之所以能在幻觉率上表现突出，部分原因在于它的架构
 
 ## 三个不可能同时满足的目标
 
-![trilemma](https://image.echohaoran.top/my-blog/xh_illust_20260621_glm_3.png)
+![trilemma](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260621_glm_3.png)
 
 GLM-5.2 的成绩揭示了一个至今无解的三难困境：**原始能力**、**不确定性校准（即低幻觉率）** 与**计算效率**，三者不可能同时达到最优。
 
@@ -57,7 +57,7 @@ GLM-5.2 的 753B/40B 架构在三个目标之间找到了一个相当巧妙的�
 
 ## 开源与闭源的分水岭
 
-![opensource](https://image.echohaoran.top/my-blog/xh_illust_20260621_glm_4.png)
+![opensource](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260621_glm_4.png)
 
 GLM-5.2 还有一个不容忽视的身份：它是**MIT 协议**下开源的模型，由智谱 AI（Z.ai）发布，权重完全公开。这意味着任何人都可以在本地部署、二次开发，甚至深入分析它的行为模式。
 

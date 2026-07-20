@@ -4,7 +4,7 @@ published: "2026-07-17T02:00:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260717_3.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260717_3.png"
 tags:
   - "AI"
   - "蛋白质设计"
@@ -15,7 +15,7 @@ tags:
 
 ## 当生成式AI遇见蛋白质工程
 
-![illustration](https://image.echohaoran.top/my-blog/illus_20260717_3_1.png)
+![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illus_20260717_3_1.png)
 
 蛋白质序列本质上是一种"语言"，大语言模型能否学会"写"蛋白质？Doudna团队采用ESM逆折叠模型ESM-IF1，从TnpB的三维结构出发，生成了大量候选序列。这些序列并非随机拼凑，而是对结构信息的深度理解。
 
@@ -25,7 +25,7 @@ tags:
 
 ## 超越天然酶的编辑活性
 
-![illustration](https://image.echohaoran.top/my-blog/illus_20260717_3_2.png)
+![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illus_20260717_3_2.png)
 
 SynTnpB的性能令人印象深刻。在人类细胞实验中，v1和v5两个变体表现尤为突出，最高编辑率达到50%，约为天然酶的1.8倍。同样条件下，AI设计的蛋白质能更高效地完成基因编辑。
 
@@ -35,7 +35,7 @@ SynTnpB的性能令人印象深刻。在人类细胞实验中，v1和v5两个变
 
 ## 从实验室到真实世界的距离
 
-![illustration](https://image.echohaoran.top/my-blog/illus_20260717_3_3.png)
+![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illus_20260717_3_3.png)
 
 AI能否在蛋白质设计领域突破自然演化的天花板？答案已经清晰。自然界用了数十亿年筛选出的最优序列，AI在数周内就找到了更优解。蛋白质工程从"模仿自然"迈入了"超越自然"的新阶段。
 

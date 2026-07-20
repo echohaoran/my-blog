@@ -4,7 +4,7 @@ published: "2026-07-16T04:37:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260716_3.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260716_3.png"
 tags:
   - "腾讯"
   - "Manus"
@@ -20,7 +20,7 @@ tags:
 ## 同样的20亿美金，谁亏了
 
 
-![illustration](https://image.echohaoran.top/my-blog/illus_20260716_3_1.png)
+![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illus_20260716_3_1.png)
 Manus母公司蝴蝶效应成立于2022年，在Manus之前主要做AI浏览器插件Monica。被Meta收购前，两轮融资总规模超过1000万美元，估值达到1亿美元。
 
 Meta当年以20亿美金购入时，Manus的年化收入大约1亿美元。但在Meta广告渠道的加持下，半年时间里这个数字飙升至4至5亿美元。收入翻了数倍，给腾讯等财团的价格还是20亿美金。而且Meta也没亏，金额没变的情况下，已经把Manus的功能孵化出了自家产品。
@@ -30,7 +30,7 @@ Meta当年以20亿美金购入时，Manus的年化收入大约1亿美元。但�
 ## 腾讯的焦虑，和Meta如出一辙
 
 
-![illustration](https://image.echohaoran.top/my-blog/illus_20260716_3_2.png)
+![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illus_20260716_3_2.png)
 把这件事放在更大的背景下看，腾讯和Meta的处境有着不少相似之处。两家都是靠社交起家的巨头，都手握数以亿计的用户入口，却都在大模型这一轮浪潮里显得慢半拍。
 
 腾讯挖来了前OpenAI研究员姚顺雨出任首席AI科学家，直接向总裁刘炽平汇报。这标志着腾讯曾经的AI Lab主导的大模型路线失败，3月份直接发布内部通知撤掉了AI Lab。
@@ -42,7 +42,7 @@ Meta也在AI领域四处碰壁。Llama 4未达预期，AI战略整体被认为�
 ## 不控股的深意
 
 
-![illustration](https://image.echohaoran.top/my-blog/illus_20260716_3_3.png)
+![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illus_20260716_3_3.png)
 腾讯选择不控股Manus，这个安排颇有深意。此前Manus出售受阻后，有意转到港股独立上市，腾讯只保留财务投资的角色，给Manus未来上市留出了空间。
 
 腾讯自身的AI业务和Manus已经有了较多重合。今年以来腾讯在Agent方面的布局以及近期较火的WorkBuddy，都与Manus有相似之处。如果直接收购纳入腾讯体系，作用有限。而Manus主打海外市场，独立发展反而和腾讯能够互补。
@@ -52,5 +52,5 @@ Meta花了两年时间、砸下数百亿美元、挖来数十位顶尖科学家�
 这条路最终会通向哪里，眼下还没人能给出答案，包括腾讯自己。但有一点是确定的：当两家全球最大的社交公司都在用同样的方式追赶AI浪潮时，这个赛道的竞争只会越来越激烈。
 
 
-![portrait cover](https://image.echohaoran.top/my-blog/cover_20260716_3_portrait.png)
+![portrait cover](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260716_3_portrait.png)
 *来源：大V商业（36氪）*

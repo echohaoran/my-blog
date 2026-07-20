@@ -4,14 +4,14 @@ published: '2026-06-30T23:52:00.000Z'
 category: '资讯'
 lang: 'zh'
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260630_4.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260630_4.png"
 tags:
   - 'News'
 ---
 
 ## 一个方盒子，全是按钮
 
-![一个方盒子，全是按钮](https://image.echohaoran.top/my-blog/xh_illust_20260630_codex-hw_sec0.png)
+![一个方盒子，全是按钮](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260630_codex-hw_sec0.png)
 
 上周，OpenAI 在 X 上丢了一段短视频。画面里只有一个东西——一台四四方方、密密麻麻排满了机械按键的小设备，配文只有一句话：「你最爱的 Codex 快捷键要升级了。」
 
@@ -25,7 +25,7 @@ tags:
 
 ## 这不是那个「AI 硬件」
 
-![这不是那个「AI 硬件」](https://image.echohaoran.top/my-blog/xh_illust_20260630_codex-hw_sec1.png)
+![这不是那个「AI 硬件」](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260630_codex-hw_sec1.png)
 
 稍微冷静一下。这不是 OpenAI 那个和 Jony Ive 一起秘密研发的神秘 AI 设备，那个传闻中的「AI 时代的 iPhone」还没影呢。
 
@@ -37,7 +37,7 @@ Codex 这台小方盒定位非常清晰——一个编码配件。它不会跟�
 
 ## 这意味什么？
 
-![这意味什么？](https://image.echohaoran.top/my-blog/xh_illust_20260630_codex-hw_sec2.png)
+![这意味什么？](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260630_codex-hw_sec2.png)
 
 如果你是开发者，大概率已经对键盘上的 Ctrl/Cmd 组合键产生了肌肉记忆。而 Codex 这块小键盘，是在追问一个问题：**当 AI 本身就是你的副驾驶，你还需要什么来驾驶它？**
 
@@ -53,7 +53,7 @@ Codex 这台小方盒定位非常清晰——一个编码配件。它不会跟�
 
 ## 两周后见
 
-![两周后见](https://image.echohaoran.top/my-blog/xh_illust_20260630_codex-hw_sec3.png)
+![两周后见](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260630_codex-hw_sec3.png)
 
 不管你对「AI 硬件」这件事持什么态度，这台小方盒至少说明了一件事：OpenAI 在认真思考 AI 如何在物理世界里与人协作，而不只是停留在聊天窗口里。
 

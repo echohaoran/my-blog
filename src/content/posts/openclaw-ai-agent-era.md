@@ -4,14 +4,14 @@ published: "2026-07-08T23:59:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260708_5.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260708_5.png"
 tags:
   - "News"
 ---
 
 ## 你的人工智能，还没学会干活
 
-![illustration](https://image.echohaoran.top/my-blog/xh_illust_20260708_openclaw-era_0.png)
+![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260708_openclaw-era_0.png)
 
 你跟AI聊了几个月了。它能写诗、能画图、能帮你改邮件措辞。
 
@@ -23,7 +23,7 @@ tags:
 
 ## 一只"龙虾"，登顶GitHub
 
-![illustration](https://image.echohaoran.top/my-blog/xh_illust_20260708_openclaw-era_1.png)
+![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260708_openclaw-era_1.png)
 
 OpenClaw，因为谐音和logo形象被全球开发者亲切地叫做"龙虾"。前不久，它以25.2万星标超越Meta的React，登顶GitHub开源项目历史第一。
 
@@ -35,7 +35,7 @@ OpenClaw官方更是毫不客气地发文嘲讽："我们在迭代创新，而�
 
 ## 它不是聊天机器人，是AI执行助手
 
-![illustration](https://image.echohaoran.top/my-blog/xh_illust_20260708_openclaw-era_2.png)
+![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260708_openclaw-era_2.png)
 
 很多人第一次看到OpenClaw，以为它又是个对话式AI产品。这是最大的误解。
 
@@ -49,7 +49,7 @@ OpenClaw的核心定义不是聊天机器人，而是一个开源、本地优先
 
 ## 中国开发者"喂"出来的飞书集成
 
-![illustration](https://image.echohaoran.top/my-blog/xh_illust_20260708_openclaw-era_3.png)
+![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260708_openclaw-era_3.png)
 
 OpenClaw的爆火不是偶然。今年3月1日，OpenClaw放出一波重磅更新：单日合并90余个PR，其中大量来自中文开发者。
 
@@ -61,7 +61,7 @@ OpenClaw的爆火不是偶然。今年3月1日，OpenClaw放出一波重磅更�
 
 ## 500块装一次"龙虾"
 
-![illustration](https://image.echohaoran.top/my-blog/xh_illust_20260708_openclaw-era_4.png)
+![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260708_openclaw-era_4.png)
 
 但硬币有另一面。
 
@@ -77,7 +77,7 @@ OpenClaw的底层是一套面向开发者的本地网关服务，安装需要特
 
 ## AI Agent时代真的来了吗
 
-![illustration](https://image.echohaoran.top/my-blog/xh_illust_20260708_openclaw-era_5.png)
+![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260708_openclaw-era_5.png)
 
 一个问题摆在面前：一款开源工具的爆火，真的意味着AI Agent时代来临了吗？
 

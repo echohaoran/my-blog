@@ -4,7 +4,7 @@ published: "2026-07-09T23:52:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260709_4.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260709_4.png"
 tags:
   - "News"
   - "Anthropic"
@@ -14,7 +14,7 @@ tags:
 
 ## 一个研究人员的Fable体验
 
-![一个研究人员的Fable体验](https://image.echohaoran.top/my-blog/xh_illust_20260709_fable_sec0.png)
+![一个研究人员的Fable体验](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260709_fable_sec0.png)
 
 Rob Patro是COMBINE-lab的创始人，也是RNA-seq分析工具salmon的开发者。当Anthropic在6月9日发布Fable——Mythos的"安全增强版"时，他第一时间想试试这个模型到底有多强。
 
@@ -28,7 +28,7 @@ Patro想知道为什么。Anthropic宣称Fable使用"分类器"来判断哪些pr
 
 ## 雪上加霜的第二轮
 
-![雪上加霜的第二轮](https://image.echohaoran.top/my-blog/xh_illust_20260709_fable_sec1.png)
+![雪上加霜的第二轮](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260709_fable_sec1.png)
 
 到了6月12日，美国政府突然对Fable和Mythos实施了出口管制。Anthropic无法向非美国公民提供服务，连自己的非美籍员工都不能用。在无法验证所有用户身份、又面临严厉法律制裁的风险下，公司被迫下架了模型。
 
@@ -50,7 +50,7 @@ Patro尝试了所有能想到的办法：关闭Claude的"记忆"功能、使用�
 
 ## 一个拒绝回答数学题的"聪明"模型
 
-![一个拒绝回答数学题的"聪明"模型](https://image.echohaoran.top/my-blog/xh_illust_20260709_fable_sec2.png)
+![一个拒绝回答数学题的"聪明"模型](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260709_fable_sec2.png)
 
 Patro最终得出一个令人沮丧的结论：Fable拒绝与他进行任何有价值的互动。你可能会好奇，那Fable到底能回答什么问题？
 
@@ -66,7 +66,7 @@ Fable回答："巧克力曲奇面团，而且差距不大。它在香草基底�
 
 ## 安全护栏，还是路障？
 
-![安全护栏，还是路障？](https://image.echohaoran.top/my-blog/xh_illust_20260709_fable_sec3.png)
+![安全护栏，还是路障？](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260709_fable_sec3.png)
 
 Fable的困境折射出AI安全领域的一个核心矛盾。Anthropic显然承受着巨大的外部压力——出口管制事件就证明了这一点。为了证明模型不会被滥用，他们不得不把安全阈值拉到最高。
 

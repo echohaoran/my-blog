@@ -4,7 +4,7 @@ published: "2026-06-18T23:59:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260618_1.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260618_1.png"
 tags:
   - "News"
 ---
@@ -13,7 +13,7 @@ Epic Games 做了个大动作——把自己的版本控制系统 Lore 开源了
 
 ## 不是什么"又一个Git替代品"
 
-![版本链不可篡改](https://image.echohaoran.top/my-blog/illustrations-20260618/lore-epic-version-control_illus_01.png)
+![版本链不可篡改](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illustrations-20260618/lore-epic-version-control_illus_01.png)
 
 先说清楚，Lore 不是要跟 Git 抢饭碗。它的设计目标非常明确：解决大团队、大仓库、大文件的版本管理问题。
 
@@ -23,7 +23,7 @@ Git 在这个场景下有多痛苦，用过的都知道。repo 一大了，clone
 
 ## 从游戏行业里长出来的工具
 
-![游戏行业里长出来的工具](https://image.echohaoran.top/my-blog/illustrations-20260618/lore-epic-version-control_illus_02.png)
+![游戏行业里长出来的工具](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illustrations-20260618/lore-epic-version-control_illus_02.png)
 
 这个系统在 Epic Games 内部已经运行了很久，管理着 Unreal Engine 的庞大代码库——那是成千上万的开发者同时工作的东西。能够支撑这种规模，说明 Lore 不是实验室产物，是真刀真枪打磨过的。
 

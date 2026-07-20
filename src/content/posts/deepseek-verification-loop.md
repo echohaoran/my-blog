@@ -4,7 +4,7 @@ published: "2026-07-09T23:59:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://image.echohaoran.top/my-blog/cover_20260709_1.png"
+image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260709_1.png"
 tags:
   - "News"
 ---
@@ -15,7 +15,7 @@ IronBee 团队最近发了一篇博客，讲的是怎么给 DeepSeek 加了一�
 
 ## 为什么加个验证就有用
 
-![插图](https://image.echohaoran.top/my-blog/xh_illust_20260709_deepseek-loop_0.png)
+![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260709_deepseek-loop_0.png)
 
 大模型写代码这件事，本质上是一个"猜"的过程。它根据你前面说的话、上下文里的提示，猜下一段代码应该长什么样。猜得准的时候很惊艳，但猜错的时候也错得离谱。
 
@@ -27,7 +27,7 @@ IronBee 的思路完全相反：不是让模型变得更聪明，而是给它的
 
 ## 四倍提升是怎么测出来的
 
-![插图](https://image.echohaoran.top/my-blog/xh_illust_20260709_deepseek-loop_1.png)
+![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260709_deepseek-loop_1.png)
 
 团队在 SWE-Bench 上跑了测试。SWE-Bench 是目前最主流的代码能力评估基准，让模型去修真实的 GitHub issue——不是那种"写一个冒泡排序"的玩具题，而是真实的开源仓库里的实际 bug。
 
@@ -37,7 +37,7 @@ IronBee 的思路完全相反：不是让模型变得更聪明，而是给它的
 
 ## 但事情没那么简单
 
-![插图](https://image.echohaoran.top/my-blog/xh_illust_20260709_deepseek-loop_2.png)
+![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260709_deepseek-loop_2.png)
 
 验证循环当然不是银弹。它有个很致命的假设：你得知道"正确答案"长什么样。
 
