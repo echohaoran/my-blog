@@ -4,7 +4,7 @@ published: "2026-07-11T23:58:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260711_4.png"
+image: "https://images.echohaoran.top/my-blog/cover_20260711_4.png"
 tags:
   - "News"
   - "AI"
@@ -19,7 +19,7 @@ Kimi 2.7 Code是一个拥有1万亿参数的模型，但它最惊人的数字不
 
 ## 1000 token/s意味着什么
 
-![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260711_kimi27_sec0.png)
+![插图](https://images.echohaoran.top/my-blog/xh_illust_20260711_kimi27_sec0.png)
 
 目前主流的代码生成模型（Claude、GPT-4、DeepSeek Coder），推理速度通常在150到300 tokens/秒之间。一个完整的、需要生成3000行代码的任务，最快的模型也要跑10秒以上。
 
@@ -31,7 +31,7 @@ Kimi 2.7 Code跑在8块NVIDIA B200 GPU上，使用的是模型原生精度（没
 
 ## 代码生成模型的牌局变了
 
-![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260711_kimi27_sec1.png)
+![插图](https://images.echohaoran.top/my-blog/xh_illust_20260711_kimi27_sec1.png)
 
 1万亿参数的代码模型，这个规模本身就值得停下来想一想。
 
@@ -41,7 +41,7 @@ Kimi 2.7 Code跑在8块NVIDIA B200 GPU上，使用的是模型原生精度（没
 
 ## 对编程工作者的实际意义
 
-![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260711_kimi27_sec2.png)
+![插图](https://images.echohaoran.top/my-blog/xh_illust_20260711_kimi27_sec2.png)
 
 对于每天都在用AI写代码的开发者来说，Kimi 2.7 Code带来的变化是实实在在的：你不再需要等。
 

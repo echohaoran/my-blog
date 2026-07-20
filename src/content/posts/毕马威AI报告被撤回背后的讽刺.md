@@ -4,7 +4,7 @@ published: "2026-06-15T23:53:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260615_3.png"
+image: "https://images.echohaoran.top/my-blog/cover_20260615_3.png"
 tags:
   - "News"
 ---
@@ -23,7 +23,7 @@ UBS明确告诉媒体，毕马威从未就报告中有关UBS的内容联系过�
 
 ## 咨询公司的AI报告，反被AI坑了
 
-![谁坑了谁](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illustrations-20260615/art3_sec0.png)
+![谁坑了谁](https://images.echohaoran.top/my-blog/illustrations-20260615/art3_sec0.png)
 
 毕马威在报告中大谈"智能体AI"将如何重塑商业卓越标准，核心论点是：那些率先拥抱AI代理的企业，正在获得显著的竞争优势。为了支撑这个论点，报告列举了大量"行业实践案例"。
 
@@ -37,7 +37,7 @@ GPTZero的检测发现，报告中存在典型的AI生成文本特征：模糊�
 
 ## 一个已经炸过一遍的雷，还是没躲开
 
-![一样的雷](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illustrations-20260615/art3_sec1.png)
+![一样的雷](https://images.echohaoran.top/my-blog/illustrations-20260615/art3_sec1.png)
 
 如果说毕马威只是偶尔翻车，那看客们或许会宽容一些。但问题在于，这不是第一次了。
 
@@ -51,7 +51,7 @@ GPTZero的检测发现，报告中存在典型的AI生成文本特征：模糊�
 
 ## 撤回的是一份报告，暴露的是一种盲区
 
-![盲区](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illustrations-20260615/art3_sec2.png)
+![盲区](https://images.echohaoran.top/my-blog/illustrations-20260615/art3_sec2.png)
 
 这件事最讽刺的地方，不是毕马威犯了错，而是它犯的错恰好跟自己报告的主题高度重合。
 

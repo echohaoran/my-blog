@@ -4,7 +4,7 @@ published: "2026-06-18T23:58:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260618_2.png"
+image: "https://images.echohaoran.top/my-blog/cover_20260618_2.png"
 tags:
   - "News"
 ---
@@ -13,7 +13,7 @@ Z ai 的新模型 GLM-5.2 在 Artificial Analysis 的智能指数上登顶开源
 
 ## 参数没变，能力涨了
 
-![参数没变能力涨了](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illustrations-20260618/glm-52-open-weights-model_illus_03.png)
+![参数没变能力涨了](https://images.echohaoran.top/my-blog/illustrations-20260618/glm-52-open-weights-model_illus_03.png)
 
 GLM-5.2 的大小跟上一代完全相同：7440亿总参数，400亿激活参数。在同尺寸下提升了11个智能指数分，靠的是架构改进和数据质量优化。
 
@@ -21,7 +21,7 @@ GLM-5.2 的大小跟上一代完全相同：7440亿总参数，400亿激活参�
 
 ## 智能和成本的平衡点
 
-![智能和成本的平衡点](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illustrations-20260618/glm-52-open-weights-model_illus_04.png)
+![智能和成本的平衡点](https://images.echohaoran.top/my-blog/illustrations-20260618/glm-52-open-weights-model_illus_04.png)
 
 GLM-5.2 在"智能 vs 每任务成本"的帕累托前沿上占了一个好位置——在同智能水平上成本最低。每次推理任务约0.46美元，比 GLM-5.1 的0.25美元高，但和 Kimi K2.6 的0.31美元、MiniMax-M3 的0.18美元放在一起时，它的智能分高出一截。
 

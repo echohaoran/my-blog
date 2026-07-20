@@ -4,7 +4,7 @@ published: "2026-07-16T04:47:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260716_1.png"
+image: "https://images.echohaoran.top/my-blog/cover_20260716_1.png"
 tags:
   - "DeepSeek"
   - "IPO"
@@ -19,7 +19,7 @@ tags:
 ## 为什么是100亿，不是更多
 
 
-![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illus_20260716_1_1.png)
+![illustration](https://images.echohaoran.top/my-blog/illus_20260716_1_1.png)
 上一轮融资的结构很说明问题。创始人梁文锋自己掏了200亿，腾讯和宁德时代拿走150亿，剩下几家大机构分一分，外界基本没机会。DeepSeek对外部资本的筛选性很强，股权结构拿捏得很紧。
 
 现在再放100亿出来，更像是给错失机会的机构一次"补票"的机会。上车的门槛是710亿美元估值，这笔钱进来之后，基本就是未来的上市基石投资者阵容。
@@ -31,7 +31,7 @@ tags:
 ## 极客伊甸园的十字路口
 
 
-![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illus_20260716_1_2.png)
+![illustration](https://images.echohaoran.top/my-blog/illus_20260716_1_2.png)
 到今天为止，DeepSeek仍然是大模型赛道里的一个超级异类。其他大厂砸了上百亿营销费用疯狂买量，DeepSeek没刻意去求，靠着硬核的技术口碑自然就有用户。
 
 过去很长时间，DeepSeek都是文本交互的产品形态，连图片理解这种多模态功能都是敢为天下后。产品没有铺天盖地的宣发，当行业里都做Agent应用、卷办公自动化的时候，他们连眼皮都不抬，依然死磕底层模型能力和国产算力适配。
@@ -43,7 +43,7 @@ tags:
 ## 代码还是Agent，两条路都要走
 
 
-![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illus_20260716_1_3.png)
+![illustration](https://images.echohaoran.top/my-blog/illus_20260716_1_3.png)
 摆在DeepSeek面前的商业化方向有两个。
 
 一个是效仿Anthropic的路线，把顶级的代码能力直接转化为规模化的B端营收。代码是目前大模型领域唯一跑通商业闭环的细分场景。DeepSeek技术能力一流，但过去对"如何把代码能力打包卖钱"这件事用力不够。
@@ -55,5 +55,5 @@ DeepSeek如果能在保持模型领先的同时，顺势切入这类极具商业
 在理想与商业之间，梁文锋和核心团队需要找到那个微妙的平衡点。从前他们是纯粹的技术极客，现在不得不学会跟资本市场打交道。
 
 
-![portrait cover](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260716_1_portrait.png)
+![portrait cover](https://images.echohaoran.top/my-blog/cover_20260716_1_portrait.png)
 *来源：象先志（36氪）*

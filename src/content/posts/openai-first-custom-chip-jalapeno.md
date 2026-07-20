@@ -4,14 +4,14 @@ published: "2026-06-25T23:52:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260625_4.png"
+image: "https://images.echohaoran.top/my-blog/cover_20260625_4.png"
 tags:
   - "News"
 ---
 
 ## 软件公司，决定造硬件
 
-![软件公司 决定造硬件](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260625_chip_1.png)
+![软件公司 决定造硬件](https://images.echohaoran.top/my-blog/xh_illust_20260625_chip_1.png)
 
 那是一个所有AI公司都绕不开的时刻：算力账单越来越烫手，而供应端只有Nvidia一家说了算。
 
@@ -21,7 +21,7 @@ OpenAI做出了一个在硅谷历史上反复出现过的决定：自己造芯�
 
 ## 辣椒的辣度：性能功耗比
 
-![辣椒的辣度 性能功耗比](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260625_chip_2.png)
+![辣椒的辣度 性能功耗比](https://images.echohaoran.top/my-blog/xh_illust_20260625_chip_2.png)
 
 早期测试数据指向一个核心亮点：性能功耗比显著优于当前市面上的替代品。
 
@@ -31,7 +31,7 @@ OpenAI做出了一个在硅谷历史上反复出现过的决定：自己造芯�
 
 ## 成本账与战略棋
 
-![成本账与战略棋](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260625_chip_3.png)
+![成本账与战略棋](https://images.echohaoran.top/my-blog/xh_illust_20260625_chip_3.png)
 
 推理成本哪怕降低一丁点，乘以ChatGPT和API的数亿次调用，都会变成一根救命稻草。
 
@@ -41,7 +41,7 @@ OpenAI的运营成本结构里，推理占比极高。每一代新模型更大�
 
 ## 芯片之后的想象力
 
-![芯片之后的想象力](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260625_chip_4.png)
+![芯片之后的想象力](https://images.echohaoran.top/my-blog/xh_illust_20260625_chip_4.png)
 
 一颗Jalapeño当然不够。芯片从流片到量产再到大规模部署，中间隔着无数工程沟壑。但方向已经清晰：AI行业的竞争，正从模型层下沉到基础设施层。
 

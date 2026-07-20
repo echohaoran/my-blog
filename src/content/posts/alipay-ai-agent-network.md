@@ -4,7 +4,7 @@ published: "2026-07-09T23:56:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260709_4.png"
+image: "https://images.echohaoran.top/my-blog/cover_20260709_4.png"
 tags:
   - "News"
 ---
@@ -15,7 +15,7 @@ tags:
 
 ## 碰一下，不止是付钱
 
-![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260709_alipay-ai_0.png)
+![插图](https://images.echohaoran.top/my-blog/xh_illust_20260709_alipay-ai_0.png)
 
 "碰一下"是支付宝去年推出来的支付方式——手机碰一下设备，一秒完成支付。比扫码快，比刷脸稳。到现在已经铺了超过 3000 万个触点。
 
@@ -27,7 +27,7 @@ tags:
 
 ## 小商家的'碰万物Agent'
 
-![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260709_alipay-ai_1.png)
+![插图](https://images.echohaoran.top/my-blog/xh_illust_20260709_alipay-ai_1.png)
 
 光升级支付设备还不够，支付宝还推出了两个新东西。
 
@@ -39,7 +39,7 @@ tags:
 
 ## AI真正落地的样子
 
-![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260709_alipay-ai_2.png)
+![插图](https://images.echohaoran.top/my-blog/xh_illust_20260709_alipay-ai_2.png)
 
 过去几年，大家聊 AI 落地，聊的要么是"写文章""做图"这些创作者工具，要么是"客服机器人""代码助手"这些企业级应用。这些当然有价值，但它们离大多数人的日常生活还是隔了一层。
 

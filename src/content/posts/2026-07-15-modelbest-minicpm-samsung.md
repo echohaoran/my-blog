@@ -4,7 +4,7 @@ published: "2026-07-15T12:15:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260715_4.png"
+image: "https://images.echohaoran.top/my-blog/cover_20260715_4.png"
 tags:
   - "面壁智能"
   - "MiniCPM"

@@ -4,7 +4,7 @@ published: "2026-06-24T23:55:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260624_1.png"
+image: "https://images.echohaoran.top/my-blog/cover_20260624_1.png"
 tags:
   - ""
 ---
@@ -15,7 +15,7 @@ tags:
 
 ## 内循环：工匠的困局
 
-![](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260624_coming-loop_1.png)
+![](https://images.echohaoran.top/my-blog/xh_illust_20260624_coming-loop_1.png)
 
 今天的大部分AI编码工具，走的是一条类似的路线：你抛出一个需求，模型开始思考、读文件、改代码、跑测试，然后等待你的下一个指令。这个从"思考到测试"的过程，Armin称之为"内循环"（inner loop）。它像个技艺精湛的工匠，坐在你的桌边，你一吩咐它就动手，你走开它就停工。
 
@@ -23,7 +23,7 @@ tags:
 
 ## 外循环：从工匠到流水线
 
-![](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260624_coming-loop_2.png)
+![](https://images.echohaoran.top/my-blog/xh_illust_20260624_coming-loop_2.png)
 
 Armin所观察到的"外循环"（outer loop），则完全改变了这个逻辑。在这个新范式里，任务被丢进一个队列，一台机器捡起它，开始尝试，然后停下来。接着，一个叫做"调度层"（harness）的东西会判断：任务完成了吗？如果没完成，它自动注入下一条消息、启动一个新的会话窗口，甚至把任务派发给另一台机器继续处理。
 
@@ -31,7 +31,7 @@ Armin所观察到的"外循环"（outer loop），则完全改变了这个逻辑
 
 ## 为什么这很难
 
-![](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260624_coming-loop_3.png)
+![](https://images.echohaoran.top/my-blog/xh_illust_20260624_coming-loop_3.png)
 
 Armin坦诚地说了一句话："我还没能把它做好。"这不是客套。外循环的挑战在于，它逼迫开发者去面对一个从未思考过的问题：如何把一个创造性的、充满试探性的编码过程，拆解成可调度、可重试、可传递的工作单元？
 
@@ -41,7 +41,7 @@ Armin坦诚地说了一句话："我还没能把它做好。"这不是客套。�
 
 ## 流水线的尽头
 
-![](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260624_coming-loop_4.png)
+![](https://images.echohaoran.top/my-blog/xh_illust_20260624_coming-loop_4.png)
 
 Armin的文章很简短，甚至带着一丝困惑。但他抛出的概念——外循环——可能会成为2026年AI工程化领域最值得讨论的关键词之一。当一个行业从"怎么用好模型"转向"怎么搭好系统"，说明它正在走向成熟。
 

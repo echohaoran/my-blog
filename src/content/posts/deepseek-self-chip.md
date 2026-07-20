@@ -4,7 +4,7 @@ published: "2026-07-10T23:57:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260710_2.png"
+image: "https://images.echohaoran.top/my-blog/cover_20260710_2.png"
 tags:
   - "News"
 ---
@@ -15,7 +15,7 @@ tags:
 
 ## 为什么是自己来
 
-![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260710_dschip_sec0.png)
+![插图](https://images.echohaoran.top/my-blog/xh_illust_20260710_dschip_sec0.png)
 
 AI 芯片的供需矛盾，在过去两年里没有缓解，反而在加剧。
 
@@ -27,7 +27,7 @@ AI 芯片的供需矛盾，在过去两年里没有缓解，反而在加剧。
 
 ## 这不是 DeepSeek 一家的事
 
-![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260710_dschip_sec1.png)
+![插图](https://images.echohaoran.top/my-blog/xh_illust_20260710_dschip_sec1.png)
 
 自研 AI 芯片正在成为中国 AI 产业链的一个趋势。
 
@@ -37,7 +37,7 @@ AI 芯片的供需矛盾，在过去两年里没有缓解，反而在加剧。
 
 ## 对英伟达意味着什么
 
-![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260710_dschip_sec2.png)
+![插图](https://images.echohaoran.top/my-blog/xh_illust_20260710_dschip_sec2.png)
 
 英伟达目前的统治地位，建立在一个正反馈循环上：硬件性能好 → 开发者用 CUDA 在上面写代码 → 代码生态丰富 → 更多用户买英伟达硬件。这个循环在过去十年没有被打破过。
 

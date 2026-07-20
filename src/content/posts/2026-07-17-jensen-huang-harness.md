@@ -4,7 +4,7 @@ published: "2026-07-17T01:00:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260717_2.png"
+image: "https://images.echohaoran.top/my-blog/cover_20260717_2.png"
 tags:
   - "NVIDIA"
   - "黄仁勋"
@@ -21,7 +21,7 @@ tags:
 
 ## 0.01的差距与10倍的成本落差
 
-![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illus_20260717_2_1.png)
+![illustration](https://images.echohaoran.top/my-blog/illus_20260717_2_1.png)
 
 LangChain团队用Nemotron 3 Ultra跑了一组实验。没有重新训练模型权重，只调整了系统Prompt、工具描述和中间件配置。结果Deep Agents评测分数从原始状态追到0.86，最高分的闭源模型是0.87。差距只有0.01。
 
@@ -33,7 +33,7 @@ LangChain团队用Nemotron 3 Ultra跑了一组实验。没有重新训练模型�
 
 ## 程序员的角色迁移：从写逻辑到造系统
 
-![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illus_20260717_2_2.png)
+![illustration](https://images.echohaoran.top/my-blog/illus_20260717_2_2.png)
 
 黄仁勋抛出了一个更激进的判断：未来的公司会把越来越多能力建在Harness上，而不是写在传统的业务代码里。这意味着开发者的主战场正在转移，从应用层的逻辑编写，下沉到Agent运行时的系统设计。
 
@@ -45,7 +45,7 @@ LangChain团队用Nemotron 3 Ultra跑了一组实验。没有重新训练模型�
 
 ## 从模型竞赛到系统竞赛的拐点
 
-![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illus_20260717_2_3.png)
+![illustration](https://images.echohaoran.top/my-blog/illus_20260717_2_3.png)
 
 过去两年，AI行业的竞争主线是模型：谁的参数更大、谁的基准分更高、谁的上下文窗口更长。黄仁勋这次访谈释放的信号是：模型竞赛还在继续，但真正的差异化正在转移到Harness层。
 

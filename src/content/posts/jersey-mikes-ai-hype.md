@@ -4,13 +4,13 @@ published: "2026-07-03T23:53:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260703_3.png"
+image: "https://images.echohaoran.top/my-blog/cover_20260703_3.png"
 tags: ["News"]
 ---
 
 ## 当潜艇三明治开始谈论"AI赋能"
 
-![section illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260703_jersey-mikes-ai-hype_sec0.png)
+![section illustration](https://images.echohaoran.top/my-blog/xh_illust_20260703_jersey-mikes-ai-hype_sec0.png)
 
 Jersey Mike's，一家卖潜艇三明治的美国连锁店，上周提交了IPO申请。
 
@@ -26,7 +26,7 @@ Jersey Mike's，一家卖潜艇三明治的美国连锁店，上周提交了IPO�
 
 ## Danny DeVito的脸，AI的壳
 
-![section illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260703_jersey-mikes-ai-hype_sec1.png)
+![section illustration](https://images.echohaoran.top/my-blog/xh_illust_20260703_jersey-mikes-ai-hype_sec1.png)
 
 Jersey Mike's的公众代言人是Danny DeVito——一个身高不到一米五的喜剧演员，以在《费城永远阳光灿烂》里扮演的Frank Reynolds闻名。他的形象和"人工智能"之间的距离，大概跟三明治和操作系统之间的距离差不多。
 
@@ -40,7 +40,7 @@ Jersey Mike's的公众代言人是Danny DeVito——一个身高不到一米五�
 
 ## 22次AI，0次创新
 
-![section illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260703_jersey-mikes-ai-hype_sec2.png)
+![section illustration](https://images.echohaoran.top/my-blog/xh_illust_20260703_jersey-mikes-ai-hype_sec2.png)
 
 当你翻开Jersey Mike's的S-1，看到的是美国公司IPO的标准操作：翻开任何一份招股书，你都会发现"AI"像撒盐一样被撒进了每一个章节——业务描述里有，风险因素里有，增长策略里有。
 

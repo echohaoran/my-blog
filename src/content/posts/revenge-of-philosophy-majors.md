@@ -4,7 +4,7 @@ published: "2026-07-08T23:57:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260708_3.png"
+image: "https://images.echohaoran.top/my-blog/cover_20260708_3.png"
 tags:
   - "News"
 ---
@@ -15,7 +15,7 @@ tags:
 
 ## 年薪六位数，工作在"思考"
 
-![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260708_philosophy-revenge_0.png)
+![illustration](https://images.echohaoran.top/my-blog/xh_illust_20260708_philosophy-revenge_0.png)
 
 在DeepMind、Anthropic、OpenAI这样的前沿AI公司里，哲学博士不再是被嘲笑的"天桥算命专业"。据估计，这些头部实验室每家至少雇了6名专职哲学家。他们不做编程，不调参数，不跑实验。他们的工作是"思考"：AI有没有意识？价值对齐的本质到底是什么？当模型说"我饿了"，它真的在表达饥饿，还是在模拟一种语言模式？
 
@@ -25,7 +25,7 @@ tags:
 
 ## 一条不那么浪漫的产业链
 
-![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260708_philosophy-revenge_1.png)
+![illustration](https://images.echohaoran.top/my-blog/xh_illust_20260708_philosophy-revenge_1.png)
 
 但是别急着给高中选文科的表弟打电话。HN上的工程师们很快泼了一盆冷水：全球所有AI实验室雇佣的哲学家总数，大概在20人左右。而同一批公司雇佣的软件工程师是数千人。
 
@@ -37,7 +37,7 @@ tags:
 
 ## 他们到底在做什么
 
-![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260708_philosophy-revenge_2.png)
+![illustration](https://images.echohaoran.top/my-blog/xh_illust_20260708_philosophy-revenge_2.png)
 
 那么，这些哲学家在AI公司的日常到底是什么样的？
 
@@ -49,7 +49,7 @@ tags:
 
 ## 正在变形的教育
 
-![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260708_philosophy-revenge_3.png)
+![illustration](https://images.echohaoran.top/my-blog/xh_illust_20260708_philosophy-revenge_3.png)
 
 这个趋势也在倒逼教育系统做出改变。越来越多大学开始开设"哲学+AI"的交叉课程。牛津大学推出了"哲学与人工智能"的联合学位；MIT的哲学系向计算机科学系开放了伦理学必修课；在中国的顶尖高校里，哲学系学生选修机器学习基础课的比例也在逐年上升。
 
@@ -57,7 +57,7 @@ tags:
 
 ## 哲学的"归来"
 
-![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260708_philosophy-revenge_4.png)
+![illustration](https://images.echohaoran.top/my-blog/xh_illust_20260708_philosophy-revenge_4.png)
 
 回到Alex的故事。入职六个月后，他的父亲终于不再问"哲学专业能干什么"了。但Alex自己反而更清醒：他找到这份工作的原因不是哲学本身，而是在哲学训练中学会的那种阅读、拆解、重构复杂论证的能力。恰好，这些能力在AI时代变得极其稀缺。
 

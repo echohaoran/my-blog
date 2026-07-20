@@ -4,7 +4,7 @@ published: "2026-07-03T23:52:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260703_5.png"
+image: "https://images.echohaoran.top/my-blog/cover_20260703_5.png"
 tags: ["News"]
 ---
 
@@ -14,7 +14,7 @@ Google的数据显示，其总碳排放量相比2019年增长了25%。Amazon的�
 
 ## Scope 3：藏在供应链里的隐形排放
 
-![section illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260703_ai-real-cost-carbon_sec0.png)
+![section illustration](https://images.echohaoran.top/my-blog/xh_illust_20260703_ai-real-cost-carbon_sec0.png)
 
 真正让问题棘手的是Scope 3排放，也就是来自供应链的间接污染。这类排放包括GPU芯片制造、数据中心的钢铁和水泥生产，以及各种原材料采购过程中产生的碳足迹。
 
@@ -22,7 +22,7 @@ Google的数据显示，其总碳排放量相比2019年增长了25%。Amazon的�
 
 ## 芯片工厂的隐秘代价
 
-![section illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260703_ai-real-cost-carbon_sec1.png)
+![section illustration](https://images.echohaoran.top/my-blog/xh_illust_20260703_ai-real-cost-carbon_sec1.png)
 
 半导体制造不仅是能源消耗大户，还会使用大量特种化学品。其中不少物质是强效温室气体，其暖化效应远超二氧化碳。即便有减排装置，制程中逸散的微量排放也不容忽视。
 
@@ -30,7 +30,7 @@ Google的数据显示，其总碳排放量相比2019年增长了25%。Amazon的�
 
 ## 天然气正在成为"备用方案"
 
-![section illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260703_ai-real-cost-carbon_sec2.png)
+![section illustration](https://images.echohaoran.top/my-blog/xh_illust_20260703_ai-real-cost-carbon_sec2.png)
 
 AI的快速发展正在改变数据中心行业的能源策略。过去几年，科技巨头们热衷于宣传100%可再生能源供电的目标。但在AI算力需求暴增的现实中，稳定的电力供应比以往任何时候都更重要。
 

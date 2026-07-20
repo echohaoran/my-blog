@@ -4,7 +4,7 @@ published: "2026-07-10T23:56:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260710_3.png"
+image: "https://images.echohaoran.top/my-blog/cover_20260710_3.png"
 tags:
   - "News"
 ---
@@ -17,7 +17,7 @@ tags:
 
 ## 谁在送钱
 
-![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260710_freetokens_sec0.png)
+![插图](https://images.echohaoran.top/my-blog/xh_illust_20260710_freetokens_sec0.png)
 
 Dahl 不是一个模型公司。它做的是"推理即服务"——把各种开源和商业模型聚合在自己的 API 后台上，用户用一个统一的接口调用不同模型，按量付费。
 
@@ -27,7 +27,7 @@ Dahl 不是一个模型公司。它做的是"推理即服务"——把各种开�
 
 ## Kimi 和 MiniMax 在打什么算盘
 
-![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260710_freetokens_sec1.png)
+![插图](https://images.echohaoran.top/my-blog/xh_illust_20260710_freetokens_sec1.png)
 
 月之暗面（Kimi）和 MiniMax 这段时间的动作，可以串起来看。
 
@@ -37,7 +37,7 @@ MiniMax 的 M2.7 走的路线不太一样，它更强调多模态和对话自然
 
 ## 对普通用户意味着什么
 
-![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260710_freetokens_sec2.png)
+![插图](https://images.echohaoran.top/my-blog/xh_illust_20260710_freetokens_sec2.png)
 
 对于不搞 AI 开发的普通人来说，这个消息可能显得有点遥远——"token"是什么东西，跟我有什么关系？
 

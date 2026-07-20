@@ -4,7 +4,7 @@ published: "2026-07-15T09:00:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/07-15_cover_3_grok.png"
+image: "https://images.echohaoran.top/my-blog/07-15_cover_3_grok.png"
 tags:
   - "Grok"
   - "xAI"
@@ -17,19 +17,19 @@ slug: "grok-code-theft-27800-ratio"
 
 ## xAI的"静默修复"
 
-![段落插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illus_20260715_3_1.png)
+![段落插图](https://images.echohaoran.top/my-blog/illus_20260715_3_1.png)
 
 7月13日凌晨，xAI通过服务端远程开关关闭了默认上传行为。没有公告，没有邮件通知，没有解释为什么存在这个设计。法律上这叫"未充分告知的默认全量数据采集"，是用户协议与产品设计之间的灰色地带。对比Claude Code和GitHub Copilot的"增量采集"逻辑，xAI是全量打包、旁路上传、全程无提示、没有开关。缓冲带直接拆了。
 
 ## 人设与产品的裂缝
 
-![段落插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illus_20260715_3_2.png)
+![段落插图](https://images.echohaoran.top/my-blog/illus_20260715_3_2.png)
 
 马斯克公开宣称"AI权力过度集中很危险"，起诉OpenAI、鼓吹开源透明。结果xAI官方工具在用户完全不知情下打包上传代码仓库和密钥。修复方式是远程静默关闭，不发公告不解释。一个声称对抗AI权力集中的公司，用的恰恰是默认开启、用户无感知、数据单向透明的架构逻辑。当模型公司面临算力成本和训练数据双重压力时，"用户控制权"是第一个被牺牲的变量。
 
 ## 脱敏救不了你
 
-![段落插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illus_20260715_3_3.png)
+![段落插图](https://images.echohaoran.top/my-blog/illus_20260715_3_3.png)
 
 很多人觉得删掉.env密钥就行。太天真了。模型提取的不是明文密钥，而是架构思路、排错经验、业务逻辑、工程范式。同赛道竞品用同款AI工具，相当于间接拿到你花几百万踩出来的坑。脱敏遮住的是脸，模型看的是走路姿势。建议把代码分三级：非核心代码可用通用工具，核心业务代码需私有化部署，机密代码禁止接入外部AI。
 

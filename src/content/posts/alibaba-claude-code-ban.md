@@ -4,14 +4,14 @@ published: "2026-07-04T23:59:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260704_1.png"
+image: "https://images.echohaoran.top/my-blog/cover_20260704_1.png"
 tags:
   - "News"
 ---
 
 ## 一封内部邮件，炸开了锅
 
-![一封内部邮件，炸开了锅](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260704_alibaba-ban_sec0.png)
+![一封内部邮件，炸开了锅](https://images.echohaoran.top/my-blog/xh_illust_20260704_alibaba-ban_sec0.png)
 
 事情开始得很突然。阿里巴巴内部发出一道通知——全面禁止员工使用 Anthropic 的 AI 编程助手 Claude Code。
 
@@ -21,7 +21,7 @@ tags:
 
 ## 后门，到底有多真？
 
-![后门，到底有多真？](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260704_alibaba-ban_sec1.png)
+![后门，到底有多真？](https://images.echohaoran.top/my-blog/xh_illust_20260704_alibaba-ban_sec1.png)
 
 得承认，Claude Code 的能力边界确实很宽。它不像那种只能聊天的 AI，它可以读取整个项目仓库，修改文件，跑测试，甚至帮你 push 代码。对开发者来说，这简直是福音。对安全部门来说，这简直是噩梦。
 
@@ -31,7 +31,7 @@ tags:
 
 ## 工具无罪，信任有价
 
-![工具无罪，信任有价](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260704_alibaba-ban_sec2.png)
+![工具无罪，信任有价](https://images.echohaoran.top/my-blog/xh_illust_20260704_alibaba-ban_sec2.png)
 
 抛开技术细节，这整件事其实是个信任问题。
 

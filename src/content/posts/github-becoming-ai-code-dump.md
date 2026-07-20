@@ -4,14 +4,14 @@ published: "2026-06-25T23:51:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260625_5.png"
+image: "https://images.echohaoran.top/my-blog/cover_20260625_5.png"
 tags:
   - "News"
 ---
 
 ## curl关掉了漏洞赏金
 
-![curl关掉了漏洞赏金](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260625_github_1.png)
+![curl关掉了漏洞赏金](https://images.echohaoran.top/my-blog/xh_illust_20260625_github_1.png)
 
 2026年初，curl项目宣布关闭漏洞赏金计划。原因不是缺钱，而是AI生成的报告太多，真正有效的不到5%。维护者Daniel Stenberg在邮件列表里说，每天收到几十份AI写的安全报告，每份都看起来像模像样，但绝大部分是幻觉。他花在筛选垃圾报告上的时间，已经远超处理真实漏洞的时间。
 
@@ -19,7 +19,7 @@ tags:
 
 ## 一半新代码，一种新常态
 
-![一半新代码 一种新常态](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260625_github_2.png)
+![一半新代码 一种新常态](https://images.echohaoran.top/my-blog/xh_illust_20260625_github_2.png)
 
 GitHub的统计数字很惊人：平台上已经有6.3亿个仓库，几乎一半的新提交代码是AI生成的。开发者对AI代码的信任度从77%暴跌到60%。
 
@@ -29,7 +29,7 @@ GitHub的统计数字很惊人：平台上已经有6.3亿个仓库，几乎一�
 
 ## AI代码的安全黑洞
 
-![AI代码的安全黑洞](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260625_github_3.png)
+![AI代码的安全黑洞](https://images.echohaoran.top/my-blog/xh_illust_20260625_github_3.png)
 
 GitLab的安全团队做过对比测试。AI生成的代码比人类写的多出1.7倍的关键安全漏洞。45%的AI代码直接带有OWASP Top 10中列出的漏洞类型。这意味着每两行AI代码里，几乎就有一行存在已知的安全风险。
 
@@ -39,7 +39,7 @@ GitLab的安全团队做过对比测试。AI生成的代码比人类写的多出
 
 ## 当工具变成了废墟
 
-![当工具变成了废墟](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260625_github_4.png)
+![当工具变成了废墟](https://images.echohaoran.top/my-blog/xh_illust_20260625_github_4.png)
 
 GitHub有6.3亿个仓库。一半的新代码是AI写的。信任在崩塌，漏洞在堆积，假数据在膨胀。
 

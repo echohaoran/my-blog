@@ -4,14 +4,14 @@ published: "2026-06-25T23:54:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260625_2.png"
+image: "https://images.echohaoran.top/my-blog/cover_20260625_2.png"
 tags:
   - "News"
 ---
 
 ## 你的朋友圈，它全看了
 
-![你的朋友圈 它全看了](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260625_xiaowei_1.png)
+![你的朋友圈 它全看了](https://images.echohaoran.top/my-blog/xh_illust_20260625_xiaowei_1.png)
 
 那天晚上我照例点开微信，右上角那个小红点不知道又在召唤谁的人生。手指往左上角一滑，咦，切换账号那个位置，怎么多了一个小圆点？
 
@@ -27,7 +27,7 @@ tags:
 
 ## 藏在左上角，却是这些年最大的入口变动
 
-![藏在左上角 却是这些年最大的入口变动](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260625_xiaowei_2.png)
+![藏在左上角 却是这些年最大的入口变动](https://images.echohaoran.top/my-blog/xh_illust_20260625_xiaowei_2.png)
 
 小微的入口在微信首页左上角，一个不起眼的小图标。但如果你了解微信的产品哲学，就知道这个位置有多特殊。
 
@@ -41,7 +41,7 @@ tags:
 
 ## 那些只有微信AI才能做的事
 
-![那些只有微信AI才能做的事](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260625_xiaowei_3.png)
+![那些只有微信AI才能做的事](https://images.echohaoran.top/my-blog/xh_illust_20260625_xiaowei_3.png)
 
 用了一段时间，我发现小微最让人"上头"的功能，恰恰是别的AI永远做不到的。
 
@@ -55,7 +55,7 @@ tags:
 
 ## 它用的是微信自己的脑子
 
-![它用的是微信自己的脑子](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260625_xiaowei_4.png)
+![它用的是微信自己的脑子](https://images.echohaoran.top/my-blog/xh_illust_20260625_xiaowei_4.png)
 
 小微的底层是WeLM，微信在2022年就开始自研的大模型。某些场景下也会调用DeepSeek。但不管用哪个模型，小微有一个所有第三方AI都没有的优势：它拥有你的微信数据。
 

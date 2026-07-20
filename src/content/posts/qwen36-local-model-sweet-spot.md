@@ -4,7 +4,7 @@ published: '2026-06-30T23:54:00.000Z'
 category: '资讯'
 lang: 'zh'
 draft: false
-image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260630_2.png"
+image: "https://images.echohaoran.top/my-blog/cover_20260630_2.png"
 tags:
   - 'News'
 ---
@@ -17,7 +17,7 @@ tags:
 
 ## 为什么说它不一样
 
-![为什么说它不一样](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260630_qwen-sweet_sec0.png)
+![为什么说它不一样](https://images.echohaoran.top/my-blog/xh_illust_20260630_qwen-sweet_sec0.png)
 
 阿里巴巴 Qwen 团队这次发布了两个版本：35B A3B 的 MoE 架构（更快但略弱）和 27B 的 Dense 架构（更完整更聪明，但稍慢）。真正让人眼前一亮的，是这枚 **27B 的 Dense 模型**。
 
@@ -29,7 +29,7 @@ tags:
 
 ## 真的能跑在 MacBook 上吗？
 
-![真的能跑在 MacBook 上吗？](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260630_qwen-sweet_sec1.png)
+![真的能跑在 MacBook 上吗？](https://images.echohaoran.top/my-blog/xh_illust_20260630_qwen-sweet_sec1.png)
 
 看到 27B 这个数字，你的第一反应可能是："27B 参数，我的 MacBook 吃得住吗？"
 
@@ -48,7 +48,7 @@ tags:
 
 ## 实测：从一个 Prompt 到完整应用
 
-![实测：从一个 Prompt 到完整应用](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260630_qwen-sweet_sec2.png)
+![实测：从一个 Prompt 到完整应用](https://images.echohaoran.top/my-blog/xh_illust_20260630_qwen-sweet_sec2.png)
 
 理论说再多，不如直接上手。我用 OpenCode 加载了 Qwen 3.6 27B（8-bit），然后给了它一个 prompt：
 
@@ -66,7 +66,7 @@ Simon Willison 有一个经典的 "smoke test"——他让人工智能解释 "pe
 
 ## 值的不是参数多，而是"不用再等云端"
 
-![值的不是参数多，而是"不用再等云端"](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260630_qwen-sweet_sec3.png)
+![值的不是参数多，而是"不用再等云端"](https://images.echohaoran.top/my-blog/xh_illust_20260630_qwen-sweet_sec3.png)
 
 说实话，本地模型这些年喊了太多口号。"ChatGPT 级别的本地模型" 我们听了三年，到头来还是端起手机用 Claude。
 

@@ -4,7 +4,7 @@ published: "2026-07-14T23:59:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260714_1.png"
+image: "https://images.echohaoran.top/my-blog/cover_20260714_1.png"
 tags:
   - "News"
   - "智谱"
@@ -23,7 +23,7 @@ tags:
 
 ## 智谱拿了314亿，然后说"不急着赚钱"
 
-![智谱融资](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260714_zhipu_1.png)
+![智谱融资](https://images.echohaoran.top/my-blog/xh_illust_20260714_zhipu_1.png)
 
 7月13日，智谱完成了1978万股H股配售，每股1588港元，净拿313.75亿港元。
 
@@ -41,7 +41,7 @@ tags:
 
 ## 豆包2亿日活，日收入不到100万
 
-![豆包用户vs收入](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260714_doubao_2.png)
+![豆包用户vs收入](https://images.echohaoran.top/my-blog/xh_illust_20260714_doubao_2.png)
 
 这才是最魔幻的数字。
 
@@ -57,7 +57,7 @@ tags:
 
 ## 千问和豆包的智能体，明天就没了
 
-![智能体下线](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260714_agents_3.png)
+![智能体下线](https://images.echohaoran.top/my-blog/xh_illust_20260714_agents_3.png)
 
 7月15日，《人工智能拟人化互动服务管理暂行办法》正式施行。
 
@@ -71,7 +71,7 @@ tags:
 
 ## 阶跃星辰：手机才是AI的终局？
 
-![阶跃星辰AI手机](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260714_stepstar_4.png)
+![阶跃星辰AI手机](https://images.echohaoran.top/my-blog/xh_illust_20260714_stepstar_4.png)
 
 7月13日，阶跃星辰发布了STEPX Neo，号称"全球首款大模型原生智能体手机"。
 

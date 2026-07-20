@@ -4,7 +4,7 @@ published: "2026-07-07T23:56:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260707_4.png"
+image: "https://images.echohaoran.top/my-blog/cover_20260707_4.png"
 tags:
   - "News"
 ---
@@ -23,7 +23,7 @@ tags:
 
 ## 从"养老院"到"卷王厂"
 
-![Illustration 1](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260707_adl_0.png)
+![Illustration 1](https://images.echohaoran.top/my-blog/xh_illust_20260707_adl_0.png)
 
 两年前的携程，圈内人叫它"互联网养老院"。
 
@@ -51,7 +51,7 @@ tags:
 
 ## "超预期"也没用
 
-![Illustration 2](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260707_adl_1.png)
+![Illustration 2](https://images.echohaoran.top/my-blog/xh_illust_20260707_adl_1.png)
 
 苍述是从字节跳动 SSP 项目出来的人。
 
@@ -79,7 +79,7 @@ CEO 王兴在一次内部会上说了一段话，在员工间流传很广："Cha
 
 ## 170 亿 Token 的男人
 
-![Illustration 3](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260707_adl_2.png)
+![Illustration 3](https://images.echohaoran.top/my-blog/xh_illust_20260707_adl_2.png)
 
 阿里巴巴的一位工程师，最近在公司内部出名了。
 
@@ -103,7 +103,7 @@ CEO 王兴在一次内部会上说了一段话，在员工间流传很广："Cha
 
 ## 两个月，一个 Demo
 
-![Illustration 4](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260707_adl_3.png)
+![Illustration 4](https://images.echohaoran.top/my-blog/xh_illust_20260707_adl_3.png)
 
 陈词，前字节跳动产品经理，今年初跳到了一家 AI 创业公司。
 
@@ -125,7 +125,7 @@ CEO 王兴在一次内部会上说了一段话，在员工间流传很广："Cha
 
 ## 不是终结，是开始
 
-![Illustration 5](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260707_adl_4.png)
+![Illustration 5](https://images.echohaoran.top/my-blog/xh_illust_20260707_adl_4.png)
 
 回到林越的故事。
 

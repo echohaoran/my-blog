@@ -4,14 +4,14 @@ published: "2026-06-27T23:55:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260627_3.png"
+image: "https://images.echohaoran.top/my-blog/cover_20260627_3.png"
 tags:
   - "News"
 ---
 
 ## 四个月烧掉一整年的AI预算
 
-![四个月烧掉一整年的AI预算](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260627_llm-costs-not-s_1.png)
+![四个月烧掉一整年的AI预算](https://images.echohaoran.top/my-blog/xh_illust_20260627_llm-costs-not-s_1.png)
 
 Uber今年做了一件让所有人倒吸一口凉气的事——他们在第一季度就用完了全年规划的AI预算。不是超支20%，不是超支50%，是整整12个月的预算在4个月里烧得干干净净。
 
@@ -23,7 +23,7 @@ AI到底值不值这个价？从消费者的角度看，答案很明确：现在
 
 ## 能力天花板正在逼近
 
-![能力天花板正在逼近](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260627_llm-costs-not-s_2.png)
+![能力天花板正在逼近](https://images.echohaoran.top/my-blog/xh_illust_20260627_llm-costs-not-s_2.png)
 
 大模型的价格之所以高，核心原因是供应商在回收巨额的训练成本。每一代新模型都号称更强，但一个尴尬的事实正在浮出水面：进步的幅度越来越小了。
 
@@ -33,7 +33,7 @@ GPT-4到GPT-5的提升是肉眼可见的，但从GPT-5到GPT-5.5，用户感受�
 
 ## 开源模型正在改写成本结构
 
-![开源模型正在改写成本结构](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260627_llm-costs-not-s_3.png)
+![开源模型正在改写成本结构](https://images.echohaoran.top/my-blog/xh_illust_20260627_llm-costs-not-s_3.png)
 
 如果说能力天花板是从上往下压，那么开源模型就是从下往上顶。
 
@@ -45,7 +45,7 @@ GLM-5.2就是一个寒光闪闪的例子。在多个编码基准测试中，它�
 
 ## 芯片变便宜，算力变快
 
-![芯片变便宜算力变快](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260627_llm-costs-not-s_4.png)
+![芯片变便宜算力变快](https://images.echohaoran.top/my-blog/xh_illust_20260627_llm-costs-not-s_4.png)
 
 模型本身的成本在降，跑模型的硬件也在变便宜。
 
@@ -57,7 +57,7 @@ GLM-5.2就是一个寒光闪闪的例子。在多个编码基准测试中，它�
 
 ## 零切换成本让供应商不敢涨价
 
-![零切换成本让供应商不敢涨价](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260627_llm-costs-not-s_5.png)
+![零切换成本让供应商不敢涨价](https://images.echohaoran.top/my-blog/xh_illust_20260627_llm-costs-not-s_5.png)
 
 传统软件行业有一个让供应商舒服、让用户难受的东西叫"锁定效应"。你用了AWS的数据库，想切到Azure？得改代码、改配置、做迁移测试，成本高到让你放弃。你用了Salesforce的CRM，想换一家？数据迁移能把你的IT团队逼疯。
 
@@ -69,7 +69,7 @@ OpenRouter这类平台让模型切换变成了一次API调用的事。今天的p
 
 ## 本地模型是最后一击
 
-![本地模型是最后一击](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260627_llm-costs-not-s_6.png)
+![本地模型是最后一击](https://images.echohaoran.top/my-blog/xh_illust_20260627_llm-costs-not-s_6.png)
 
 以上所有因素都在发挥作用的时候，还有一个更长期的变量：本地模型。
 
@@ -81,7 +81,7 @@ RAM的价格在过去二十年里下降了超过1000倍，这个趋势没有停�
 
 ## 好日子在后头
 
-![好日子在后头](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260627_llm-costs-not-s_7.png)
+![好日子在后头](https://images.echohaoran.top/my-blog/xh_illust_20260627_llm-costs-not-s_7.png)
 
 说这些不是为了唱衰AI——恰恰相反。真正的好消息是：AI正在变得便宜，而且会越来越便宜。
 

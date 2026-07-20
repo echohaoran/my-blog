@@ -4,7 +4,7 @@ published: "2026-07-01T23:58:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260701_4.png"
+image: "https://images.echohaoran.top/my-blog/cover_20260701_4.png"
 tags:
   - "News"
 ---
@@ -13,7 +13,7 @@ Source: *来源：Google AI Blog | TechCrunch*
 
 ## 奇怪的名字，强大的技术
 
-![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260701_nano-banana_sec0.png)
+![illustration](https://images.echohaoran.top/my-blog/xh_illust_20260701_nano-banana_sec0.png)
 
 如果你第一次听到"Nano Banana 2 Lite"这个名字，大概会以为这是哪家手机厂商出的廉价蓝牙耳机，或者某个你在拼多多上见过但没敢点开的山寨电子产品。但事实上，这是Google DeepMind最新推出的AI图像生成模型。是的，你没看错。Google的AI团队把目前最强的图像生成技术，塞进了一个听起来像水果摊促销的名字里。
 
@@ -25,7 +25,7 @@ Source: *来源：Google AI Blog | TechCrunch*
 
 ## 速度与质量的交汇
 
-![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260701_nano-banana_sec1.png)
+![illustration](https://images.echohaoran.top/my-blog/xh_illust_20260701_nano-banana_sec1.png)
 
 传统上，图像生成模型面临一个不可能三角：质量、速度和成本，你最多只能选两个。高质量的生成需要大量的计算资源，意味着更长的等待时间和更高的成本。而追求速度的模型往往在细节和一致性上打折扣。Google这次的突破口，恰恰在于打破了这种权衡。
 
@@ -37,7 +37,7 @@ Nano Banana 2 Lite的核心思路听起来很简单。把Pro级别的世界知�
 
 ## 看不见的水印，看得见的信任
 
-![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260701_nano-banana_sec2.png)
+![illustration](https://images.echohaoran.top/my-blog/xh_illust_20260701_nano-banana_sec2.png)
 
 AI生成内容的泛滥已经成为一个不容忽视的社会问题。从虚假新闻到深度伪造，从版权纠纷到信息污染，每当我们享受AI带来的创造力时，总有人在担心这些技术会被滥用。Google显然也意识到了这一点。
 
@@ -47,7 +47,7 @@ AI生成内容的泛滥已经成为一个不容忽视的社会问题。从虚假
 
 ## 在Google全家桶中无处不在
 
-![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260701_nano-banana_sec3.png)
+![illustration](https://images.echohaoran.top/my-blog/xh_illust_20260701_nano-banana_sec3.png)
 
 那么，普通人什么时候能用上这个东西？答案是，现在。
 
@@ -61,7 +61,7 @@ Nano Banana 2 Lite正在逐步上线Google的全线产品。首先是Gemini应�
 
 ## 尾声
 
-![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260701_nano-banana_sec4.png)
+![illustration](https://images.echohaoran.top/my-blog/xh_illust_20260701_nano-banana_sec4.png)
 
 Nano Banana 2 Lite，这个名字一如既往地奇怪，但技术却一如既往地扎实。它不会像Midjourney那样成为设计师们的专属玩具，也不会像DALL·E那样成为社交媒体上的病毒话题。它更像是一种基础设施，安静地融入Google的产品矩阵中，在你需要的时候出现，在你不需要的时候隐身。
 

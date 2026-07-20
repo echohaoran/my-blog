@@ -4,7 +4,7 @@ published: "2026-07-14T23:59:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260714_1.png"
+image: "https://images.echohaoran.top/my-blog/cover_20260714_1.png"
 tags:
   - "News"
 ---
@@ -15,7 +15,7 @@ tags:
 
 ## AI终端的诞生
 
-![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260714_jieyue-stepx-ai-phone_0.png)
+![插图](https://images.echohaoran.top/my-blog/xh_illust_20260714_jieyue-stepx-ai-phone_0.png)
 
 过去十几年，我们习惯了手机是「应用商店加触控屏」的组合。点开图标、滑动页面、在不同 App 之间跳转，像极了在数字超市里排队结账，每一步都需要用户自己完成。
 
@@ -25,7 +25,7 @@ tags:
 
 ## 三步理解STEPX的野心
 
-![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260714_jieyue-stepx-ai-phone_1.png)
+![插图](https://images.echohaoran.top/my-blog/xh_illust_20260714_jieyue-stepx-ai-phone_1.png)
 
 第一步，它同时推出了智能体原生操作系统 Step AOS。这个系统的核心跳过了管理 App 的层面，直接把智能体的调度能力放进底层架构。AI 不再只是功能插件，它将作为操作系统运转的中枢存在。
 
@@ -35,7 +35,7 @@ tags:
 
 ## 不是手机是AI代理的入口
 
-![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260714_jieyue-stepx-ai-phone_2.png)
+![插图](https://images.echohaoran.top/my-blog/xh_illust_20260714_jieyue-stepx-ai-phone_2.png)
 
 STEPX Neo 首先是一部手机，但它想扮演的角色远不止于此。它更像是一个随身携带的 AI 代理入口，把查日程、订票、整理资料这些琐事压缩成一句话。
 
@@ -45,7 +45,7 @@ STEPX Neo 首先是一部手机，但它想扮演的角色远不止于此。它�
 
 ## 国产AI落地的新战场
 
-![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260714_jieyue-stepx-ai-phone_3.png)
+![插图](https://images.echohaoran.top/my-blog/xh_illust_20260714_jieyue-stepx-ai-phone_3.png)
 
 今年的 AI 赛道，已经从"谁的模型更大"转向了"谁能真正落地到日常"。手机是人手一台的设备，也是大模型走向普通用户最短、最直接的路径。
 

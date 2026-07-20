@@ -4,7 +4,7 @@ published: "2026-07-09T23:51:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260709_5.png"
+image: "https://images.echohaoran.top/my-blog/cover_20260709_5.png"
 tags:
   - "News"
   - "AI视频"
@@ -14,7 +14,7 @@ tags:
 
 ## 从"会动的马赛克"到电影级画面，两年AI视频经历了什么
 
-![从"会动的马赛克"到电影级画面，两年AI视频经历了什么](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260709_seedance_sec0.png)
+![从"会动的马赛克"到电影级画面，两年AI视频经历了什么](https://images.echohaoran.top/my-blog/xh_illust_20260709_seedance_sec0.png)
 
 回想两年前，AI生成的视频还停留在"会动的马赛克"阶段——几秒钟的模糊片段，人物五官随机漂移，场景切换全靠抽卡。每次生成就像开盲盒，出的不是视频，是噩梦素材。那时候最火的AI视频工具能生成3秒的256px片段就已经算"重大突破"了。
 
@@ -24,7 +24,7 @@ tags:
 
 ## Seedance 2.0凭什么当老大
 
-![Seedance 2.0凭什么当老大](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260709_seedance_sec1.png)
+![Seedance 2.0凭什么当老大](https://images.echohaoran.top/my-blog/xh_illust_20260709_seedance_sec1.png)
 
 字节跳动的Seedance 2.0在实测中几乎是碾压级的存在。第一个让评测团队感到"震撼"的功能是专业级运镜能力：特写推情绪、远景定环境、快切造张力——这些传统影视行业花几十年积累的镜头语言，Seedance 2.0能一次性完成。用它跑《爱乐之城》那段经典舞蹈场景，出来的成片细腻到让人反复确认是不是真人拍摄。
 
@@ -34,7 +34,7 @@ tags:
 
 ## 六款神仙打架，谁才是你的生产力工具
 
-![六款神仙打架，谁才是你的生产力工具](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260709_seedance_sec2.png)
+![六款神仙打架，谁才是你的生产力工具](https://images.echohaoran.top/my-blog/xh_illust_20260709_seedance_sec2.png)
 
 来逐一拆解剩下的五位选手，看看它们各自适合什么场景。
 

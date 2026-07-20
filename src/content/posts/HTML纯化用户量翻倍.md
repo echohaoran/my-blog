@@ -4,12 +4,12 @@ published: "2026-06-11T23:55:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260611_1.png"
+image: "https://images.echohaoran.top/my-blog/cover_20260611_1.png"
 tags:
   - "News"
 ---
 
-![cover](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260611_1.png)
+![cover](https://images.echohaoran.top/my-blog/cover_20260611_1.png)
 
 
 你打开一个网站，转圈，再转圈，按钮灰色不可点，图片加载失败。你关掉它，去了别家。

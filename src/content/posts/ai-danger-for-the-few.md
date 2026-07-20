@@ -4,14 +4,14 @@ published: "2026-06-29T23:53:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260629_4.png"
+image: "https://images.echohaoran.top/my-blog/cover_20260629_4.png"
 tags:
   - "News"
 ---
 
 ## 恐惧的错位
 
-![恐惧的错位](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260629_ai-few_1.png)
+![恐惧的错位](https://images.echohaoran.top/my-blog/xh_illust_20260629_ai-few_1.png)
 
 过去十年间，流行文化和社会舆论对人工智能的想象，几乎被同一个叙事牢牢锁定：机器觉醒，人类沦为奴隶。从《终结者》的天网到《西部世界》的宿主反叛，我们花了太多精力去担心一个科幻版本的未来——AI拥有了自我意识，然后决定毁灭或奴役我们。
 
@@ -21,7 +21,7 @@ tags:
 
 ## 不平等的新的维度
 
-![不平等的新的维度](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260629_ai-few_2.png)
+![不平等的新的维度](https://images.echohaoran.top/my-blog/xh_illust_20260629_ai-few_2.png)
 
 技术从来不是中立的。印刷术让知识普及，但也催生了宗教战争的蔓延；工业革命大幅提升了生产力，却也在最早的一个世纪里让工人阶级的生活条件急剧恶化。每一次重大的技术跃迁，都会重新分配社会的权力结构。AI的崛起，也不会例外。
 
@@ -31,7 +31,7 @@ tags:
 
 ## 开源的火种与意外的出路
 
-![开源的火种与意外的出路](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260629_ai-few_3.png)
+![开源的火种与意外的出路](https://images.echohaoran.top/my-blog/xh_illust_20260629_ai-few_3.png)
 
 然而，就在这个看似悲观的大图景中，中国的开源AI实践提供了一个意想不到的参照系。
 
@@ -45,7 +45,7 @@ tags:
 
 ## 悬而未决的问题
 
-![悬而未决的问题](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260629_ai-few_4.png)
+![悬而未决的问题](https://images.echohaoran.top/my-blog/xh_illust_20260629_ai-few_4.png)
 
 这场讨论并没有给出答案，也不该给出答案。它只是提出了一个问题，而这个问题正变得越来越难以回避：我们是在构建一种造福所有人的技术，还是在构建一种让少数人永远凌驾于多数人之上的工具？
 

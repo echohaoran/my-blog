@@ -4,7 +4,7 @@ published: "2026-06-18T23:56:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260618_4.png"
+image: "https://images.echohaoran.top/my-blog/cover_20260618_4.png"
 tags:
   - "News"
 ---
@@ -15,7 +15,7 @@ GrapheneOS 论坛上涌现了大量投诉：大众汽车官方的 weConnect 应�
 
 ## 不只是GrapheneOS的问题
 
-![不只是GrapheneOS的问题](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illustrations-20260618/volkswagen-grapheneos-blocked_illus_07.png)
+![不只是GrapheneOS的问题](https://images.echohaoran.top/my-blog/illustrations-20260618/volkswagen-grapheneos-blocked_illus_07.png)
 
 表面上看，这只是 GrapheneOS 用户的烦恼——毕竟 GrapheneOS 是隐私加强版 Android，连 Google Play Services 都没有预装。大众的 app 可能依赖了 Google 服务框架，所以拒绝运行。
 
@@ -23,7 +23,7 @@ GrapheneOS 论坛上涌现了大量投诉：大众汽车官方的 weConnect 应�
 
 ## 车牌是你的，数据是大众的
 
-![车牌是你的数据是大众的](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illustrations-20260618/volkswagen-grapheneos-blocked_illus_08.png)
+![车牌是你的数据是大众的](https://images.echohaoran.top/my-blog/illustrations-20260618/volkswagen-grapheneos-blocked_illus_08.png)
 
 大众的官方说辞是"系统 outage，正在修复"。但车主收到的回复邮件微妙得多：建议"删除 app 并重新安装"，并且绝口不提 API 关闭的事。与此同时，德国 Heise 的报道和消费者权益网站的记录都指向同一个结论——这是 API 有计划地关停，不是临时故障。
 

@@ -4,7 +4,7 @@ published: "2026-06-20T23:56:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260620_4.png"
+image: "https://images.echohaoran.top/my-blog/cover_20260620_4.png"
 tags:
   - "News"
 ---
@@ -19,7 +19,7 @@ DuckDB，2019 年从 CWI 阿姆斯特丹的一个研究项目起步，到今天�
 
 ## 嵌入式架构：最快的查询是不用传输的查询
 
-![嵌入式架构](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/ip_illust_20260620_duckdb_0.png)
+![嵌入式架构](https://images.echohaoran.top/my-blog/ip_illust_20260620_duckdb_0.png)
 
 
 
@@ -38,7 +38,7 @@ DuckDB 直接绕过了这个问题。它跑在你的进程里，数据就在本�
 
 ## 列式压缩与 ZoneMaps：存储本身就在加速
 
-![列式压缩](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/ip_illust_20260620_duckdb_1.png)
+![列式压缩](https://images.echohaoran.top/my-blog/ip_illust_20260620_duckdb_1.png)
 
 
 
@@ -53,7 +53,7 @@ DuckDB 直接绕过了这个问题。它跑在你的进程里，数据就在本�
 
 ## 优化器：1 毫秒内的精妙决策
 
-![毫秒优化器](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/ip_illust_20260620_duckdb_2.png)
+![毫秒优化器](https://images.echohaoran.top/my-blog/ip_illust_20260620_duckdb_2.png)
 
 
 
@@ -75,7 +75,7 @@ DuckDB 的 SQL 处理管线分为四步：
 
 ## 写在后面：这只是冰山一角
 
-![冰山一角](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/ip_illust_20260620_duckdb_3.png)
+![冰山一角](https://images.echohaoran.top/my-blog/ip_illust_20260620_duckdb_3.png)
 
 
 

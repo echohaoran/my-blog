@@ -4,7 +4,7 @@ published: "2026-06-26T23:57:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260626_3.png"
+image: "https://images.echohaoran.top/my-blog/cover_20260626_3.png"
 tags:
   - "News"
 ---
@@ -15,7 +15,7 @@ Unconventional AI 给出的答案很直接——不走这条路。他们开源�
 
 不是 GPU，不是 TPU，甚至不是任何数字芯片。Un-0 跑在一个由耦合振荡器构成的物理系统上。
 
-![一个由无数振荡器节点组成的物理系统正在生成图像](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260626_un0-oscillator-image-generation_1.png)
+![一个由无数振荡器节点组成的物理系统正在生成图像](https://images.echohaoran.top/my-blog/xh_illust_20260626_un0-oscillator-image-generation_1.png)
 
 ## 物理计算机：让自然法则替你算
 
@@ -27,7 +27,7 @@ Unconventional AI 给出的答案很直接——不走这条路。他们开源�
 
 Un-0 做的就是这个。它把图像生成的过程，变成了一组耦合振荡器的物理演化。
 
-![水流沿着阻力最小路径的自然现象，类比物理计算的核心思想](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260626_un0-oscillator-image-generation_2.png)
+![水流沿着阻力最小路径的自然现象，类比物理计算的核心思想](https://images.echohaoran.top/my-blog/xh_illust_20260626_un0-oscillator-image-generation_2.png)
 
 ## 耦合振荡器：钟摆、萤火虫和图像生成
 
@@ -37,7 +37,7 @@ Un-0 在计算机里（或者未来在真正的物理硬件上）模拟了这样
 
 不需要训练庞大的神经网络权重矩阵，不需要在 GPU 上烧掉几千瓦的电力。物理系统自己"算"出了图像。
 
-![萤火虫同步闪烁在夜空中形成的壮观景象，类比耦合振荡器的协同行为](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260626_un0-oscillator-image-generation_3.png)
+![萤火虫同步闪烁在夜空中形成的壮观景象，类比耦合振荡器的协同行为](https://images.echohaoran.top/my-blog/xh_illust_20260626_un0-oscillator-image-generation_3.png)
 
 ## 一千倍的能效墙
 

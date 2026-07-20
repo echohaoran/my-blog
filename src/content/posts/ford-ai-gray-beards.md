@@ -4,14 +4,14 @@ published: "2026-06-29T23:57:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260629_2.png"
+image: "https://images.echohaoran.top/my-blog/cover_20260629_2.png"
 tags:
   - "News"
 ---
 
 ## 灰胡子们回来了
 
-![灰胡子们回来了](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260629_ford-ai_1.png)
+![灰胡子们回来了](https://images.echohaoran.top/my-blog/xh_illust_20260629_ford-ai_1.png)
 
 过去三年里，福特悄悄做了一件与其公开形象截然相反的事：它把那些被裁掉的老工程师一个一个请了回来。三百五十多人。这些人被内部称为"灰胡子"，不是因为年纪大，而是因为他们在福特生产线上摸爬滚打几十年，闭着眼睛都知道一台发动机的第七颗螺栓该拧多紧。
 
@@ -19,7 +19,7 @@ tags:
 
 ## 自动化反噬，几十亿美元的代价
 
-![自动化反噬，几十亿美元的代价](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260629_ford-ai_2.png)
+![自动化反噬，几十亿美元的代价](https://images.echohaoran.top/my-blog/xh_illust_20260629_ford-ai_2.png)
 
 几年前，福特管理层做了一件当时看起来非常时髦的事：用AI和自动化系统取代资深工程师的质量审核工作。算法读图纸，算法测公差，算法拍板说"这个零件合格"。效率报表上数字漂亮，成本一路往下掉。福特VP查尔斯·潘后来承认了当时的天真："我们错误地以为，只要引入人工智能、喂给它设计需求，它就能自动造出高质量的产品。"
 
@@ -27,7 +27,7 @@ tags:
 
 ## 最昂贵的一课，也是最诚实的一次转身
 
-![最昂贵的一课，也是最诚实的一次转身](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260629_ford-ai_3.png)
+![最昂贵的一课，也是最诚实的一次转身](https://images.echohaoran.top/my-blog/xh_illust_20260629_ford-ai_3.png)
 
 福特COO库马尔·加尔霍特拉说得很直白："我们在自动化质量系统上越来越依赖，却没有得到想要的结果。我们把技术专家请回来，让零件还没进工厂就被他们找出故障点。"
 
@@ -37,7 +37,7 @@ tags:
 
 ## AI还在，只是不再替人做决定
 
-![AI还在，只是不再替人做决定](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260629_ford-ai_4.png)
+![AI还在，只是不再替人做决定](https://images.echohaoran.top/my-blog/xh_illust_20260629_ford-ai_4.png)
 
 福特并没有扔掉AI。被重新雇用的老工程师们正在做两件事：一是重新培训年轻一代的质量工程师，二是在改造算法本身。AI仍然在产线上跑，只是它现在扮演的角色是学徒而非大师 —— 它分析数据、标记异常，但最终签字放行的权力回到了人手上。
 

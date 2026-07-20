@@ -4,13 +4,13 @@ published: 2026-07-03T23:55:00.000Z
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260703_1.png"
+image: "https://images.echohaoran.top/my-blog/cover_20260703_1.png"
 tags: ["News"]
 ---
 
 ## 中国大模型第一次进了微软的编辑器
 
-![section illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260703_kimi-k27-copilot_sec0.png)
+![section illustration](https://images.echohaoran.top/my-blog/xh_illust_20260703_kimi-k27-copilot_sec0.png)
 
 就在昨天，GitHub 官方宣布了一个让人眼前一亮的消息：月之暗面旗下的 Kimi K2.7 Code 正式入驻 GitHub Copilot。这意味着你用 Visual Studio Code 写代码的时候，可以选一个中国团队做的模型来帮你补全和生成代码了。
 
@@ -20,7 +20,7 @@ tags: ["News"]
 
 ## Kimi 到底有多能打
 
-![section illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260703_kimi-k27-copilot_sec1.png)
+![section illustration](https://images.echohaoran.top/my-blog/xh_illust_20260703_kimi-k27-copilot_sec1.png)
 
 这次集成到 Copilot 的 K2.7 Code，不是随便挑了一个通用模型就拿去用了。月之暗面对它做了大量的专项训练，让它在编程任务上的表现更贴近开发者的实际需求。
 
@@ -30,7 +30,7 @@ tags: ["News"]
 
 ## 国产 AI 编程的开端
 
-![section illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260703_kimi-k27-copilot_sec2.png)
+![section illustration](https://images.echohaoran.top/my-blog/xh_illust_20260703_kimi-k27-copilot_sec2.png)
 
 把 Kimi 放进 GitHub Copilot，这件事的意义不只是一次技术合作。GitHub Copilot 是目前全球最流行的 AI 编程助手之一，它的模型选择直接影响着几千万开发者的编码习惯。中国的大模型能进入这个生态，说明在编程这个领域，国内团队已经追到了第一梯队。
 

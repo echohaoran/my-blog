@@ -4,13 +4,13 @@ published: "2026-07-05T23:55:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260705_5.png"
+image: "https://images.echohaoran.top/my-blog/cover_20260705_5.png"
 tags:
   - "News"
 ---
 ## 你省下的那点时间，去哪了？
 
-![ai-productivity illustration 0](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260705_ai-productivity_sec0.png)
+![ai-productivity illustration 0](https://images.echohaoran.top/my-blog/xh_illust_20260705_ai-productivity_sec0.png)
 
 我最近做了一件很多 AI 爱好者不愿意做的事——认真算了一笔账。
 
@@ -26,7 +26,7 @@ tags:
 
 ## 为什么 3% 的节约，很难变成真金白银
 
-![ai-productivity illustration 1](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260705_ai-productivity_sec1.png)
+![ai-productivity illustration 1](https://images.echohaoran.top/my-blog/xh_illust_20260705_ai-productivity_sec1.png)
 
 OK，就算只有 3%，那也是时间。时间就是金钱，对吧？
 
@@ -40,7 +40,7 @@ OK，就算只有 3%，那也是时间。时间就是金钱，对吧？
 
 ## 那道看不见的转换损耗
 
-![ai-productivity illustration 2](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260705_ai-productivity_sec2.png)
+![ai-productivity illustration 2](https://images.echohaoran.top/my-blog/xh_illust_20260705_ai-productivity_sec2.png)
 
 我越来越觉得，AI 和实际生产力之间有一条隐形的鸿沟。AI 能做的事情和 AI 实际上为你做的事情，是两码事。
 
@@ -52,7 +52,7 @@ OK，就算只有 3%，那也是时间。时间就是金钱，对吧？
 
 ## 那么 AI 到底值不值？
 
-![ai-productivity illustration 3](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260705_ai-productivity_sec3.png)
+![ai-productivity illustration 3](https://images.echohaoran.top/my-blog/xh_illust_20260705_ai-productivity_sec3.png)
 
 写到这里，你可能会觉得我在唱反调。其实不是。
 

@@ -4,7 +4,7 @@ published: "2026-07-15T09:00:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/07-15_cover_1_minimax.png"
+image: "https://images.echohaoran.top/my-blog/07-15_cover_1_minimax.png"
 tags:
   - "MiniMax"
   - "港股"
@@ -17,19 +17,19 @@ slug: "minimax-tock-crash-lockup"
 
 ## 闫俊杰的"零薪酬"宣言
 
-![段落插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illus_20260715_1_1.png)
+![段落插图](https://images.echohaoran.top/my-blog/illus_20260715_1_1.png)
 
 7月10日，闫俊杰发全员信：自即日起不再领取任何薪酬直至实现AGI，同时拿出4%股份做团队激励、1%支持开源社区。但利好并未止住跌势。同一周，MiniMax完成160亿港元再融资，二十余家国际机构认购。一边"输血"救场，一边"失血"抛售。摩根大通两周内两次下调目标价，从300港元降至240港元。
 
 ## M3涨价引爆开发者信任
 
-![段落插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illus_20260715_1_2.png)
+![段落插图](https://images.echohaoran.top/my-blog/illus_20260715_1_2.png)
 
 6月1日M3发布，计费从按次改按Token，最低套餐从29元跳涨至49元，未提前通知。有用户测算同等任务成本涨幅高达257%。更让开发者不满的是API响应速度不稳定和中外定价"双标"。花旗报告指出，定价争议叠加用户留存不确定性，短期将持续承压。反观并肩上市的智谱，7月11日创始人唐杰发布"摸高计划"内部信，宣布未来两年战略性投入AGI。截至7月14日，智谱总市值约7456亿港元，是MiniMax的10倍有余。
 
 ## C端撑不住基座模型的烧钱
 
-![段落插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illus_20260715_1_3.png)
+![段落插图](https://images.echohaoran.top/my-blog/illus_20260715_1_3.png)
 
 MiniMax超70%营收来自海外C端产品Talkie和海螺视频，但毛利率仅4.7%。靠C端快钱供养基座模型研发，在算力成本攀升、价格战白热化的2026年越来越难走。超过4亿全球月活和即将发布的新一代视频模型是最后筹码。但市场要的不是防守者的承诺，而是进攻者的答案。
 

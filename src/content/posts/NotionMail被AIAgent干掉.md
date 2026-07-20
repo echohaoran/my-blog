@@ -4,7 +4,7 @@ published: "2026-06-26T23:59:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260626_5.png"
+image: "https://images.echohaoran.top/my-blog/cover_20260626_5.png"
 tags:
   - "News"
 ---
@@ -21,7 +21,7 @@ tags:
 
 ## 一封不需要你读的邮件
 
-![一封不需要你读的邮件](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260626_notion-mail-agent-takeover_1.png)
+![一封不需要你读的邮件](https://images.echohaoran.top/my-blog/xh_illust_20260626_notion-mail-agent-takeover_1.png)
 
 Notion 在2024年收购了安全生产力创业公司 Skiff 后，推出了 Notion Mail。最初的设想很美好：将邮件与 Notion AI 深度整合——自动打标签、智能筛选、定时发送。它不只是一个邮箱，而是你整个工作流的收件口。
 
@@ -35,7 +35,7 @@ Notion 表示，Gmail 账户的邮件本身不受影响，用户只需在关闭�
 
 ## 从"帮你工作"到"替你工作"
 
-![从"帮你工作"到"替你工作"](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260626_notion-mail-agent-takeover_2.png)
+![从"帮你工作"到"替你工作"](https://images.echohaoran.top/my-blog/xh_illust_20260626_notion-mail-agent-takeover_2.png)
 
 Notion Mail 的死不是偶然。它是一个信号。
 
@@ -47,7 +47,7 @@ Notion Mail 的死不是偶然。它是一个信号。
 
 ## AgentMail：下一个版本的电子邮件
 
-![AgentMail：下一个版本的电子邮件](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260626_notion-mail-agent-takeover_3.png)
+![AgentMail：下一个版本的电子邮件](https://images.echohaoran.top/my-blog/xh_illust_20260626_notion-mail-agent-takeover_3.png)
 
 Notion 不是唯一看到这个趋势的公司。
 

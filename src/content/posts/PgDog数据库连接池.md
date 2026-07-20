@@ -4,12 +4,12 @@ published: "2026-06-11T23:52:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260611_4.png"
+image: "https://images.echohaoran.top/my-blog/cover_20260611_4.png"
 tags:
   - "News"
 ---
 
-![cover](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260611_4.png)
+![cover](https://images.echohaoran.top/my-blog/cover_20260611_4.png)
 
 
 你要做一个 Web 服务。用户会来访问，你的后端会去数据库查东西。

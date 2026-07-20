@@ -4,7 +4,7 @@ published: "2026-06-20T23:55:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260620_5.png"
+image: "https://images.echohaoran.top/my-blog/cover_20260620_5.png"
 tags:
   - "News"
 ---
@@ -13,7 +13,7 @@ tags:
 
 ## 你每天付出的"装箱税"
 
-![装箱税](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/ip_illust_20260620_valhalla_0.png)
+![装箱税](https://images.echohaoran.top/my-blog/ip_illust_20260620_valhalla_0.png)
 
 
 
@@ -32,7 +32,7 @@ Project Valhalla 用十年时间，把这个决策推翻了。
 
 ## 去身份化：Valhalla 改变了什么
 
-![去身份化](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/ip_illust_20260620_valhalla_1.png)
+![去身份化](https://images.echohaoran.top/my-blog/ip_illust_20260620_valhalla_1.png)
 
 
 
@@ -70,7 +70,7 @@ primitive class Point {
 
 ## 这对你的代码意味着什么
 
-![代码变革](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/ip_illust_20260620_valhalla_2.png)
+![代码变革](https://images.echohaoran.top/my-blog/ip_illust_20260620_valhalla_2.png)
 
 
 
@@ -97,7 +97,7 @@ Valhalla 不会让 Java 变成 C。原始类有默认值(所有字段按零初�
 
 ## 十年磨一剑
 
-![十年一剑](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/ip_illust_20260620_valhalla_3.png)
+![十年一剑](https://images.echohaoran.top/my-blog/ip_illust_20260620_valhalla_3.png)
 
 
 

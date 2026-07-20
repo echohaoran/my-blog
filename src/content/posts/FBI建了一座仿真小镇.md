@@ -4,7 +4,7 @@ published: "2026-06-15T23:52:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260615_4.png"
+image: "https://images.echohaoran.top/my-blog/cover_20260615_4.png"
 tags:
   - "News"
 ---
@@ -17,7 +17,7 @@ tags:
 
 ## 一座110米长的迷你小镇
 
-![110米的舞台](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illustrations-20260615/art4_sec0.png)
+![110米的舞台](https://images.echohaoran.top/my-blog/illustrations-20260615/art4_sec0.png)
 
 这座取名为"动能网络靶场"（Kinetic Cyber Range）的设施，占地面积约22000平方英尺，相当于一座中型超市的规模。FBI在亨茨维尔园区内建造了这个全尺寸的模拟环境，从外观到内部布线，都力求还原一座真实美国小镇的样貌。
 
@@ -27,7 +27,7 @@ FBI的意图很明确：网络安全不能只在机房里练。真实的攻击�
 
 ## 服务器机房的真实噩梦
 
-![又冷又吵又挤](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illustrations-20260615/art4_sec1.png)
+![又冷又吵又挤](https://images.echohaoran.top/my-blog/illustrations-20260615/art4_sec1.png)
 
 从街景上看，这是一座安静祥和的小镇。真正的好戏在地下与墙后。
 
@@ -39,7 +39,7 @@ FBI的意图很明确：网络安全不能只在机房里练。真实的攻击�
 
 ## 当勒索软件"攻陷"小镇
 
-![攻陷](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illustrations-20260615/art4_sec2.png)
+![攻陷](https://images.echohaoran.top/my-blog/illustrations-20260615/art4_sec2.png)
 
 靶场的核心训练科目之一，是勒索软件应急响应。参与训练的FBI探员、州级执法人员和联邦合作伙伴被分成若干小组，有的扮演受害者，有的扮演调查者，还有的扮演谈判专家。
 
@@ -51,7 +51,7 @@ FBI将之称为"体感训练"（kinetic training），这个军事术语在此�
 
 ## 1400名学员的毕业答卷
 
-![毕业了](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illustrations-20260615/art4_sec3.png)
+![毕业了](https://images.echohaoran.top/my-blog/illustrations-20260615/art4_sec3.png)
 
 这座靶场于2025年2月正式投入使用。截至2026年6月，已有超过1400名学员在这里完成了训练。他们来自FBI自身、各州及地方执法机构，以及部分联邦合作伙伴。
 

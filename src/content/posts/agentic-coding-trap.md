@@ -4,7 +4,7 @@ published: "2026-06-20T23:58:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260621_2.png"
+image: "https://images.echohaoran.top/my-blog/cover_20260621_2.png"
 tags:
   - "News"
 ---
@@ -19,7 +19,7 @@ tags:
 
 ## 这一次不一样
 
-![code_trap](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260621_agent_1.png)
+![code_trap](https://images.echohaoran.top/my-blog/xh_illust_20260621_agent_1.png)
 
 有人说，这不就是又一个抽象层吗？FORTRAN 替代了汇编，C 替代了 FORTRAN，高级语言替代了低级语言，每一次开发者都离硬件更远了，不也活得好好的？
 
@@ -31,7 +31,7 @@ tags:
 
 ## 被吃掉的不是代码，是脑子
 
-![brain_fade](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260621_agent_2.png)
+![brain_fade](https://images.echohaoran.top/my-blog/xh_illust_20260621_agent_2.png)
 
 最讽刺的是什么？AI 工具已经被反复证明会**损害批判性思维**。
 
@@ -47,7 +47,7 @@ Sandor Nyako，LinkedIn 的工程总监，直接要求团队不要用 AI 代理�
 
 ## 没有摩擦，就没有成长
 
-![friction](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260621_agent_3.png)
+![friction](https://images.echohaoran.top/my-blog/xh_illust_20260621_agent_3.png)
 
 很多人在说 Code Review 能解决一切。代码有人 review，有什么好怕的？
 

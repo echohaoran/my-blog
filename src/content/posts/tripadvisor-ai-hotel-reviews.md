@@ -4,7 +4,7 @@ published: "2026-07-06T23:58:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260706_4.png"
+image: "https://images.echohaoran.top/my-blog/cover_20260706_4.png"
 tags:
   - "News"
 ---
@@ -13,7 +13,7 @@ tags:
 
 ## 你打开TripAdvisor的时候，AI正在替你"报喜不报忧"
 
-![你打开TripAdvisor的时候，AI](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260706_tripadvisor_ai_hotel_reviews_sec0.png)
+![你打开TripAdvisor的时候，AI](https://images.echohaoran.top/my-blog/xh_illust_20260706_tripadvisor_ai_hotel_reviews_sec0.png)
 
 周末想找个酒店放松一下，你习惯性地打开TripAdvisor。热门酒店页面上方，醒目地挂着一段AI生成的摘要："这家酒店位置优越，服务热情，客人的整体体验非常愉快，强烈推荐！" 五星，好评，没问题——你几乎就要下单了。
 
@@ -23,7 +23,7 @@ tags:
 
 ## AI不是你的贴心管家，而是一个从不扫兴的"氛围组"
 
-![AI不是你的贴心管家，而是一个从不扫兴的](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260706_tripadvisor_ai_hotel_reviews_sec1.png)
+![AI不是你的贴心管家，而是一个从不扫兴的](https://images.echohaoran.top/my-blog/xh_illust_20260706_tripadvisor_ai_hotel_reviews_sec1.png)
 
 你可以把TripAdvisor的AI摘要想象成一名永远面带微笑的酒店 concierge。你问他这家店怎么样，他只会告诉你早餐的牛角包有多酥脆、屋顶泳池的视野有多棒。至于隔壁房间半夜有人打架、楼道里的灭火器是坏的、浴室的水龙头流黄水——这些"破坏气氛"的事情，他一律绝口不提。
 
@@ -33,7 +33,7 @@ tags:
 
 ## 为什么这件事比你想的更严重
 
-![为什么这件事比你想的更严重](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260706_tripadvisor_ai_hotel_reviews_sec2.png)
+![为什么这件事比你想的更严重](https://images.echohaoran.top/my-blog/xh_illust_20260706_tripadvisor_ai_hotel_reviews_sec2.png)
 
 你可能会想，不就是几个差评没被写进摘要吗，多大点事。但问题在于，AI 摘要占据的可是页面最显眼的黄金位置。用户打开酒店详情页，第一眼看到的就是这段被"优化"过的总结。绝大多数人根本不会逐条翻完几百条评论——他们瞄一眼摘要，就决定了。
 
@@ -45,7 +45,7 @@ tags:
 
 ## 你能怎么办？回到"手动翻评论"时代？
 
-![你能怎么办？回到"手动翻评论"时代？](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260706_tripadvisor_ai_hotel_reviews_sec3.png)
+![你能怎么办？回到"手动翻评论"时代？](https://images.echohaoran.top/my-blog/xh_illust_20260706_tripadvisor_ai_hotel_reviews_sec3.png)
 
 好消息是，至少目前真实的用户评论还在那里。你只需要多划几下屏幕，跳过摘要，直接看原始反馈。坏消息是，随着更多平台把 AI 生成的内容当作默认体验，"手动翻评论"会变得越来越像一种过时的技能。
 

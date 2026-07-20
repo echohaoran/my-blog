@@ -4,14 +4,14 @@ published: "2026-06-20T23:57:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260620_3.png"
+image: "https://images.echohaoran.top/my-blog/cover_20260620_3.png"
 tags:
   - "News"
 ---
 
 ## 三千六百年前的密码
 
-![克里特密码](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/ip_illust_20260620_linear_0.png)
+![克里特密码](https://images.echohaoran.top/my-blog/ip_illust_20260620_linear_0.png)
 
 
 
@@ -26,7 +26,7 @@ tags:
 
 ## 哈德逊河谷来的破译者
 
-![AI破译者](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/ip_illust_20260620_linear_1.png)
+![AI破译者](https://images.echohaoran.top/my-blog/ip_illust_20260620_linear_1.png)
 
 
 
@@ -43,7 +43,7 @@ tags:
 
 ## 一种更古老的闪米特语言
 
-![闪米特起源](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/ip_illust_20260620_linear_2.png)
+![闪米特起源](https://images.echohaoran.top/my-blog/ip_illust_20260620_linear_2.png)
 
 
 

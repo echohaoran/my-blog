@@ -4,7 +4,7 @@ published: "2026-06-17T23:57:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260617_2.png"
+image: "https://images.echohaoran.top/my-blog/cover_20260617_2.png"
 tags:
   - "News"
 ---
@@ -18,7 +18,7 @@ IPO次日的清晨，SpaceX总部那间著名的玻璃会议室里，埃隆·马
 ## 一份写在4月的"最终通牒"
 
 
-![崩塌](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illustrations-20260617/article2_spacex-cursor_illus_02.png)
+![崩塌](https://images.echohaoran.top/my-blog/illustrations-20260617/article2_spacex-cursor_illus_02.png)
 这场收购并非一夜之间的冲动。今年4月，SpaceX就已经向Cursor递出了一份罕见的提案——要么接受600亿美元的股票收购，要么SpaceX支付10亿美元的"分手费"退出谈判。
 
 这不是标准的收购流程。这是一份通牒。
@@ -28,7 +28,7 @@ Curor的创始团队面临着一个残酷的选择：拿钱走人，还是赌一
 然而，这也意味着CEO Michael Truell和他的团队将失去独立性。Cursor不再是那个以"为开发者打造下一代编程工具"为使命的独立创业公司，而是成为马斯克庞大AI版图里的一块拼图。
 
 
-![市值](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illustrations-20260617/article2_spacex-cursor_illus_03.png)
+![市值](https://images.echohaoran.top/my-blog/illustrations-20260617/article2_spacex-cursor_illus_03.png)
 ## xAI的崩塌与"再造"
 
 理解这笔交易，必须理解SpaceX近年来的AI路线。
@@ -40,7 +40,7 @@ xAI的问题远不止人才流失。其旗舰产品Grok聊天机器人在运营�
 正是在这个背景下，Cursor进入了SpaceX的视野。Curor不是另一个大语言模型，它是AI编码赛道里最被看好的玩家。Anysphere——Cursor的母公司，2022年成立——团队不大，但在开发者社区里口碑极好。他们的产品让AI真正参与到了代码编写中，不是生成一段文本然后等着出错，而是实时理解上下文、自动补全、重构代码。
 
 
-![通牒](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illustrations-20260617/article2_spacex-cursor_illus_01.png)
+![通牒](https://images.echohaoran.top/my-blog/illustrations-20260617/article2_spacex-cursor_illus_01.png)
 这恰恰是xAI从未做到的事情——一个能被开发者信任并日常使用的AI产品。
 
 ## 28万亿美元的赌注
@@ -52,7 +52,7 @@ SpaceX在IPO路演中向投资者描绘了一个惊人的愿景：总可寻址�
 但如果你把Cursor放进这个画面里，逻辑就清晰了。AI编码工具是企业级应用的入口——如果开发者用Cursor写代码，那么从云基础设施到部署管道到测试框架，整个开发链条都可以被锁定在SpaceX的生态中。Curor不是终点，它是一个钩子，用来钩住那22.7万亿美元。
 
 
-![问号](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illustrations-20260617/article2_spacex-cursor_illus_04.png)
+![问号](https://images.echohaoran.top/my-blog/illustrations-20260617/article2_spacex-cursor_illus_04.png)
 IPO后市值暴涨了近一万亿美元，这给了马斯克收购的弹药——不是现金，而是溢价不断膨胀的股票。用一股还在上涨的货币去买一个正在改变软件开发方式的公司，这笔账在SpaceX看来极其划算。
 
 对Cursor来说，这笔交易同样意味深长。独立发展的路径可能有天花板——尽管估值已到500亿美元，但在AI投资日益集中化的2026年，一家独立AI编码公司要独自对抗微软的GitHub Copilot、谷歌的AI工具和亚马逊的CodeWhisperer，难度不可谓不大。并入SpaceX意味着获得了几乎是无限的算力资源、数据管道和市场渠道。

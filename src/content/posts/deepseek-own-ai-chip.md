@@ -4,7 +4,7 @@ published: "2026-07-13T23:57:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260713_3.png"
+image: "https://images.echohaoran.top/my-blog/cover_20260713_3.png"
 tags:
   - "News"
   - "DeepSeek"
@@ -19,7 +19,7 @@ DeepSeek的V4模型马上就要正式发布了，但比模型本身更值得关�
 
 ## 从堆GPU到造芯片，中间只隔了一次库存焦虑
 
-![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260713_deepseek-chip_0.png)
+![插图](https://images.echohaoran.top/my-blog/xh_illust_20260713_deepseek-chip_0.png)
 
 DeepSeek此前并非没有家底。制裁窗口期里，它囤积了数万台Hopper架构的NVIDIA GPU。靠着这批芯片，它训练出了V3、R1，也把模型成本打到让整个行业重新算账。
 
@@ -29,7 +29,7 @@ DeepSeek此前并非没有家底。制裁窗口期里，它囤积了数万台Hop
 
 ## 推理芯片和训练芯片，其实是两种产品
 
-![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260713_deepseek-chip_1.png)
+![插图](https://images.echohaoran.top/my-blog/xh_illust_20260713_deepseek-chip_1.png)
 
 很多人会把AI芯片混为一谈，但训练芯片和推理芯片的设计目标并不相同。
 
@@ -41,7 +41,7 @@ DeepSeek选择从推理切入，也符合当前行业的趋势。模型训练成
 
 ## 转用华为Ascend，是为自研芯片铺路
 
-![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260713_deepseek-chip_2.png)
+![插图](https://images.echohaoran.top/my-blog/xh_illust_20260713_deepseek-chip_2.png)
 
 其实DeepSeek已经在为"去NVIDIA"做另一手准备。
 
@@ -51,7 +51,7 @@ DeepSeek选择从推理切入，也符合当前行业的趋势。模型训练成
 
 ## 真正的硬仗在模型之外
 
-![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260713_deepseek-chip_3.png)
+![插图](https://images.echohaoran.top/my-blog/xh_illust_20260713_deepseek-chip_3.png)
 
 V4正式版预计7月中旬发布，届时DeepSeek会再次证明自己能用更低的成本训练出竞争力极强的模型。但更长线的较量，发生在模型权重之外。
 

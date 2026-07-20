@@ -4,7 +4,7 @@ published: "2026-07-09T23:53:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260709_3.png"
+image: "https://images.echohaoran.top/my-blog/cover_20260709_3.png"
 tags:
   - "News"
   - "Anthropic"
@@ -20,7 +20,7 @@ tags:
 
 ## 从 clide 到 Claude Code：一个工具的四次重生
 
-![从 clide 到 Claude Code：一个工具的四次重生](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260709_claude-code_sec0.png)
+![从 clide 到 Claude Code：一个工具的四次重生](https://images.echohaoran.top/my-blog/xh_illust_20260709_claude-code_sec0.png)
 
 Claude Code 的前身是一条漫长的进化链。最早的原型诞生于 2021 年，Anthropic 的联合创始人 Ben Mann 回忆，当时公司内部对"做产品"这件事本身都充满争议。但他们的第一个产品尝试，就是一个编程助手。
 
@@ -38,7 +38,7 @@ Claude Code 的前身是一条漫长的进化链。最早的原型诞生于 2021
 
 ## 小团队、快迭代和模型能力的临界点
 
-![小团队、快迭代和模型能力的临界点](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260709_claude-code_sec1.png)
+![小团队、快迭代和模型能力的临界点](https://images.echohaoran.top/my-blog/xh_illust_20260709_claude-code_sec1.png)
 
 Claude Code 的团队规模一直很小。发布前，核心开发者只有 Boris 和 Sid Bidasaria 两个人。Ben Mann 偶尔也来 hacking。直到 2024 年 12 月拿到绿灯后，才从 Labs 团队和其他部门拉来了六七个人，开始了最后两周的冲刺。
 
@@ -54,7 +54,7 @@ Boris 总结得更直接："Claude Code 的起飞靠两样东西：商业模式�
 
 ## 两种开发者，一个新世界
 
-![两种开发者，一个新世界](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260709_claude-code_sec2.png)
+![两种开发者，一个新世界](https://images.echohaoran.top/my-blog/xh_illust_20260709_claude-code_sec2.png)
 
 Kyle Easterly 是 Delve Group 的 CEO，也是 Claude 社区大使。他在为一个阿拉斯加的非营利组织开发软件时，中途从 Workbench 切换到了 Claude Code。那个组织叫 Statewide Independent Living Council of Alaska，专门服务残疾青少年。以前他们用纸笔办工作坊，十个孩子里只有一个能完成。Kyle 给他们做了一个应用，但真正改变一切的，是切换工具带来的效率飞跃——"这完全改变了我们工作的基本方式。"
 

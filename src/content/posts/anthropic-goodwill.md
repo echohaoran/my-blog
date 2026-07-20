@@ -4,14 +4,14 @@ published: "2026-07-07T23:55:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260707_5.png"
+image: "https://images.echohaoran.top/my-blog/cover_20260707_5.png"
 tags:
   - "News"
 ---
 
 ## Claude 是最好的编程模型，但你越来越难好好用它
 
-![Illustration 1](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260707_ang_0.png)
+![Illustration 1](https://images.echohaoran.top/my-blog/xh_illust_20260707_ang_0.png)
 
 事情要从一个悖论说起。Claude 的编程能力，今天几乎没人质疑，甚至很多人会说「Claude 写代码就是最好用的，没有之一」。但问题恰恰出在这里：如果你真的想好好用 Claude 写代码，你面对的是一道又一道锁。
 
@@ -19,7 +19,7 @@ Anthropic 自家的 Claude API，以不稳定著称。开发者圈子里流传�
 
 ## 官方 CLI 就是那扇窄门
 
-![Illustration 2](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260707_ang_1.png)
+![Illustration 2](https://images.echohaoran.top/my-blog/xh_illust_20260707_ang_1.png)
 
 Claude Code 是 Anthropic 面向开发者的主力产品，一个命令行工具。这本应是个好产品：在终端里和 AI 对话写代码，思路很直接。但问题在于，Claude Code 就是 Anthropic 希望你用的那「唯一一扇门」。
 
@@ -29,7 +29,7 @@ Claude Code 是 Anthropic 面向开发者的主力产品，一个命令行工具
 
 ## 被叫停的双池计费：一场提前预告的混乱
 
-![Illustration 3](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260707_ang_2.png)
+![Illustration 3](https://images.echohaoran.top/my-blog/xh_illust_20260707_ang_2.png)
 
 今年早些时候，Anthropic 宣布了一个新方案：把计费池拆成两半。一半给第一方工具（聊天界面、官方 CLI），另一半给第三方 SDK 和 Agent 使用（包括 ACP 协议、`claude -p` 命令等）。第三方调用会从新的「Agent SDK 额度」中扣除：Pro 用户每月 20 美元，Max 5x 用户 100 美元，Max 20x 用户 200 美元。额度用完后，直接按标准 API 价格收费。
 
@@ -39,7 +39,7 @@ Claude Code 是 Anthropic 面向开发者的主力产品，一个命令行工具
 
 ## 开放模型越来越强，Claude 的围墙越来越高
 
-![Illustration 4](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260707_ang_3.png)
+![Illustration 4](https://images.echohaoran.top/my-blog/xh_illust_20260707_ang_3.png)
 
 这件事最讽刺的地方在于时间点。就在 Anthropic 不断收紧计费政策、限制第三方工具使用的同时，开源模型正在以前所未有的速度追赶。DeepSeek、Qwen、Llama 等一系列开源模型的编程能力正在迅速接近甚至在某些场景下追平闭源模型。
 

@@ -4,7 +4,7 @@ published: "2026-06-28T23:55:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260628_5.png"
+image: "https://images.echohaoran.top/my-blog/cover_20260628_5.png"
 tags:
   - "News"
 ---
@@ -17,7 +17,7 @@ tags:
 
 ## 技术的真实，与市场的夸张
 
-![技术真实市场夸张](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260628_zhang_01.png)
+![技术真实市场夸张](https://images.echohaoran.top/my-blog/xh_illust_20260628_zhang_01.png)
 
 张亚勤反复强调一个判断：这一轮AI的技术底座是扎实的。大模型的能力曲线没有走平，推理、代码、多模态的理解仍在快速爬坡。这与2016年那波"AI寒冬"前的状态完全不同——那时候很多技术Demo背后没有可扩展的工程路径，而现在的基础模型在真实场景里已经在产生可量化的价值。
 
@@ -27,7 +27,7 @@ tags:
 
 ## 中国AI的位置，与真正的差距
 
-![中国AI位置差距](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260628_zhang_02.png)
+![中国AI位置差距](https://images.echohaoran.top/my-blog/xh_illust_20260628_zhang_02.png)
 
 话题自然转向了中国AI在全球格局中的位置。张亚勤的态度既不是盲目乐观，也不是妄自菲薄。他承认在基础模型的原生创新上，中美之间仍有差距，但这个差距比两年前小了很多。中国公司的优势在于工程化能力和应用场景的密度——同样一个模型，中国团队往往能用更低的成本部署到更复杂的业务流里。
 
@@ -37,7 +37,7 @@ tags:
 
 ## 短期噪音，与长期价值
 
-![短期噪音长期价值](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260628_zhang_03.png)
+![短期噪音长期价值](https://images.echohaoran.top/my-blog/xh_illust_20260628_zhang_03.png)
 
 张亚勤对"AI timeline"这个话题格外敏感。他观察到，市场对AI商业化的预期总是从一个极端摆到另一个极端：两年前所有人觉得AGI明天就到，现在又有人觉得AI公司全在烧钱等死。他认为这两种判断都犯了同样的错误——把一条指数曲线的某一段当成了全部。
 

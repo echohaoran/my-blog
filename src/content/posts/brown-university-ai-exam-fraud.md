@@ -4,7 +4,7 @@ published: '2026-06-30T23:55:00.000Z'
 category: '资讯'
 lang: 'zh'
 draft: false
-image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260630_1.png"
+image: "https://images.echohaoran.top/my-blog/cover_20260630_1.png"
 tags:
   - 'News'
 ---
@@ -17,7 +17,7 @@ tags:
 
 ## 一个人的战斗
 
-![一个人的战斗](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260630_brown-exam_sec0.png)
+![一个人的战斗](https://images.echohaoran.top/my-blog/xh_illust_20260630_brown-exam_sec0.png)
 
 塞拉诺教授不是那种随手抓个作弊就发火的老师。他在布朗大学任教34年，见过各种学术不端的小把戏，但这次不一样。这次不是一两个学生的侥幸心理，而是成规模的、系统性的AI代考行为。
 
@@ -29,7 +29,7 @@ tags:
 
 ## 五十个学生，一场沉默
 
-![五十个学生，一场沉默](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260630_brown-exam_sec1.png)
+![五十个学生，一场沉默](https://images.echohaoran.top/my-blog/xh_illust_20260630_brown-exam_sec1.png)
 
 想想看——五十个学生。这不是一个小数字。
 
@@ -41,7 +41,7 @@ tags:
 
 ## 一个值得全社会追问的问题
 
-![一个值得全社会追问的问题](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260630_brown-exam_sec2.png)
+![一个值得全社会追问的问题](https://images.echohaoran.top/my-blog/xh_illust_20260630_brown-exam_sec2.png)
 
 这不仅仅是一所常春藤名校的丑闻，它其实是每一所大学、每一个家长、每一个学生都需要面对的问题。
 

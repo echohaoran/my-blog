@@ -4,14 +4,14 @@ published: "2026-07-06T23:57:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260706_3.png"
+image: "https://images.echohaoran.top/my-blog/cover_20260706_3.png"
 tags:
   - "News"
 ---
 
 ## 课堂上多了一位沉默的助教
 
-![课堂上多了一位沉默的助教](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260706_ai_tutor_dartmouth_sec0.png)
+![课堂上多了一位沉默的助教](https://images.echohaoran.top/my-blog/xh_illust_20260706_ai_tutor_dartmouth_sec0.png)
 
 Dartmouth 的一间教室里，学生们正对着屏幕做题。有人卡在一道微积分题上，盯着公式发呆。传统的课堂里，他要么举手等老师走过来，要么翻到书后找答案——两个选择都不太理想。
 
@@ -21,7 +21,7 @@ Dartmouth 的一间教室里，学生们正对着屏幕做题。有人卡在一�
 
 ## 0.71 到 1.30 意味着什么
 
-![0.71 到 1.30 意味着什么](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260706_ai_tutor_dartmouth_sec1.png)
+![0.71 到 1.30 意味着什么](https://images.echohaoran.top/my-blog/xh_illust_20260706_ai_tutor_dartmouth_sec1.png)
 
 论文中报告了一个关键数字：效应量（effect size）在 0.71 到 1.30 个标准差之间。
 
@@ -35,7 +35,7 @@ Dartmouth 的一间教室里，学生们正对着屏幕做题。有人卡在一�
 
 ## 为什么这次不一样
 
-![为什么这次不一样](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260706_ai_tutor_dartmouth_sec2.png)
+![为什么这次不一样](https://images.echohaoran.top/my-blog/xh_illust_20260706_ai_tutor_dartmouth_sec2.png)
 
 过去很多 AI 教学的实验都败在一个问题上：AI 太"聪明"了，或者太"笨"了。
 
@@ -47,7 +47,7 @@ Dartmouth 团队打造的这套系统，核心设计理念就是"引导而非替
 
 ## 对于每一个曾经学得吃力的人
 
-![对于每一个曾经学得吃力的人](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260706_ai_tutor_dartmouth_sec3.png)
+![对于每一个曾经学得吃力的人](https://images.echohaoran.top/my-blog/xh_illust_20260706_ai_tutor_dartmouth_sec3.png)
 
 这项研究的深远意义，不只在于冷冰冰的数据。
 

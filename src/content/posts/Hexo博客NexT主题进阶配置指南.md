@@ -271,8 +271,8 @@ hexo deploy
     ```Markdown
     ## 某某地方玩
     {% gp 6-3 %}
-      ![](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/pic1.png)
-      ![](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/pic2.png)
+      ![](https://images.echohaoran.top/my-blog/pic1.png)
+      ![](https://images.echohaoran.top/my-blog/pic2.png)
       ...
     {% endgp %}
     ```

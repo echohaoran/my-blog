@@ -9,7 +9,7 @@ tags:
 ---
 
 
-![cover](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260612_4.png)
+![cover](https://images.echohaoran.top/my-blog/cover_20260612_4.png)
 
 一个叫 MrBruh 的研究者买了台新电脑打游戏。每隔一阵，一个黑窗口就弹出来，又消失。烦了。他把这个弹窗的可执行文件拖进了反编译器。
 

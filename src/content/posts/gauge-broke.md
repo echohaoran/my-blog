@@ -4,14 +4,14 @@ published: "2026-07-03T23:54:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260703_2.png"
+image: "https://images.echohaoran.top/my-blog/cover_20260703_2.png"
 tags:
   - "News"
 ---
 
 ## 一场精心设计的实验
 
-![section illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260703_gauge-broke_sec0.png)
+![section illustration](https://images.echohaoran.top/my-blog/xh_illust_20260703_gauge-broke_sec0.png)
 
 AI 编程助手到底有没有让你更快？每个人都有自己的感受。但感受和数据之间，可能隔着一条巨大的鸿沟。
 
@@ -21,7 +21,7 @@ AI 编程助手到底有没有让你更快？每个人都有自己的感受。�
 
 ## 为什么"感觉"会骗人
 
-![section illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260703_gauge-broke_sec1.png)
+![section illustration](https://images.echohaoran.top/my-blog/xh_illust_20260703_gauge-broke_sec1.png)
 
 核心问题出在一个关键判断上：AI 加速了打字，但打字从不是专家的瓶颈。
 
@@ -31,7 +31,7 @@ AI 编程助手到底有没有让你更快？每个人都有自己的感受。�
 
 ## 数据不会骗人
 
-![section illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260703_gauge-broke_sec2.png)
+![section illustration](https://images.echohaoran.top/my-blog/xh_illust_20260703_gauge-broke_sec2.png)
 
 这不是孤例。Faros AI 在超过 10,000 名开发者中收集的数据，也印证了同样的趋势。
 
@@ -41,7 +41,7 @@ AI 编程助手到底有没有让你更快？每个人都有自己的感受。�
 
 ## 从 2022 到现在的观察
 
-![section illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260703_gauge-broke_sec3.png)
+![section illustration](https://images.echohaoran.top/my-blog/xh_illust_20260703_gauge-broke_sec3.png)
 
 Karthi 提到，他从 2022 年就开始注意到这个现象。只是直到这次 METR 的实验数据出来，才真正被量化证实。
 

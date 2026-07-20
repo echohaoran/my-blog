@@ -4,14 +4,14 @@ published: "2026-06-15T23:51:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260615_5.png"
+image: "https://images.echohaoran.top/my-blog/cover_20260615_5.png"
 tags:
   - "News"
 ---
 
 ## 南美雄心背后的代码幽灵
 
-![借壳](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illustrations-20260615/art5_sec0.png)
+![借壳](https://images.echohaoran.top/my-blog/illustrations-20260615/art5_sec0.png)
 
 里约热内卢市政府旗下的科技机构 IplanRIO 近日发布了名为 Rio-3.5-Open-397B 的大语言模型，对外宣称这是一个拥有 3970 亿参数的原创成果。宣传口径充满了地域自豪感：这是南美洲的骄傲，是巴西自主 AI 能力的里程碑。然而，这份喜悦仅仅维持了几天。
 
@@ -19,7 +19,7 @@ tags:
 
 ## "你是 Rio"：一句提示词戳穿的皇帝新衣
 
-![皇帝的新衣](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illustrations-20260615/art5_sec1.png)
+![皇帝的新衣](https://images.echohaoran.top/my-blog/illustrations-20260615/art5_sec1.png)
 
 最直接的证据来自一个精巧的心理实验。提问者绕过了模型硬编码的系统提示词"你叫 Rio，你是里约热内卢的 AI 助手"，直接询问模型的真实身份。结果堪称灾难：在没有那行提示词引导的情况下，模型有 79% 的概率声称自己是"Nex"，而自称"Rio"的概率是 0%。
 
@@ -27,7 +27,7 @@ tags:
 
 ## 权重矩阵里的指纹：60 层无一幸免
 
-![60层指纹](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illustrations-20260615/art5_sec2.png)
+![60层指纹](https://images.echohaoran.top/my-blog/illustrations-20260615/art5_sec2.png)
 
 如果说身份质问还属于"软证据"，那技术层面的铁证则更加触目惊心。社区开发者对 Rio-3.5-Open-397B 的每一个权重张量进行了逐层比对，结果发现：全部 60 层变换器层的权重数值，与 Nex-N2_pro 和 Qwen3.5 按照 0.6/0.4 比例逐元素混合（element-wise merge）的结果完全吻合。
 
@@ -37,7 +37,7 @@ tags:
 
 ## 开源社区的照妖镜与学术操守的边界
 
-![照妖镜](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illustrations-20260615/art5_sec3.png)
+![照妖镜](https://images.echohaoran.top/my-blog/illustrations-20260615/art5_sec3.png)
 
 这件事之所以能曝光，不是靠审计机构，不是靠政府监督，而是一个开源社区 Issue 页面上几个业余时间翻权重文件的开发者。GitHub 作为全球最大的代码托管平台，再次扮演了科技界的照妖镜角色。当你在公共仓库里发布一个模型权重文件，全世界的眼睛都有权利逐字节审阅它：这在传统学术出版和闭源商业领域中几乎不可想象。
 

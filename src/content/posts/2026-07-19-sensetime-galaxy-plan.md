@@ -4,29 +4,29 @@ published: 2026-07-19T02:00:00.000Z
 category: 资讯
 lang: zh
 draft: false
-image: https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260719_4.png
+image: https://images.echohaoran.top/my-blog/cover_20260719_4.png
 tags: [News, 商汤, 银河计划, 智算]
 ---
 
-![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illus_20260719_4_1.png)
+![illustration](https://images.echohaoran.top/my-blog/illus_20260719_4_1.png)
 
 ## 一场关于国产算力生态的大联盟
 
 商汤科技正式对外宣布"银河计划"，联合近20家生态伙伴共同发起，将2026年定位为国产AI基础设施规模化商用元年。这并非一句口号式的表态，而是一个有着明确产业布局的战略动作。参与银河计划的伙伴覆盖芯片、操作系统、中间件、模型训练及应用落地等多个环节，形成了从底层硬件到上层应用的完整链条。在当前国际供应链不确定性持续加大的背景下，商汤选择以平台化思维整合国产算力生态，既是技术路线的表态，也是产业策略的押注。银河计划的核心逻辑很清晰：单打独斗的时代已经过去，只有把分散的国产力量拧成一股绳，才能在规模化商用中真正站稳脚跟。
 
-![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illus_20260719_4_2.png)
+![illustration](https://images.echohaoran.top/my-blog/illus_20260719_4_2.png)
 
 ## 日均2.42万亿Token的底气
 
 数据是银河计划最直接的注脚。据商汤披露，其智算平台日均Token服务量已达2.42万亿，而预计到今年第四季度将攀升至日均10万亿。从2.42万亿到10万亿，不到半年时间完成四倍增长，这背后是推理需求的爆发式增长。大模型从训练走向推理，从研发走向部署，Token消耗量的飙升折射出企业级AI应用正在大规模落地。商汤在大装置上的持续投入，使其成为国内为数不多能够承接这种规模化推理需求的平台之一。更重要的是，这一增长并非仅靠商汤自身推动，而是下游众多合作伙伴的真实需求叠加而成。
 
-![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illus_20260719_4_3.png)
+![illustration](https://images.echohaoran.top/my-blog/illus_20260719_4_3.png)
 
 ## 国产芯片推理性价比反超
 
 银河计划中最具冲击力的一个数据点是：国产芯片的推理性价比已经达到NVIDIA H系列的1.25倍，而在同等成本投入下，Token产出规模可以扩大2.5倍。这个数字直接挑战了"国产芯片只能做替补"的刻板印象。过去几年，国产AI芯片一直在追赶NVIDIA的性能和生态，但在推理这个对成本极度敏感的场景中，国产方案正在展现出独特的竞争优势。2.5倍的Token产出意味着什么？意味着对于企业客户来说，用国产芯片跑推理，每一块钱能换来更多的AI能力输出。这种性价比优势不是靠补贴堆出来的，而是在实际商用场景中跑出来的。
 
-![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illus_20260719_4_4.png)
+![illustration](https://images.echohaoran.top/my-blog/illus_20260719_4_4.png)
 
 ## 规模化商用才是终局
 

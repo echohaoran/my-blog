@@ -4,14 +4,14 @@ published: "2026-07-14T23:59:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260714_3.png"
+image: "https://images.echohaoran.top/my-blog/cover_20260714_3.png"
 tags:
   - "News"
 ---
 
 ## 字节的自动驾驶野心浮出水面
 
-![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260714_byte-dance-seed-autonomous-driving_0.png)
+![插图](https://images.echohaoran.top/my-blog/xh_illust_20260714_byte-dance-seed-autonomous-driving_0.png)
 
 36氪独家获悉，字节跳动正在低调布局自动驾驶赛道。项目由旗下 Seed 团队的世界模型小组牵头，负责人为周畅。
 
@@ -21,7 +21,7 @@ tags:
 
 ## 世界模型：字节跨界的技术底气
 
-![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260714_byte-dance-seed-autonomous-driving_1.png)
+![插图](https://images.echohaoran.top/my-blog/xh_illust_20260714_byte-dance-seed-autonomous-driving_1.png)
 
 Seed 是字节跳动自 2023 年升级为战略级定位的 AI 研究团队，聚集了公司最核心的模型人才。
 
@@ -31,7 +31,7 @@ Seed 是字节跳动自 2023 年升级为战略级定位的 AI 研究团队，�
 
 ## 从座舱到驾驶：豆包的闭环逻辑
 
-![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260714_byte-dance-seed-autonomous-driving_2.png)
+![插图](https://images.echohaoran.top/my-blog/xh_illust_20260714_byte-dance-seed-autonomous-driving_2.png)
 
 字节并非首次进入汽车场景。豆包大模型已以 AIVA 品牌上车，与赛力斯等车企合作智能座舱交互。
 
@@ -41,7 +41,7 @@ Seed 是字节跳动自 2023 年升级为战略级定位的 AI 研究团队，�
 
 ## 自动驾驶是具身智能的练兵场
 
-![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260714_byte-dance-seed-autonomous-driving_3.png)
+![插图](https://images.echohaoran.top/my-blog/xh_illust_20260714_byte-dance-seed-autonomous-driving_3.png)
 
 业内普遍认为，自动驾驶是具身智能最先落地的规模化场景之一。车辆作为移动的智能体，必须在开放环境中持续与环境交互。
 

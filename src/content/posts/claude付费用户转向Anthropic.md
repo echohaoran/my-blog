@@ -4,7 +4,7 @@ published: "2026-06-26T23:55:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260626_1.png"
+image: "https://images.echohaoran.top/my-blog/cover_20260626_1.png"
 tags:
   - "News"
 ---
@@ -19,7 +19,7 @@ tags:
 
 ### 谁在为 Claude 花钱？（从信用卡账单里看到的变化）
 
-![illustration of a credit card payment terminal glowing with purple AI branding](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260626_claude-winning-consumers_1.png)
+![illustration of a credit card payment terminal glowing with purple AI branding](https://images.echohaoran.top/my-blog/xh_illust_20260626_claude-winning-consumers_1.png)
 
 Indagari 拿到的数据很有意思。他们追踪的不是普通的网页访问量，不是"有多少人听说过这个产品"，而是实打实的信用卡扣款记录。2800 万个样本里，Claude 的付费订阅和 API 消耗量，每个月都在涨。
 
@@ -31,7 +31,7 @@ Indagari 拿到的数据很有意思。他们追踪的不是普通的网页访�
 
 ### DataCamp 上的一幕：Claude 搜索量超过 AI 本身
 
-![illustration of a DataCamp-like learning platform search bar with Claude as top result](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260626_claude-winning-consumers_2.png)
+![illustration of a DataCamp-like learning platform search bar with Claude as top result](https://images.echohaoran.top/my-blog/xh_illust_20260626_claude-winning-consumers_2.png)
 
 DataCamp 有 2000 万用户，是一个专门做 AI 和数据技能教育的平台。上面的用户行为，某种程度上能反映开发者社区的"下一波风向标"。
 
@@ -47,7 +47,7 @@ DataCamp 有 2000 万用户，是一个专门做 AI 和数据技能教育的平�
 
 ### ChatGPT 的阴影还在，但裂缝已经开始出现了
 
-![illustration of a massive ChatGPT logo with small cracks forming around its edges](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260626_claude-winning-consumers_3.png)
+![illustration of a massive ChatGPT logo with small cracks forming around its edges](https://images.echohaoran.top/my-blog/xh_illust_20260626_claude-winning-consumers_3.png)
 
 当然，OpenAI 的绝对规模仍然是碾压级的。如果把 ChatGPT 的付费用户画成一个篮球，Claude 目前可能只是一个网球——但关键是那个篮球的增长速度正在放缓，而网球正在加速。
 

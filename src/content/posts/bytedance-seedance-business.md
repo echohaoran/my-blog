@@ -4,7 +4,7 @@ published: "2026-07-08T23:58:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260708_4.png"
+image: "https://images.echohaoran.top/my-blog/cover_20260708_4.png"
 tags:
   - "News"
 ---
@@ -15,7 +15,7 @@ tags:
 
 ## 一个校招生的豪赌
 
-![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260708_seedance-biz_0.png)
+![illustration](https://images.echohaoran.top/my-blog/xh_illust_20260708_seedance-biz_0.png)
 
 Seedance 2.0，字节跳动的视频生成模型，参数规模达到200B到300B。这个数字背后站着一个出人意料的灵魂人物——曾妍，2021年才加入字节的校招生，一名年轻的研究员。
 
@@ -33,7 +33,7 @@ Seedance 2.0，字节跳动的视频生成模型，参数规模达到200B到300B
 
 ## 字节的第一个现金牛
 
-![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260708_seedance-biz_1.png)
+![illustration](https://images.echohaoran.top/my-blog/xh_illust_20260708_seedance-biz_1.png)
 
 在字节内部，Seedance率先帮公司赚到了钱。火山引擎的MaaS收入中，一半以上由Seedance贡献。这是字节在大模型业务上第一次看到真金白银的回报。
 
@@ -47,7 +47,7 @@ Seedance 2.0，字节跳动的视频生成模型，参数规模达到200B到300B
 
 ## AI的赚钱逻辑变了
 
-![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260708_seedance-biz_2.png)
+![illustration](https://images.echohaoran.top/my-blog/xh_illust_20260708_seedance-biz_2.png)
 
 Seedance对行业最大的启示，不是字节找到了一个商业模型，而是大模型背后的商业逻辑正在被重写。
 

@@ -4,7 +4,7 @@ published: "2026-07-13T23:56:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260713_4.png"
+image: "https://images.echohaoran.top/my-blog/cover_20260713_4.png"
 tags:
   - "News"
 ---
@@ -15,7 +15,7 @@ tags:
 
 ## 一个被数据饿着的行业
 
-![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260713_embodied-data_0.png)
+![插图](https://images.echohaoran.top/my-blog/xh_illust_20260713_embodied-data_0.png)
 
 机器人行业现在最大的瓶颈不是硬件，不是算法，是数据。
 
@@ -27,7 +27,7 @@ tags:
 
 ## 97家玩家，一年44.7亿
 
-![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260713_embodied-data_1.png)
+![插图](https://images.echohaoran.top/my-blog/xh_illust_20260713_embodied-data_1.png)
 
 量子位最近做了一次不完全统计，国内具身数据赛道已经挤进了97家玩家。70家做数据采集，27家做数据基础设施。
 
@@ -39,7 +39,7 @@ tags:
 
 ## 四条技术路线，没有一条能单干
 
-![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260713_embodied-data_2.png)
+![插图](https://images.echohaoran.top/my-blog/xh_illust_20260713_embodied-data_2.png)
 
 目前的具身数据采集技术路线分为四类。
 
@@ -55,7 +55,7 @@ tags:
 
 ## 数据越多，机器人越聪明？
 
-![插图](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260713_embodied-data_3.png)
+![插图](https://images.echohaoran.top/my-blog/xh_illust_20260713_embodied-data_3.png)
 
 数据够多了，机器人是不是就真能像人一样干活了？
 

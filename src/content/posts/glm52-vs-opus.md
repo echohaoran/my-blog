@@ -4,7 +4,7 @@ published: "2026-06-23T23:59:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260623_1.png"
+image: "https://images.echohaoran.top/my-blog/cover_20260623_1.png"
 tags:
   - "News"
 ---

@@ -4,7 +4,7 @@ published: "2026-06-27T23:59:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260627_1.png"
+image: "https://images.echohaoran.top/my-blog/cover_20260627_1.png"
 tags:
   - "News"
 ---
@@ -17,7 +17,7 @@ tags:
 
 ## 太阳、地球、月亮
 
-![太阳、地球、月亮](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260627_gpt56-sol-next-_1.png)
+![太阳、地球、月亮](https://images.echohaoran.top/my-blog/xh_illust_20260627_gpt56-sol-next-_1.png)
 
 OpenAI 刚发布 GPT-5.6，一口气端出三个尺寸：Sol、Terra、Luna。太阳、地球、月亮。命名体系从过去的数字迭代跳到了天体尺度的隐喻——Sol 是旗舰，Terra 是中端，Luna 是轻量。
 
@@ -35,7 +35,7 @@ Sol 的输出定价是 5.5 的将近两倍。那个修类型定义花掉的 54 �
 
 ## 贵得有理，还是贵得离谱
 
-![贵得有理，还是贵得离谱](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260627_gpt56-sol-next-_2.png)
+![贵得有理，还是贵得离谱](https://images.echohaoran.top/my-blog/xh_illust_20260627_gpt56-sol-next-_2.png)
 
 OpenAI 显然在赌一件事：Sol 的能力提升足以让用户接受这个价格。
 
@@ -47,7 +47,7 @@ OpenAI 显然在赌一件事：Sol 的能力提升足以让用户接受这个价
 
 ## 天体命名背后的信号
 
-![天体命名背后的信号](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260627_gpt56-sol-next-_3.png)
+![天体命名背后的信号](https://images.echohaoran.top/my-blog/xh_illust_20260627_gpt56-sol-next-_3.png)
 
 Sol、Terra、Luna。三个名字选得很有意思。
 
@@ -59,7 +59,7 @@ Sol 是太阳——最亮、最热、最贵。这是 OpenAI 在宣告：这是�
 
 ## 你会为哪个买单
 
-![你会为哪个买单](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260627_gpt56-sol-next-_4.png)
+![你会为哪个买单](https://images.echohaoran.top/my-blog/xh_illust_20260627_gpt56-sol-next-_4.png)
 
 有限预览意味着不是所有人立刻能用上 Sol。OpenAI 在控制放量，可能是基础设施压力，也可能是策略性饥饿营销。
 

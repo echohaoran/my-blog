@@ -4,7 +4,7 @@ published: "2026-07-09T23:54:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260709_2.png"
+image: "https://images.echohaoran.top/my-blog/cover_20260709_2.png"
 tags:
   - "News"
   - "Grok"
@@ -15,7 +15,7 @@ tags:
 
 ## 从V9基座到Cursor专用模型
 
-![从V9基座到Cursor专用模型](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260709_grok-45_sec0.png)
+![从V9基座到Cursor专用模型](https://images.echohaoran.top/my-blog/xh_illust_20260709_grok-45_sec0.png)
 
 2026年7月8日，xAI与Cursor联合发布了Grok 4.5。这个模型的基底建立在SpaceXAI协同训练的1.5万亿参数V9基础模型之上，并非从零开始训练。V9本身已经是xAI目前规模最大的基座模型，参数量较前代Grok 3的7500亿翻了一倍。Grok 4.5在这个基座上，进一步注入了海量的Cursor数据——涵盖用户在代码库和软件工具上的完整交互轨迹，规模达数万亿tokens。
 
@@ -25,7 +25,7 @@ tags:
 
 ## 从编码专家到全能选手
 
-![从编码专家到全能选手](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260709_grok-45_sec1.png)
+![从编码专家到全能选手](https://images.echohaoran.top/my-blog/xh_illust_20260709_grok-45_sec1.png)
 
 Composer 2.5是一条极致的专业路线：它把模型的能力全部押注在代码上，牺牲了通用性换取了编程领域的深度。这种策略在Cursor早期是合理的，可以帮助开发者高效完成代码编写任务。但随着AI编程工具的普及，用户对IDE的需求早已不再局限于补全和生成代码。
 
@@ -35,7 +35,7 @@ Grok 4.5走的是通用路线。它采用混合专家架构（MoE），擅长软
 
 ## 强化学习驱动的能力跃迁
 
-![强化学习驱动的能力跃迁](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260709_grok-45_sec2.png)
+![强化学习驱动的能力跃迁](https://images.echohaoran.top/my-blog/xh_illust_20260709_grok-45_sec2.png)
 
 Grok 4.5在训练方法上同样有实质性突破。团队在真实环境中对困难问题进行了大规模的强化学习训练。与基于静态数据集的微调不同，强化学习让模型通过不断试错来优化行为——它在一个真实的计算环境中执行任务、获得反馈、调整策略，循环往复。
 
@@ -45,7 +45,7 @@ Grok 4.5在训练方法上同样有实质性突破。团队在真实环境中对
 
 ## 集成进Cursor的实际体验
 
-![集成进Cursor的实际体验](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260709_grok-45_sec3.png)
+![集成进Cursor的实际体验](https://images.echohaoran.top/my-blog/xh_illust_20260709_grok-45_sec3.png)
 
 目前Grok 4.5已经可以在Cursor IDE内直接使用。用户不需要额外配置或申请内测，更新Cursor后即可在模型选择器中找到它。对于已有的Cursor用户来说，这意味着编辑器内多了一个通用型模型选项，可以替代此前在编程任务和通用任务之间切换不同模型的繁琐操作。
 

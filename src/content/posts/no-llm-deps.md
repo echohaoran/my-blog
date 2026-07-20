@@ -4,7 +4,7 @@ published: "2026-07-03T23:51:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260703_4.png"
+image: "https://images.echohaoran.top/my-blog/cover_20260703_4.png"
 tags: ["News"]
 ---
 
@@ -12,7 +12,7 @@ Joey Hess，git-annex 的创造者，在过去一个月里花了大约 100 个�
 
 ## 代码库里的异物感
 
-![section illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260703_no-llm-deps_sec0.png)
+![section illustration](https://images.echohaoran.top/my-blog/xh_illust_20260703_no-llm-deps_sec0.png)
 
 让 Hess 下定决心的，是一系列令人不安的发现。他注意到某些依赖中混入了大量由大语言模型生成的代码——这些代码不符合项目原有的设计逻辑，也没有合理的提交说明。其中最极端的一个案例，是一段长达 1489 行的提交信息，却对应着对一串仅有 26000 行代码的项目做出超过 10000 行的更改。这种不成比例的结构本身就是一个警示信号。
 
@@ -20,7 +20,7 @@ Joey Hess，git-annex 的创造者，在过去一个月里花了大约 100 个�
 
 ## 一场逆流而行的清理
 
-![section illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260703_no-llm-deps_sec1.png)
+![section illustration](https://images.echohaoran.top/my-blog/xh_illust_20260703_no-llm-deps_sec1.png)
 
 Hess 承认，维护一个完整且纯净的依赖树正在变成一项永无止境的负担。他在笔记中问道："需要持续不断地审查程序的整个依赖树——这就是编程的现状吗？"这个问题没有答案，但它道出了许多开发者在 AI 代码大量涌入后内心的隐忧。
 
@@ -28,7 +28,7 @@ Hess 承认，维护一个完整且纯净的依赖树正在变成一项永无止
 
 ## 不仅是个人选择
 
-![section illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260703_no-llm-deps_sec2.png)
+![section illustration](https://images.echohaoran.top/my-blog/xh_illust_20260703_no-llm-deps_sec2.png)
 
 Hess 的举动引起了更广泛的共鸣。Software Freedom Conservancy 也提出了类似的质疑，自由软件基金会预计也将跟进讨论。这场关于 LLM 代码在开源生态中角色的争论，正在从个体的行动演变为社区的议题。
 

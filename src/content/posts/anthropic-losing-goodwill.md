@@ -4,14 +4,14 @@ published: "2026-07-08T23:56:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260708_2.png"
+image: "https://images.echohaoran.top/my-blog/cover_20260708_2.png"
 tags:
   - "News"
 ---
 
 ## 你打开Claude准备写代码，然后……没了
 
-![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260708_anthropic-goodwill_0.png)
+![illustration](https://images.echohaoran.top/my-blog/xh_illust_20260708_anthropic-goodwill_0.png)
 
 凌晨两点，线上炸了。你打开 Claude Code 准备 debug，屏幕一黑，API 挂了。
 
@@ -21,7 +21,7 @@ tags:
 
 ## 9100个未修Issue，以及一个完美的生态牢笼
 
-![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260708_anthropic-goodwill_1.png)
+![illustration](https://images.echohaoran.top/my-blog/xh_illust_20260708_anthropic-goodwill_1.png)
 
 Claude Code 被公认为最好用的 agent 框架之一。但你一旦入了这个门，就别想出去了。
 
@@ -35,7 +35,7 @@ Claude Code 被公认为最好用的 agent 框架之一。但你一旦入了这�
 
 ## "额外用量"这个天才发明
 
-![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260708_anthropic-goodwill_2.png)
+![illustration](https://images.echohaoran.top/my-blog/xh_illust_20260708_anthropic-goodwill_2.png)
 
 Anthropic 发明了一种叫做 "extra usage" 的东西。初衷很体面：你的月度额度用完了？没关系，按 token 计费继续用，不用担心断档。
 
@@ -53,7 +53,7 @@ Anthropic 甚至通过检查 session 目录里的文件名来检测你是否在�
 
 ## 所有的问题，最后都指向同一个答案
 
-![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260708_anthropic-goodwill_3.png)
+![illustration](https://images.echohaoran.top/my-blog/xh_illust_20260708_anthropic-goodwill_3.png)
 
 Dario（Anthropic CEO）需要钱。不是推理贵，是训练贵。
 

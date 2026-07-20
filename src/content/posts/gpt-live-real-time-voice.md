@@ -4,7 +4,7 @@ published: "2026-07-09T23:55:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260709_1.png"
+image: "https://images.echohaoran.top/my-blog/cover_20260709_1.png"
 tags:
   - "News"
   - "OpenAI"
@@ -14,7 +14,7 @@ tags:
 
 ## 受够了"对讲机"式的人机对话
 
-![受够了"对讲机"式的人机对话](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260709_gpt-live_sec0.png)
+![受够了"对讲机"式的人机对话](https://images.echohaoran.top/my-blog/xh_illust_20260709_gpt-live_sec0.png)
 
 用过ChatGPT语音模式的人，大概都有过这样的体验：你说一句，它卡住，等它说完你再开口。整个过程像用对讲机通话——必须等对方松开按键，你才能按下自己的。那种强行插入的尴尬感，跟真实聊天差得太远了。
 
@@ -26,7 +26,7 @@ OpenAI这次放出的GPT-Live，核心升级就是 **全双工（Full-Duplex）�
 
 ## 实时打断与自然流：GPT-Live的硬核能力
 
-![实时打断与自然流：GPT-Live的硬核能力](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260709_gpt-live_sec1.png)
+![实时打断与自然流：GPT-Live的硬核能力](https://images.echohaoran.top/my-blog/xh_illust_20260709_gpt-live_sec1.png)
 
 GPT-Live最让人惊艳的，是它对**实时中断**的处理能力。你正听着ChatGPT回答，突然想到一个点想插话——在旧版语音模式下，你只能等它说完，然后你的声音和它的回答会撞在一起，系统直接懵掉。但在GPT-Live里，你说"等一下，我刚刚想到——"，AI会立刻收声，像真人一样停下来听你说。
 
@@ -36,7 +36,7 @@ GPT-Live最让人惊艳的，是它对**实时中断**的处理能力。你正�
 
 ## 实时翻译：让跨语言沟通像聊天一样自然
 
-![实时翻译：让跨语言沟通像聊天一样自然](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260709_gpt-live_sec2.png)
+![实时翻译：让跨语言沟通像聊天一样自然](https://images.echohaoran.top/my-blog/xh_illust_20260709_gpt-live_sec2.png)
 
 实时翻译是GPT-Live另一个让人眼前一亮的能力。过去用AI做翻译，要么是文本粘贴，要么是分段语音翻译——你说一句，它翻一句，节奏断断续续。GPT-Live的翻译模式把这件事变成了真正的对话体验。
 
@@ -46,7 +46,7 @@ GPT-Live最让人惊艳的，是它对**实时中断**的处理能力。你正�
 
 ## 当AI的声音越来越真实，我们准备好了吗？
 
-![当AI的声音越来越真实，我们准备好了吗？](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260709_gpt-live_sec3.png)
+![当AI的声音越来越真实，我们准备好了吗？](https://images.echohaoran.top/my-blog/xh_illust_20260709_gpt-live_sec3.png)
 
 GPT-Live让AI对话变得前所未有的自然，但随之而来的一个问题也浮出水面：**当AI的声音几乎无法与真人区分时，我们会如何看待与它的关系？**
 

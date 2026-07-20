@@ -4,14 +4,14 @@ published: "2026-07-08T23:55:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260708_1.png"
+image: "https://images.echohaoran.top/my-blog/cover_20260708_1.png"
 tags:
   - "News"
 ---
 
 ## 90%的毛利率，还能撑多久？
 
-![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260708_glm-collapse_0.png)
+![illustration](https://images.echohaoran.top/my-blog/xh_illust_20260708_glm-collapse_0.png)
 
 Martin Alderson最近做了一个实验。他把Claude Code里的API地址改成了GLM 5.2，然后继续用它写代码、读文档、回复消息。几天后他停下来想了想，发现自己几乎分不清现在用的和之前用的Opus有什么区别。
 
@@ -23,7 +23,7 @@ Martin Alderson最近做了一个实验。他把Claude Code里的API地址改成
 
 ## 第一个真正够格的对手
 
-![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260708_glm-collapse_1.png)
+![illustration](https://images.echohaoran.top/my-blog/xh_illust_20260708_glm-collapse_1.png)
 
 GLM 5.2来自智谱AI，通过Z.ai和Fireworks两家平台对外提供服务。它可能不是第一个宣称对标GPT/Opus的开源模型，但作者认为它是第一个真正够格的。在日常使用中，几乎感觉不到差距。
 
@@ -35,7 +35,7 @@ GLM 5.2来自智谱AI，通过Z.ai和Fireworks两家平台对外提供服务。�
 
 ## 改个URL，省几十倍的钱
 
-![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260708_glm-collapse_2.png)
+![illustration](https://images.echohaoran.top/my-blog/xh_illust_20260708_glm-collapse_2.png)
 
 真正让前沿AI实验室感到恐惧的，是GLM 5.2带来的超低切换成本。
 
@@ -47,7 +47,7 @@ Z.ai和Fireworks同时提供OpenAI兼容和Anthropic兼容的API endpoint。这�
 
 ## 暴利的终结
 
-![illustration](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/xh_illust_20260708_glm-collapse_3.png)
+![illustration](https://images.echohaoran.top/my-blog/xh_illust_20260708_glm-collapse_3.png)
 
 这不是一篇预测文章。这是正在发生的事情。
 

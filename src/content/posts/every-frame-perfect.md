@@ -4,7 +4,7 @@ published: "2026-06-14T23:59:00.000Z"
 category: "资讯"
 lang: "zh"
 draft: false
-image: "https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/cover_20260614_1.png"
+image: "https://images.echohaoran.top/my-blog/cover_20260614_1.png"
 tags:
   - "News"
 ---
@@ -23,7 +23,7 @@ Niklaus Tonsky 把它叫做"每一帧都完美",一个从 Wayland 设计理念�
 
 ## 信任是从每一个像素里长出来的
 
-![信任是从每一个像素里长出来的](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illustrations-20260614/01-信任是从每一个像素里长出来的.png)
+![信任是从每一个像素里长出来的](https://images.echohaoran.top/my-blog/illustrations-20260614/01-信任是从每一个像素里长出来的.png)
 
 
 
@@ -37,7 +37,7 @@ Tonsky 举了一个例子：Safari 的搜索栏。当你点进去准备输入时
 
 ## 动画不是装饰，是语言的语法
 
-![动画不是装饰，是语言的语法](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illustrations-20260614/02-动画不是装饰是语言的语法.png)
+![动画不是装饰，是语言的语法](https://images.echohaoran.top/my-blog/illustrations-20260614/02-动画不是装饰是语言的语法.png)
 
 
 
@@ -55,7 +55,7 @@ YouTube 的迷你播放器动画更离谱。它只是要把一个矩形从屏幕
 
 ## 每一帧都是承诺
 
-![每一帧都是承诺](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illustrations-20260614/03-每一帧都是承诺.png)
+![每一帧都是承诺](https://images.echohaoran.top/my-blog/illustrations-20260614/03-每一帧都是承诺.png)
 
 
 
@@ -67,7 +67,7 @@ Tonsky 自己写了一个 ClojureScript UI 库，他对"帧"的敏感来自底�
 
 ## 精确是一种态度
 
-![精确是一种态度](https://pub-6566dd068a174696b68fb019ff3aa27d.r2.dev/my-blog/illustrations-20260614/04-精确是一种态度.png)
+![精确是一种态度](https://images.echohaoran.top/my-blog/illustrations-20260614/04-精确是一种态度.png)
 
 
 
