@@ -4,14 +4,14 @@ published: 2026-07-20T10:00:00.000Z
 category: 资讯
 lang: zh
 draft: false
-image: https://image.echohaoran.top/my-blog/cover_20260720_2.png
+image: /images/2026-07-20/cover_20260720_2.png
 tags: [Kimi, K3, OpenAI, Anthropic, AI定价]
 ---
 
 ## 凌晨炸场：开源AI的第二次DeepSeek时刻
 
 
-![illustration](https://image.echohaoran.top/my-blog/illus_20260720_2_1.png)
+![illustration](/images/2026-07-20/illus_20260720_2_1.png)
 
 
 7月17日凌晨，月之暗面Kimi K3悄然上线，社交平台瞬间被刷屏。外媒Axios直接给出评价：K3的定价远低于它所挑战的高端模型，是一次对整个行业定价体系的正面冲击。
@@ -20,7 +20,7 @@ tags: [Kimi, K3, OpenAI, Anthropic, AI定价]
 
 
 
-![illustration](https://image.echohaoran.top/my-blog/illus_20260720_2_2.png)
+![illustration](/images/2026-07-20/illus_20260720_2_2.png)
 
 ## 奥特曼认错、用户暴涨：巨头们的应激反应
 
@@ -33,7 +33,7 @@ Anthropic那边同样在加速奔跑。CEO达里奥此前透露，公司按每�
 面对来势汹汹的开源新势力，两家巨头几乎同时开始"放水"。OpenAI取消了Plus、Pro、Business的5小时使用限制，一轮接一轮重置用户额度。Anthropic延长了Claude Fable 5的付费访问窗口，Claude Code的周额度上调50%，续到7月19日。
 
 
-![illustration](https://image.echohaoran.top/my-blog/illus_20260720_2_3.png)
+![illustration](/images/2026-07-20/illus_20260720_2_3.png)
 
 
 ## Token大战：谁在买单，谁在赢？

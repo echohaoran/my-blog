@@ -4,14 +4,14 @@ published: 2026-07-20T11:00:00.000Z
 category: 资讯
 lang: zh
 draft: false
-image: https://image.echohaoran.top/my-blog/cover_20260720_1.png
+image: /images/2026-07-20/cover_20260720_1.png
 tags: [DeepSeek, V4, AI模型, 开源]
 ---
 
 ## 三个月的靴子，终于要落地了
 
 
-![illustration](https://image.echohaoran.top/my-blog/illus_20260720_1_1.png)
+![illustration](/images/2026-07-20/illus_20260720_1_1.png)
 
 
 七月的最后一个周末，AI圈的气氛忽然变得微妙。
@@ -22,7 +22,7 @@ tags: [DeepSeek, V4, AI模型, 开源]
 
 
 
-![illustration](https://image.echohaoran.top/my-blog/illus_20260720_1_2.png)
+![illustration](/images/2026-07-20/illus_20260720_1_2.png)
 
 ## Flash和Pro双线出击，价格屠刀再挥一刀
 
@@ -33,7 +33,7 @@ tags: [DeepSeek, V4, AI模型, 开源]
 真正让开发者兴奋的是定价策略。V4引入了峰谷计费机制：Pro版每百万输出tokens平时仅需0.87美元，高峰期1.74美元；Flash版更是低至0.28美元和0.56美元。缓存命中输入只要0.0028美元。作为对比，Fable 5的同等价格是50美元。七倍的性能差距，五十分之一的价格差，性价比的天平已经彻底倾斜。
 
 
-![illustration](https://image.echohaoran.top/my-blog/illus_20260720_1_3.png)
+![illustration](/images/2026-07-20/illus_20260720_1_3.png)
 
 
 ## 性价比之王的王座，能坐多久
