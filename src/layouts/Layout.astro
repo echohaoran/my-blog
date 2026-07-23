@@ -138,6 +138,15 @@ jsonLd["@graph"].push({
 const enableComments = siteYaml.features.comments
     && siteYaml.giscus.repo_id
     && siteYaml.giscus.category_id;
+const giscusConfig = enableComments ? {
+    repo: siteYaml.giscus.repo,
+    repoId: siteYaml.giscus.repo_id,
+    category: siteYaml.giscus.category,
+    categoryId: siteYaml.giscus.category_id,
+    mapping: siteYaml.giscus.mapping,
+    theme: siteYaml.giscus.theme,
+    lang: siteYaml.giscus.lang || "zh-CN",
+} : null;
 ---
 
 <!DOCTYPE html>
@@ -398,28 +407,41 @@ const enableComments = siteYaml.features.comments
 
 			<!-- Giscus comments loader -->
 			{enableComments && (
-				<script>
-				(function() {
-					const div = document.querySelector('.giscus');
-					if (!div) return;
-					const s = document.createElement('script');
-					s.src = 'https://giscus.app/client.js';
-					s.setAttribute('data-repo', '{siteYaml.giscus.repo}');
-					s.setAttribute('data-repo-id', '{siteYaml.giscus.repo_id}');
-					s.setAttribute('data-category', '{siteYaml.giscus.category}');
-					s.setAttribute('data-category-id', '{siteYaml.giscus.category_id}');
-					s.setAttribute('data-mapping', '{siteYaml.giscus.mapping}');
-					s.setAttribute('data-strict', '0');
-					s.setAttribute('data-reactions-enabled', '1');
-					s.setAttribute('data-emit-metadata', '0');
-					s.setAttribute('data-input-position', 'bottom');
-					s.setAttribute('data-theme', '{siteYaml.giscus.theme}');
-					s.setAttribute('data-lang', '{siteYaml.giscus.lang || "zh-CN"}');
-					s.setAttribute('crossorigin', 'anonymous');
-					s.async = true;
-					div.appendChild(s);
-				})();
-			</script>
+				<script is:inline define:vars={{
+					giscusRepo: giscusConfig.repo,
+					giscusRepoId: giscusConfig.repoId,
+					giscusCategory: giscusConfig.category,
+					giscusCategoryId: giscusConfig.categoryId,
+					giscusMapping: giscusConfig.mapping,
+					giscusTheme: giscusConfig.theme,
+					giscusLang: giscusConfig.lang,
+				}}>
+					function loadGiscus() {
+						const div = document.querySelector('.giscus');
+						if (!div) return;
+						// 已经加载过就不再重复注入
+						if (div.querySelector('iframe.giscus-frame')) return;
+						const s = document.createElement('script');
+						s.src = 'https://giscus.app/client.js';
+						s.setAttribute('data-repo', giscusRepo);
+						s.setAttribute('data-repo-id', giscusRepoId);
+						s.setAttribute('data-category', giscusCategory);
+						s.setAttribute('data-category-id', giscusCategoryId);
+						s.setAttribute('data-mapping', giscusMapping);
+						s.setAttribute('data-strict', '0');
+						s.setAttribute('data-reactions-enabled', '1');
+						s.setAttribute('data-emit-metadata', '0');
+						s.setAttribute('data-input-position', 'bottom');
+						s.setAttribute('data-theme', giscusTheme);
+						s.setAttribute('data-lang', giscusLang);
+						s.setAttribute('crossorigin', 'anonymous');
+						s.async = true;
+						div.appendChild(s);
+					}
+					// 首次加载 + view transitions 导航后都触发
+					document.addEventListener('astro:page-load', loadGiscus);
+					loadGiscus();
+				</script>
 		)}
 	</body>
 </html>

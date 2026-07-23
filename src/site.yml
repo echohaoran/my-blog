@@ -17,17 +17,17 @@ site:
           # 作者名称，用于 RSS 和 SEO 元数据
   email: "echohaoran@gmail.com"
           # 作者邮箱，用于 RSS feed
-  favicon: "/images/icon.gif"
-          # 网站图标，显示在浏览器标签页上（路径相对于 public/ 目录）
-  banner: "/images/06.png"
-          # 首页顶部横幅图片，留空则不显示（路径相对于 public/ 目录）
-  og_image: "/images/06.png"
-          # 社交分享时的默认预览图（OG = Open Graph），路径相对于 public/ 目录
+  favicon: "https://images.echohaoran.top/my-blog/sticker_03.png"
+          # 网站图标，显示在浏览器标签页上
+  banner: ""
+          # 首页顶部横幅图片，留空则不显示
+  og_image: "https://images.echohaoran.top/my-blog/sticker_03.png"
+          # 社交分享时的默认预览图（OG = Open Graph）
 
 # ---------- 个人信息（侧边栏） ----------
 profile:
-  avatar: "/images/icon.gif"
-          # 侧边栏头像图片，路径相对于 public/ 目录
+  avatar: "https://images.echohaoran.top/my-blog/sticker_03.png"
+          # 侧边栏头像图片
   name: "Echo HaoRan"
           # 侧边栏显示的名字
   bio: "大师，要怀着一颗学徒的心"
@@ -83,9 +83,9 @@ giscus:
           # GitHub 仓库，格式：用户名/仓库名
   repo_id: "R_kgDOSrWSdA"
           # 仓库 ID，从 giscus.app 获取
-  category: "General"
+  category: "Announcements"
           # Discussions 分类名称
-  category_id: "DIC_kwDOSrWSdM4C-Ft6"
+  category_id: "DIC_kwDOSrWSdM4C-Ft5"
           # 分类 ID，从 giscus.app 获取
   mapping: "pathname"
           # 页面与 Discussion 的映射方式：pathname（按路径）、url、title 等
