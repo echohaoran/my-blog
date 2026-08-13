@@ -1,0 +1,23 @@
+name: Notify Terminal-Blog
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'src/content/posts/**'
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Request a Terminal-Blog rebuild
+        env:
+          DISPATCH_TOKEN: ${{ secrets.TERMINAL_BLOG_DISPATCH_TOKEN }}
+          SOURCE_SHA: ${{ github.sha }}
+        run: |
+          curl --fail-with-body --request POST \
+            --url https://api.github.com/repos/echohaoran/Terminal-Blog/dispatches \
+            --header "Accept: application/vnd.github+json" \
+            --header "Authorization: Bearer ${DISPATCH_TOKEN}" \
+            --header "X-GitHub-Api-Version: 2022-11-28" \
+            --data "{\"event_type\":\"my-blog-content-updated\",\"client_payload\":{\"source_sha\":\"${SOURCE_SHA}\"}}"
