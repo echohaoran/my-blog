@@ -43,7 +43,9 @@ R2 上传未完成。仓库 `.env` 未提供 `R2_ACCOUNT_ID`、`R2_BUCKET_NAME`�
 
 ## Git
 
-本次记录在提交前生成。因 R2 阻塞，Git 提交和 push 也未执行，避免把尚未完成发布链路的内容标记为完整发布。
+- Conventional Commit：`22bf352 feat: add daily AI news posts for 2026-08-17`
+- 已推送到当前 `main`：`origin/main` 与本地一致。
+- 工作区无未提交改动。
 
 ## 状态
 
@@ -53,5 +55,5 @@ IMAGE_GENERATION=PASS
 CHECK_BUILD=PASS
 R2_UPLOAD=BLOCKED
 WECHAT_DRAFT=NOT_STARTED
-GIT_PUSH=NOT_STARTED
+GIT_PUSH=PASS
 ```
