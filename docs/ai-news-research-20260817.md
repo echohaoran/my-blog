@@ -1,0 +1,35 @@
+# AI 新闻研究记录 — 2026-08-17
+
+## 采集范围与时间
+
+- 新闻日期：2026-08-17（Asia/Shanghai）
+- The Hear 快照：China `2026-08-16T22:01:35.598Z`，US `2026-08-16T22:02:02.169Z`。
+- The Hear 中国主叙事：江泽民诞辰纪念活动、生态文明；科技相关头条包括苹果中国芯片、C919供应链。
+- The Hear 美国主叙事：夏威夷风暴后续、选举数据与移民诉讼；AI 相关信息分散在 AI 监管、数据中心和模型报道中。
+- 主 SearXNG：`http://154.222.24.65:8080`。
+- 公开实例发现源：`https://searx.space/data/instances.json`。动态测试后选用 `https://search.mectov.my.id`，返回非空 JSON；`https://baresearch.org` 本轮返回空结果，未计入核验成功。
+
+## 候选与核验
+
+每条候选均记录两条 SearXNG 查询 URL。主实例结果用于发现，公开实例结果用于交叉核验；只有公开实例返回非空结果的查询才计作交叉核验。热度依据包括 The Hear 多源重复出现、SearXNG 新闻结果排序、转载数量和来源质量。
+
+### 国内候选
+
+1. **阿里千问全球下载量突破 30 亿次**。查询：[`主：Qwen 阿里巴巴 AI 模型`](http://154.222.24.65:8080/search?q=Qwen+%E9%98%BF%E9%87%8C%E5%B7%B4%E5%B7%B4+AI+%E6%A8%A1%E5%9E%8B+2026%E5%B9%B48%E6%9C%8816%E6%97%A5&format=json&categories=news&time_range=week&language=all)、[`公开：AI news August 16 2026 OpenAI`](https://search.mectov.my.id/search?q=AI+news+August+16+2026+OpenAI&format=json&categories=news&time_range=week)。摘要：主实例返回腾讯新闻对彭博报道的转述，公开实例返回同日 AI 新闻流；Bloomberg 和 Fortune 的搜索结果均给出超过 30 亿次、过去六个月、超过 Meta 与 Google 的口径。来源：[Bloomberg](https://www.bloomberg.com/news/articles/2026-08-15/alibaba-ai-models-hit-3-billion-downloads-passing-meta-google)、[Fortune](https://fortune.com/2026/08/15/alibaba-qwen-open-ai-models-3-billion-downloads-meta-google/)、[腾讯新闻转述](https://news.qq.com/rain/a/20260816A00ZRR00)。结论：多源一致，入选。热度：The Hear 中国科技叙事与主实例多结果出现，国际财经媒体重复报道。
+2. **苹果中国特供 AI 模型与阿里合作的传闻**。查询：[`主：国行 iPhone 中国特供模型`](http://154.222.24.65:8080/search?q=%E5%9B%BD%E8%A1%8C+iPhone+%E4%B8%AD%E5%9B%BD%E7%89%B9%E4%BE%9B+AI+%E6%A8%A1%E5%9E%8B+2026%E5%B9%B48%E6%9C%88&format=json&categories=news&time_range=week&language=all)、[`公开：Google Microsoft Meta AI August 2026`](https://search.mectov.my.id/search?q=Google+Microsoft+Meta+AI+August+2026&format=json&categories=news&time_range=week)。摘要：主实例结果称存在阿里、百度等多模型调度，但缺少苹果正式公告。来源：[51.ca 转述](https://info.51.ca/articles/1569167?from=51hp)。结论：只有二手报道，未入选。热度：The Hear 中国科技/芯片紧张叙事提供背景，但证据不足。
+3. **中国 AI 芯片企业半年报与存储投资**。查询：[`主：中国 AI 芯片`](http://154.222.24.65:8080/search?q=%E4%B8%AD%E5%9B%BD+AI+%E8%8A%AF%E7%89%87+2026%E5%B9%B48%E6%9C%8816%E6%97%A5&format=json&categories=news&time_range=week&language=all)、[`公开：AI chips data center August 16 2026`](https://search.mectov.my.id/search?q=AI+chips+data+center+August+16+2026&format=json&categories=news&time_range=week)。摘要：主实例返回中微半导净利、存储投资和自动驾驶芯片等多家公司报道；公开实例本轮为空。来源：[证券时报财经报道](https://www.sfccn.com/2026/8-16/5MMDE1MjBfMjIxMDc5MQ.html)。结论：公开实例空结果，未算交叉核验成功，未入选。热度：主实例新闻结果较多。
+4. **2026 世界机器人大会将于北京举行**。查询：[`主：AI 公司中国融资`](http://154.222.24.65:8080/search?q=AI+%E5%85%AC%E5%8F%B8+%E4%B8%AD%E5%9B%BD+%E8%9E%8D%E8%B5%84+2026%E5%B9%B48%E6%9C%8816%E6%97%A5&format=json&categories=news&time_range=week&language=all)、[`公开：AI news August 16 2026 OpenAI`](https://search.mectov.my.id/search?q=AI+news+August+16+2026+OpenAI&format=json&categories=news&time_range=week)。摘要：主实例腾讯新闻结果提到 8 月 19—23 日北京举办，宇树科技、优必选等参展。来源：[腾讯新闻](https://news.qq.com/rain/a/20260816A03X9800)。结论：主实例有结果，公开实例只返回国际 AI 新闻，未入选。
+5. **C919 国产化供应链供需错配**。查询：[`主：C919 国产飞机供应链`](http://154.222.24.65:8080/search?q=C919+%E5%9B%BD%E4%BA%A7+%E9%A3%9E%E6%9C%BA+%E4%BE%9B%E5%BA%94%E9%93%BE+2026%E5%B9%B48%E6%9C%8816%E6%97%A5&format=json&categories=news&time_range=week&language=all)、[`公开：AI regulation August 2026 United States`](https://search.mectov.my.id/search?q=AI+regulation+August+2026+United+States&format=json&categories=news&time_range=week)。摘要：The Hear 的 SCMP 头条称国产 C919 关注度上升但零部件和供应链产能仍是问题。来源：[SCMP](https://www.scmp.com/economy/article/3364151/more-interest-home-grown-c919-lays-bare-demand-supply-mismatch-comac)。结论：The Hear 有来源，主/公开检索组合未形成有效同题双结果，未入选。热度：The Hear 中国快照单独出现。
+
+### 国际候选
+
+1. **AI 监管资金进入美国州级选举**。查询：[`主：AI news August 16 2026 OpenAI`](http://154.222.24.65:8080/search?q=AI+news+August+16+2026+OpenAI&format=json&categories=news&time_range=week)、[`公开：AI news August 16 2026 OpenAI`](https://search.mectov.my.id/search?q=AI+news+August+16+2026+OpenAI&format=json&categories=news&time_range=week)。摘要：两实例均返回《Arizona Capitol Times》关于 AI 监管双方超级政治行动委员会投入资金的报道。来源：[Arizona Capitol Times](https://azcapitoltimes.com/news/2026/08/16/ai-super-pacs-flood-money-into-state-elections/)、[Pluribus News](https://pluribusnews.com/news-and-events/ai-super-pacs-flood-money-into-state-elections/)。结论：双实例同题非空，多源一致，入选。热度：主、公开实例均列入新闻结果，涉及中期选举与 AI 监管政策。
+2. **Anthropic CEO 将 AI 反弹称为信任危机**。查询：[`主：AI regulation August 2026 United States`](http://154.222.24.65:8080/search?q=AI+regulation+August+2026+United+States&format=json&categories=news&time_range=week)、[`公开：AI regulation August 2026 United States`](https://search.mectov.my.id/search?q=AI+regulation+August+2026+United+States&format=json&categories=news&time_range=week)。摘要：主实例返回 TechCrunch 对 Anthropic CEO Dario Amodei 言论的报道，公开实例本轮为空。来源：[TechCrunch](https://techcrunch.com/2026/08/16/anthropic-ceo-says-ai-backlash-is-fundamentally-a-crisis-of-trust/)。结论：单实例结果，未入选。热度：主实例新闻结果排名靠前。
+3. **美国各州重新审视 AI 数据中心激励**。查询：[`主：AI regulation August 2026 United States`](http://154.222.24.65:8080/search?q=AI+regulation+August+2026+United+States&format=json&categories=news&time_range=week)、[`公开：Google Microsoft Meta AI August 2026`](https://search.mectov.my.id/search?q=Google+Microsoft+Meta+AI+August+2026&format=json&categories=news&time_range=week)。摘要：主实例返回 Seeking Alpha 关于电力成本与公众反弹的报道，另有数据中心利润分享讨论；公开实例返回 Big Tech AI 投资回报的 Yahoo Finance 报道。来源：[Seeking Alpha](https://seekingalpha.com/news/4633608-states-rethink-ai-data-center-incentives-as-power-costs-public-backlash-grow)。结论：相关但非同题双源，未入选。热度：主实例新闻结果出现，政策影响面较大。
+4. **美国军方 AI 优势与中国竞争**。查询：[`主：AI regulation August 2026 United States`](http://154.222.24.65:8080/search?q=AI+regulation+August+2026+United+States&format=json&categories=news&time_range=week)、[`公开：AI chips data center August 16 2026`](https://search.mectov.my.id/search?q=AI+chips+data+center+August+16+2026&format=json&categories=news&time_range=week)。摘要：主实例返回《纽约时报》关于美国政府 AI 国家安全政策、军方和 Anthropic 的报道；公开实例本轮为空。来源：[New York Times](https://www.nytimes.com/2026/08/16/us/politics/military-ai-china-anthropic.html)。结论：单实例结果，未入选。热度：美国头条快照中的 AI 监管与中美竞争背景相符。
+5. **反 AI 抗议者因封锁 OpenAI 总部被判入狱**。查询：[`主：AI news August 16 2026 OpenAI`](http://154.222.24.65:8080/search?q=AI+news+August+16+2026+OpenAI&format=json&categories=news&time_range=week)、[`公开：AI news August 16 2026 OpenAI`](https://search.mectov.my.id/search?q=AI+news+August+16+2026+OpenAI&format=json&categories=news&time_range=week)。摘要：两实例都返回 Guardian 及其转载，报道 Wynd Kaufman 因封锁 OpenAI 总部抗议 AI 风险而入狱。来源：[The Guardian](https://www.theguardian.com/us-news/2026/aug/16/california-openai-protester-wynd-kaufman)、[NDTV](https://www.ndtv.com/world-news/first-ai-protester-sent-to-jail-tells-openai-anthropic-and-meta-to-regain-your-humanity-11917304)。结论：双实例同题非空，多源一致，但社会新闻解释空间较小，未入选。热度：两实例新闻结果靠前。
+
+## 入选决策
+
+- 国内：**阿里千问全球下载量突破 30 亿次**。事实边界：数字来自 Bloomberg 报道口径，代表开源模型下载量，不等于活跃用户、API 调用量或商业收入；“超过 Meta、Google”是下载量比较，不是模型能力排名。
+- 国际：**AI 监管资金进入美国州级选举**。事实边界：报道描述超级政治行动委员会和政策游说资金流向，不等于某项联邦法律已经通过，也不等于所有资金都直接来自 AI 公司。
