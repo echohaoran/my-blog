@@ -5,7 +5,17 @@ import I18nKey from "../../i18n/i18nKey";
 import { i18n } from "../../i18n/translation";
 import Layout from "../../layouts/Layout.astro";
 
-const allSeries = (await getCollection("seri")).sort(
+type SeriesEntry = {
+	id: string;
+	data: {
+		title: string;
+		description?: string;
+		subtitle?: string;
+		published: Date;
+	};
+};
+
+const allSeries = ((await getCollection("seri")) as SeriesEntry[]).sort(
 	(a, b) => b.data.published.getTime() - a.data.published.getTime(),
 );
 

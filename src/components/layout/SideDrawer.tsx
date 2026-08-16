@@ -1,9 +1,13 @@
 import { useStore } from "@nanostores/react";
-import { $isNavMenuOpen, $isSearchOpen, setIsNavMenuOpen } from "../../store/app";
-import Button from "../ui/Button";
-import { RpStamp } from "../ui/RpStamp";
 import I18nKey from "../../i18n/i18nKey";
 import { i18n } from "../../i18n/translation";
+import {
+	$isNavMenuOpen,
+	$isSearchOpen,
+	setIsNavMenuOpen,
+} from "../../store/app";
+import Button from "../ui/Button";
+import { RpStamp } from "../ui/RpStamp";
 
 interface NavItem {
 	label: string;
@@ -148,7 +152,9 @@ export const SideDrawer = ({
 									<span
 										className={`font-display text-xl uppercase tracking-widest ${activePath === item.href ? "text-white" : "text-white/60"} group-hover:text-white`}
 									>
-										{hrefLabelMap[item.href] ? i18n(hrefLabelMap[item.href]) : item.label}
+										{hrefLabelMap[item.href]
+											? i18n(hrefLabelMap[item.href])
+											: item.label}
 									</span>
 								</div>
 								<span
@@ -160,26 +166,31 @@ export const SideDrawer = ({
 						))}
 					</div>
 				</nav>
-					{/* 搜索按钮 */}
-					<div class="px-4 pb-4">
-						<button
-							onClick={() => $isSearchOpen.set(true)}
-							class="w-full flex items-center gap-3 px-4 py-3 border border-white/10 hover:border-lt-accent/40 hover:bg-white/5 transition-all group"
-							type="button"
+				{/* 搜索按钮 */}
+				<div className="px-4 pb-4">
+					<button
+						onClick={() => $isSearchOpen.set(true)}
+						className="w-full flex items-center gap-3 px-4 py-3 border border-white/10 hover:border-lt-accent/40 hover:bg-white/5 transition-all group"
+						type="button"
+					>
+						<svg
+							className="w-4 h-4 text-lt-ghost group-hover:text-lt-accent transition-colors"
+							viewBox="0 0 24 24"
+							fill="none"
+							stroke="currentColor"
+							strokeWidth="2"
 						>
-							<svg class="w-4 h-4 text-lt-ghost group-hover:text-lt-accent transition-colors" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-								<circle cx="11" cy="11" r="8" />
-								<path d="m21 21-4.3-4.3" />
-							</svg>
-							<span class="font-mono text-[11px] text-lt-ghost group-hover:text-white uppercase tracking-widest transition-colors">
-								搜索文章
-							</span>
-							<span class="ml-auto font-mono text-[9px] text-white/10 group-hover:text-lt-accent/50 transition-colors">
-								Ctrl+K
-							</span>
-						</button>
-					</div>
-
+							<circle cx="11" cy="11" r="8" />
+							<path d="m21 21-4.3-4.3" />
+						</svg>
+						<span className="font-mono text-[11px] text-lt-ghost group-hover:text-white uppercase tracking-widest transition-colors">
+							搜索文章
+						</span>
+						<span className="ml-auto font-mono text-[9px] text-white/10 group-hover:text-lt-accent/50 transition-colors">
+							Ctrl+K
+						</span>
+					</button>
+				</div>
 
 				<div className="p-8 border-t border-white/5">
 					<div className="flex items-center gap-4 mb-6">

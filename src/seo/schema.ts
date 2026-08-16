@@ -36,7 +36,7 @@ export function generateJsonLd({
 	entities,
 	citations,
 	currentPath,
-}: JsonLdProps) {
+}: JsonLdProps): { "@context": string; "@graph": Record<string, unknown>[] } {
 	let schemaType: string | string[] = "WebPage";
 	if (isHomePage) schemaType = "CollectionPage";
 	if (isPostPage) {
@@ -48,7 +48,7 @@ export function generateJsonLd({
 		schemaType = "CollectionPage";
 	}
 
-	const jsonLd: Record<string, unknown> = {
+	const jsonLd: { "@context": string; "@graph": Record<string, unknown>[] } = {
 		"@context": "https://schema.org",
 		"@graph": [
 			{
@@ -83,7 +83,7 @@ export function generateJsonLd({
 							url: new URL(profileConfig.avatar, siteUrl).toString(),
 						}
 					: undefined,
-				sameAs: profileConfig.links.map(l => l.url) || [],
+				sameAs: profileConfig.links.map((l) => l.url) || [],
 			},
 		],
 	};

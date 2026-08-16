@@ -45,6 +45,8 @@ enum I18nKey {
 	returnHome = "returnHome",
 	redirectConfirm = "redirectConfirm",
 	redirectWarning = "redirectWarning",
+	redirectBack = "redirectBack",
+	redirectContinue = "redirectContinue",
 	loading = "loading",
 	invalidParams = "invalidParams",
 	subscribeDesc = "subscribeDesc",

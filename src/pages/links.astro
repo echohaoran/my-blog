@@ -1,9 +1,9 @@
 ---
 import Comments from "../components/post/Comments.astro";
-import I18nKey from "../i18n/i18nKey";
-import { i18n } from "../i18n/translation";
 import { siteConfig } from "../config";
 import links from "../data/links.yml";
+import I18nKey from "../i18n/i18nKey";
+import { i18n } from "../i18n/translation";
 import Layout from "../layouts/Layout.astro";
 
 const getAvatar = (avatar: string) => {
@@ -17,7 +17,10 @@ const getAvatar = (avatar: string) => {
 const linksLabel = i18n(I18nKey.links);
 const pageTitle = `${linksLabel} - ${siteConfig.title}`;
 const metaDescription = `${siteConfig.title} ${linksLabel}`;
-const totalLinks = links.reduce((acc: number, curr: any) => acc + curr.links.length, 0);
+const totalLinks = links.reduce(
+	(acc: number, curr: any) => acc + curr.links.length,
+	0,
+);
 ---
 
 <Layout title={pageTitle} description={metaDescription}>

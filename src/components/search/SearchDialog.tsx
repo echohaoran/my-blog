@@ -1,5 +1,5 @@
 import { useStore } from "@nanostores/react";
-import { useEffect, useRef, useState, useCallback } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { $isSearchOpen } from "../../store/app";
 
 interface SearchItem {
@@ -43,7 +43,9 @@ function searchItems(items: SearchItem[], query: string): SearchItem[] {
 			// Multi-character Chinese search: check each char
 			if (q.length >= 2) {
 				const chars = [...q].filter((c) => c.trim());
-				const allCharsMatch = chars.every((c) => title.includes(c) || excerpt.includes(c));
+				const allCharsMatch = chars.every(
+					(c) => title.includes(c) || excerpt.includes(c),
+				);
 				if (allCharsMatch) score += 15;
 			}
 
@@ -166,7 +168,13 @@ export default function SearchDialog() {
 						className="text-lt-ghost hover:text-lt-ink transition-colors shrink-0"
 						type="button"
 					>
-						<svg className="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+						<svg
+							className="w-5 h-5"
+							viewBox="0 0 24 24"
+							fill="none"
+							stroke="currentColor"
+							strokeWidth="2"
+						>
 							<path d="M18 6 6 18M6 6l12 12" />
 						</svg>
 					</button>
@@ -176,13 +184,17 @@ export default function SearchDialog() {
 				<div className="max-h-[420px] overflow-y-auto">
 					{!indexReady && (
 						<div className="px-6 py-12 text-center">
-							<p className="font-cn text-[14px] text-lt-muted">加载搜索索引...</p>
+							<p className="font-cn text-[14px] text-lt-muted">
+								加载搜索索引...
+							</p>
 						</div>
 					)}
 
 					{indexReady && query && results.length === 0 && !loading && (
 						<div className="px-6 py-12 text-center">
-							<p className="font-cn text-[14px] text-lt-muted">未找到相关文章</p>
+							<p className="font-cn text-[14px] text-lt-muted">
+								未找到相关文章
+							</p>
 						</div>
 					)}
 
@@ -224,7 +236,9 @@ export default function SearchDialog() {
 				{/* Footer */}
 				<div className="px-6 py-3 border-t border-lt-border/20 flex justify-between items-center">
 					<span className="font-mono text-[9px] text-lt-ghost uppercase tracking-widest">
-						{results.length > 0 ? `${results.length} 条结果` : `${index.length} 篇文章已索引`}
+						{results.length > 0
+							? `${results.length} 条结果`
+							: `${index.length} 篇文章已索引`}
 					</span>
 					<div className="flex items-center gap-2">
 						<kbd className="font-mono text-[9px] text-lt-ghost bg-lt-surface px-1.5 py-0.5 border border-lt-border/30">

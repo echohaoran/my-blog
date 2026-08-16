@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
+import { siteConfig } from "../../config";
 import I18nKey from "../../i18n/i18nKey";
 import { i18n } from "../../i18n/translation";
-import { siteConfig } from "../../config";
 
 const PREVIEW_LINES = 120;
 
@@ -158,7 +158,8 @@ export default function SubscribePage() {
 
 			<div className="mt-4 md:mt-5 text-[9px] md:text-[10px] font-mono text-lt-ghost leading-relaxed tracking-wide px-1">
 				<p>
-					Copy the URL into your RSS reader. Supports Follow, Feedly, Inoreader, and more.
+					Copy the URL into your RSS reader. Supports Follow, Feedly, Inoreader,
+					and more.
 				</p>
 			</div>
 

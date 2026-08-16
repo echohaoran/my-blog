@@ -1,7 +1,9 @@
 import type { APIRoute } from "astro";
 
 export const GET: APIRoute = (context) => {
-	const siteUrl = (context.site?.toString() || "https://lonetrail.vercel.app").replace(/\/$/, "");
+	const siteUrl = (
+		context.site?.toString() || "https://lonetrail.vercel.app"
+	).replace(/\/$/, "");
 	const robotsTxt = `
 User-agent: *
 Disallow: /favicon/

@@ -4,7 +4,7 @@ import { makeUrl } from "@utils/url-utils";
 import type { APIContext } from "astro";
 import MarkdownIt from "markdown-it";
 import sanitizeHtml from "sanitize-html";
-import { siteYaml, siteConfig } from "@/config";
+import { siteConfig, siteYaml } from "@/config";
 
 const parser = new MarkdownIt();
 function stripInvalidXmlChars(str: string): string {

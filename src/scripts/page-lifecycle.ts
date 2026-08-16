@@ -62,7 +62,7 @@ export class PageLifecycle {
 		} else {
 			document.body.classList.remove("is-home");
 		}
-		}
+	}
 	public static syncTheme() {
 		const storedTheme = localStorage.getItem("theme") || "auto";
 		const isDark =
@@ -91,7 +91,7 @@ export class PageLifecycle {
 				const url = new URL(href, window.location.origin);
 				icon.src =
 					url.hostname !== window.location.hostname &&
-					!siteYaml.trusted_domains.some(d => url.hostname.includes(d))
+					!siteYaml.trusted_domains.some((d) => url.hostname.includes(d))
 						? `https://www.google.com/s2/favicons?domain=${url.hostname}&sz=32`
 						: "/images/14.svg";
 				icon.onerror = () => icon.remove();

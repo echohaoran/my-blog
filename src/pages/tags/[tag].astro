@@ -1,6 +1,6 @@
 ---
-import Layout from "../../layouts/Layout.astro";
 import { tags } from "../../data/taxonomies";
+import Layout from "../../layouts/Layout.astro";
 
 export async function getStaticPaths() {
 	return tags.map((tag) => ({

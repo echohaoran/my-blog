@@ -1,7 +1,8 @@
 import type { AstroIntegration } from "@swup/astro";
 declare global {
 	interface Window {
-		swup: AstroIntegration;rainEngine: {
+		swup: AstroIntegration;
+		rainEngine: {
 			start: () => void;
 			stop: (withRipples?: boolean) => void;
 			freeze: () => void;

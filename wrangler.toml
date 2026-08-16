@@ -1,0 +1,10 @@
+# Cloudflare R2 configuration for the blog's image bucket.
+# Public delivery is configured separately through the R2 custom domain:
+# https://images.echohaoran.top
+
+name = "my-blog-images"
+compatibility_date = "2026-08-16"
+
+[[r2_buckets]]
+binding = "IMAGES"
+bucket_name = "bucket"

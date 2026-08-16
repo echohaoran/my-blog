@@ -1,20 +1,28 @@
 ---
 import { getCollection } from "astro:content";
-import Button from "../ui/Button";
+import { siteYaml } from "../../config";
 import I18nKey from "../../i18n/i18nKey";
 import { i18n } from "../../i18n/translation";
-import { siteYaml } from "../../config";
+import Button from "../ui/Button";
 
 interface Props {
 	tags?: string[];
 	category?: string | null;
 }
 
+type SeriesEntry = {
+	id: string;
+	data: {
+		title: string;
+		filter?: { tag?: string; category?: string };
+	};
+};
+
 const { tags = [], category = null } = Astro.props;
 
 if (!siteYaml.features.series) return null;
 
-const allSeries = await getCollection("seri");
+const allSeries = (await getCollection("seri")) as SeriesEntry[];
 
 const matchedSeries = allSeries.find((seri) => {
 	const { filter } = seri.data;

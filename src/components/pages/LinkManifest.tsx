@@ -1,7 +1,7 @@
 import { profileConfig, siteConfig } from "../../config";
-import Button from "../ui/Button";
 import I18nKey from "../../i18n/i18nKey";
 import { i18n } from "../../i18n/translation";
+import Button from "../ui/Button";
 
 export const LinkManifest = () => {
 	const siteInfo = {

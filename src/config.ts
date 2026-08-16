@@ -1,5 +1,7 @@
 // Lonetrail — site config loaded from YAML
 // Edit src/site.yml to customize your site.
+
+import yaml from "./site.yml";
 import type {
 	ExpressiveCodeConfig,
 	LicenseConfig,
@@ -7,8 +9,6 @@ import type {
 	ProfileConfig,
 	SiteConfig,
 } from "./types/config";
-import { LinkPreset } from "./types/config";
-import yaml from "./site.yml";
 
 const cfg = yaml as {
 	site: {
@@ -61,6 +61,7 @@ const cfg = yaml as {
 		category_id: string;
 		mapping: string;
 		theme: string;
+		lang?: string;
 	};
 	copyright: {
 		text: string;
@@ -73,7 +74,8 @@ const cfg = yaml as {
 export const siteConfig: SiteConfig = {
 	title: cfg.site.title,
 	subtitle: cfg.site.subtitle,
-	lang: cfg.site.lang,
+	url: cfg.site.url,
+	lang: cfg.site.lang as SiteConfig["lang"],
 	banner: {
 		enable: true,
 		src: cfg.site.banner,

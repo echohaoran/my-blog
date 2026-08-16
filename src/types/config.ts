@@ -2,16 +2,8 @@ import type { AUTO_MODE, DARK_MODE, LIGHT_MODE } from "@constants/constants";
 export type SiteConfig = {
 	title: string;
 	subtitle: string;
-	lang:
-		| "en"
-		| "zh_CN"
-		| "ja"
-		| "ko"
-		| "es"
-		| "th"
-		| "vi"
-		| "tr"
-		| "id";
+	url: string;
+	lang: "en" | "zh_CN" | "ja" | "ko" | "es" | "th" | "vi" | "tr" | "id";
 	banner: {
 		enable: boolean;
 		src: string;

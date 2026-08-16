@@ -10,19 +10,99 @@ export const tags: TaxonomyItem[] = [
     "count": 36
   },
   {
+    "name": "News",
+    "count": 12
+  },
+  {
     "name": "Dify",
     "count": 9
   },
   {
-    "name": "News",
+    "name": "AI",
+    "count": 5
+  },
+  {
+    "name": "大模型",
     "count": 4
   },
   {
-    "name": "完成任务",
+    "name": "港股",
+    "count": 3
+  },
+  {
+    "name": "Anthropic",
+    "count": 3
+  },
+  {
+    "name": "DeepSeek",
+    "count": 3
+  },
+  {
+    "name": "OpenAI",
+    "count": 3
+  },
+  {
+    "name": "端侧AI",
+    "count": 2
+  },
+  {
+    "name": "开源",
+    "count": 2
+  },
+  {
+    "name": "融资",
+    "count": 2
+  },
+  {
+    "name": "算力",
+    "count": 2
+  },
+  {
+    "name": "医疗AI",
+    "count": 2
+  },
+  {
+    "name": "智能体",
+    "count": 2
+  },
+  {
+    "name": "AI基础设施",
+    "count": 2
+  },
+  {
+    "name": "AI科学",
+    "count": 2
+  },
+  {
+    "name": "Meta",
+    "count": 2
+  },
+  {
+    "name": "MiniMax",
+    "count": 2
+  },
+  {
+    "name": "WAIC",
+    "count": 2
+  },
+  {
+    "name": "阿里",
     "count": 1
   },
   {
-    "name": "实战教程",
+    "name": "版权",
+    "count": 1
+  },
+  {
+    "name": "代码安全",
+    "count": 1
+  },
+  {
+    "name": "调试与测试",
+    "count": 1
+  },
+  {
+    "name": "豆包",
     "count": 1
   },
   {
@@ -30,15 +110,19 @@ export const tags: TaxonomyItem[] = [
     "count": 1
   },
   {
-    "name": "应用发布",
-    "count": 1
-  },
-  {
-    "name": "快速入门",
-    "count": 1
-  },
-  {
     "name": "构建应用",
+    "count": 1
+  },
+  {
+    "name": "估值",
+    "count": 1
+  },
+  {
+    "name": "国产替代",
+    "count": 1
+  },
+  {
+    "name": "国产AI",
     "count": 1
   },
   {
@@ -46,7 +130,7 @@ export const tags: TaxonomyItem[] = [
     "count": 1
   },
   {
-    "name": "知识库管理",
+    "name": "阶跃星辰",
     "count": 1
   },
   {
@@ -54,7 +138,223 @@ export const tags: TaxonomyItem[] = [
     "count": 1
   },
   {
-    "name": "调试与测试",
+    "name": "科技",
+    "count": 1
+  },
+  {
+    "name": "快速入门",
+    "count": 1
+  },
+  {
+    "name": "梁文锋",
+    "count": 1
+  },
+  {
+    "name": "蚂蚁集团",
+    "count": 1
+  },
+  {
+    "name": "面壁智能",
+    "count": 1
+  },
+  {
+    "name": "内存芯片",
+    "count": 1
+  },
+  {
+    "name": "拟人化",
+    "count": 1
+  },
+  {
+    "name": "千问",
+    "count": 1
+  },
+  {
+    "name": "三星",
+    "count": 1
+  },
+  {
+    "name": "商汤",
+    "count": 1
+  },
+  {
+    "name": "实战教程",
+    "count": 1
+  },
+  {
+    "name": "手机",
+    "count": 1
+  },
+  {
+    "name": "手术机器人",
+    "count": 1
+  },
+  {
+    "name": "通义千问",
+    "count": 1
+  },
+  {
+    "name": "完成任务",
+    "count": 1
+  },
+  {
+    "name": "弦论",
+    "count": 1
+  },
+  {
+    "name": "心理健康",
+    "count": 1
+  },
+  {
+    "name": "芯片",
+    "count": 1
+  },
+  {
+    "name": "银河计划",
+    "count": 1
+  },
+  {
+    "name": "隐私",
+    "count": 1
+  },
+  {
+    "name": "应用发布",
+    "count": 1
+  },
+  {
+    "name": "英伟达",
+    "count": 1
+  },
+  {
+    "name": "源码泄露",
+    "count": 1
+  },
+  {
+    "name": "支付宝",
+    "count": 1
+  },
+  {
+    "name": "知识库管理",
+    "count": 1
+  },
+  {
+    "name": "智算",
+    "count": 1
+  },
+  {
+    "name": "Agent",
+    "count": 1
+  },
+  {
+    "name": "AI编程",
+    "count": 1
+  },
+  {
+    "name": "AI定价",
+    "count": 1
+  },
+  {
+    "name": "AI监管",
+    "count": 1
+  },
+  {
+    "name": "AI模型",
+    "count": 1
+  },
+  {
+    "name": "AI骗局",
+    "count": 1
+  },
+  {
+    "name": "AI融资",
+    "count": 1
+  },
+  {
+    "name": "AI手机",
+    "count": 1
+  },
+  {
+    "name": "AI首富",
+    "count": 1
+  },
+  {
+    "name": "AI芯片",
+    "count": 1
+  },
+  {
+    "name": "AI眼镜",
+    "count": 1
+  },
+  {
+    "name": "AI音乐",
+    "count": 1
+  },
+  {
+    "name": "AMD",
+    "count": 1
+  },
+  {
+    "name": "Apple Intelligence",
+    "count": 1
+  },
+  {
+    "name": "Basalt Labs",
+    "count": 1
+  },
+  {
+    "name": "ChatGPT",
+    "count": 1
+  },
+  {
+    "name": "Claude",
+    "count": 1
+  },
+  {
+    "name": "DRAM",
+    "count": 1
+  },
+  {
+    "name": "Grok",
+    "count": 1
+  },
+  {
+    "name": "IPO",
+    "count": 1
+  },
+  {
+    "name": "K3",
+    "count": 1
+  },
+  {
+    "name": "Kimi",
+    "count": 1
+  },
+  {
+    "name": "MiniCPM",
+    "count": 1
+  },
+  {
+    "name": "Monolith",
+    "count": 1
+  },
+  {
+    "name": "Ray-Ban",
+    "count": 1
+  },
+  {
+    "name": "Step AOS",
+    "count": 1
+  },
+  {
+    "name": "Suno",
+    "count": 1
+  },
+  {
+    "name": "V4",
+    "count": 1
+  },
+  {
+    "name": "xAI",
     "count": 1
   }
 ];
@@ -62,7 +362,7 @@ export const tags: TaxonomyItem[] = [
 export const categories: TaxonomyItem[] = [
   {
     "name": "资讯",
-    "count": 265
+    "count": 398
   },
   {
     "name": "Linux命令系列",
@@ -73,6 +373,10 @@ export const categories: TaxonomyItem[] = [
     "count": 14
   },
   {
+    "name": "阿里CoPaw",
+    "count": 10
+  },
+  {
     "name": "AI核心基础",
     "count": 10
   },
@@ -81,23 +385,19 @@ export const categories: TaxonomyItem[] = [
     "count": 10
   },
   {
-    "name": "阿里CoPaw",
-    "count": 10
+    "name": "系统管理",
+    "count": 9
   },
   {
     "name": "Dify平台",
     "count": 9
   },
   {
-    "name": "系统管理",
-    "count": 9
-  },
-  {
-    "name": "Windows技巧",
+    "name": "运维脚本",
     "count": 6
   },
   {
-    "name": "运维脚本",
+    "name": "Windows技巧",
     "count": 6
   },
   {
@@ -105,19 +405,7 @@ export const categories: TaxonomyItem[] = [
     "count": 5
   },
   {
-    "name": "Shell学习",
-    "count": 3
-  },
-  {
     "name": "办公协作",
-    "count": 3
-  },
-  {
-    "name": "媒体与存储",
-    "count": 3
-  },
-  {
-    "name": "学习与认证",
     "count": 3
   },
   {
@@ -125,31 +413,23 @@ export const categories: TaxonomyItem[] = [
     "count": 3
   },
   {
+    "name": "媒体与存储",
+    "count": 3
+  },
+  {
     "name": "网络与安全",
     "count": 3
   },
   {
-    "name": "AI开发工具",
-    "count": 2
+    "name": "学习与认证",
+    "count": 3
   },
   {
-    "name": "前端学习",
-    "count": 2
+    "name": "Shell学习",
+    "count": 3
   },
   {
     "name": "博客与建站",
-    "count": 2
-  },
-  {
-    "name": "容器与编排",
-    "count": 2
-  },
-  {
-    "name": "密码与管理",
-    "count": 2
-  },
-  {
-    "name": "游戏服务器",
     "count": 2
   },
   {
@@ -157,15 +437,39 @@ export const categories: TaxonomyItem[] = [
     "count": 2
   },
   {
+    "name": "密码与管理",
+    "count": 2
+  },
+  {
+    "name": "前端学习",
+    "count": 2
+  },
+  {
+    "name": "容器与编排",
+    "count": 2
+  },
+  {
+    "name": "游戏服务器",
+    "count": 2
+  },
+  {
     "name": "远程访问",
     "count": 2
+  },
+  {
+    "name": "AI开发工具",
+    "count": 2
+  },
+  {
+    "name": "选题素材",
+    "count": 1
   },
   {
     "name": "桌面与工具",
     "count": 1
   },
   {
-    "name": "选题素材",
+    "name": "AI日报",
     "count": 1
   }
 ];

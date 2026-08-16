@@ -1,8 +1,8 @@
 import { useEffect, useState } from "react";
 import { createPortal } from "react-dom";
+import { siteConfig } from "../../config";
 import Button from "../ui/Button";
 import DonateButton from "./DonateButton";
-import { siteConfig } from "../../config";
 
 const Modal = ({
 	showModal,
@@ -14,11 +14,7 @@ const Modal = ({
 	showModal ? (
 		<div className="fixed inset-0 z-[9999] flex items-center justify-center p-4 bg-black/50">
 			<div className="bg-lt-bg p-6 rounded-sm shadow-xl max-w-sm w-full space-y-4">
-				<img
-					src=""
-					alt="Donation QR Code"
-					className="w-full h-auto"
-				/>
+				<img src="" alt="Donation QR Code" className="w-full h-auto" />
 				<p className="font-cn text-[12px] text-lt-ink text-center">
 					Scan with WeChat
 				</p>

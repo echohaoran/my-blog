@@ -1,0 +1,43 @@
+# Image Hosting Configuration
+# 图片存储配置
+
+# Cloudflare R2 配置
+r2:
+  bucket_name: "bucket"
+  account_id: "4b0dd4f0b6db8fa7ee5570b49172013e"
+  custom_domain: "images.echohaoran.top"
+
+  # 目录结构
+  directories:
+    # 每日资讯插图
+    illustrations: "my-blog/illustrations-{DATE}"
+    # 文章封面
+    covers: "my-blog/cover_{DATE}_{INDEX}.png"
+    # 段落插图
+    inline: "my-blog/illus_{DATE}_{ARTICLE}_{INDEX}.png"
+    # 专题图片
+    topics: "my-blog/{TOPIC}-{INDEX}.png"
+
+# 图片引用模板
+templates:
+  # Markdown 中的引用格式
+  markdown: "![{alt}](https://images.echohaoran.top/my-blog/{path})"
+
+  # HTML 中的引用格式
+  html: '<img src="https://images.echohaoran.top/my-blog/{path}" alt="{alt}" loading="lazy">'
+
+# 图片优化设置
+optimization:
+  # 最大宽度
+  max_width: 1200
+  # 质量
+  quality: 85
+  # 格式
+  formats: ["png", "jpg", "webp"]
+
+# 缓存策略
+cache:
+  # 浏览器缓存时间（秒）
+  browser_cache: 31536000  # 1年
+  # CDN 缓存时间
+  cdn_cache: 86400  # 1天

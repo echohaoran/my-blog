@@ -15,15 +15,30 @@ const grouped: Map<string, Map<string, typeof sortedPosts>> = new Map();
 for (const post of sortedPosts) {
 	const d = post.data.published;
 	const year = d.getFullYear().toString();
-	const month = String(d.getMonth() + 1).padStart(2, '0');
+	const month = String(d.getMonth() + 1).padStart(2, "0");
 	if (!grouped.has(year)) grouped.set(year, new Map());
 	const months = grouped.get(year)!;
 	if (!months.has(month)) months.set(month, []);
 	months.get(month)!.push(post);
 }
-const years = Array.from(grouped.keys()).sort((a, b) => parseInt(b) - parseInt(a));
+const years = Array.from(grouped.keys()).sort(
+	(a, b) => Number.parseInt(b) - Number.parseInt(a),
+);
 
-const monthNames = ['一月','二月','三月','四月','五月','六月','七月','八月','九月','十月','十一月','十二月'];
+const monthNames = [
+	"一月",
+	"二月",
+	"三月",
+	"四月",
+	"五月",
+	"六月",
+	"七月",
+	"八月",
+	"九月",
+	"十月",
+	"十一月",
+	"十二月",
+];
 ---
 
 <Layout title={pageTitle} description={`${siteConfig.title} ${archiveLabel} - ${sortedPosts.length} records`}>

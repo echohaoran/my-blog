@@ -54,9 +54,7 @@ export const CopyrightCard = ({ title, published }: CopyrightCardProps) => {
 					</p>
 					<p className="font-cn text-[14px] text-lt-muted leading-relaxed max-w-2xl">
 						Licensed under{" "}
-						<span className="text-lt-ink font-bold">
-							CC BY-NC-SA 4.0
-						</span>
+						<span className="text-lt-ink font-bold">CC BY-NC-SA 4.0</span>
 					</p>
 				</div>
 			</div>

@@ -29,7 +29,8 @@ export const zh_CN: Translation = {
 	[Key.license]: "许可协议",
 	[Key.views]: "次阅读",
 	[Key.seriesIncluded]: "专题收录",
-	[Key.seriesDescription]: "该文章已被收录至本站深度研究专题。点击进入项目主页，查看完整研究序列。",
+	[Key.seriesDescription]:
+		"该文章已被收录至本站深度研究专题。点击进入项目主页，查看完整研究序列。",
 	[Key.copyTitle]: "标题",
 	[Key.copyDate]: "日期",
 	[Key.copyLicense]: "许可",
@@ -43,10 +44,14 @@ export const zh_CN: Translation = {
 	[Key.essays]: "日志",
 	[Key.links]: "友链",
 	[Key.notFound]: "无法定位",
-	[Key.notFoundDesc]: "未能定位到此地址，请检查目标对象是否存在，输入的坐标是否有拼写错误或携带了多余字符。",
+	[Key.notFoundDesc]:
+		"未能定位到此地址，请检查目标对象是否存在，输入的坐标是否有拼写错误或携带了多余字符。",
 	[Key.returnHome]: "返回首页",
 	[Key.redirectConfirm]: "安全确认",
-	[Key.redirectWarning]: "您即将离开本站前往以下地址，请确认目标链接是否安全。本站不对该外链的安全性背书。",
+	[Key.redirectWarning]:
+		"您即将离开本站前往以下地址，请确认目标链接是否安全。本站不对该外链的安全性背书。",
+	[Key.redirectBack]: "返回",
+	[Key.redirectContinue]: "继续访问",
 	[Key.loading]: "加载中...",
 	[Key.invalidParams]: "无效的链接参数",
 	[Key.subscribeDesc]: "通过 RSS 订阅本站，新文章发布时第一时间收到通知。",

@@ -2,7 +2,7 @@
 interface Props {
 	class?: string;
 }
-const className = Astro.props.class || '';
+const className = Astro.props.class || "";
 ---
 <div class={`prose prose-base !max-w-none custom-md ${className}`}>
     <slot/>

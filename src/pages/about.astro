@@ -1,8 +1,8 @@
 ---
 import { profileConfig, siteConfig } from "../config";
+import { categories as taxonomyCategories } from "../data/taxonomies";
 import Layout from "../layouts/Layout.astro";
 import { getSortedPosts } from "../utils/content-utils";
-import { categories as taxonomyCategories } from "../data/taxonomies";
 
 const allPosts = await getSortedPosts();
 const totalPosts = allPosts.length;

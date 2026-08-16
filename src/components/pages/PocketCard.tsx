@@ -1,6 +1,6 @@
 import { Icon } from "@iconify/react";
-import { StripeFooter } from "../ui/StripeFooter";
 import { siteConfig } from "../../config";
+import { StripeFooter } from "../ui/StripeFooter";
 
 interface PocketCardProps {
 	name: string;
@@ -38,8 +38,7 @@ export const PocketCard = ({
 							className="w-full h-full object-cover transition-all duration-700 block no-styling"
 						/>
 					) : (
-						<div className="w-full h-full flex items-center justify-center">
-						</div>
+						<div className="w-full h-full flex items-center justify-center" />
 					)}
 				</div>
 
@@ -56,7 +55,6 @@ export const PocketCard = ({
 						<p className="font-cn text-[14px] text-lt-ink font-black truncate">
 							{slogan}
 						</p>
-
 					</div>
 
 					<div className="flex gap-1.5 shrink-0 flex-wrap">

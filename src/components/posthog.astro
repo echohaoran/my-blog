@@ -1,5 +1,7 @@
 ---
-const { services: { posthog } } = (await import("../site.yml")).default as any;
+const {
+	services: { posthog },
+} = (await import("../site.yml")).default as any;
 const apiKey = posthog.api_key || "";
 const apiHost = posthog.api_host || "https://app.posthog.com";
 ---

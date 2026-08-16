@@ -29,7 +29,8 @@ export const en: Translation = {
 	[Key.license]: "License",
 	[Key.views]: "views",
 	[Key.seriesIncluded]: "Series Included",
-	[Key.seriesDescription]: "This article is included in a featured series. Visit the project page to explore the full collection.",
+	[Key.seriesDescription]:
+		"This article is included in a featured series. Visit the project page to explore the full collection.",
 	[Key.copyTitle]: "Title",
 	[Key.copyDate]: "Date",
 	[Key.copyLicense]: "License",
@@ -43,13 +44,18 @@ export const en: Translation = {
 	[Key.essays]: "Essay",
 	[Key.links]: "Links",
 	[Key.notFound]: "Not Found",
-	[Key.notFoundDesc]: "The requested page could not be located. Please check the URL for errors.",
+	[Key.notFoundDesc]:
+		"The requested page could not be located. Please check the URL for errors.",
 	[Key.returnHome]: "Return to Home",
 	[Key.redirectConfirm]: "Confirm Redirect",
-	[Key.redirectWarning]: "You are leaving this site. Please confirm that the destination link is safe.",
+	[Key.redirectWarning]:
+		"You are leaving this site. Please confirm that the destination link is safe.",
+	[Key.redirectBack]: "Go back",
+	[Key.redirectContinue]: "Continue",
 	[Key.loading]: "Loading...",
 	[Key.invalidParams]: "Invalid Link",
-	[Key.subscribeDesc]: "Subscribe via RSS to receive notifications when new posts are published.",
+	[Key.subscribeDesc]:
+		"Subscribe via RSS to receive notifications when new posts are published.",
 	[Key.copyToastTitle]: "Copied",
 	[Key.copyToastSub]: "Please follow the site license",
 	[Key.exchangeLinks]: "Exchange Links",

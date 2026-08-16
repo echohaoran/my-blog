@@ -1,10 +1,10 @@
 ---
 import { render } from "astro:content";
-import Markdown from "../../components/post/Markdown.astro";
 import Comments from "../../components/post/Comments.astro";
+import Markdown from "../../components/post/Markdown.astro";
+import { profileConfig, siteConfig, siteYaml } from "../../config";
 import I18nKey from "../../i18n/i18nKey";
 import { i18n } from "../../i18n/translation";
-import { profileConfig, siteConfig, siteYaml } from "../../config";
 import Layout from "../../layouts/Layout.astro";
 import { getRelatedPosts, getSortedPosts } from "../../utils/content-utils";
 
@@ -26,7 +26,8 @@ const relatedPosts = relatedNodes.map((p) => ({
 }));
 
 const currentIndex = posts.findIndex((p) => p.slug === entry.slug);
-const prevPost = currentIndex < posts.length - 1 ? posts[currentIndex + 1] : null;
+const prevPost =
+	currentIndex < posts.length - 1 ? posts[currentIndex + 1] : null;
 const nextPost = currentIndex > 0 ? posts[currentIndex - 1] : null;
 
 const pageTitle = `${entry.data.title} - ${siteConfig.title}`;

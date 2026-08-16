@@ -1,6 +1,6 @@
 ---
-import Layout from "../../layouts/Layout.astro";
 import { categories } from "../../data/taxonomies";
+import Layout from "../../layouts/Layout.astro";
 
 export async function getStaticPaths() {
 	return categories.map((cat) => ({

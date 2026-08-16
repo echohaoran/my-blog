@@ -3,9 +3,9 @@ import type { CollectionEntry } from "astro:content";
 import type { GetStaticPaths, Page } from "astro";
 import { siteConfig } from "../../config";
 import { PAGE_SIZE } from "../../constants/constants";
+import { categories } from "../../data/taxonomies";
 import Layout from "../../layouts/Layout.astro";
 import { getSortedPosts } from "../../utils/content-utils";
-import { categories } from "../../data/taxonomies";
 
 export const getStaticPaths = (async ({ paginate }) => {
 	const allBlogPosts = await getSortedPosts();
@@ -22,14 +22,18 @@ const allSortedPosts = await getSortedPosts();
 const fullPostsData = allSortedPosts.map((entry) => ({
 	title: entry.data.title,
 	slug: entry.slug,
-	date: entry.data.published.toISOString().split('T')[0],
-	dateDisplay: entry.data.published.toLocaleDateString('zh-CN', { year: 'numeric', month: '2-digit', day: '2-digit' }),
+	date: entry.data.published.toISOString().split("T")[0],
+	dateDisplay: entry.data.published.toLocaleDateString("zh-CN", {
+		year: "numeric",
+		month: "2-digit",
+		day: "2-digit",
+	}),
 	category: entry.data.category || "",
 	tags: entry.data.tags || [],
 	description: entry.data.description || "",
 }));
 
-const allCats = categories.map(c => c.name);
+const allCats = categories.map((c) => c.name);
 const totalPages = Math.ceil(page.total / PAGE_SIZE);
 ---
 

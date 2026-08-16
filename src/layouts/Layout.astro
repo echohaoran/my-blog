@@ -8,9 +8,9 @@ import "../styles/transition.css";
 import "../styles/expressive-code.css";
 import { Font } from "astro:assets";
 import { ClientRouter } from "astro:transitions";
+import { navBarConfig, profileConfig, siteConfig, siteYaml } from "@/config";
 import Header from "../components/Header.astro";
 import Footer from "../components/layout/Footer.astro";
-import { navBarConfig, profileConfig, siteConfig, siteYaml } from "@/config";
 import { defaultFavicons } from "../constants/icon";
 import { LinkPresets } from "../constants/link-presets";
 import { type Favicon, LinkPreset, type NavBarLink } from "../types/config";
@@ -75,7 +75,10 @@ let ogImage = new URL(banner || siteYaml.site.og_image, Astro.site).toString();
 const ogType = setOGTypeArticle ? "article" : "website";
 const siteName = siteConfig.title;
 const jsonLd = generateJsonLd({
-	siteUrl: (Astro.site?.toString() || "https://your-site.com").replace(/\/$/, ""),
+	siteUrl: (Astro.site?.toString() || "https://your-site.com").replace(
+		/\/$/,
+		"",
+	),
 	canonicalURL,
 	title,
 	metaDescription,
@@ -135,18 +138,19 @@ jsonLd["@graph"].push({
 	"@id": `${canonicalURL}#breadcrumb`,
 	itemListElement: breadcrumbItems,
 });
-const enableComments = siteYaml.features.comments
-    && siteYaml.giscus.repo_id
-    && siteYaml.giscus.category_id;
-const giscusConfig = enableComments ? {
-    repo: siteYaml.giscus.repo,
-    repoId: siteYaml.giscus.repo_id,
-    category: siteYaml.giscus.category,
-    categoryId: siteYaml.giscus.category_id,
-    mapping: siteYaml.giscus.mapping,
-    theme: siteYaml.giscus.theme,
-    lang: siteYaml.giscus.lang || "zh-CN",
-} : null;
+const enableComments =
+	siteYaml.features.comments &&
+	siteYaml.giscus.repo_id &&
+	siteYaml.giscus.category_id;
+const giscusConfig = {
+	repo: siteYaml.giscus.repo,
+	repoId: siteYaml.giscus.repo_id,
+	category: siteYaml.giscus.category,
+	categoryId: siteYaml.giscus.category_id,
+	mapping: siteYaml.giscus.mapping,
+	theme: siteYaml.giscus.theme,
+	lang: siteYaml.giscus.lang || "zh-CN",
+};
 ---
 
 <!DOCTYPE html>
@@ -208,7 +212,7 @@ const giscusConfig = enableComments ? {
 		<!-- Cursor Follower -->
 		<div id="cursor-follower" class="fixed pointer-events-none z-[9999] w-[300px] h-[300px] rounded-full opacity-0 transition-opacity duration-500" style="background: radial-gradient(circle, var(--cursor-1) 0%, var(--cursor-2) 40%, transparent 70%); filter: blur(60px); transform: translate(-50%, -50%);"></div>
 
-			<Header links={links} siteTitle={siteConfig.title} avatar={profileConfig.avatar} />
+			<Header links={links} siteTitle={siteConfig.title} avatar={profileConfig.avatar ?? ""} />
 
 			<main class="flex-grow pt-16">
 				<slot />
