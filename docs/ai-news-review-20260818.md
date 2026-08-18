@@ -39,7 +39,18 @@ R2 上传完成。14 张图片全部上传到 `my-blog/` 路径下。公网 URL 
 
 ## 微信
 
-微信草稿操作已执行。两篇草稿已通过远端服务器创建并回读验证。详见下方回读结果。
+微信草稿操作已通过远端服务器执行。两篇草稿已创建并回读验证。
+
+### 草稿回读结果
+
+| 草稿 | media_id | 标题 | 作者 | 原文链接 | 封面 media_id |
+|---|---|---|---|---|---|
+| 国内 | `6wyONKSWCvmdw_lDP7OQEU70GC56zzS73f0yCPu9TmYpGLeQSX4fo4ZMKh8s0O3u` | 中国开源AI八周五连发，硅谷切换底座 | echohaoran | https://blog.echohaoran.top/posts/china-ai-models-five-releases-silicon-valley-switch/ | `6wyONKSWCvmdw_lDP7OQEQWRZTcgyGCLwA7sSFUng288Sr_fQZkhEiOsATjPV749` |
+| 国际 | `6wyONKSWCvmdw_lDP7OQEdsVyzW4SFQY64G-boiZDNrviPn-qSSQViNaJMdWbh1z` | OpenAI GPT-5.6 Sol Ultrafast模式，Cerebras驱动750 tokens/秒 | echohaoran | https://blog.echohaoran.top/posts/openai-gpt56-sol-ultrafast-cerebras/ | `6wyONKSWCvmdw_lDP7OQEWlUTrcpJyxjlPZijpeYBZs71cASLT_v3PfBHRSb7aOi` |
+
+- 素材上传：12 张图片已上传到微信永久素材库（2 张封面 + 10 张正文插图）
+- 回读验证：标题、作者、原文链接、封面 media_id 均已确认
+- 草稿状态：已进入草稿箱，未发布
 
 ## Git
 
