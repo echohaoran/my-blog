@@ -38,15 +38,14 @@ if [ -z "$R2_ACCOUNT_ID" ]; then
     echo "错误: 未设置 R2_ACCOUNT_ID"
     exit 1
 fi
-if [ -z "${AWS_ACCESS_KEY_ID:-}" ] || [ -z "${AWS_SECRET_ACCESS_KEY:-}" ]; then
-    echo "错误: 请设置 AWS_ACCESS_KEY_ID 和 AWS_SECRET_ACCESS_KEY（R2 API Token）"
-    exit 1
-fi
-
 # 优先使用 AWS CLI（S3 兼容接口）；未安装时回退到 Wrangler。
 echo "上传: $LOCAL_PATH → $REMOTE_PATH"
 CONTENT_TYPE="$(file --brief --mime-type "$LOCAL_PATH")"
 if command -v aws >/dev/null 2>&1; then
+    if [ -z "${AWS_ACCESS_KEY_ID:-}" ] || [ -z "${AWS_SECRET_ACCESS_KEY:-}" ]; then
+        echo "错误: 检测到 aws，但未设置 AWS_ACCESS_KEY_ID 和 AWS_SECRET_ACCESS_KEY"
+        exit 1
+    fi
     aws s3 cp "$LOCAL_PATH" "s3://$R2_BUCKET/$REMOTE_PATH" \
         --endpoint-url "$R2_ENDPOINT" \
         --content-type "$CONTENT_TYPE"
@@ -69,4 +68,5 @@ fi
 
 # 输出 URL
 echo "✅ 上传成功!"
-echo "📎 URL: https://$CUSTOM_DOMAIN/$REMOTE_PATH"
+PUBLIC_BASE_URL="${R2_PUBLIC_BASE_URL:-https://$CUSTOM_DOMAIN/$R2_BUCKET}"
+echo "📎 URL: $PUBLIC_BASE_URL/$REMOTE_PATH"
