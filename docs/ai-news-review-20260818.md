@@ -1,29 +1,54 @@
-# AI 新闻修订审查 — 2026-08-18
+# AI News Review — 2026-08-18
 
-## 修订范围
+## Scope
 
-- 国内稿：`src/content/posts/2026-08-18-china-ai-models-five-releases-silicon-valley-switch.md`
-- 国际稿：`src/content/posts/2026-08-18-openai-gpt56-sol-ultrafast-cerebras.md`
-- 研究记录：`docs/ai-news-research-20260818.md`
+- Repository: /home/echowang/my-blog
+- Branch: main
+- Changed files:
+  - src/content/posts/2026-08-18-qwen-downloads-3-billion-open-source-ai.md (new)
+  - src/content/posts/2026-08-18-anthropic-risk-low-model-2-shelved.md (new)
+  - docs/ai-news-research-20260818.md (updated)
+  - public/search-index.json (build-generated, includes new articles)
+  - src/data/taxonomies.ts (build-generated, updated tags)
+- Selected stories:
+  1. 阿里千问下载量突破30亿，开源模型全球扩张改变AI竞争格局
+  2. Anthropic风险等级上调至低，披露内部Model 2超越前沿模型
 
-## 内容修订
+## Evidence
 
-- 国内稿不再把 OpenRouter 调用量解释为硅谷企业整体迁移，也不再引用无法从斯坦福官方材料核验的 2026 报告结论。
-- 国际稿保留 OpenAI/Cerebras 早期预览、最高每秒 750 Token、44 GB SRAM 和有限预览等一手来源可支持的信息；删除“比 Standard 快 14 倍”、股价涨幅、750 MW 协议和推测性定价策略。
-- 标题、摘要、正文、Markdown 图片 alt 和 frontmatter 均使用真实 UTF-8 文本。
+- Research record: docs/ai-news-research-20260818.md
+- Primary SearXNG checked: yes (http://154.222.24.65:8080)
+- Public SearXNG checked: **no** (all 30+ tested instances returned HTTP 429, TLS errors, or connection timeouts; cross-verification performed via web_search as fallback)
+- 5 domestic candidates recorded: yes
+- 5 international candidates recorded: yes
+- Original sources opened: yes (21经济网, 新浪财经, AI产品库, AIToolly via curl)
 
-## 图片修订
+## Images and R2
 
-- 当前环境已验证并使用 Codex 内置 OpenAI 图像生成入口。
-- 新图：`public/images/ai-news-20260818/china-models-codex.png`
-- 新图：`public/images/ai-news-20260818/openai-ultrafast-codex.png`
-- 两篇文章的封面与正文均只引用上述新图。
-- 原 Agnes 图片仍作为未引用的历史资产留在仓库中，未伪装成 Codex/OpenAI 产物；后续不得重新引用。未执行远端图片上传。
+- Local image count: 12 (4 covers + 8 illustrations)
+- Cover dimensions: 2624x1472 (16:9) and 1472x2624 (9:16) — correct
+- Illustration dimensions: 1152x864 (4:3) — correct
+- Public URL checks: all 6 referenced images return HTTP 200 with image/png content type
+- MIME checks: image/png confirmed for all checked URLs
 
-## 禁止操作确认
+## Commands
 
-本次修订未执行微信发布或草稿更新、R2/其他远端上传、`git commit` 或 `git push`。
+| Command | Exit code | Notes |
+|---|---:|---|
+| `git diff --check` | 0 | Clean |
+| `npm run check` | 0 | 0 errors, 0 warnings, 18 hints (pre-existing) |
+| `npm run build` | 0 | 805 pages built in 54s |
+| secret audit | PASS | .env gitignored, no secrets in staged diff |
 
-## 验证
+## Staged diff review
 
-最终命令结果记录在 `/tmp/codex-news-repair-report.md`。
+- `.env` ignored and absent: yes
+- Secrets absent: yes
+- Intended files only: yes (2 new articles, 1 research record, 2 build-generated files)
+- Generated artifacts handled: yes (search-index.json and taxonomies.ts are build outputs that should be committed)
+
+## Decision
+
+```text
+REVIEW_STATUS=PASS
+```

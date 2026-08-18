@@ -18,11 +18,19 @@ export const tags: TaxonomyItem[] = [
     "count": 9
   },
   {
+    "name": "大模型",
+    "count": 5
+  },
+  {
     "name": "AI",
     "count": 5
   },
   {
-    "name": "大模型",
+    "name": "Anthropic",
+    "count": 4
+  },
+  {
+    "name": "OpenAI",
     "count": 4
   },
   {
@@ -30,7 +38,7 @@ export const tags: TaxonomyItem[] = [
     "count": 3
   },
   {
-    "name": "Anthropic",
+    "name": "开源模型",
     "count": 3
   },
   {
@@ -38,8 +46,8 @@ export const tags: TaxonomyItem[] = [
     "count": 3
   },
   {
-    "name": "OpenAI",
-    "count": 3
+    "name": "阿里",
+    "count": 2
   },
   {
     "name": "端侧AI",
@@ -47,6 +55,10 @@ export const tags: TaxonomyItem[] = [
   },
   {
     "name": "开源",
+    "count": 2
+  },
+  {
+    "name": "千问",
     "count": 2
   },
   {
@@ -70,6 +82,14 @@ export const tags: TaxonomyItem[] = [
     "count": 2
   },
   {
+    "name": "AI监管",
+    "count": 2
+  },
+  {
+    "name": "AI竞争",
+    "count": 2
+  },
+  {
     "name": "AI科学",
     "count": 2
   },
@@ -86,7 +106,7 @@ export const tags: TaxonomyItem[] = [
     "count": 2
   },
   {
-    "name": "阿里",
+    "name": "阿里巴巴",
     "count": 1
   },
   {
@@ -103,6 +123,10 @@ export const tags: TaxonomyItem[] = [
   },
   {
     "name": "豆包",
+    "count": 1
+  },
+  {
+    "name": "风险报告",
     "count": 1
   },
   {
@@ -154,6 +178,10 @@ export const tags: TaxonomyItem[] = [
     "count": 1
   },
   {
+    "name": "美国选举",
+    "count": 1
+  },
+  {
     "name": "面壁智能",
     "count": 1
   },
@@ -166,7 +194,7 @@ export const tags: TaxonomyItem[] = [
     "count": 1
   },
   {
-    "name": "千问",
+    "name": "人工智能",
     "count": 1
   },
   {
@@ -191,6 +219,10 @@ export const tags: TaxonomyItem[] = [
   },
   {
     "name": "通义千问",
+    "count": 1
+  },
+  {
+    "name": "推理速度",
     "count": 1
   },
   {
@@ -230,6 +262,10 @@ export const tags: TaxonomyItem[] = [
     "count": 1
   },
   {
+    "name": "政策",
+    "count": 1
+  },
+  {
     "name": "支付宝",
     "count": 1
   },
@@ -246,15 +282,15 @@ export const tags: TaxonomyItem[] = [
     "count": 1
   },
   {
+    "name": "AI安全",
+    "count": 1
+  },
+  {
     "name": "AI编程",
     "count": 1
   },
   {
     "name": "AI定价",
-    "count": 1
-  },
-  {
-    "name": "AI监管",
     "count": 1
   },
   {
@@ -267,6 +303,10 @@ export const tags: TaxonomyItem[] = [
   },
   {
     "name": "AI融资",
+    "count": 1
+  },
+  {
+    "name": "AI生态",
     "count": 1
   },
   {
@@ -302,6 +342,10 @@ export const tags: TaxonomyItem[] = [
     "count": 1
   },
   {
+    "name": "Cerebras",
+    "count": 1
+  },
+  {
     "name": "ChatGPT",
     "count": 1
   },
@@ -311,6 +355,10 @@ export const tags: TaxonomyItem[] = [
   },
   {
     "name": "DRAM",
+    "count": 1
+  },
+  {
+    "name": "GPT-5.6",
     "count": 1
   },
   {
@@ -334,7 +382,19 @@ export const tags: TaxonomyItem[] = [
     "count": 1
   },
   {
+    "name": "Model 2",
+    "count": 1
+  },
+  {
     "name": "Monolith",
+    "count": 1
+  },
+  {
+    "name": "OpenRouter",
+    "count": 1
+  },
+  {
+    "name": "Qwen",
     "count": 1
   },
   {
@@ -362,7 +422,7 @@ export const tags: TaxonomyItem[] = [
 export const categories: TaxonomyItem[] = [
   {
     "name": "资讯",
-    "count": 398
+    "count": 404
   },
   {
     "name": "Linux命令系列",

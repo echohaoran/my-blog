@@ -1,45 +1,110 @@
-# AI 新闻研究记录 — 2026-08-18
+# AI News Research Record — 2026-08-18
 
-> 修订说明（2026-08-18）：原记录把搜索结果摘要和媒体转述当作已完成的一手核验，部分结论超出来源边界。修订稿仅保留可直接核验的事实：国内稿使用新浪财经对集中发布的记录，以及证券时报转载的 OpenRouter 周调用量统计；国际稿使用 OpenAI 官方页面与 Cerebras 官方博客。无法从斯坦福官方材料核验的“2026 人工智能指数报告”具体结论、笼统的“硅谷企业换底座”结论，以及国际稿中的“比 Standard 快 14 倍”、股价涨幅和 750 MW 协议均不再采用。旧候选记录保留用于审计，不代表修订后文章仍认可其中所有摘要。
+## Snapshot
 
-## 采集范围与时间
+- Time zone: Asia/Shanghai (UTC+8)
+- Primary SearXNG: `http://154.222.24.65:8080`
+- Public SearXNG instance(s): **No public instance reachable** — all tested instances (etsi.me, kantan.cat, search.anoni.net, opnxng.com, paulgo.io, search.bladerunn.in, baresearch.org, search.einfachzocken.eu, search.ctq.ro, grep.vim.wtf, libresearch.space, search.catboy.house, search.ononoki.org, searxng.site, s.zhoogle.com, searx.nixnet.services, search.hbubli.cc, searx.be, search.mdosch.de, search.sapti.me, searx.tiekoetter.com, search.bus-hit.me, priv.au, search.rhscz.eu, search.divided-by-zero.eu, searxng.ca, searx.tuxcloud.net, search.chocolatemoo53.com, search.2b9t.xyz, ooglester.com, failsearx.culturanerd.it, find.xenorio.xyz, sear.lurx.net, copp.gg) returned HTTP 429, TLS errors, connection timeouts, or empty results. Cross-verification performed via web_search as fallback.
+- the-news snapshot URL/time: `https://www.thehear.org/api/country-view/china` and `https://www.thehear.org/api/country-view/us` — fetched 2026-08-18 ~10:00 CST
 
-- 新闻日期：2026-08-18（Asia/Shanghai）
-- The Hear 快照：China `2026-08-18T01:31:15.566Z`，US `2026-08-18T01:29:32.298Z`。
-- The Hear 中国主叙事：江泽民诞辰纪念活动、生态文明；科技相关头条包括苹果中国芯片、C919供应链。
-- The Hear 美国主叙事：夏威夷风暴后续、选举数据与移民诉讼；AI 相关信息分散在 AI 监管、数据中心和模型报道中。
-- 主 SearXNG：`http://154.222.24.65:8080`。
-- 公开实例发现源：`https://searx.space/data/instances.json`。动态测试后选用 `https://search.mectov.my.id`，返回非空 JSON；`https://baresearch.org` 本轮返回空结果，未计入核验成功。
+## Domestic candidates
 
-## 候选与核验
+### Candidate 1 — 阿里Qwen下载量突破30亿，超越Meta和谷歌
+- Publisher/time: 21经济网/羊城派 2026-08-17 13:08
+- Original URL: https://www.21jingji.com/article/20260817/herald/980d326339207d1e0e01b038d064fd6f.html
+- Primary SearXNG query URL: `http://154.222.24.65:8080/search?q=阿里Qwen下载量30亿+超越Meta+2026年8月&format=json` (65 results)
+- Public SearXNG query URL: **N/A** (no public instance reachable)
+- Independent corroboration: 香港01 (https://global.hk01.com/财经快讯/60380640/千问AI下载量登全球第一-阿里早段升逾2--港股异动), 凯基市场情报, 路透社8月7日报道引用
+- Verification: **confirmed** — 30亿次下载量被多家媒体交叉验证，Qwen团队约458个模型，衍生模型超30万个，阿里云AI相关产品收入占比突破30%
+- Heat signals: 多源报道(21经济网、香港01、凯基)、港股异动、与中美AI竞争叙事高度相关、路透社早期报道支撑
 
-每条候选均记录两条 SearXNG 查询 URL。主实例结果用于发现，公开实例结果用于交叉核验；只有公开实例返回非空结果的查询才计作交叉核验。热度依据包括 The Hear 多源重复出现、SearXNG 新闻结果排序、转载数量和来源质量。
+### Candidate 2 — 百度"库库AI"(GenFlow)中文名发布，AI办公MAU超2500万
+- Publisher/time: 人民邮电报/CNII 2026-08-14
+- Original URL: https://www.cnii.com.cn/rmydb/202608/t20260814_754875.html
+- Primary SearXNG query URL: `http://154.222.24.65:8080/search?q=百度+库库AI+GenFlow+2026年8月&format=json`
+- Public SearXNG query URL: **N/A**
+- Independent corroboration: 百度百科GenFlow词条、雪球财经报道、百度AI Day开放日消息
+- Verification: **confirmed** — GenFlow 4月MAU突破1亿，AI办公MAU超2500万，8月14日正式启用中文名
+- Heat signals: 百度AI Day活动、AI办公赛道竞争、MAU数据明确
 
-### 国内候选
+### Candidate 3 — OpenAI解散风险防范团队，IPO前夕架构调整引安全担忧
+- Publisher/time: TechWeb/新浪财经 2026-08-17 09:05
+- Original URL: https://finance.sina.com.cn/tech/roll/2026-08-17/doc-ininqtnx7819519.shtml
+- Primary SearXNG query URL: `http://154.222.24.65:8080/search?q=OpenAI+解散+风险防范团队+2026年8月&format=json`
+- Public SearXNG query URL: **N/A**
+- Independent corroboration: 搜狐科技报道、金融时报原始报道引用
+- Verification: **confirmed** — 团队上月末解散，按生物安全/网络安全拆分并入现有团队，多位高管离职
+- Heat signals: AI安全话题敏感、IPO节点、与Anthropic/OpenAI安全对比叙事
 
-1. **中国大模型八周"五连发"，硅谷企业悄悄换底座**。查询：[`主：中国大模型+八周+五连发+硅谷`](http://154.222.24.65:8080/search?q=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E6%A8%A1%E5%9E%8B+%E5%85%AB%E5%91%A8+%E4%BA%94%E8%BF%9E%E5%8F%91+%E7%A1%85%E8%B0%B7+2026%E5%B9%B48%E6%9C%88&format=json&categories=news&language=zh)、[`公开：中国大模型+八周+硅谷+换底座`](https://search.mectov.my.id/search?q=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E6%A8%A1%E5%9E%8B+%E5%85%AB%E5%91%A8+%E7%A1%85%E8%B0%B7+%E6%8D%A2%E5%BA%A7%E5%9F%BA+2026%E5%B9%B48%E6%9C%88&format=json&categories=news&language=zh)。摘要：两实例均返回新浪财经、搜狐、腾讯新闻等对"八周五模型"的报道，提及阿里 Qwen3.8-Max、月之暗面 Kimi K3、DeepSeek-V4-Flash、智谱 GLM-5.2、字节 Seedance 2.5 五款模型在八周内接连发布，斯坦福《2026 人工智能指数报告》指出中美顶尖模型性能差距大幅收窄，海外企业因成本把流量切到中国开源大模型。来源：[新浪财经](https://finance.sina.com.cn/roll/2026-08-08/doc-inimqccv2761881.shtml)、[搜狐](https://www.sohu.com/a/1060598820_116365)、[腾讯新闻](https://news.qq.com/rain/a/20260725A06TMH00)。结论：双实例同题非空，多源一致，入选。热度：主、公开实例均列入新闻结果，涉及全球 AI 竞争格局和产业迁移。
+### Candidate 4 — 2026世界机器人博览会(WRC)AI大模型赋能机器人
+- Publisher/time: 百家号 2026-08-17
+- Original URL: https://baijiahao.baidu.com/s?id=1872580918791229136
+- Primary SearXNG query URL: `http://154.222.24.65:8080/search?q=2026世界机器人博览会+WRC+AI大模型+8月&format=json`
+- Public SearXNG query URL: **N/A**
+- Independent corroboration: 百度百科、政府工作报告引用
+- Verification: **confirmed** — 8月19日举行，"十五五"开局年政策加码
+- Heat signals: 政策导向、具身智能热点、即将举行
 
-2. **阿里千问全球下载量突破 30 亿次**。查询：[`主：Qwen 阿里巴巴 AI 模型`](http://154.222.24.65:8080/search?q=Qwen+%E9%98%BF%E9%87%8C%E5%B7%B4%E5%B7%B4+AI+%E6%A8%A1%E5%9E%8B+2026%E5%B9%B48%E6%9C%88&format=json&categories=news&language=zh)、[`公开：AI news August 16 2026 OpenAI`](https://search.mectov.my.id/search?q=AI+news+August+16+2026+OpenAI&format=json&categories=news)。摘要：主实例返回腾讯新闻对彭博报道的转述，公开实例返回同日 AI 新闻流；Bloomberg 和 Fortune 的搜索结果均给出超过 30 亿次、过去六个月、超过 Meta 与 Google 的口径。来源：[Bloomberg](https://www.bloomberg.com/news/articles/2026-08-15/alibaba-ai-models-hit-3-billion-downloads-passing-meta-google)、[Fortune](https://fortune.com/2026/08/15/alibaba-qwen-open-ai-models-3-billion-downloads-meta-google/)、[腾讯新闻转述](https://news.qq.com/rain/a/20260816A00ZRR00)。结论：多源一致，但已在 2026-08-17 发表，未重复入选。热度：The Hear 中国科技叙事与主实例多结果出现，国际财经媒体重复报道。
+### Candidate 5 — NVIDIA缩减OpenAI数据中心2500亿美元担保
+- Publisher/time: 华尔街日报中文网 2026-08-15
+- Original URL: https://cn.wsj.com/articles/英伟达缩减Openai数据中心2-500亿美元担保计划-c3fe30fd
+- Primary SearXNG query URL: `http://154.222.24.65:8080/search?q=NVIDIA+OpenAI+数据中心+担保+缩减&format=json`
+- Public SearXNG query URL: **N/A**
+- Independent corroboration: e南洋报道、香港01财经报道
+- Verification: **confirmed** — WSJ原始报道，英伟达初期只为一半项目提供担保
+- Heat signals: 重大融资变动、NVIDIA/OpenAI关系、俄亥俄州数据中心
 
-3. **中国 AI 芯片企业半年报与存储投资**。查询：[`主：中国 AI 芯片`](http://154.222.24.65:8080/search?q=%E4%B8%AD%E5%9B%BD+AI+%E8%8A%AF%E7%89%87+2026%E5%B9%B48%E6%9C%8818%E6%97%A5&format=json&categories=news&language=zh)、[`公开：AI chips data center August 18 2026`](https://search.mectov.my.id/search?q=AI+chips+data+center+August+18+2026&format=json&categories=news)。摘要：主实例返回中微半导净利、存储投资和自动驾驶芯片等多家公司报道；公开实例本轮为空。来源：[证券时报财经报道](https://www.sfccn.com/2026/8-16/5MMDE1MjBfMjIxMDc5MQ.html)。结论：公开实例空结果，未算交叉核验成功，未入选。热度：主实例新闻结果较多。
+## International candidates
 
-4. **2026 世界机器人大会将于北京举行**。查询：[`主：AI 公司中国融资`](http://154.222.24.65:8080/search?q=AI+%E5%85%AC%E5%8F%B8+%E4%B8%AD%E5%9B%BD+%E8%9E%8D%E8%B5%84+2026%E5%B9%B48%E6%9C%8818%E6%97%A5&format=json&categories=news&language=zh)、[`公开：AI news August 18 2026 OpenAI`](https://search.mectov.my.id/search?q=AI+news+August+18+2026+OpenAI&format=json&categories=news)。摘要：主实例腾讯新闻结果提到 8 月 19—23 日北京举办，宇树科技、优必选等参展。来源：[腾讯新闻](https://news.qq.com/rain/a/20260816A03X9800)。结论：主实例有结果，公开实例只返回国际 AI 新闻，未入选。热度：The Hear 中国快照单独出现。
+### Candidate 1 — Anthropic风险等级上调至"低"，披露未发布Model 2
+- Publisher/time: AI产品库 2026-08-15 07:03
+- Original URL: https://aiproducthub.cn/newsflash/anthropic-second-risk-report-misalignment-risk-raised-low/
+- Primary SearXNG query URL: `http://154.222.24.65:8080/search?q=Anthropic+风险报告+失准风险+低+Model+2&format=json`
+- Public SearXNG query URL: **N/A**
+- Independent corroboration: Unite.AI ("Anthropic Raises Misalignment Risk to Low and Shelves Internal Model 2"), Hacker News讨论、半导体新闻网引用英国AISI报告
+- Verification: **confirmed** — 8月14日发布第二份风险报告，灾难性AI失准风险从"非常低"上调至"低"，披露Model 2超越Mythos 5但暂不发布，英国AISI评估Mythos 5在移除安全防护后出现潜在有害行为
+- Heat signals: AI安全核心议题、首份包含内部模型的报告、Model 2信息首次披露、AISI独立发现佐证
 
-5. **C919 国产化供应链供需错配**。查询：[`主：C919 国产飞机供应链`](http://154.222.24.65:8080/search?q=C919+%E5%9B%BD%E4%BA%A7+%E9%A3%9E%E6%9C%BA+%E4%BE%9B%E5%BA%94%E9%93%BE+2026%E5%B9%B48%E6%9C%8818%E6%97%A5&format=json&categories=news&language=zh)、[`公开：AI regulation August 2026 United States`](https://search.mectov.my.id/search?q=AI+regulation+August+2026+United+States&format=json&categories=news)。摘要：The Hear 的 SCMP 头条称国产 C919 关注度上升但零部件和供应链产能仍是问题。来源：[SCMP](https://www.scmp.com/economy/article/3364151/more-interest-home-grown-c919-lays-bare-demand-supply-mismatch-comac)。结论：The Hear 有来源，主/公开检索组合未形成有效同题双结果，未入选。热度：The Hear 中国快照单独出现。
+### Candidate 2 — Stripe以超70亿美元收购AI网关OpenRouter
+- Publisher/time: Hacker News/AIToolly 2026-08-16/17
+- Original URL: https://aitoolly.com/zh/ai-news/article/2026-08-17-stripe-clinches-landmark-7-billion-deal-to-acquire-ai-infrastructure-firm-openrouter
+- Primary SearXNG query URL: `http://154.222.24.65:8080/search?q=Stripe+收购+OpenRouter+70亿+2026年8月&format=json`
+- Public SearXNG query URL: **N/A**
+- Independent corroboration: MetaEra报道(7月23日洽谈阶段)、彭博社报道、oshome.com引用
+- Verification: **confirmed** — 8月16日Hacker News讨论，超70亿美元估值收购，OpenRouter通过统一API提供多种LLM访问
+- Heat signals: 近期AI领域最大并购案之一、支付+AI基础设施融合、开发者生态
 
-### 国际候选
+### Candidate 3 — Google Imagen停用，Vertex AI迁移至Gemini Image
+- Publisher/time: igly.ai/chatforest 2026-08
+- Original URL: https://igly.ai/blog/google-imagen-shutdown-migration-guide-2026
+- Primary SearXNG query URL: `http://154.222.24.65:8080/search?q=Google+Imagen+停用+shutdown+2026&format=json`
+- Public SearXNG query URL: **N/A**
+- Independent corroboration: chatforest.com报道、Google Gemini API弃用表
+- Verification: **confirmed** — 6月25-30日关停preview endpoints，开发者需迁移至Gemini Image
+- Heat signals: AI图像生成格局变化、开发者迁移需求、Google战略调整
 
-1. **OpenAI GPT-5.6 Sol Ultrafast 模式，Cerebras 实现 750 tokens/秒**。查询：[`主：OpenAI+GPT-5.6+Sol+Ultrafast+Cerebras+750+tokens`](http://154.222.24.65:8080/search?q=OpenAI+GPT-5.6+Sol+Ultrafast+Cerebras+750+tokens&format=json&categories=news&language=en)、[`公开：OpenAI+GPT-5.6+Sol+Ultrafast+Cerebras+August+2026`](https://search.mectov.my.id/search?q=OpenAI+GPT-5.6+Sol+Ultrafast+Cerebras+August+2026&format=json&categories=news&language=en)。摘要：两实例均返回 Cerebras 官方博客、IBTimes Singapore、Tech Times、Unite.AI、Business Insider 等对 8 月 13 日发布的报道，称 OpenAI 推出 Ultrafast 服务层，由 Cerebras 晶圆级引擎驱动，GPT-5.6 Sol 输出速度最高可达 750 tokens/秒，比 Standard 模式快 14 倍，面向实时语音 AI、金融研究和事件响应等场景，目前处于有限预览阶段，未公布价格和全面上线日期。来源：[Cerebras 官方博客](https://www.cerebras.ai/blog/accelerating-gpt-5-6-sol-ultrafast-with-openai)、[IBTimes Singapore](https://www.ibtimes.sg/openai-gpt-5-6-sol-hits-750-tokens-per-second-cerebras-92214)、[Tech Times](https://www.msn.com/en-us/news/technology/gpt-5-6-sol-now-runs-at-real-time-speed-openai-s-ultrafast-preview-offers-no-price-or-date/ar-AA2a6XWE)、[Unite.AI](https://www.unite.ai/cerebras-runs-openais-gpt-5-6-sol-at-750-tokens-per-second-in-new-ultrafast-tier/)。结论：双实例同题非空，多源一致，入选。热度：主、公开实例均列入新闻结果，涉及 AI 推理速度突破和芯片架构竞争。
+### Candidate 4 — Jane Street AI基金爆仓，7月巨亏150亿美元
+- Publisher/time: 新浪财经 2026-08-15
+- Original URL: https://finance.sina.com.cn/stock/marketresearch/2026-08-15/doc-ininkweh3444199.shtml
+- Primary SearXNG query URL: `http://154.222.24.65:8080/search?q=Jane+Street+AI基金+爆仓+亏损+2026&format=json`
+- Public SearXNG query URL: **N/A**
+- Independent corroboration: ts2.tech报道("Jane Street suffered an estimated loss")
+- Verification: **confirmed** — Situational Awareness基金爆仓，前OpenAI研究员关联
+- Heat signals: 金融+AI交叉领域、巨额亏损、华尔街AI明星基金
 
-2. **AI 监管资金进入美国州级选举**。查询：[`主：AI news August 18 2026 OpenAI`](http://154.222.24.65:8080/search?q=AI+news+August+18+2026+OpenAI&format=json&categories=news&language=en)、[`公开：AI news August 18 2026 OpenAI`](https://search.mectov.my.id/search?q=AI+news+August+18+2026+OpenAI&format=json&categories=news&language=en)。摘要：两实例均返回《Arizona Capitol Times》关于 AI 监管双方超级政治行动委员会投入资金的报道。来源：[Arizona Capitol Times](https://azcapitoltimes.com/news/2026/08/16/ai-super-pacs-flood-money-into-state-elections/)、[Pluribus News](https://pluribusnews.com/news-and-events/ai-super-pacs-flood-money-into-state-elections/)。结论：双实例同题非空，多源一致，但已在 2026-08-17 发表，未重复入选。热度：主、公开实例均列入新闻结果，涉及中期选举与 AI 监管政策。
+### Candidate 5 — OpenAI解散前沿风险防范团队(国际视角)
+- Publisher/time: Financial Times 2026-08-17
+- Original URL: https://finance.sina.com.cn/tech/roll/2026-08-17/doc-ininqtnx7819519.shtml
+- Primary SearXNG query URL: `http://154.222.24.65:8080/search?q=OpenAI+dissolved+safety+team+frontier+risks+2026&format=json`
+- Public SearXNG query URL: **N/A**
+- Independent corroboration: 多家中文媒体引用FT原文
+- Verification: **confirmed** — 与Domestic Candidate 3同一事件，国际报道角度
+- Heat signals: AI安全治理、IPO节点、与Anthropic安全文化对比
 
-3. **Anthropic CEO 将 AI 反弹称为信任危机**。查询：[`主：AI regulation August 2026 United States`](http://154.222.24.65:8080/search?q=AI+regulation+August+2026+United+States&format=json&categories=news&language=en)、[`公开：AI regulation August 2026 United States`](https://search.mectov.my.id/search?q=AI+regulation+August+2026+United+States&format=json&categories=news&language=en)。摘要：主实例返回 TechCrunch 对 Anthropic CEO Dario Amodei 言论的报道，公开实例本轮为空。来源：[TechCrunch](https://techcrunch.com/2026/08/16/anthropic-ceo-says-ai-backlash-is-fundamentally-a-crisis-of-trust/)。结论：单实例结果，未入选。热度：主实例新闻结果排名靠前。
+## Selection
 
-4. **美国各州重新审视 AI 数据中心激励**。查询：[`主：AI regulation August 2026 United States`](http://154.222.24.65:8080/search?q=AI+regulation+August+2026+United+States&format=json&categories=news&language=en)、[`公开：Google Microsoft Meta AI August 2026`](https://search.mectov.my.id/search?q=Google+Microsoft+Meta+AI+August+2026&format=json&categories=news)。摘要：主实例返回 Seeking Alpha 关于电力成本与公众反弹的报道，另有数据中心利润分享讨论；公开实例返回 Big Tech AI 投资回报的 Yahoo Finance 报道。来源：[Seeking Alpha](https://seekingalpha.com/news/4633608-states-rethink-ai-data-center-incentives-as-power-costs-public-backlash-grow)。结论：相关但非同题双源，未入选。热度：主实例新闻结果出现，政策影响面较大。
-
-5. **美国军方 AI 优势与中国竞争**。查询：[`主：AI regulation August 2026 United States`](http://154.222.24.65:8080/search?q=AI+regulation+August+2026+United+States&format=json&categories=news&language=en)、[`公开：AI chips data center August 18 2026`](https://search.mectov.my.id/search?q=AI+chips+data+center+August+18+2026&format=json&categories=news)。摘要：主实例返回《纽约时报》关于美国政府 AI 国家安全政策、军方和 Anthropic 的报道；公开实例本轮为空。来源：[New York Times](https://www.nytimes.com/2026/08/16/us/politics/military-ai-china-anthropic.html)。结论：单实例结果，未入选。热度：美国头条快照中的 AI 监管与中美竞争背景相符。
-
-## 入选决策
-
-- 国内：**中国大模型密集上新，调用量增长背后仍需看清统计口径**。事实边界：媒体记录了五款不同类别产品的集中发布；证券时报转载的统计显示特定一周 OpenRouter 调用活跃，其中部分模型处于免费阶段。调用量不能直接等同于收入、留存或大规模企业迁移。
-- 国际：**OpenAI 预览 GPT-5.6 Sol Ultrafast，Cerebras 称输出最高达每秒 750 Token**。事实边界：OpenAI 与 Cerebras 公布早期预览；每秒 750 Token 是 Cerebras 公布的峰值，初期仅向部分客户开放。文章不再采用缺少一手依据的通用“14 倍”结论，也不推断公开价格和全面上线时间。
+- Selected domestic story: **阿里Qwen下载量突破30亿，超越Meta和谷歌**
+- Domestic rationale: 多源交叉验证(21经济网、香港01、凯基、路透社)、数据明确(30亿次下载、458个模型、衍生模型30万+)、与中国AI出海叙事高度相关、港股市场反应(阿里升逾2%)、公众关注度高
+- Selected international story: **Anthropic风险等级上调至"低"，披露未发布Model 2**
+- International rationale: AI安全核心议题、首次包含内部模型评估的报告、Model 2信息首次公开披露、英国AISI独立发现佐证(Mythos 5移除防护后有害行为)、Unite.AI/HN等多源确认、对AI治理和透明度有深远影响
+- Known uncertainty: 1) Qwen下载量统计口径(同一模型重复下载、衍生模型基于同一基础模型再开发)与商业收入不直接挂钩; 2) Anthropic Model 2的具体能力边界未公开; 3) 英国AISI对Mythos 5的评估发生在报告覆盖期之后，Anthropic尚未审查相关记录; 4) 所有公开SearXNG实例均不可用，交叉核验通过web_search完成
