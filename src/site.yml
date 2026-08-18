@@ -7,7 +7,7 @@
 site:
   title: "Echo's blog"
           # 站点标题，显示在浏览器标签页和页面头部
-  subtitle: "Echo HaoRan 的技术博客 — AI、Linux、自托管与开源教程"
+  subtitle: "汪号然的博客——AI、Linux、新闻、自托管、教程"
           # 站点副标题，显示在首页和 SEO 描述中
   url: "https://blog.echohaoran.top"
           # 站点完整 URL，用于生成 RSS、Sitemap、OG 标签等
@@ -47,9 +47,9 @@ nav:
           # 左侧为显示名称，右侧为链接路径
   - Blog: "/blog/"
   - Archive: "/archive/"
-  - series: "/seri/"
-  - links: "/links/"
-  - about: "/about/"
+  - Series: "/seri/"
+  - Links: "/links/"
+  - About: "/about/"
 
 # ---------- 功能开关 ----------
 features:

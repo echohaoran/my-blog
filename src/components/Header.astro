@@ -25,16 +25,17 @@ const { links, siteTitle, avatar } = Astro.props;
 </header>
 
 <!-- Desktop Header (right) -->
-<header class="hidden md:block fixed top-6 right-6 lg:right-12 z-50">
-	<nav class="flex items-center gap-1 rounded-full border border-neutral-200/50 bg-white/60 p-1.5 backdrop-blur-md shadow-sm dark:border-white/10 dark:bg-neutral-900/60 transition-all hover:bg-white/80 dark:hover:bg-neutral-900/80 pl-2 pr-2">
+<header id="desktop-nav-header" class="hidden md:block fixed top-6 right-6 lg:right-12 z-50 transition-transform duration-300 ease-out">
+		<nav class="flex items-center gap-1 rounded-full border border-neutral-200/50 bg-white/60 p-1.5 backdrop-blur-md shadow-sm dark:border-white/10 dark:bg-neutral-900/60 transition-all hover:bg-white/80 dark:hover:bg-neutral-900/80 pl-2 pr-2">
 		<div class="flex items-center gap-1">
-			{links.map((link) => (
-				<a
-					class="relative px-4 py-1.5 text-sm font-medium transition-colors text-neutral-500 hover:text-neutral-900 dark:text-neutral-400 dark:hover:text-white"
-					href={link.url}
-				>{link.name}</a>
-			))}
-		</div>
+				{links.map((link) => (
+					<a
+						class="relative px-4 py-1.5 text-sm font-medium transition-colors text-neutral-500 hover:text-neutral-900 dark:text-neutral-400 dark:hover:text-white"
+						href={link.url}
+					>{link.name}</a>
+				))}
+				<a class="relative px-4 py-1.5 text-sm font-medium transition-colors text-neutral-500 hover:text-neutral-900 dark:text-neutral-400 dark:hover:text-white" href="https://echohaoran.top" target="_blank" rel="noopener noreferrer">Term</a>
+			</div>
 		<div class="h-4 w-[1px] bg-neutral-200 dark:bg-white/10 mx-1"></div>
 		<div class="pl-1">
 			<button class="theme-toggle rounded-full p-2 text-neutral-500 hover:bg-neutral-100 dark:hover:bg-neutral-800 transition-colors cursor-pointer" aria-label="Toggle theme">
@@ -57,9 +58,87 @@ const { links, siteTitle, avatar } = Astro.props;
 			</button>
 		</div>
 	</nav>
-</header>
+	</header>
 
-<!-- Mobile Header -->
+	<div id="scroll-rope" class="pointer-events-none invisible fixed right-4 top-20 z-40 opacity-0 transition-opacity duration-300 md:block" aria-hidden="true">
+		<svg class="h-16 w-20 overflow-visible" viewBox="0 0 1365 1024" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="返回顶部箭头">
+			<path id="scroll-rope-knot" d="M97.52381 975.238095L704.707048 390.095238 1267.809524 975.238095c-241.468952-167.253333-433.980952-250.928762-577.536-250.928762C546.718476 724.309333 349.135238 807.936 97.52381 975.238095z" fill="#00A0B8" class="pointer-events-auto cursor-grab active:cursor-grabbing" />
+			<path d="M683.154286 284.281905a70.070857 70.070857 0 0 0-57.051429 19.846095L69.144381 856.990476a68.949333 68.949333 0 0 0 0 97.962667 70.119619 70.119619 0 0 0 98.694095 0L683.154286 443.928381l515.169524 511.463619c27.696762 26.575238 71.875048 25.795048 98.645333-1.706667a68.900571 68.900571 0 0 0 0-96.256L740.10819 304.566857a70.070857 70.070857 0 0 0-56.953904-20.23619zM174.421333 48.761905h1018.88c38.521905 0 69.729524 31.012571 69.729524 69.241905 0 38.278095-31.207619 69.339429-69.729524 69.339428H174.421333c-38.521905 0-69.778286-31.061333-69.778285-69.290667 0-38.278095 31.207619-69.290667 69.778285-69.290666z" fill="#FFFFFF" />
+		</svg>
+	</div>
+
+	<script>
+		const desktopNav = document.querySelector<HTMLElement>('#desktop-nav-header');
+		const rope = document.querySelector<HTMLElement>('#scroll-rope');
+		const ropeKnot = document.querySelector<SVGPathElement>('#scroll-rope-knot');
+		const ropeGraphic = rope?.querySelector('svg');
+		let dragging = false;
+		let dragStartY = 0;
+		let dragDistance = 0;
+
+		const updateScrollState = () => {
+			const atTop = window.scrollY <= 8;
+			desktopNav?.classList.toggle('-translate-y-24', !atTop);
+			rope?.classList.toggle('invisible', atTop);
+			rope?.classList.toggle('opacity-0', atTop);
+			rope?.classList.toggle('pointer-events-none', atTop);
+			rope?.classList.toggle('opacity-100', !atTop);
+		};
+
+			const resetRope = () => {
+				if (!ropeGraphic) return;
+				ropeGraphic.animate(
+					[{ transform: 'translateY(0)' }, { transform: 'translateY(34px)' }, { transform: 'translateY(0)' }],
+					{ duration: 520, easing: 'cubic-bezier(0.22, 1, 0.36, 1)', fill: 'forwards' },
+				);
+			};
+
+			const returnToTop = () => {
+				resetRope();
+				const distance = window.scrollY;
+				const duration = Math.min(1100, Math.max(420, 360 + distance * 0.18));
+				const start = performance.now();
+				const animateScroll = (now: number) => {
+					const progress = Math.min((now - start) / duration, 1);
+					const eased = 1 - Math.pow(1 - progress, 3);
+					window.scrollTo(0, Math.round(distance * (1 - eased)));
+					if (progress < 1) requestAnimationFrame(animateScroll);
+				};
+				requestAnimationFrame(animateScroll);
+			};
+
+			window.addEventListener('scroll', updateScrollState, { passive: true });
+		updateScrollState();
+
+		ropeKnot?.addEventListener('pointerdown', event => {
+			dragging = true;
+			dragStartY = event.clientY;
+			dragDistance = 0;
+			ropeKnot.setPointerCapture(event.pointerId);
+		});
+
+		ropeKnot?.addEventListener('pointermove', event => {
+			if (!dragging) return;
+			dragDistance = Math.max(0, event.clientY - dragStartY);
+			const pull = Math.min(dragDistance, 44);
+			if (ropeGraphic) ropeGraphic.style.transform = `translateY(${pull}px)`;
+		});
+
+			const releaseRope = () => {
+				if (!dragging) return;
+				dragging = false;
+				if (dragDistance > 20) returnToTop();
+				else resetRope();
+			};
+
+			ropeKnot?.addEventListener('pointerup', releaseRope);
+			ropeKnot?.addEventListener('pointercancel', releaseRope);
+			ropeKnot?.addEventListener('click', () => {
+				if (!dragDistance) returnToTop();
+			});
+	</script>
+
+	<!-- Mobile Header -->
 	<header class="fixed top-0 left-0 right-0 z-50 md:hidden">
 		<div class="flex items-center justify-between px-4 py-3">
 			<!-- Left: Logo -->
@@ -82,8 +161,9 @@ const { links, siteTitle, avatar } = Astro.props;
 		</div>
 		<!-- Bottom nav bar -->
 		<nav class="flex items-center justify-center gap-1 mx-4 rounded-full border border-neutral-200/50 bg-white/60 p-1.5 backdrop-blur-md shadow-sm dark:border-white/10 dark:bg-neutral-900/60">
-			{links.map((link) => (
-				<a class="relative px-4 py-1.5 text-sm font-medium transition-colors text-neutral-500 hover:text-neutral-900 dark:text-neutral-400 dark:hover:text-white" href={link.url}>{link.name}</a>
-))}
+				{links.map((link) => (
+					<a class="relative px-4 py-1.5 text-sm font-medium transition-colors text-neutral-500 hover:text-neutral-900 dark:text-neutral-400 dark:hover:text-white" href={link.url}>{link.name}</a>
+	))}
+				<a class="relative px-4 py-1.5 text-sm font-medium transition-colors text-neutral-500 hover:text-neutral-900 dark:text-neutral-400 dark:hover:text-white" href="https://echohaoran.top" target="_blank" rel="noopener noreferrer">Term</a>
 			</nav>
 		</header>
