@@ -48,3 +48,10 @@ Anthropic 把评级变化归因于整体不确定性增加。现有摘要没有�
 评级、覆盖期和内部模型信息参考 [AI 产品库的报告摘要](https://aiproducthub.cn/newsflash/anthropic-second-risk-report-misalignment-risk-raised-low/) 与 [Unite.AI 的报道](https://www.unite.ai/anthropic-raises-misalignment-risk-to-low-and-shelves-internal-model-2/)。报告制度和版本要求可在 [Anthropic《负责任扩展政策》页面](https://www.anthropic.com/responsible-scaling-policy) 核对。Mythos 5 的公开定位和有限访问范围可在 [Anthropic 模型页面](https://www.anthropic.com/claude/mythos) 查看。
 
 本文把公司风险评级、外部测试观察和媒体转述分开处理。Model 2 的完整能力、训练方法和不发布原因没有公开证据，本文不作推断。外部测试的观察也不等同于已确认的产品事故。
+
+## 来源
+
+- [AI 产品库：Anthropic 第二份风险报告摘要](https://aiproducthub.cn/newsflash/anthropic-second-risk-report-misalignment-risk-raised-low/)
+- [Unite.AI：Anthropic 风险评级与 Model 2 报道](https://www.unite.ai/anthropic-raises-misalignment-risk-to-low-and-shelves-internal-model-2/)
+- [Anthropic《负责任扩展政策》](https://www.anthropic.com/responsible-scaling-policy)
+- [Anthropic 模型页面](https://www.anthropic.com/claude/mythos)

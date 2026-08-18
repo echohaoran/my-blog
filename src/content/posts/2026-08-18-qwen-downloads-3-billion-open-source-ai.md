@@ -48,3 +48,9 @@ slug: "qwen-downloads-3-billion-open-source-ai"
 本文的核心数字来自阿里巴巴向媒体提供的信息，并由 [21 经济网](https://www.21jingji.com/article/20260817/herald/980d326339207d1e0e01b038d064fd6f.html) 和 [香港 01](https://global.hk01.com/财经快讯/60380640/千问AI下载量登全球第一-阿里早段升逾2--港股异动) 转述。模型发布情况可以在 [Qwen 的 Hugging Face 页面](https://huggingface.co/Qwen) 查看。
 
 本文不把 30 亿次解释为 30 亿名用户，也不据此推断收入、市场份额或技术领先程度。阿里披露的跨平台累计值与 Hugging Face 单个平台页面数据不是同一统计对象。
+
+## 来源
+
+- [21 经济网：千问模型下载量相关报道](https://www.21jingji.com/article/20260817/herald/980d326339207d1e0e01b038d064fd6f.html)
+- [香港 01：千问 AI 下载量相关报道](https://global.hk01.com/财经快讯/60380640/千问AI下载量登全球第一-阿里早段升逾2--港股异动)
+- [Qwen Hugging Face 模型页面](https://huggingface.co/Qwen)
