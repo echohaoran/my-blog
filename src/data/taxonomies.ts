@@ -86,10 +86,6 @@ export const tags: TaxonomyItem[] = [
     "count": 2
   },
   {
-    "name": "AI竞争",
-    "count": 2
-  },
-  {
     "name": "AI科学",
     "count": 2
   },
@@ -127,6 +123,10 @@ export const tags: TaxonomyItem[] = [
   },
   {
     "name": "风险报告",
+    "count": 1
+  },
+  {
+    "name": "风险评级",
     "count": 1
   },
   {
@@ -183,6 +183,10 @@ export const tags: TaxonomyItem[] = [
   },
   {
     "name": "面壁智能",
+    "count": 1
+  },
+  {
+    "name": "模型下载",
     "count": 1
   },
   {
@@ -294,6 +298,10 @@ export const tags: TaxonomyItem[] = [
     "count": 1
   },
   {
+    "name": "AI竞争",
+    "count": 1
+  },
+  {
     "name": "AI模型",
     "count": 1
   },
@@ -379,10 +387,6 @@ export const tags: TaxonomyItem[] = [
   },
   {
     "name": "MiniCPM",
-    "count": 1
-  },
-  {
-    "name": "Model 2",
     "count": 1
   },
   {
