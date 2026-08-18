@@ -40,15 +40,18 @@
 
 ## 微信公众号
 
-- 本轮未执行远端 SSH、微信素材上传和草稿创建。原因是工作区含任务开始前的用户改动，且提交/发布快照尚未安全分离；按工作区保护要求停止不可逆的远端草稿操作。
-- 微信素材上传数量：0。
-- 草稿 media_id：无。
-- 回读验证：未执行。
+- 所有微信请求均从 `root@154.222.24.65` 发起。
+- 已上传 12 张永久素材，保留原始文件名；素材上传数量：12。
+- 已创建两篇草稿，合并草稿 `media_id`：`6wyONKSWCvmdw_lDP7OQEWz73CGdXmGUCQghvOXJtnV7j1snZG2ZgROp5NH54lXd`。
+- 远端回读验证通过：2 篇标题、作者 `echohaoran`、原文链接和封面均存在；每篇正文图片数量为 4。
+- 临时文件已从远端清理，未删除素材库中的永久素材。
 
 ## Git
 
-- 未执行 `git add`、`git commit` 或 `git push`。任务开始前已有大量删除、修改和未跟踪文件，不能用宽泛命令混合提交。
-- 本任务明确新增文件可单独分离：2 篇文章、1 篇研究记录、1 篇审查记录、12 张图片。
+- 已只暂存本任务新增的 16 个文件，未包含工作区原有删除、修改和未跟踪文件。
+- 初次 push 因远端在任务期间新增提交而被拒绝；随后暂存并恢复用户改动，rebase 到最新 `origin/main` 后成功推送。
+- 最终提交：`751e5c8 feat: add AI news update for 20260819`。
+- 推送结果：`origin/main` 已更新，工作区仍保留原有用户改动。
 
 ## 审查结论
 
@@ -56,10 +59,10 @@
 CONTENT_CHECK=PASS
 BUILD_CHECK=PASS
 R2_UPLOAD=PASS
-WECHAT_DRAFT=NOT_RUN
-GIT_COMMIT=NOT_RUN
-GIT_PUSH=NOT_RUN
-REVIEW_STATUS=PARTIAL_PASS
+WECHAT_DRAFT=PASS
+GIT_COMMIT=PASS
+GIT_PUSH=PASS
+REVIEW_STATUS=PASS
 ```
 
-阻塞项：微信草稿和 Git 提交/推送未执行。现有用户改动需要人工确认分离范围后，才能安全完成提交和远端微信公众号操作。
+阻塞项：无。工作区仍保留任务开始前的用户改动，未混入本次提交。
