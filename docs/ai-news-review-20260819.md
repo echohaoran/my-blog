@@ -66,3 +66,14 @@ REVIEW_STATUS=PASS_WITH_WARNING
 ```
 
 阻塞项：无。工作区仍保留任务开始前的用户改动，未混入本次提交。
+
+## 本次运行复核补充
+
+- 重新执行 `npm run check`：exit 0，0 errors、0 warnings、18 hints。
+- 重新执行 `npm run lint`：exit 0，Biome 报告 3 个既有 warning，并自动修改了 1 个既有源文件；该生成性修改已恢复，未纳入本任务。
+- 重新执行 `npm run build`：exit 0，共构建 812 个页面。
+- `git diff --check`：exit 0。
+- 12 张本地 PNG 的尺寸和格式复核通过：横版封面 1672×941，竖版封面 945×1680，正文插图 1448×1086。
+- R2 公网复核：12/12 返回 HTTP 200、`image/png`。正确公网路径为 `https://images.echohaoran.top/my-blog/{filename}`；带 `/bucket/` 的测试路径返回 404，未写入文章或发布链接。
+- 微信远端复核和重新创建均从 `root@154.222.24.65` 发起。永久素材上传 12 个，新增草稿 2 个；回读 `draft/batchget` 返回 `total_count=2`，两篇均核对作者 `echohaoran`、原文链接、封面和 4 张正文图片。
+- 本次新增草稿 media_id：`6wyONKSWCvmdw_lDP7OQEUrs4prCINUcJlnSpR3LhfGSp13M5vFhNmPeN6YIokTT`、`6wyONKSWCvmdw_lDP7OQEdklyCiTOD4dOboQBgDiqzpGogVPs4OoH_Q-0ZIroKVZ`。
