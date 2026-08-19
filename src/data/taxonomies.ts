@@ -66,10 +66,6 @@ export const tags: TaxonomyItem[] = [
     "count": 2
   },
   {
-    "name": "人工智能",
-    "count": 2
-  },
-  {
     "name": "融资",
     "count": 2
   },
@@ -118,10 +114,6 @@ export const tags: TaxonomyItem[] = [
     "count": 1
   },
   {
-    "name": "产业大会",
-    "count": 1
-  },
-  {
     "name": "代码安全",
     "count": 1
   },
@@ -159,10 +151,6 @@ export const tags: TaxonomyItem[] = [
   },
   {
     "name": "国产AI",
-    "count": 1
-  },
-  {
-    "name": "杭州",
     "count": 1
   },
   {
@@ -211,6 +199,10 @@ export const tags: TaxonomyItem[] = [
   },
   {
     "name": "拟人化",
+    "count": 1
+  },
+  {
+    "name": "人工智能",
     "count": 1
   },
   {
@@ -354,10 +346,6 @@ export const tags: TaxonomyItem[] = [
     "count": 1
   },
   {
-    "name": "AI应用",
-    "count": 1
-  },
-  {
     "name": "AMD",
     "count": 1
   },
@@ -442,7 +430,7 @@ export const tags: TaxonomyItem[] = [
 export const categories: TaxonomyItem[] = [
   {
     "name": "资讯",
-    "count": 408
+    "count": 409
   },
   {
     "name": "Linux命令系列",
