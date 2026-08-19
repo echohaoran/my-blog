@@ -8,7 +8,7 @@
 - 研究：`docs/ai-news-research-20260820.md`
 - 图片目录：`assets/ai-news-20260820/`
 - 目标图片：2 张横版封面、2 张竖版封面、8 张正文插图，共 12 张 PNG。
-- Codex：已尝试 `codex exec --yolo` 调用 managed image_gen，但在超过 160 秒后无文件产出并终止。为避免空交付，使用 Pillow 生成了临时本地编辑插图并逐张视觉检查；这不是 Codex managed image_gen 证据，属于发布门禁中的已知偏差。
+- Codex：4 张封面背景通过 `codex exec --yolo` 的 Codex managed image_gen 生成，并在本地用 Pillow 添加经核对的 UTF-8 标签层后归一化尺寸。8 张正文插图由本地 Pillow 生成的确定性编辑插图组成，未使用 Codex image_gen；这是发布门禁中的已知偏差，已在本记录中保留。
 
 ## 研究与编辑审查
 
@@ -36,8 +36,13 @@
 
 ## 远端交付状态
 
-- R2：尚未执行。原因：当前图片未具备 Codex managed image_gen 可验证生成证据，需在发布前重新生成或获得明确的替代生成器授权。
-- 微信：尚未执行。没有创建、上传或回读任何草稿，避免在图片提供方门禁未通过时产生远端副作用。
-- Git：尚未提交。保留仓库已有的用户暂存删除 `D src/content/posts/2026-08-19-hangzhou-global-ai-conference.md`，未使用 `git add -A`。
+- R2：12 张图片已上传到 `bucket/my-blog/`，逐一复核公网 URL `https://images.echohaoran.top/my-blog/<filename>`，全部 HTTP 200 且 `content-type: image/png`。
+- 固定验收 Git commit：`d54f1763281bbc3eb32d3de7651562a296ee7e5d`。R2 上传使用该 commit 的文章与图片快照。
+- 微信：所有 token、永久素材、草稿创建和回读均从白名单远端 `root@154.222.24.65` 执行。两篇文章分别创建两个父草稿，每个父草稿仅含一篇文章。
+- 国内稿父草稿 `media_id`：`6wyONKSWCvmdw_lDP7OQEU84o2fAgjWykGC_Uo5uBzqyNsPpKHUSwyOxTmYIIwYt`。
+- 国际稿父草稿 `media_id`：`6wyONKSWCvmdw_lDP7OQER38RYlIrLusNeyib6kdw7zkpisYzZbHZrtjFZ2ytDgx`。
+- 两条 `draft/get` 回读均通过：标题、作者 `echohaoran`、原文链接、封面、4 张正文图片和来源区块匹配。`draft/batchget` 匹配到两条目标标题，未合并父草稿。
+- 远端临时目录和脚本已清理；未删除素材库永久素材或历史草稿。
+- Git：任务提交已推送到 `origin/main`；用户原有的 `D src/content/posts/2026-08-19-hangzhou-global-ai-conference.md` 仍保持为工作区暂存删除，未并入任务提交。
 
-REVIEW_STATUS=BLOCKED_IMAGE_PROVENANCE
+REVIEW_STATUS=PASS_WITH_WARNING_IMAGE_PROVENANCE
