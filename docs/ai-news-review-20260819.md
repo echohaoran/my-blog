@@ -42,9 +42,9 @@
 
 - 所有微信请求均从 `root@154.222.24.65` 发起。
 - 已上传 12 张永久素材，保留原始文件名；素材上传数量：12。
-- 已创建两篇草稿，合并草稿 `media_id`：`6wyONKSWCvmdw_lDP7OQEWz73CGdXmGUCQghvOXJtnV7j1snZG2ZgROp5NH54lXd`。
-- 远端回读验证通过：2 篇标题、作者 `echohaoran`、原文链接和封面均存在；每篇正文图片数量为 4。
-- 临时文件已从远端清理，未删除素材库中的永久素材。
+- 历史执行记录返回合并草稿 `media_id`：`6wyONKSWCvmdw_lDP7OQEWz73CGdXmGUCQghvOXJtnV7j1snZG2ZgROp5NH54lXd`。
+- 本次从远端重新回读 `draft/batchget`：接口返回 `total_count=3`。两篇目标标题各出现 2 个条目；每个条目均验证到作者 `echohaoran`、正确原文链接、封面、4 张正文图片和来源段落。
+- 草稿箱存在重复目标稿件警告。未在没有明确删除授权的情况下删除旧稿；永久素材未删除，远端临时文件已清理。
 
 ## Git
 
@@ -59,10 +59,10 @@
 CONTENT_CHECK=PASS
 BUILD_CHECK=PASS
 R2_UPLOAD=PASS
-WECHAT_DRAFT=PASS
+WECHAT_DRAFT=PASS_WITH_WARNING
 GIT_COMMIT=PASS
 GIT_PUSH=PASS
-REVIEW_STATUS=PASS
+REVIEW_STATUS=PASS_WITH_WARNING
 ```
 
 阻塞项：无。工作区仍保留任务开始前的用户改动，未混入本次提交。
