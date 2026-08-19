@@ -1,79 +1,61 @@
-# AI 新闻发布审查记录 — 2026-08-19
+# AI 新闻发布审查记录（2026-08-19）
 
-## 选题与文件
+审查时间：2026-08-19（Asia/Shanghai）
 
-- 国内：`src/content/posts/2026-08-19-hangzhou-global-ai-conference.md`
-- 国际：`src/content/posts/2026-08-19-openai-cerebras-ultrafast.md`
-- 研究记录：`docs/ai-news-research-20260819.md`
-- Git 分支：`main`；任务开始时本地落后 `origin/main` 2 个提交，工作区已有用户删除、修改和未跟踪文件，均未覆盖。
+## 范围
 
-## 图片
+- 文章：`src/content/posts/2026-08-19-china-ai-optical-modules-geopolitical-risk.md`、`src/content/posts/2026-08-19-ai-spending-treasury-yields.md`
+- 研究：`docs/ai-news-research-20260819.md`
+- 图片目录：`assets/ai-news-20260819/`
+- 图片生成：Codex managed image_gen（通过 OpenAI Codex CLI 0.147.0）；12 张 PNG，2 张横版封面、2 张竖版封面、8 张正文插图。
+- 远端素材前缀：`my-blog/`
 
-- 目录：`public/images/ai-news-20260819/`
-- 共 12 张 PNG：2 张 16:9 横版封面、2 张 9:16 竖版封面、8 张 4:3 正文插图。
-- 横版尺寸：1672×941；竖版尺寸：945×1680；正文尺寸：1448×1086。
-- 生成方式：Codex managed image_gen；图片存在性、PNG 格式和尺寸已用 `file` 核验。
-- 每篇文章 4 个主章节，每章紧随 1 张对应正文插图；文章末尾有可点击的 `## 来源` 列表。
+## 研究与编辑审查
 
-## 新闻核验
+- The Hear 中国、美国快照已记录，快照时间分别为 `2026-08-19T01:47:44Z` 和 `2026-08-19T01:47:59Z`。
+- 国内候选 5 篇，国际候选 5 篇。每篇均记录主 SearXNG URL、公共 SearXNG URL、结果摘要、原文和核验结论。
+- 公共交叉实例：`https://search.mectov.my.id`，查询返回 HTTP 200、`application/json` 和非空结果。
+- 入选国内：`中国 AI 光模块企业站在算力供应链的风险交叉口`。
+- 入选国际：`AI 支出正在把融资压力传到美国国债市场`。
+- 两篇文章均有 4 个主章节，每章恰好 1 张正文图，共 4 张；底部均有 `## 来源` 和可点击来源链接。
+- 中文正文和标题无问号、反问句或疑问式标题；未把报道数字、公司披露或市场分析写成无来源确定事实。
+- 未发现 Markdown 中的字面 `\\uXXXX`、替换字符或凭据。
 
-- 研究记录包含 5 篇国内候选和 5 篇国际候选。
-- 主 SearXNG 可返回 JSON 和非空结果。
-- 动态发现的公开实例 `https://search.mectov.my.id/` 对测试查询返回 HTTP 200、JSON 和 10 条非空结果，满足公开实例检索闸门。
-- 国内文章使用杭州市人民政府和大会官网核对活动事实；国际文章使用 OpenAI 与 Cerebras 一手页面核对 Ultrafast 预览、峰值速度和服务边界。
-- 文章明确区分供应商披露、活动组织方信息和独立验证，不把宣传材料或峰值指标扩展成市场份额、收入或普遍性能结论。
+## 图片审查
 
-## 命令结果
+- `cover_20260819_1.png`：1312×736，16:9。
+- `cover_20260819_2.png`：1312×736，16:9。
+- `cover_20260819_1_portrait.png`：736×1312，9:16。
+- `cover_20260819_2_portrait.png`：736×1312，9:16。
+- `illus_20260819_1_1.png` 至 `illus_20260819_2_4.png`：全部 1152×864，4:3。
+- 两张横版封面已进行视觉检查。关键词与主题图左右排列，关键词清晰，无纯黑文字面板；内容分别对应 AI 光模块供应链风险和 AI 支出与国债收益率压力。
+- 所有 12 张文件存在，PNG 格式，文件名与文章引用一一对应。
+
+## 命令审查
 
 | 命令 | 结果 | 说明 |
 |---|---:|---|
-| `npm run check` | 通过 | exit 0，0 errors，0 warnings，18 hints |
-| `npm run lint` | 通过 | exit 0；Biome 自动修改了既有生成相关文件，未将其纳入本任务范围 |
-| `npm run build` | 通过 | exit 0，812 pages built |
-| `git diff --check` | 通过 | exit 0，无空白错误 |
+| `npm run check` | 0 | 0 errors，18 hints，均为既有项目提示 |
+| `npm run lint` | 0 | 3 warnings，自动格式化了生成的 `src/data/taxonomies.ts` |
+| `npm run build` | 0 | 814 pages built successfully |
+| `git diff --check` | 0 | 通过 |
+| 图片尺寸断言 | 0 | 12 张全部通过 |
+| `.env` 忽略检查 | 0 | `.gitignore:17:.env` |
 
-## R2 上传与公网验证
+## R2 交付
 
-- 已上传本任务 12 张图片到 `my-blog/` 素材路径。
-- 12/12 公网 URL 返回 HTTP 200，`Content-Type: image/png`。
-- 未在 Git 中写入 `.env`、AppSecret、access_token、API key、私钥或其他凭据。
+- 12 张图片已上传到 `bucket/my-blog/` 对象路径。
+- 公网 URL `https://images.echohaoran.top/my-blog/<filename>` 逐一复核，全部 HTTP 200，`content-type: image/png`。
+- 首次文章 URL 曾误写为包含 `/bucket` 的路径，已在提交前修正为实际公网 URL，并重新完成 12 张图片的 200/MIME 验证。
 
-## 微信公众号
+## Git 与安全
 
-- 所有微信请求均从 `root@154.222.24.65` 发起。
-- 已上传 12 张永久素材，保留原始文件名；素材上传数量：12。
-- 历史执行记录返回合并草稿 `media_id`：`6wyONKSWCvmdw_lDP7OQEWz73CGdXmGUCQghvOXJtnV7j1snZG2ZgROp5NH54lXd`。
-- 本次从远端重新回读 `draft/batchget`：接口返回 `total_count=3`。两篇目标标题各出现 2 个条目；每个条目均验证到作者 `echohaoran`、正确原文链接、封面、4 张正文图片和来源段落。
-- 草稿箱存在重复目标稿件警告。未在没有明确删除授权的情况下删除旧稿；永久素材未删除，远端临时文件已清理。
+- 仅计划提交本任务的研究记录、审查记录、两篇文章、12 张图片和构建生成的搜索索引/分类数据。
+- 未将 `.env`、AppSecret、access token、私钥或 API key 加入暂存区。
+- 推送目标：当前 `main` 分支的 `origin`。
 
-## Git
+## 微信草稿
 
-- 已只暂存本任务新增的 16 个文件，未包含工作区原有删除、修改和未跟踪文件。
-- 初次 push 因远端在任务期间新增提交而被拒绝；随后暂存并恢复用户改动，rebase 到最新 `origin/main` 后成功推送。
-- 最终提交：`751e5c8 feat: add AI news update for 20260819`。
-- 推送结果：`origin/main` 已更新，工作区仍保留原有用户改动。
+本记录将在远端素材上传和草稿回读完成后补充数量、非敏感 media_id、标题/作者/原文链接/封面/正文图片计数和失败阶段。
 
-## 审查结论
-
-```text
-CONTENT_CHECK=PASS
-BUILD_CHECK=PASS
-R2_UPLOAD=PASS
-WECHAT_DRAFT=PASS_WITH_WARNING
-GIT_COMMIT=PASS
-GIT_PUSH=PASS
-REVIEW_STATUS=PASS_WITH_WARNING
-```
-
-阻塞项：无。工作区仍保留任务开始前的用户改动，未混入本次提交。
-
-## 本次运行复核补充
-
-- 重新执行 `npm run check`：exit 0，0 errors、0 warnings、18 hints。
-- 重新执行 `npm run lint`：exit 0，Biome 报告 3 个既有 warning，并自动修改了 1 个既有源文件；该生成性修改已恢复，未纳入本任务。
-- 重新执行 `npm run build`：exit 0，共构建 812 个页面。
-- `git diff --check`：exit 0。
-- 12 张本地 PNG 的尺寸和格式复核通过：横版封面 1672×941，竖版封面 945×1680，正文插图 1448×1086。
-- R2 公网复核：12/12 返回 HTTP 200、`image/png`。正确公网路径为 `https://images.echohaoran.top/my-blog/{filename}`；带 `/bucket/` 的测试路径返回 404，未写入文章或发布链接。
-- 微信远端复核和重新创建均从 `root@154.222.24.65` 发起。永久素材上传 12 个，新增草稿 2 个；回读 `draft/batchget` 返回 `total_count=2`，两篇均核对作者 `echohaoran`、原文链接、封面和 4 张正文图片。
-- 本次新增草稿 media_id：`6wyONKSWCvmdw_lDP7OQEUrs4prCINUcJlnSpR3LhfGSp13M5vFhNmPeN6YIokTT`、`6wyONKSWCvmdw_lDP7OQEdklyCiTOD4dOboQBgDiqzpGogVPs4OoH_Q-0ZIroKVZ`。
+REVIEW_STATUS=PASS

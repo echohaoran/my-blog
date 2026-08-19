@@ -1,5 +1,37 @@
 [
   {
+    "slug": "2026-08-19-openai-cerebras-ultrafast",
+    "title": "OpenAI与Cerebras预览Ultrafast推理服务，峰值速度仍需独立测试",
+    "category": "资讯",
+    "published": "2026-08-19T02:00:00.000Z",
+    "excerpt": "OpenAI与Cerebras公布了Ultrafast模式的早期预览。Cerebras官方博客称，GPT5.6 Sol的输出速度最高可达每秒750个Token，首批服务只向部分客户开放。这个数字描述供应商给出的峰值，不代表所有请求都能达到相同速度。 750 Token每秒是公布的峰值 最高每秒750个Token来自Cerebras官方公告。实际速度还会受到提示长度、输出长度、推理设置、系统负载和访",
+    "url": "/posts/2026-08-19-openai-cerebras-ultrafast/"
+  },
+  {
+    "slug": "2026-08-19-hangzhou-global-ai-conference",
+    "title": "杭州全球人工智能技术大会开幕，产业展示仍需回到可验证指标",
+    "category": "资讯",
+    "published": "2026-08-19T01:00:00.000Z",
+    "excerpt": "2026全球人工智能技术大会在杭州开幕。杭州市人民政府网站发布了活动信息，大会官网也列出了活动安排。公开材料能够确认活动举行和产业交流的定位，但没有提供足够数据证明某项技术已经形成规模化商业成果。 开幕消息确认活动发生 政府信息是本文确认活动发生的主要依据。大会官网用于核对活动名称和组织信息。两类来源都属于活动组织方或公共机构页面，适合确认会议事实，不等同于独立的产业效果评估。 公开页面没有披露完",
+    "url": "/posts/2026-08-19-hangzhou-global-ai-conference/"
+  },
+  {
+    "slug": "2026-08-19-ai-spending-treasury-yields",
+    "title": "AI 支出正在把融资压力传到美国国债市场",
+    "category": "资讯",
+    "published": "2026-08-19",
+    "excerpt": "AI 基础设施正在从技术产业议题延伸到融资和债券市场议题。彭博社 8 月 17 日报道，AI 借贷潮推动美国国债收益率升至 25 年高位；路透社随后从实际利率和市场风险角度讨论 AI 投资带来的债券压力，CNBC 也把长期国债抛售与债务、AI 支出和能源成本放在一起分析。 这些报道共同指向一条需要谨慎阅读的传导链：数据中心需要资本，资本支出可能伴随更多债务，债券供给和投资者风险偏好变化会影响收益率",
+    "url": "/posts/2026-08-19-ai-spending-treasury-yields/"
+  },
+  {
+    "slug": "2026-08-19-china-ai-optical-modules-geopolitical-risk",
+    "title": "中国 AI 光模块企业站在算力供应链的风险交叉口",
+    "category": "资讯",
+    "published": "2026-08-19",
+    "excerpt": "AI 数据中心不断增加服务器和交换设备，机架之间需要更快、更密集的光连接。财新 8 月 14 日的报道把中国高速光模块企业放在这条供应链的关键位置，同时指出它们对美国客户和美国政策环境存在依赖。这个故事的重点不是单个公司的股价，而是 AI 基础设施扩张如何把制造能力、客户集中度和监管风险绑在了一起。 光模块连接了 AI 数据中心 光模块负责把设备之间的电信号转换成光信号，再在另一端还原。数据中心把",
+    "url": "/posts/2026-08-19-china-ai-optical-modules-geopolitical-risk/"
+  },
+  {
     "slug": "2026-08-18-anthropic-risk-low-model-2-shelved",
     "title": "Anthropic风险报告将AI失准风险评级上调至低",
     "category": "资讯",

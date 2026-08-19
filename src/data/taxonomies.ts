@@ -26,11 +26,11 @@ export const tags: TaxonomyItem[] = [
     "count": 5
   },
   {
-    "name": "Anthropic",
-    "count": 4
+    "name": "OpenAI",
+    "count": 5
   },
   {
-    "name": "OpenAI",
+    "name": "Anthropic",
     "count": 4
   },
   {
@@ -39,6 +39,10 @@ export const tags: TaxonomyItem[] = [
   },
   {
     "name": "开源模型",
+    "count": 3
+  },
+  {
+    "name": "AI基础设施",
     "count": 3
   },
   {
@@ -62,6 +66,10 @@ export const tags: TaxonomyItem[] = [
     "count": 2
   },
   {
+    "name": "人工智能",
+    "count": 2
+  },
+  {
     "name": "融资",
     "count": 2
   },
@@ -78,15 +86,15 @@ export const tags: TaxonomyItem[] = [
     "count": 2
   },
   {
-    "name": "AI基础设施",
-    "count": 2
-  },
-  {
     "name": "AI监管",
     "count": 2
   },
   {
     "name": "AI科学",
+    "count": 2
+  },
+  {
+    "name": "Cerebras",
     "count": 2
   },
   {
@@ -107,6 +115,10 @@ export const tags: TaxonomyItem[] = [
   },
   {
     "name": "版权",
+    "count": 1
+  },
+  {
+    "name": "产业大会",
     "count": 1
   },
   {
@@ -147,6 +159,10 @@ export const tags: TaxonomyItem[] = [
   },
   {
     "name": "国产AI",
+    "count": 1
+  },
+  {
+    "name": "杭州",
     "count": 1
   },
   {
@@ -198,10 +214,6 @@ export const tags: TaxonomyItem[] = [
     "count": 1
   },
   {
-    "name": "人工智能",
-    "count": 1
-  },
-  {
     "name": "三星",
     "count": 1
   },
@@ -223,6 +235,10 @@ export const tags: TaxonomyItem[] = [
   },
   {
     "name": "通义千问",
+    "count": 1
+  },
+  {
+    "name": "推理服务",
     "count": 1
   },
   {
@@ -338,6 +354,10 @@ export const tags: TaxonomyItem[] = [
     "count": 1
   },
   {
+    "name": "AI应用",
+    "count": 1
+  },
+  {
     "name": "AMD",
     "count": 1
   },
@@ -347,10 +367,6 @@ export const tags: TaxonomyItem[] = [
   },
   {
     "name": "Basalt Labs",
-    "count": 1
-  },
-  {
-    "name": "Cerebras",
     "count": 1
   },
   {
@@ -426,7 +442,7 @@ export const tags: TaxonomyItem[] = [
 export const categories: TaxonomyItem[] = [
   {
     "name": "资讯",
-    "count": 404
+    "count": 408
   },
   {
     "name": "Linux命令系列",

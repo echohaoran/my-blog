@@ -1,196 +1,122 @@
 # AI 科技新闻研究记录（2026-08-19）
 
-## 研究状态
+研究时间：2026-08-19 09:47—09:51（Asia/Shanghai）。The Hear 快照：China `2026-08-19T01:47:44Z`，US `2026-08-19T01:47:59Z`。主 SearXNG 为 `http://154.222.24.65:8080`，交叉实例为 `https://search.mectov.my.id`。两端均实际返回 JSON 和非空结果；公共实例对部分查询的结果排序偏泛，不能单独作为事实依据。
 
-- 新闻日期：2026-08-19（Asia/Shanghai）。
-- The Hear 中国快照：`2026-08-18T22:00:47.465Z`。
-- The Hear 美国快照：`2026-08-18T21:48:38.231Z`，接口国家参数为 `us`。
-- 主 SearXNG：`http://154.222.24.65:8080`，可返回 JSON 和非空结果。
-- 公开实例发现：从 `https://searx.space/data/instances.json` 动态取得实例清单。
-- 研究结论：**研究闸门已通过，已选择 1 篇国内新闻和 1 篇国际新闻，已写入新文章并生成图片；R2、Git 和微信公众号操作已完成独立复核，草稿箱存在重复目标稿件警告。**
+## The Hear 快照要点
 
-## 公开 SearXNG 可用性核验
+- 中国快照把财新《China’s AI Component Powerhouse Faces Geopolitical Reckoning》列为主要 AI 相关头条，摘要提到中国高速光模块企业依赖美国买家并面临监管风险。
+- 美国快照的纽约时报摘要提到，市场担忧通胀、财政赤字和 AI 支出推高长期国债收益率。
+- 快照链接：<https://www.thehear.org/api/country-view/china>、<https://www.thehear.org/api/country-view/us>。
 
-按照流程对动态清单中的公开实例测试 JSON 搜索接口。`https://search.mectov.my.id/` 对查询 `OpenAI AI news` 返回 HTTP 200、JSON 和 10 条非空结果，满足公开实例交叉检索闸门。其他实例仍可能出现限流、HTML、TLS 错误或空结果，未计作成功。
+## 国内候选
 
-| 实例 | 结果 |
-|---|---|
-| `https://search.mectov.my.id/` | 查询 `OpenAI AI news` 返回 HTTP 200、JSON、10 条非空结果，核验成功 |
-| `https://baresearch.org/` | 返回 HTML 或 HTTP 500，未计入 |
-| `https://etsi.me/` | TLS 连接异常，未计入 |
-| `https://opnxng.com/` | HTTP 429，未计入 |
-| `https://paulgo.io/` | HTTP 429，未计入 |
-| 其他已测试实例 | 主要返回 HTTP 429、403、418、TLS 错误或非 JSON，未计入 |
+### 候选 1：中国 AI 光模块企业面临地缘监管风险
+- 标题：In Depth: China’s AI Component Powerhouse Faces Geopolitical Reckoning
+- 来源：财新国际，2026-08-14
+- 原文：<https://www.caixinglobal.com/2026-08-14/in-depth-chinas-ai-component-powerhouse-faces-geopolitical-reckoning-102474191.html>
+- 主查询：<http://154.222.24.65:8080/search?q=China+AI+optical+modules+Zhongji+Innolight+geopolitical&format=json>
+- 公共查询：<https://search.mectov.my.id/search?q=China+AI+optical+modules+Zhongji+Innolight+geopolitical&format=json>
+- 摘要与核验：主端返回 29 条，直接返回财新英文原文、财新另一域名版本和产业报道；公共端返回 10 条，并出现 Reuters 中国新闻页、SCMP 中国新闻页等独立来源入口。财新原文确认主题为高速光模块企业在 AI 基础设施中的位置、美国客户依赖和政策风险。核心事实确认。
+- 热度依据：The Hear 中国快照直接收录财新 AI 头条；主端结果重复出现财新报道及产业背景报道。
+- 结论：confirmed，适合作为国内入选稿。
 
-公开 SearXNG 交叉核验已获得一个合格实例。候选记录中的公开实例查询 URL 仍保留，搜索结果只作为定位证据；国内入选文章采用杭州市人民政府和大会官网，国际入选文章采用 OpenAI 与 Cerebras 一手页面。
+### 候选 2：上海 AI Lab 开源科研智能体工作台 InternAgentS
+- 标题：InternAgentS – 上海 AI Lab 开源的国产科研智能体工作台
+- 来源：上海人工智能实验室项目介绍及多家产品目录
+- 原文/项目页：<https://www.shlab.org.cn/>
+- 主查询：<http://154.222.24.65:8080/search?q=Shanghai+AI+Lab+InternAgentS+August+2026&format=json>
+- 公共查询：<https://search.mectov.my.id/search?q=Shanghai+AI+Lab+InternAgentS+August+2026&format=json>
+- 摘要与核验：主端返回 12 条，包含实验室官网和 InternAgentS 介绍页；公共端返回 10 条但主要为上海泛信息，未独立确认项目事实。
+- 热度依据：主端有项目目录重复收录，但公共交叉证据不足。
+- 结论：partially confirmed，暂不入选。
 
-## The Hear 快照摘要
+### 候选 3：阿里 Qwen 全球下载量突破 30 亿
+- 标题：Alibaba's Qwen becomes world's most downloaded open AI model
+- 来源：中国日报，2026-08-16
+- 原文：<https://www.chinadaily.com.cn/a/202608/16/WS6a8159d4a31073853ec5389c.html>
+- 主查询：<http://154.222.24.65:8080/search?q=Qwen+AI+August+2026+China&format=json>
+- 公共查询：<https://search.mectov.my.id/search?q=Qwen+AI+August+2026+China&format=json>
+- 摘要与核验：主端返回 16 条，含中国日报、Qwen 官方站和多家转载；公共端返回 10 条，含 Qwen 官方站、Hugging Face Qwen 组织页。下载量数字来自中国日报报道，公共端未独立复述该数字。
+- 热度依据：主端结果集中，且官方站可回读产品状态。
+- 结论：partially confirmed，数字需保留来源归属，暂不入选。
 
-### 中国
+### 候选 4：DeepSeek V4-Pro 正式发布
+- 标题：DeepSeek officially launches V4-Pro AI model in August 2026
+- 来源：Yahoo Tech，2026-08（主端结果摘要）
+- 原文：<https://tech.yahoo.com/ai/articles/deepseek-officially-launches-v4-pro-181255468.html>
+- 主查询：<http://154.222.24.65:8080/search?q=DeepSeek+AI+August+2026&format=json>
+- 公共查询：<https://search.mectov.my.id/search?q=DeepSeek+AI+August+2026&format=json>
+- 摘要与核验：主端返回 19 条，含 Yahoo Tech 和 DeepSeek 官网；公共端返回 10 条，含 DeepSeek 官方英文站并显示 V4-Pro 已发布。发布状态得到官方页面和媒体摘要共同支持，性能数字没有采用。
+- 热度依据：主端结果排名靠前，公共端官网可见最新发布信息。
+- 结论：confirmed，具备入选条件；本日优先级低于产业链稿。
 
-- 中国中央电视台、人民日报、新华社、中国日报、环球时报等多家来源的头条集中于朱镕基同志遗体在京火化及送别活动。
-- 财新全球的 AI 相关头条为《In Depth: China’s AI Component Powerhouse Faces Geopolitical Reckoning》，原文链接为 [Caixin Global](https://www.caixinglobal.com/2026-08-14/in-depth-chinas-ai-component-powerhouse-faces-geopolitical-reckoning-102474191.html)。
-- 快照的 AI 生成总览不是独立证据，只用于发现候选，未单独作为事实依据。
+### 候选 5：中国 AI 初创企业融资活跃
+- 标题：China Startups – Recently Funded Aug 2026
+- 来源：Fundup AI、36氪等数据库/报道
+- 原文：<https://fundup.ai/recently-funded-startups/country/china>
+- 主查询：<http://154.222.24.65:8080/search?q=China+AI+startup+funding+August+2026&format=json>
+- 公共查询：<https://search.mectov.my.id/search?q=China+AI+startup+funding+August+2026&format=json>
+- 摘要与核验：主端返回 10 条，公共端返回 10 条；公共端主要返回泛中国新闻页，未交叉确认具体融资轮次。
+- 热度依据：主端数据库更新较新，但缺少可核对的单一事件。
+- 结论：partially confirmed，拒绝作为单篇新闻。
 
-### 美国
+## 国际候选
 
-- NPR 头条为《She told no one about her agony except ChatGPT. What her death reveals about AI risks》，原文链接为 [NPR](https://www.npr.org/2026/08/18/nx-s1-5929575/ai-suicide-risks-mental-health)。
-- 其余美国头条主要集中于伊朗冲突、海湾军事部署和美国国内政治，未形成足够多的 AI 科技头条。
+### 候选 6：AI 借贷潮推高美国长期国债收益率
+- 标题：AI Borrowing Surge Lifts US Treasury Yields to 25-Year Highs
+- 来源：Bloomberg，2026-08-17；Reuters、CNBC 有相关市场报道
+- 原文：<https://www.bloomberg.com/news/articles/2026-08-17/ai-is-driving-up-treasury-yields-it-just-touches-everything>
+- 主查询：<http://154.222.24.65:8080/search?q=AI+spending+Treasury+yields+August+2026&format=json>
+- 公共查询：<https://search.mectov.my.id/search?q=AI+spending+Treasury+yields+August+2026&format=json>
+- 摘要与核验：主端返回 10 条，含 Bloomberg、Yahoo 对 Bloomberg 的转载、Reuters 和 CNBC；公共端返回 7 条。Reuters 报道同样指向 AI 投资与债券收益率风险，CNBC 摘要提到债券抛售、AI 支出和能源成本。核心关系得到多源支持，25 年高点仅按 Bloomberg 归属。
+- 热度依据：The Hear 美国快照摘要直接把 AI 支出与全球债券收益率上升并列；主端出现 Bloomberg、Reuters、CNBC 多源结果。
+- 结论：confirmed，适合作为国际入选稿。
 
-## 国内候选（5 篇，均暂缓）
+### 候选 7：OpenAI 近期产品与发布记录
+- 标题：OpenAI Release Notes - August 2026 Latest Updates
+- 来源：OpenAI 官网、Releasebot 汇总
+- 原文：<https://openai.com/zh-Hans-CN/news/>
+- 主查询：<http://154.222.24.65:8080/search?q=OpenAI+August+2026+latest+news&format=json>
+- 公共查询：<https://search.mectov.my.id/search?q=OpenAI+August+2026+latest+news&format=json>
+- 摘要与核验：主端返回 18 条，公共端返回 10 条；公共端官网可见更新入口，但没有单一重大事件。
+- 热度依据：官方页面可访问，新闻热度分散。
+- 结论：partially confirmed，拒绝作为单篇新闻。
 
-### Candidate CN-1
+### 候选 8：Google Gemini 2026 更新
+- 标题：Gemini Updates by Google - August 2026
+- 来源：Google AI、Google I/O 资料、Releasebot
+- 原文：<https://ai.google.dev/gemini-api/docs/changelog>
+- 主查询：<http://154.222.24.65:8080/search?q=Google+Gemini+August+2026+latest+news&format=json>
+- 公共查询：<https://search.mectov.my.id/search?q=Google+Gemini+August+2026+latest+news&format=json>
+- 摘要与核验：主端返回 16 条，含 Google I/O 官方资料和 API 更新；公共端返回 10 条，主要为 Google 入口页，未确认 8 月单一事件。
+- 热度依据：官方资料持续更新，但交叉新闻稀疏。
+- 结论：partially confirmed，拒绝。
 
-- 地区：中国
-- 标题：China’s AI Component Powerhouse Faces Geopolitical Reckoning
-- 来源与时间：Caixin Global，2026-08-14
-- 原文：[Caixin Global](https://www.caixinglobal.com/2026-08-14/in-depth-chinas-ai-component-powerhouse-faces-geopolitical-reckoning-102474191.html)
-- The Hear 依据：出现在中国快照的财新全球 AI 相关头条。
-- 主 SearXNG 查询：[中国 AI 芯片 2026-08-18](http://154.222.24.65:8080/search?q=%E4%B8%AD%E5%9B%BD+%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD+%E8%8A%AF%E7%89%87+2026%E5%B9%B48%E6%9C%8818%E6%97%A5&format=json)
-- 公开 SearXNG 查询：[同题查询](https://baresearch.org/search?q=%E4%B8%AD%E5%9B%BD+%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD+%E8%8A%AF%E7%89%87+2026%E5%B9%B48%E6%9C%8818%E6%97%A5&format=json)
-- 主实例摘要：返回杭州人工智能大会和相关产业页面，但没有可靠地复现财新原文。
-- 公开实例摘要：HTTP 500，未返回 JSON。
-- 核验结论：暂缓，缺少合格的独立公开 SearXNG 交叉证据。
-- 热度依据：进入 The Hear 中国快照，且主题涉及 AI 供应链与地缘风险。
+### 候选 9：Anthropic 年化收入超过 650 亿美元
+- 标题：Anthropic’s Annualized Revenue Tops $65 Billion Before IPO
+- 来源：Bloomberg，2026-08-17
+- 原文：<https://www.bloomberg.com/news/articles/2026-08-17/anthropic-revenue-run-rate-surpasses-65-billion-ahead-of-ipo>
+- 主查询：<http://154.222.24.65:8080/search?q=Anthropic+AI+August+2026+latest+news&format=json>
+- 公共查询：<https://search.mectov.my.id/search?q=Anthropic+AI+August+2026+latest+news&format=json>
+- 摘要与核验：主端返回 9 条并出现 Bloomberg；公共端返回 10 条但主要为无关韩文新闻，未提供独立核验。
+- 热度依据：主端有单一高质量来源，交叉实例失败于相关性。
+- 结论：partially confirmed，拒绝。
 
-### Candidate CN-2
+### 候选 10：Nvidia 与金融机构推进 AI 资产化
+- 标题：Nvidia, Wall Street asset managers partner on $500B AI push
+- 来源：CNBC，2026-08-11
+- 原文：<https://www.cnbc.com/2026/08/10/nvidia-wall-street-asset-managers-500-billion-ai-push.html>
+- 主查询：<http://154.222.24.65:8080/search?q=Nvidia+AI+August+2026+latest+news&format=json>
+- 公共查询：<https://search.mectov.my.id/search?q=Nvidia+AI+August+2026+latest+news&format=json>
+- 摘要与核验：主端返回 10 条，含 Nvidia 新闻中心和 CNBC；公共端返回 10 条，含 Nvidia 官方站，但没有复述 5000 亿美元合作数字。
+- 热度依据：主端和 The Hear 的 AI 基础设施主题一致，但关键数字缺少独立复述。
+- 结论：partially confirmed，拒绝。
 
-- 地区：中国
-- 标题：阿里称 Qwen 半年下载量超过 30 亿
-- 来源：21 经济网、香港 01 转述，原始报道链接见下方
-- 原文：[21 经济网](https://www.21jingji.com/article/20260817/herald/980d326339207d1e0e01b038d064fd6f.html)；[香港 01](https://global.hk01.com/财经快讯/60380640/千问AI下载量登全球第一-阿里早段升逾2--港股异动)
-- 主 SearXNG 查询：[Qwen AI 2026-08-18](http://154.222.24.65:8080/search?q=Qwen+AI+2026+August+18&format=json)
-- 公开 SearXNG 查询：[同题查询](https://baresearch.org/search?q=Qwen+AI+2026+August+18&format=json)
-- 主实例摘要：返回 Qwen 官方主页及与阿里云 AI 发布相关的结果。
-- 公开实例摘要：返回 HTML 或空的非 JSON 响应。
-- 核验结论：暂缓，公开实例交叉核验失败；公司披露的下载量统计口径也需保留边界。
-- 热度依据：前一日博客研究候选，且 Qwen 相关查询在主实例有结果。
+## 选择结论
 
-### Candidate CN-3
+- 国内入选：**中国 AI 光模块企业面临地缘监管风险**。它有 The Hear 头条位置、财新原文、财新英文镜像/产业背景和两端 SearXNG 结果支持，适合解释 AI 基础设施供应链而不过度延伸。
+- 国际入选：**AI 借贷潮推高美国长期国债收益率**。Bloomberg 提供核心报道，Reuters 与 CNBC 提供相邻独立报道；文章将 25 年高点限定为 Bloomberg 报道，将宏观传导写成多源支持的分析，不把因果关系写成已被官方证明的定理。
 
-- 地区：中国
-- 标题：中国大模型在夏季密集发布
-- 来源：新浪财经、证券时报转述
-- 原文：[新浪财经](https://finance.sina.com.cn/roll/2026-08-08/doc-inimqccv2761881.shtml)；[证券时报](https://www.stcn.com/article/detail/4028660.html)
-- 主 SearXNG 查询：[中国 AI 模型发布](http://154.222.24.65:8080/search?q=%E4%B8%AD%E5%9B%BD+AI+2026%E5%B9%B48%E6%9C%8818%E6%97%A5+%E6%A8%A1%E5%9E%8B+%E5%8F%91%E5%B8%83&format=json)
-- 公开 SearXNG 查询：[同题查询](https://baresearch.org/search?q=%E4%B8%AD%E5%9B%BD+AI+2026%E5%B9%B48%E6%9C%8818%E6%97%A5+%E6%A8%A1%E5%9E%8B+%E5%8F%91%E5%B8%83&format=json)
-- 主实例摘要：返回 AI 月度盘点和百度百家号等结果，结果质量不一。
-- 公开实例摘要：JSON 接口失败。
-- 核验结论：暂缓，不能完成独立公开实例核验。
-- 热度依据：主实例检索可见，且已有两家媒体转述。
+## 研究限制
 
-### Candidate CN-4
-
-- 地区：中国
-- 标题：2026 杭州人工智能大会开幕
-- 来源：搜狐产业报道及大会页面
-- 原文：[搜狐](https://it.sohu.com/a/1011145539_122384574)；[大会页面](http://aihangzhouexpo.com/)
-- 主 SearXNG 查询：[中国人工智能芯片](http://154.222.24.65:8080/search?q=%E4%B8%AD%E5%9B%BD+%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD+%E8%8A%AF%E7%89%87+2026%E5%B9%B48%E6%9C%8818%E6%97%A5&format=json)
-- 公开 SearXNG 查询：[同题查询](https://baresearch.org/search?q=%E4%B8%AD%E5%9B%BD+%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD+%E8%8A%AF%E7%89%87+2026%E5%B9%B48%E6%9C%8818%E6%97%A5&format=json)
-- 主实例摘要：返回大会官网和搜狐报道。
-- 公开实例摘要：HTTP 500 或非 JSON。
-- 核验结论：暂缓，未达到独立实例标准。
-- 热度依据：主实例出现大会相关结果，时间接近新闻日期。
-
-### Candidate CN-5
-
-- 地区：中国
-- 标题：2026 年 8 月 AI 全域技术资讯与产业动态分析
-- 来源：百度百家号
-- 原文：[百度百家号](https://baijiahao.baidu.com/s?id=1873849509349746051&wfr=spider&for=pc)
-- 主 SearXNG 查询：[中国 AI 2026-08-18](http://154.222.24.65:8080/search?q=%E4%B8%AD%E5%9B%BD+AI+2026%E5%B9%B48%E6%9C%8818%E6%97%A5+%E6%A8%A1%E5%9E%8B+%E5%8F%91%E5%B8%83&format=json)
-- 公开 SearXNG 查询：[同题查询](https://baresearch.org/search?q=%E4%B8%AD%E5%9B%BD+AI+2026%E5%B9%B48%E6%9C%8818%E6%97%A5+%E6%A8%A1%E5%9E%8B+%E5%8F%91%E5%B8%83&format=json)
-- 主实例摘要：返回该文章及其他 AI 盘点页面。
-- 公开实例摘要：公开实例未返回合格 JSON。
-- 核验结论：拒绝作为入选稿件，单一自媒体来源且无法交叉核验。
-- 热度依据：仅有主实例检索可见度，不足以证明可靠热度。
-
-## 国际候选（5 篇，均暂缓）
-
-### Candidate INT-1
-
-- 地区：美国
-- 标题：She told no one about her agony except ChatGPT. What her death reveals about AI risks
-- 来源与时间：NPR，2026-08-18
-- 原文：[NPR](https://www.npr.org/2026/08/18/nx-s1-5929575/ai-suicide-risks-mental-health)
-- The Hear 依据：出现在美国快照。
-- 主 SearXNG 查询：[OpenAI AI news](http://154.222.24.65:8080/search?q=OpenAI+AI+August+18+2026&format=json)
-- 公开 SearXNG 查询：[同题查询](https://baresearch.org/search?q=OpenAI+AI+August+18+2026&format=json)
-- 主实例摘要：返回 OpenAI 官方页面和 AI 新闻页面，但未稳定返回 NPR 文章。
-- 公开实例摘要：非 JSON 或空结果。
-- 核验结论：暂缓，未完成独立公开实例核验；涉及死亡和心理健康，需额外事实与伦理审查。
-- 热度依据：进入 The Hear 美国快照。
-
-### Candidate INT-2
-
-- 地区：美国
-- 标题：OpenAI 与 Cerebras 预览 Ultrafast 推理服务
-- 来源与时间：OpenAI、Cerebras，2026-08-13
-- 原文：[OpenAI](https://openai.com/index/previewing-ultrafast/)；[Cerebras](https://www.cerebras.ai/blog/accelerating-gpt-5-6-sol-ultrafast-with-openai)
-- 主 SearXNG 查询：[OpenAI AI news](http://154.222.24.65:8080/search?q=OpenAI+AI+August+18+2026&format=json)
-- 公开 SearXNG 查询：[同题查询](https://baresearch.org/search?q=OpenAI+AI+August+18+2026&format=json)
-- 主实例摘要：返回 OpenAI 官方主页以及 AI 新闻页面。
-- 公开实例摘要：未获得 HTTP 200 的 JSON 非空结果。
-- 核验结论：暂缓，缺少合格独立实例结果；供应商峰值速度需和独立测试分开。
-- 热度依据：已有一手来源，且为近期 AI 基础设施与 API 事件。
-
-### Candidate INT-3
-
-- 地区：美国
-- 标题：Anthropic 将灾难性 AI 失准风险评级从非常低上调至低
-- 来源：Anthropic 风险报告摘要与媒体报道
-- 原文：[Anthropic 负责任扩展政策](https://www.anthropic.com/responsible-scaling-policy)；[Unite.AI](https://www.unite.ai/anthropic-raises-misalignment-risk-to-low-and-shelves-internal-model-2/)
-- 主 SearXNG 查询：[Anthropic AI](http://154.222.24.65:8080/search?q=Anthropic+AI+August+18+2026&format=json)
-- 公开 SearXNG 查询：[同题查询](https://baresearch.org/search?q=Anthropic+AI+August+18+2026&format=json)
-- 主实例摘要：返回 Anthropic 官方主页及较早的媒体条目。
-- 公开实例摘要：未返回合格 JSON。
-- 核验结论：暂缓，媒体摘要和公司政策页面不能替代本次独立公开实例交叉核验。
-- 热度依据：主题涉及模型安全与公司风险披露，已有近期报道。
-
-### Candidate INT-4
-
-- 地区：国际
-- 标题：Daily AI News for August 18, 2026
-- 来源：Third Run Time
-- 原文：[Third Run Time](https://thirdruntime.com/)
-- 主 SearXNG 查询：[AI model](http://154.222.24.65:8080/search?q=AI+model+August+18+2026&format=json)
-- 公开 SearXNG 查询：[同题查询](https://baresearch.org/search?q=AI+model+August+18+2026&format=json)
-- 主实例摘要：返回 AI 工具导航和日常 AI 新闻页面。
-- 公开实例摘要：非 JSON 或限流。
-- 核验结论：拒绝作为独立新闻来源，缺少清晰的一手事件指向和公开实例核验。
-- 热度依据：主实例结果可见，但来源权威性不足。
-
-### Candidate INT-5
-
-- 地区：国际
-- 标题：OpenAI、Anthropic 与其他模型公司的近期产品动态
-- 来源：主 SearXNG 检索到的官方主页和媒体汇总结果
-- 原文：[OpenAI](https://openai.com/)；[Anthropic](https://www.anthropic.com/)
-- 主 SearXNG 查询：[AI model](http://154.222.24.65:8080/search?q=AI+model+August+18+2026&format=json)
-- 公开 SearXNG 查询：[同题查询](https://baresearch.org/search?q=AI+model+August+18+2026&format=json)
-- 主实例摘要：主要为 AI 工具目录、官方主页和百科内容，没有形成单一可核验新闻事件。
-- 公开实例摘要：未返回合格 JSON 非空结果。
-- 核验结论：拒绝，候选定义过宽，不能作为文章选题。
-- 热度依据：仅有通用 AI 查询结果，不构成热度证据。
-
-## 决策与后续条件
-
-公开 SearXNG 交叉核验已获得一个合格实例。所有候选仍按来源可靠性和事实边界标记为确认、暂缓或拒绝；只有一手或多源证据充分的候选进入文章。
-
-本次已执行：
-
-- 已创建 `src/content/posts/2026-08-19-hangzhou-global-ai-conference.md` 和 `src/content/posts/2026-08-19-openai-cerebras-ultrafast.md`。
-- 已用 Codex managed image_gen 生成 2 张横版封面、2 张竖版封面和 8 张正文插图，共 12 张 PNG；尺寸已核对。
-- R2、Git 和微信公众号操作已完成独立复核；草稿箱回读发现两个目标标题各有重复条目，未删除旧稿。
-
-当前候选记录仍保留先前暂缓候选的事实边界，新增合格公开实例只证明检索闸门，不替代原文核验。
-
-## 本次运行的独立复核
-
-- Asia/Shanghai 日期：2026-08-19。
-- The Hear 实时接口本次返回中国快照 `2026-08-19T01:18:37.488Z`，美国接口使用国家参数 `us`，返回快照 `2026-08-19T01:18:57.634Z`。
-- 主 SearXNG `http://154.222.24.65:8080` 对 AI、国产 AI 芯片、OpenAI 等查询均返回 JSON 非空结果。
-- 从 `https://searx.space/data/instances.json` 动态发现并实际测试 `https://search.mectov.my.id/`。该实例对 `AI news` 返回 HTTP 200、JSON、7 条结果，并对入选国际主题的查询返回非空结果。
-- 本次候选池实际检索 5 个国内主题和 5 个国际主题，每个主题均保存主实例和公开实例 JSON 响应；入选文章继续采用原有两篇有一手来源的稿件，未把搜索摘要当作事实来源。
-- 入选国内稿件：杭州全球人工智能技术大会，来源为杭州市人民政府和大会官网；入选国际稿件：OpenAI 与 Cerebras Ultrafast 预览，来源为 OpenAI 和 Cerebras 官方页面。
-- 12 个 R2 公网地址按 `https://images.echohaoran.top/my-blog/{filename}` 复核，全部返回 HTTP 200 和 `image/png`。
+公共实例对部分中文查询返回泛化结果，不能替代原文核验。所有未入选候选均保留在记录中，未把未经独立确认的性能、融资额或收入数字写入博客。
