@@ -80,10 +80,14 @@ def inline(path, kind, n):
     if kind=='weather': weather_scene(im)
     else: datacenter_scene(im)
     d=ImageDraw.Draw(im); w,h=im.size
-    # subtle non-text editorial accents
+    # deterministic per-section variation keeps each inline asset distinct.
+    accents=[(255,218,120,205),(123,228,238,190),(239,154,94,190),(178,229,158,185)]
+    accent=accents[(n-1)%len(accents)]
+    d.rounded_rectangle((70+n*32,110+n*24,220+n*32,145+n*24),18,fill=accent)
+    d.line((90+n*55,730,260+n*55,650-n*18),fill=accent,width=6)
     for i in range(6):
-        x=90+i*180; y=90+(i%3)*45
-        d.ellipse((x-7,y-7,x+7,y+7),fill=(255,218,120,205))
+        x=90+i*180; y=90+(i%3)*45+n*9
+        d.ellipse((x-7,y-7,x+7,y+7),fill=accent)
     im.convert('RGB').save(path)
 
 cover(OUT/'mazu-ai-weather-cover.png','weather')
