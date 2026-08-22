@@ -1,82 +1,96 @@
-# AI 科技新闻研究记录（2026-08-22）
+# AI 科技新闻研究记录（2026-08-22 重做批次）
 
-研究时间：2026-08-22 06:00—06:35（Asia/Shanghai）。The Hear 当前快照时间为 `2026-08-21T22:01:02Z`（中国）和 `2026-08-21T22:01:03Z`（美国）。主 SearXNG 为 `http://154.222.24.65:8080`，公开实例目录为 `https://searx.space/data/instances.json`，本轮通过目录发现并实际验证的独立公开实例为 `https://search.mectov.my.id`。除候选 5 明确记录的空查询外，其余候选查询两端均返回 HTTP 200、`application/json` 和非空 `results`；空结果不计为核验支持。
+研究时间：2026-08-22 08:06—08:25（Asia/Shanghai）。The Hear 中国和美国快照均为 `2026-08-22T00:07Z` 左右；英国快照为 `2026-08-22T00:07:36Z`。主 SearXNG 为 `http://154.222.24.65:8080`，独立公开实例为 `https://search.mectov.my.id`。每条候选均实际请求两端 JSON 接口；只有 HTTP 200、可解析 JSON 且 `results` 非空才计为交叉核验支持。
+
+## 去重前置
+
+任务开始时工作区存在用户预先暂存的删除：2026-08-21、2026-08-22 旧文章、旧图片、旧研究/审查记录和旧生成脚本均显示为 staged deletion。未执行 broad reset、未撤销这些删除，也未把旧选题恢复到新稿。旧题目包括宇树 IPO、亚太数据中心、MAZU 气象预警和美国数据中心社区反弹；本批次排除这些事件，改选机器人真实场景验证和英国 Palantir 公共数据合同争议。由于旧文件已被用户暂存删除，正文相似度对比使用 `git show HEAD` 读取旧快照完成。
 
 ## The Hear 快照
 
-- 中国快照包含《中国日报》关于 AI 气象预警系统 MAZU 的头条，摘要称该系统把人工智能用于气象安全保障；同一快照还包含南华早报关于中国与美国 AI 阵营争夺东南亚的报道，以及财新关于中国电动车在欧洲保值率的分析。
-- 美国快照包含 Vox 关于数据中心反弹扩大的头条；英国快照包含《经济学人》关于英国是否应继续使用 Palantir 的评论；这些头条均属于 AI 产品、基础设施或数据治理议题，不是政府会议报道。
+- 中国快照包含 Global Times 关于北京机器人“双线”活动的报道，核心叙事是世界机器人大会关注应用场景、世界人形机器人运动会测试机器人的承压能力；同时包含 MAZU、TikTok 和中国电动车保值率等候选。MAZU 与前一批重复，排除。
+- 英国快照包含 The Economist 关于是否继续使用 Palantir 的评论，以及 New Statesman 关于反 AI 反弹的评论。美国快照继续包含数据中心反弹头条，但该主题与旧稿完全重复，排除。
 
 ## 国内候选（5 条）
 
-### 候选 1：中国 AI 气象预警平台 MAZU 面向全球部署
-- 快照来源：[China Daily：Weather alert system taps tech, folklore](https://www.chinadaily.com.cn/a/202608/20/WS6a871efea3106bc57421c9e5.html)
-- 主查询：[SearXNG](http://154.222.24.65:8080/search?q=China+AI+weather+MAZU+platform+Africa&format=json&categories=news)
-- 公开查询：[SearXNG](https://search.mectov.my.id/search?q=China+AI+weather+MAZU+platform+Africa&format=json&categories=news)
-- 结果：主端 10 条，公开端 8 条；两端均返回 China.org.cn、The Star、Global Times 等关于 MAZU、极端天气预警和非洲气候韧性的报道。结论：`confirmed`，选入国内稿。
+### 候选 1：北京机器人“双线”活动把机器从展台推向真实场景
 
-### 候选 2：中国与美国在东南亚争夺 AI 生态伙伴
-- 快照来源：[SCMP：Waico vs Pax Silica: Southeast Asia caught between China and US in AI race](https://www.scmp.com/news/china/diplomacy/article/3364853/china-and-us-push-southeast-asia-over-their-ai-blocs-will-it-test-regions-non-alignment)
-- 主查询：[SearXNG](http://154.222.24.65:8080/search?q=China+AI+blocs+Southeast+Asia+Pax+Silica+WAICO&format=json&categories=news)
-- 公开查询：[SearXNG](https://search.mectov.my.id/search?q=China+AI+blocs+Southeast+Asia+Pax+Silica+WAICO&format=json&categories=news)
-- 结果：主端 3 条，公开端 13 条；均返回孟加拉国《The Daily Star》等关于两种技术阵营和东南亚平衡策略的报道。结论：`confirmed`，作为国内候选背景，不单独扩写为政策结论。
+- 快照来源：[Global Times：Robot 'double bill' turns Beijing into a proving ground for real-world machines](https://www.globaltimes.cn/page/202608/1368730.shtml)
+- 主查询：[SearXNG](http://154.222.24.65:8080/search?q=China+robot+double+bill+Beijing+proving+ground+real-world+machines&format=json&categories=news)
+- 公开查询：[SearXNG](https://search.mectov.my.id/search?q=China+robot+double+bill+Beijing+proving+ground+real-world+machines&format=json&categories=news)
+- 结果：主端 2 条，公开端 1 条；均返回 Global Times 原文。结论：`confirmed`，选入国内稿。文章只采用“应用场景与压力测试并行”的报道事实，不把会议活动扩写成政策成就。
 
-### 候选 3：中国推理芯片创业公司 Fangqing 获高估值
-- 快照关联检索：[TechTimes：China AI Chip Firm Fangqing Hits $1.5B Valuation](https://www.techtimes.com/articles/322761/20260803/china-ai-chip-firm-fangqing-hits-15b-valuation-decoupled-inference-bet.htm)
-- 主查询：[SearXNG](http://154.222.24.65:8080/search?q=China+AI+chip+Fangqing+inference&format=json&categories=news)
-- 公开查询：[SearXNG](https://search.mectov.my.id/search?q=China+AI+chip+Fangqing+inference&format=json&categories=news)
-- 结果：主端 3 条，公开端 6 条；两端均返回 TechTimes/MSN 与 The Hindu 等关于解耦推理芯片和估值的结果。结论：`confirmed`，保留为硬件候选，不选入本日稿。
+### 候选 2：WRC 展示机器人开始进入工作场景
 
-### 候选 4：中国光模块制造能力与 AI 数据中心供应链
-- 快照关联检索：[SCMP：US-China tech war is coming for AI's plumbing](https://www.scmp.com/opinion/world-opinion/article/3363884/us-china-tech-war-coming-ais-plumbing)
-- 主查询：[SearXNG](http://154.222.24.65:8080/search?q=China+optical+modules+AI+data+center+supply+chain&format=json&categories=news)
-- 公开查询：[SearXNG](https://search.mectov.my.id/search?q=China+optical+modules+AI+data+center+supply+chain&format=json&categories=news)
-- 结果：主端 20 条，公开端 24 条；两端均返回中国光模块、收发器和 AI 数据中心供应链报道。结论：`confirmed`，因前一日已发布同主题稿，本日排除重复选题。
+- 快照关联来源：[经济观察网：机器人请假来出差？WRC上最不像展品的机器人](https://www.eeo.com.cn/2026/0820/1005572.shtml)
+- 主查询：[SearXNG](http://154.222.24.65:8080/search?q=China+WRC+robots+real+world+robot+competition+August+2026&format=json&categories=news)
+- 公开查询：[SearXNG](https://search.mectov.my.id/search?q=China+WRC+robots+real+world+robot+competition+August+2026&format=json&categories=news)
+- 结果：主端 9 条，公开端 16 条；结果包含 Global Times、36Kr 等相关报道。结论：`confirmed`，作为候选 1 的多源补充，不单独成稿。
 
-### 候选 5：中国电动车在欧洲市场的保值率压力
+### 候选 3：TikTok 因儿童隐私案支付 4 亿美元和解金
+
+- 快照来源：[SCMP：TikTok, ByteDance agree to US$400 million settlement](https://www.scmp.com/news/china/diplomacy/article/3364895/tiktok-bytedance-agree-us400-million-settlement-us-over-childrens-privacy-suit)
+- 主查询：[SearXNG](http://154.222.24.65:8080/search?q=TikTok+ByteDance+400+million+settlement+US+children+privacy+China+company&format=json&categories=news)
+- 公开查询：[SearXNG](https://search.mectov.my.id/search?q=TikTok+ByteDance+400+million+settlement+US+children+privacy+China+company&format=json&categories=news)
+- 结果：主端 21 条，公开端 25 条；均返回 Channel NewsAsia 等多源结果。结论：`confirmed`，保留为平台治理候选，但因本批次需要 AI 产品/基础设施主线，不选入。
+
+### 候选 4：中国电动车在欧洲的保值率压力
+
 - 快照来源：[Caixin Global：For Chinese EVs in Europe, Success Hinges on Holding Their Value](https://www.caixinglobal.com/2026-08-14/analysis-for-chinese-evs-in-europe-success-hinges-on-holding-their-value-102474196.html)
-- 主查询：[SearXNG](http://154.222.24.65:8080/search?q=Chinese+EVs+Europe+holding+value+Caixin+August+2026&format=json&categories=news)
-- 公开查询：[SearXNG](https://search.mectov.my.id/search?q=Chinese+EVs+Europe+holding+value+Caixin+August+2026&format=json&categories=news)
-- 结果：主端该精确查询为空，不计为独立支持；公开端也不计为支持。该候选仅作为 The Hear 头条记录，不进入选题池。
+- 主查询：[SearXNG](http://154.222.24.65:8080/search?q=Chinese+EV+Europe+residual+value+leasing+depreciation+August+2026&format=json&categories=news)
+- 公开查询：[SearXNG](https://search.mectov.my.id/search?q=Chinese+EV+Europe+residual+value+leasing+depreciation+August+2026&format=json&categories=news)
+- 结果：主端 2 条，公开端 1 条；结果与 2026 年旧报道混杂，未形成对 The Hear 头条的充分当期支持。结论：`insufficient`，排除。
+
+### 候选 5：中国与美国在东南亚竞争 AI 生态伙伴
+
+- 快照来源：[SCMP：Waico vs Pax Silica](https://www.scmp.com/news/china/diplomacy/article/3364853/china-and-us-push-southeast-asia-over-their-ai-blocs-will-it-test-regions-non-alignment)
+- 主查询：[SearXNG](http://154.222.24.65:8080/search?q=China+AI+race+Southeast+Asia+WAICO+Pax+Silica+August+2026&format=json&categories=news)
+- 公开查询：[SearXNG](https://search.mectov.my.id/search?q=China+AI+race+Southeast+Asia+WAICO+Pax+Silica+August+2026&format=json&categories=news)
+- 结果：主端 0 条，公开端 6 条；主端空结果不计为支持。结论：`insufficient`，排除。
 
 ## 国际候选（5 条）
 
-### 候选 6：美国 AI 数据中心反弹进入选举议题
-- 快照来源：[Vox：The week the data center backlash exploded](https://www.vox.com/today-explained-newsletter/500158/data-centers-2026-election-texas-ohio-michigan)
-- 主查询：[SearXNG](http://154.222.24.65:8080/search?q=data+center+backlash+AI+United+States+August+2026&format=json&categories=news)
-- 公开查询：[SearXNG](https://search.mectov.my.id/search?q=data+center+backlash+AI+United+States+August+2026&format=json&categories=news)
-- 结果：主端 8 条，公开端 13 条；结果包含 Reuters、CNBC、Vox 和 ABC News。结论：`confirmed`，选入国际稿。
+### 候选 6：英国争论是否继续使用 Palantir
 
-### 候选 7：英国围绕 Palantir 公共数据合同的争论
 - 快照来源：[The Economist：Britain would be bonkers to ditch Palantir](https://www.economist.com/leaders/2026/08/20/britain-would-be-bonkers-to-ditch-palantir)
-- 主查询：[SearXNG](http://154.222.24.65:8080/search?q=Palantir+Britain+AI+Economist&format=json&categories=news)
-- 公开查询：[SearXNG](https://search.mectov.my.id/search?q=Palantir+Britain+AI+Economist&format=json&categories=news)
-- 结果：主端 5 条，公开端 20 条；包含《经济学人》、路透社和《The Register》关于 NHS 合同审查及数据主权争论的结果。结论：`confirmed`，保留候选但不选入本日稿。
+- 主查询：[SearXNG](http://154.222.24.65:8080/search?q=Britain+Palantir+AI+public+data+contract+debate+August+2026&format=json&categories=news)
+- 公开查询：[SearXNG](https://search.mectov.my.id/search?q=Britain+Palantir+AI+public+data+contract+debate+August+2026&format=json&categories=news)
+- 结果：主端 3 条，公开端 2 条；主端包含 Politico 等关于英国公共合同和本土替代承诺的结果，公开端返回相同议题的独立报道。结论：`confirmed`，选入国际稿。正文区分评论观点、合同事实和推论，不把“继续使用”写成政府已经作出的决定。
 
-### 候选 8：Anthropic 将科学研究能力与安全边界放在一起推进
-- 快照关联检索：[Anthropic Claude Science 相关报道](https://www.hindustantimes.com/world-news/us-news/why-anthropic-doubled-its-ai-policy-funding-to-40-million-amid-growing-ai-safety-concerns-101784715211485.html)
-- 主查询：[SearXNG](http://154.222.24.65:8080/search?q=Anthropic+AI+life+sciences+safety+August+2026&format=json&categories=news)
-- 公开查询：[SearXNG](https://search.mectov.my.id/search?q=Anthropic+AI+life+sciences+safety+August+2026&format=json&categories=news)
-- 结果：主端 14 条，公开端 16 条；均返回 Anthropic 医疗科学产品与安全政策相关报道。结论：`confirmed`，保留背景候选。
+### 候选 7：英国反 AI 反弹扩大
 
-### 候选 9：OpenAI 在美国乔治亚州建设大型数据中心引发社区反弹
-- 快照关联检索：[WABE：$20B OpenAI data center project sparks outrage](https://www.wabe.org/20b-openai-data-center-project-sparks-outrage-among-coastal-georgia-residents/)
-- 主查询：[SearXNG](http://154.222.24.65:8080/search?q=AI+data+center+backlash+Georgia+OpenAI+residents&format=json&categories=news)
-- 公开查询：[SearXNG](https://search.mectov.my.id/search?q=AI+data+center+backlash+Georgia+OpenAI+residents&format=json&categories=news)
-- 结果：主端 5 条，公开端 10 条；结果包含 WABE、Atlanta Journal-Constitution 和 TechTimes。结论：`confirmed`，并入国际稿的社区与水电约束部分。
+- 快照来源：[New Statesman：The anti-AI revolt is here](https://www.newstatesman.com/politics/society/2026/08/the-anti-ai-revolt-is-here)
+- 主查询：[SearXNG](http://154.222.24.65:8080/search?q=UK+anti-AI+revolt+New+Statesman+August+2026&format=json&categories=news)
+- 公开查询：[SearXNG](https://search.mectov.my.id/search?q=UK+anti-AI+revolt+New+Statesman+August+2026&format=json&categories=news)
+- 结果：两端均 HTTP 200、JSON 可解析，但 `results` 均为空。结论：`insufficient`，不计为核验支持。
 
-### 候选 10：美国数据中心建设遭遇跨州抗议
-- 快照关联检索：[Reuters：Data center opponents stage 142 protests across 42 US states](https://www.reuters.com/business/retail-consumer/us-data-center-protests-go-national-backlash-grows-2026-07-18/)
-- 主查询：[SearXNG](http://154.222.24.65:8080/search?q=US+data+center+protests+142+42+states+Reuters+2026&format=json&categories=news)
-- 公开查询：[SearXNG](https://search.mectov.my.id/search?q=US+data+center+protests+142+42+states+Reuters+2026&format=json&categories=news)
-- 结果：主端和公开端均返回 Reuters、US News、The Star 等结果；结论：`confirmed`，与候选 6、9 合并为美国 AI 数据中心社会成本稿。
+### 候选 8：AI 生成的极右翼说唱人物被调查
+
+- 快照关联来源：[TBIJ：Danny Bones: the men behind far-right AI rapper revealed](https://www.thebureauinvestigates.com/stories/2026-08-21/revealed-the-music-producer-and-animator-behind-far-right-ai-rapper-danny-bones)
+- 主查询：[SearXNG](http://154.222.24.65:8080/search?q=AI+rapper+far+right+music+producer+UK+August+2026&format=json&categories=news)
+- 公开查询：[SearXNG](https://search.mectov.my.id/search?q=AI+rapper+far+right+music+producer+UK+August+2026&format=json&categories=news)
+- 结果：主端 1 条，公开端 0 条。结论：`insufficient`，排除。
+
+### 候选 9：美国 AI 数据中心遭遇社区反弹
+
+- 快照来源：[Vox：The week the data center backlash exploded](https://www.vox.com/today-explained-newsletter/500158/data-centers-2026-election-texas-ohio-michigan)
+- 主查询：[SearXNG](http://154.222.24.65:8080/search?q=AI+data+center+backlash+United+States+August+2026&format=json&categories=news)
+- 公开查询：[SearXNG](https://search.mectov.my.id/search?q=AI+data+center+backlash+United+States+August+2026&format=json&categories=news)
+- 结果：主端 1 条，公开端 9 条。结论：`confirmed`，但与已删除的 2026-08-22 旧稿同一事件，按去重规则排除。
+
+### 候选 10：乌克兰计划使用 AI 无人机攻击机场
+
+- 快照来源：[Firstpost：Ukraine planned 1,000 AI drones](https://www.firstpost.com/world/ukraine-planned-1000-ai-drones-to-cripple-moscow-airports-as-russia-pounds-kyiv-14039932)
+- 主查询：[SearXNG](http://154.222.24.65:8080/search?q=Ukraine+planned+1000+AI+drones+Moscow+airports+August+2026&format=json&categories=news)
+- 公开查询：[SearXNG](https://search.mectov.my.id/search?q=Ukraine+planned+1000+AI+drones+Moscow+airports+August+2026&format=json&categories=news)
+- 结果：主端 0 条，公开端 5 条；主端空结果且公开结果主要为转载，未达到双端独立支持。结论：`insufficient`，排除。
 
 ## 选题结论
 
-- 国内入选：**MAZU 从中国气象平台走向全球，AI 预警的价值取决于本地化落地**。采用 China Daily 8 月 20 日报道、China Daily 4 月升级报道、China.org.cn、The Star 和 The Hear 中国快照。正文区分系统已部署、未来计划、技术架构和媒体/机构表述，不把官方规划写成已完成覆盖。
-- 国际入选：**美国 AI 数据中心扩张撞上社区反弹，水电成本开始进入选举账本**。采用 CNBC 8 月 20 日报道、Reuters 7 月报道、Vox、WABE 和 The Hear 美国快照。正文区分项目规划、社区争议、民调与政策反应，不把抗议数量直接写成全国性政策结果。
-- 排除：政府会议、政府活动、会议开幕和纯政务宣传类选题。本轮两篇入选均围绕实际 AI 产品部署或基础设施建设及其社会影响。
+- 国内入选：**北京机器人“双线”活动把机器从展台推向真实场景**。采用 Global Times、经济观察网和 The Hear 中国快照。文章重点写应用测试、压力测试、可靠性和商业化边界，避免把会议开幕本身写成新闻主角。
+- 国际入选：**英国争论是否继续使用 Palantir，AI 公共数据合同进入主权审查**。采用 The Economist、Politico 和 The Hear 英国快照。文章重点写数据平台的部署价值、供应商依赖、本土替代和公共数据治理边界。
+- 排除：MAZU、美国数据中心反弹、亚太数据中心、宇树 IPO均与近两日旧稿事件重复；反 AI 反弹、AI 说唱和 AI 无人机候选未达到双端非空交叉核验；常规政府会议和活动类内容不进入默认选题。
 
 ## 研究限制
 
-The Hear 快照可能滞后约 15 分钟。SearXNG 只用于候选发现与交叉核验，不替代原始报道。部分原始站点存在登录、反爬或页面访问限制；正文只采用可由页面标题、摘要、The Hear 快照和多源结果共同支持的事实，不把公司或政府披露直接升级为独立验证结论。
+SearXNG 用于候选发现与交叉核验，不替代原始报道。The Economist 等页面存在付费墙或反爬，正文只采用标题、摘要、公开交叉检索和可复核合同争议，不把评论文章中的判断升级为事实。所有数量和归因均保留来源边界。
