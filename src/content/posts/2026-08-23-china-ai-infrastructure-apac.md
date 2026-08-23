@@ -1,5 +1,5 @@
 ---
-title: "亚洲 AI 算力扩张进入基础设施竞速，数据中心开始重排区域产业链"
+title: "亚洲AI算力扩张重排数据中心产业链"
 published: 2026-08-23
 category: "资讯"
 lang: "zh"

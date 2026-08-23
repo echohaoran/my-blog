@@ -1,5 +1,5 @@
 ---
-title: "意大利脑残梗版权争议，把 AI 生成角色的所有权推到法庭"
+title: "意大利脑残梗争议检验AI角色版权"
 published: 2026-08-23
 category: "资讯"
 lang: "zh"
