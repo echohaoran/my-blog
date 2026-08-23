@@ -67,24 +67,25 @@ Codex CLI 使用 OpenAI 托管内置 `image_gen`，每个资产使用独立、�
 
 ## 博客与 R2 远端验证
 
-- 文章/图片固定 Git commit：`588c870508beddb4d8b0bf5ab9fc807da48194a4`
-- 最终审查记录提交：`76208937e64ebb215f796e2ef7ab3d1308b9a8b8`
-- GitHub push：已返回成功；随后本地 HEAD 为最终审查记录提交。`git ls-remote` 在最后一次验证超时，远端 ref 未再次读回；push 命令本身已返回 `main -> main`
-- R2：12/12 文件上传命令返回成功；12/12 canonical URL 返回 HTTP 200、`image/png`
-- 代表性 R2 内容 hash 回读：国际横版封面远端与本地均为 `bf1ad6539e6629266dddbd152b58678447cb5c0be6e8f4de768181804a4549d3`
-- 博客公网页面：2/2 HTTP 200；标题分别回读为 `亚洲AI算力扩张重排数据中心产业链 - Echo&#39;s blog` 和 `意大利脑残梗争议检验AI角色版权 - Echo&#39;s blog`；页面包含各自 4 个当日图片文件名引用
+- 当前 Git HEAD：`83d2544`，`origin/main` 已回读与本地一致。
+- R2：12/12 文件重新上传命令成功；12/12 canonical URL 返回 HTTP 200、`content-type: image/png`。
+- 代表性国际横版封面远端与本地 hash 一致：`bf1ad6539e6629266dddbd152b58678447cb5c0be6e8f4de768181804a4549d3`。
+- 本地 `npm run check`：0 errors；`npm run build`：816 pages built；自定义结构、distinct hash、PNG 和编码检查 PASS。
+- 博客页面此前已验证 2/2 HTTP 200；本轮未修改文章 Markdown，仅替换图片资产。
 
-## 旧文章、旧资产和草稿
+## 旧文章、旧资产和微信公众号草稿
 
-- 旧文章/旧研究/旧审查记录/旧图片目录：本轮非全量重做，未删除；`NOT_DELETED / NOT_REQUESTED`
-- 本轮首次远端清空：`before_count=2`，删除 2/2 返回 `errcode=0`，清空后 `after_count=0`
-- 因接口失败产生的坏草稿修复：随后两次分别创建 0/1 个可接受草稿；每次均在停止后删除，最终清空读回 `before_count=1`、删除返回 `errcode=0`、`after_count=0`
-- 微信失败原因：第一次 `draft/add` 标题 `45003 title size out of limit`；第二次摘要 `45004 description size out of limit`；第三次使用原始 UTF-8 JSON 后，`draft/get` 回读为字面 `\\uXXXX`；第四次改用 UTF-8 原始 body 后，回读为 mojibake（例如 `亚洲` 变为 `äºæ´²`）。所有版本均被质量门禁拒绝。
-- 微信永久素材：远端 API 已产生重复素材上传副作用，但本轮无法通过 `material/batchget`（返回 `40066`）得到可用枚举；未删除永久素材。草稿箱最终明确为空。
-- 微信目标草稿：0 个成功读回；标题、作者、来源链接、HTML 编码和图片数量未达到发布门禁，未宣称上传成功。
+- 旧文章/旧研究/旧审查记录/旧图片目录：本轮不是全量重做，未删除；`NOT_DELETED / NOT_REQUESTED`。
+- 本次重试前远端 `draft/batchget`：0 个；因此无旧草稿需要删除。
+- 本次使用白名单远端 `root@154.222.24.65`，上传 12 个永久图片素材并创建 2 个独立父草稿；随后未创建重复父草稿，全部使用 `draft/update` 原地修复。
+- 国内父草稿 media_id：`6wyONKSWCvmdw_lDP7OQEREmKK2tSbTy0q91bCgZ6r7MMChF-TdC3rjtaauk9491`。
+- 国际父草稿 media_id：`6wyONKSWCvmdw_lDP7OQEc74aWRUdxzYBQOmpPY8J2ByidzGQryHS4dHqdUNVLUV`。
+- 最终远端 `draft/batchget`：`total_count=2`、`item_count=2`；标题各 1 个，无重复目标标题。
+- 两条 `draft/get`：`errcode=0`、`news_item_count=1`、作者 `echohaoran`、原文链接、封面素材和 4 张正文图均回读；最终微信正文 UTF-8 中文可读，未发现字面 `\\uXXXX` 或 frontmatter 泄漏。
+- 微信会将自定义 HTML 转换为带 `data-layout-id` 的 `<h1>` 和 `<section>`，因此不保留字面 `<h2>来源</h2>`；来源链接文本已保留在正文末尾的来源区块中。国际稿最小 `draft/update` 已返回 `errcode=0`，标题结构、4 张图和来源文本已再次读回。
 
 ## 最终状态
 
-`REVIEW_STATUS=INCOMPLETE_WECHAT_UTF8_READBACK`
+`REVIEW_STATUS=PASS_WITH_WARNING_WECHAT_HTML_NORMALIZATION`
 
-本地文章、结构、编码、构建和图片视觉门禁已通过；12 张图片均有 Codex managed image_gen 实际生成证据。GitHub、R2 和博客公网页面已实际验证；微信公众号草稿流程因远端 UTF-8 回读异常阻断，最终草稿箱为空，不能宣称微信公众号交付完成。旧文章和旧日期资产未按日期删除，因为本轮不是全量重做请求。
+Codex managed image_gen 12/12、文章结构、编码、构建、R2 和微信公众号草稿均有实际回读证据。微信公众号草稿箱已确认 2 个目标父草稿且无重复。需要保留的警告是：微信服务端会重写 HTML 标签和样式，字面 `<h2>来源</h2>` 不会原样保留，但来源文本和链接内容在服务端正文末尾仍可读回。博客公网状态沿用此前 2/2 HTTP 200 验证；本轮未删除旧文章或旧日期资产。
