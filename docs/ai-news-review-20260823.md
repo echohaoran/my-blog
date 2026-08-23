@@ -65,14 +65,25 @@ Codex CLI 使用 OpenAI 托管内置 `image_gen`，每个资产使用独立、�
 - `git diff --check`：PASS
 - 凭据扫描：待提交前执行；只提交显式图片和审查记录 allowlist
 
+## 博客与 R2 远端验证
+
+- 固定 Git commit：`588c870508beddb4d8b0bf5ab9fc807da48194a4`
+- GitHub `origin/main`：已读回，与固定 commit 一致
+- R2：12/12 文件上传命令返回成功；12/12 canonical URL 返回 HTTP 200、`image/png`
+- 代表性 R2 内容 hash 回读：国际横版封面远端与本地均为 `bf1ad6539e6629266dddbd152b58678447cb5c0be6e8f4de768181804a4549d3`
+- 博客公网页面：2/2 HTTP 200；标题分别回读为 `亚洲AI算力扩张重排数据中心产业链 - Echo&#39;s blog` 和 `意大利脑残梗争议检验AI角色版权 - Echo&#39;s blog`；页面包含各自 4 个当日图片文件名引用
+
 ## 旧文章、旧资产和草稿
 
 - 旧文章/旧研究/旧审查记录/旧图片目录：本轮非全量重做，未删除；`NOT_DELETED / NOT_REQUESTED`
-- 本次任务开始前草稿箱状态：上一轮记录显示已清空后创建 2 个目标草稿。本次图片替换后，必须在再次上传前重新执行远端 `draft/batchget → 删除全部父草稿 → draft/batchget`，清空失败则禁止上传。
-- R2、博客、微信公众号：尚未对本次替换资产执行远端写入，状态 `PENDING_REMOTE_DELIVERY`
+- 本轮首次远端清空：`before_count=2`，删除 2/2 返回 `errcode=0`，清空后 `after_count=0`
+- 因接口失败产生的坏草稿修复：随后两次分别创建 0/1 个可接受草稿；每次均在停止后删除，最终清空读回 `before_count=1`、删除返回 `errcode=0`、`after_count=0`
+- 微信失败原因：第一次 `draft/add` 标题 `45003 title size out of limit`；第二次摘要 `45004 description size out of limit`；第三次使用原始 UTF-8 JSON 后，`draft/get` 回读为字面 `\\uXXXX`；第四次改用 UTF-8 原始 body 后，回读为 mojibake（例如 `亚洲` 变为 `äºæ´²`）。所有版本均被质量门禁拒绝。
+- 微信永久素材：远端 API 已产生重复素材上传副作用，但本轮无法通过 `material/batchget`（返回 `40066`）得到可用枚举；未删除永久素材。草稿箱最终明确为空。
+- 微信目标草稿：0 个成功读回；标题、作者、来源链接、HTML 编码和图片数量未达到发布门禁，未宣称上传成功。
 
 ## 最终状态
 
-`REVIEW_STATUS=PENDING_REMOTE_DELIVERY`
+`REVIEW_STATUS=INCOMPLETE_WECHAT_UTF8_READBACK`
 
-本地文章、结构、编码、构建和图片视觉门禁已通过；12 张图片均有 Codex managed image_gen 实际生成证据。博客/R2/微信公众号尚未宣称完成，待固定 Git 快照后执行远端上传、草稿清空、重新上传和完整读回验证。
+本地文章、结构、编码、构建和图片视觉门禁已通过；12 张图片均有 Codex managed image_gen 实际生成证据。GitHub、R2 和博客公网页面已实际验证；微信公众号草稿流程因远端 UTF-8 回读异常阻断，最终草稿箱为空，不能宣称微信公众号交付完成。旧文章和旧日期资产未按日期删除，因为本轮不是全量重做请求。
