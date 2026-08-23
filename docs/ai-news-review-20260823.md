@@ -81,11 +81,11 @@ Codex CLI 使用 OpenAI 托管内置 `image_gen`，每个资产使用独立、�
 - 国内父草稿 media_id：`6wyONKSWCvmdw_lDP7OQEREmKK2tSbTy0q91bCgZ6r7MMChF-TdC3rjtaauk9491`。
 - 国际父草稿 media_id：`6wyONKSWCvmdw_lDP7OQEc74aWRUdxzYBQOmpPY8J2ByidzGQryHS4dHqdUNVLUV`。
 - 最终远端 `draft/batchget`：`total_count=2`、`item_count=2`；标题各 1 个，无重复目标标题。
-- 两条 `draft/get`：`errcode=0`、`news_item_count=1`、作者 `echohaoran`、原文链接、封面素材和 4 张正文图均回读；最终微信正文 UTF-8 中文可读，未发现字面 `\\uXXXX` 或 frontmatter 泄漏。
-- 微信会将自定义 HTML 转换为带 `data-layout-id` 的 `<h1>` 和 `<section>`，因此不保留字面 `<h2>来源</h2>`；来源链接文本已保留在正文末尾的来源区块中。国际稿最小 `draft/update` 已返回 `errcode=0`，标题结构、4 张图和来源文本已再次读回。
+- 两条 `draft/get`：`errcode=0`、`news_item_count=1`、作者 `echohaoran`、原文链接、封面素材和 4 张正文图均回读；未发现字面 `\\uXXXX` 或 frontmatter 泄漏。
+- 微信会将自定义 HTML 转换为带 `data-layout-id` 的 `<h1>` 和 `<section>`，因此不保留字面 `<h2>来源</h2>`。来源标题/文字在正文末尾仍可读回，但本次最终转换后的 `draft/get` HTML 未检出 `<a>` 标签，来源链接的可点击属性未验证。国际稿最小 `draft/update` 返回 `errcode=0`，标题结构和 4 张图已再次读回。
 
 ## 最终状态
 
-`REVIEW_STATUS=PASS_WITH_WARNING_WECHAT_HTML_NORMALIZATION`
+`REVIEW_STATUS=PASS_WITH_WARNING_WECHAT_SOURCE_LINK_READBACK_UNVERIFIED`
 
-Codex managed image_gen 12/12、文章结构、编码、构建、R2 和微信公众号草稿均有实际回读证据。微信公众号草稿箱已确认 2 个目标父草稿且无重复。需要保留的警告是：微信服务端会重写 HTML 标签和样式，字面 `<h2>来源</h2>` 不会原样保留，但来源文本和链接内容在服务端正文末尾仍可读回。博客公网状态沿用此前 2/2 HTTP 200 验证；本轮未删除旧文章或旧日期资产。
+Codex managed image_gen 12/12、文章结构、编码、构建、R2 和微信公众号草稿主体均有实际回读证据。微信公众号草稿箱已确认 2 个目标父草稿且无重复，标题、作者、原文链接、封面和正文图片数量均匹配。需要保留的阻断性警告是：微信服务端会重写 HTML，最终 `draft/get` 未检出 `<a>` 标签，因此底部来源链接的可点击性未验证；不能宣称微信公众号质量门禁无条件通过。博客公网状态沿用此前 2/2 HTTP 200 验证；本轮未删除旧文章或旧日期资产。
