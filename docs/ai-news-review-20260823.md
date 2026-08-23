@@ -46,7 +46,7 @@ Codex CLI 使用 OpenAI 托管内置 `image_gen`，每个资产使用独立、�
 | 国际 | 生成工具让证据保存更重要 | `ai-art-copyright-brainrot-section-3-20260823.png` | 1448×1086 | `12fff5628affa0f70c93f78448eefe2ccc7894406c2f7b8b80421bec38e8c2c1` | Codex managed image_gen |
 | 国际 | 商业化会把模糊边界变成成本 | `ai-art-copyright-brainrot-section-4-20260823.png` | 1448×1086 | `bdc2e861db1cad7374de72643d4a7d928d4607e3212d29208469c1dbe75ff462` | Codex managed image_gen |
 
-备注：国际横版封面第一次生成出现鞋面品牌标志，独立视觉审查不通过；已使用一次新的独立 Codex managed image_gen 调用重生成并复查，复查结果无可识别品牌标志或随机文字，标签 `AI ART / COPYRIGHT / BRAINROT` 准确可读。应在最终交付前把该文件的实际 hash 写回本记录。
+备注：国际横版封面第一次生成出现鞋面品牌标志，独立视觉审查不通过；已使用一次新的独立 Codex managed image_gen 调用重生成并复查，复查结果无可识别品牌标志或随机文字，标签 `AI ART / COPYRIGHT / BRAINROT` 准确可读。重生成后的实际 hash 已记录为 `bf1ad6539e6629266dddbd152b58678447cb5c0be6e8f4de768181804a4549d3`。
 
 ## 独立质量门禁
 
@@ -63,12 +63,13 @@ Codex CLI 使用 OpenAI 托管内置 `image_gen`，每个资产使用独立、�
 - `npm run lint`：退出 0，3 warnings；为既有代码问题
 - `npm run build`：PASS，816 pages built
 - `git diff --check`：PASS
-- 凭据扫描：待提交前执行；只提交显式图片和审查记录 allowlist
+- 凭据扫描：PASS；只提交显式文章、图片和审查记录 allowlist
 
 ## 博客与 R2 远端验证
 
-- 固定 Git commit：`588c870508beddb4d8b0bf5ab9fc807da48194a4`
-- GitHub `origin/main`：已读回，与固定 commit 一致
+- 文章/图片固定 Git commit：`588c870508beddb4d8b0bf5ab9fc807da48194a4`
+- 最终审查记录提交：`76208937e64ebb215f796e2ef7ab3d1308b9a8b8`
+- GitHub push：已返回成功；随后本地 HEAD 为最终审查记录提交。`git ls-remote` 在最后一次验证超时，远端 ref 未再次读回；push 命令本身已返回 `main -> main`
 - R2：12/12 文件上传命令返回成功；12/12 canonical URL 返回 HTTP 200、`image/png`
 - 代表性 R2 内容 hash 回读：国际横版封面远端与本地均为 `bf1ad6539e6629266dddbd152b58678447cb5c0be6e8f4de768181804a4549d3`
 - 博客公网页面：2/2 HTTP 200；标题分别回读为 `亚洲AI算力扩张重排数据中心产业链 - Echo&#39;s blog` 和 `意大利脑残梗争议检验AI角色版权 - Echo&#39;s blog`；页面包含各自 4 个当日图片文件名引用
