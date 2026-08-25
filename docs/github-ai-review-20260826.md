@@ -47,6 +47,8 @@
 
 ## 发布状态
 
-- 当前审查结论：本地质量门禁通过，等待显式 allowlist commit/push 和博客公网读回。
+- 本地质量门禁、Git push 和 R2 验证通过。
+- 固定 Git commit：`6e95dcee154d0816bb18d39c5df9cb4c8c4bf485`，已推送到 `origin/main`。
+- 博客公网验证阻断：两个 canonical URL 以及两轮 cache-busted URL 均返回 HTTP 404（`text/html`，20722 bytes）。当前状态为 `DEPLOYMENT_NOT_VERIFIED`。
 - 微信：本任务不调用 `draft/add`、`draft/update`，不上传微信永久素材，不修改草稿箱。
-- READY 清单只有在 Git push、博客公网页面实际返回正确标题/正文且无旧标题或 404 后写入；否则写入 BLOCKED 清单并保留失败证据。
+- 交接目录已原子写入 `/tmp/hermes-github-hot-trigger/20260826/BLOCKED.json`；由于博客 404，未写入 `READY.json`。
