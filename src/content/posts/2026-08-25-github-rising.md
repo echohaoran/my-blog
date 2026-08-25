@@ -1,5 +1,5 @@
 ---
-title: "GITHUB热度上升"
+title: "2026-08-25 GITHUB热度上升"
 published: 2026-08-25
 category: "开源项目"
 lang: "zh"

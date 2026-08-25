@@ -1,5 +1,5 @@
 ---
-title: "GITHUB今日热榜"
+title: "2026-08-25 GITHUB今日热榜"
 published: 2026-08-25
 category: "开源项目"
 lang: "zh"
