@@ -48,4 +48,11 @@
 
 ## 独立结论
 
-`PASS_WITH_WARNING`：本地内容、图片身份、尺寸、来源区块、构建和 R2 公网资产均通过。项目已有 Astro deprecation、TypeScript unused/implicit-any hints、Biome warnings 和 Tailwind safelist warning；这些不是本次文章引入的阻塞错误。微信草稿和 GitHub 交接仍需单独验证，不能由本地 PASS 代替。
+`PASS_WITH_WARNING`：本地内容、图片身份、尺寸、来源区块、构建和 R2 公网资产均通过。项目已有 Astro deprecation、TypeScript unused/implicit-any hints、Biome warnings 和 Tailwind safelist warning；这些不是本次文章引入的阻塞错误。
+
+## 交接与部署后检查
+
+- GitHub 交接文件 `/tmp/hermes-github-hot-trigger/20260826/READY.json` 已按要求等待 20 分钟，文件仍不存在。
+- 状态：`INCOMPLETE_GITHUB_HANDOFF`。未读取到 GitHub 两篇文章的路径、标题、R2 URL、封面哈希、provenance、审查和构建结果，因此未创建微信公众号草稿。
+- Git push 后检查 `https://blog.echohaoran.top/posts/2026-08-26-apple-alibaba-china-ai-model/` 与 `https://blog.echohaoran.top/posts/2026-08-26-waymo-custom-ai-chip/` 均返回 HTTP 404。标记 `DEPLOYMENT_NOT_VERIFIED`；R2 图片 URL 已独立返回 HTTP 200 image/png。
+- 微信草稿阶段未执行。没有上传微信永久素材、没有调用 `draft/add`，因此不存在可报告的父草稿 media_id，也没有定时草稿删除或修改副作用。
