@@ -35,6 +35,8 @@
 - Git 提交：
   - `189ce47 feat: add 2026-08-27 AI news articles and assets`
   - `00c7f7b docs: record 2026-08-27 AI news delivery`
+  - `88b1d7b docs: update 2026-08-27 AI news review with WeChat draft IDs`
+  - `xxx style: fix lint warnings in taxonomies.ts`
 - Git push：成功
 
 ## R2 公网资产
@@ -106,6 +108,7 @@
 - Git 提交已成功
 - 微信草稿 1 和 2 均已创建，各含 2 个 news_item
 - 微信永久素材上传成功
+- npm run build 通过
 
 警告项：
 - 图片生成器使用 MiniMax 替代 Agnes（队列满）
