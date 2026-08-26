@@ -1,5 +1,149 @@
 [
   {
+    "slug": "2026-08-27-github-rising",
+    "title": "2026-08-27 GITHUB热度上升",
+    "category": "开源项目",
+    "published": "2026-08-27",
+    "excerpt": "\"热度上升\"需要完整时间序列才能计算精确增长率。本篇将 GitHub Events、最近 push、仓库更新时间、近期 release 和 README 资料作为活跃度筛选信号。GitHub 公开事件流覆盖有限，下面的排序属于公开信号榜单，不代表完整的 Star 增长排名。 deco Studio：MCP 私有 AI 协作空间 原仓库链接：decocms/studio decocms/studio",
+    "url": "/posts/2026-08-27-github-rising/"
+  },
+  {
+    "slug": "2026-08-27-github-today-hot",
+    "title": "2026-08-27 GITHUB今日热榜",
+    "category": "开源项目",
+    "published": "2026-08-27",
+    "excerpt": "GitHub Trending 页面在本次采集窗口显示，AI 开源项目继续向 Agent 操作系统、本地上下文录制和电池级 Agent 框架三个方向集中。本篇按 GitHub Trending 的直接信号筛选项目，再用仓库 README、代码结构和 LICENSE 核对项目边界。总 Stars 只用于描述项目规模，不能替代 24 小时新增 Stars。 Screenpipe：本地屏幕录制为 Age",
+    "url": "/posts/2026-08-27-github-today-hot/"
+  },
+  {
+    "slug": "2026-08-27-stripe-openrouter-acquisition",
+    "title": "2026-08-27 Stripe 以 75 亿美元收购 OpenRouter，押注 AI 基础设施",
+    "category": "资讯",
+    "published": "2026-08-27",
+    "excerpt": "全球支付基础设施公司 Stripe 8 月 19 日确认已完成对 AI 模型路由平台 OpenRouter 的收购。多家媒体报道交易估值约 75 亿美元，这一数字较 OpenRouter 在 2026 年 5 月完成的 13 亿美元 B 轮融资估值溢价约 5.8 倍。Stripe 官方未披露精确交易金额，但确认这是该公司历史上规模最大的并购交易。 OpenRouter 是一个聚合多个 AI 模型供",
+    "url": "/posts/2026-08-27-stripe-openrouter-acquisition/"
+  },
+  {
+    "slug": "2026-08-27-zhipu-glm53-flash",
+    "title": "2026-08-27 智谱发布 GLM-5.3-Flash：Ox Alpha 正式亮相",
+    "category": "资讯",
+    "published": "2026-08-27",
+    "excerpt": "智谱 AI 8 月 26 日晚间正式发布 GLM5.3Flash，并同步开源全部权重。该模型此前以匿名代号 Ox Alpha 在 OpenRouter 平台上线，中文社区将其称为\"牛来\"。测试期间，Ox Alpha 单日调用量刷新平台历史纪录，并在多项第三方基准测试中位居前列。 智谱在官方博客中确认，Ox Alpha 即为 GLM5.3Flash 的匿名测试形态。公司表示，选择先匿名后认领的方式，",
+    "url": "/posts/2026-08-27-zhipu-glm53-flash/"
+  },
+  {
+    "slug": "2026-08-26-apple-alibaba-china-ai-model",
+    "title": "2026-08-26 苹果与阿里为中国市场训练 AI 模型",
+    "category": "资讯",
+    "published": "2026-08-26",
+    "excerpt": "路透社 8 月 14 日援引三名知情人士称，苹果正在与阿里巴巴合作，为中国市场训练一款大型语言模型。报道把这项工作描述为苹果在中国 AI 策略上的调整：苹果此前主要依赖本土第三方模型为相关功能提供能力，现在开始探索自有模型与本地合作伙伴并行的路线。 报道没有公布模型名称、参数规模、完整训练数据、性能评测或正式上线日期。苹果和阿里巴巴也没有在报道中确认全部细节。文章因此只把它作为一项被媒体披露的研发",
+    "url": "/posts/2026-08-26-apple-alibaba-china-ai-model/"
+  },
+  {
+    "slug": "2026-08-26-github-rising",
+    "title": "2026-08-26 GITHUB热度上升",
+    "category": "开源项目",
+    "published": "2026-08-26",
+    "excerpt": "“热度上升”需要完整时间序列才能计算精确增长率。本篇将 GitHub Events、最近 push、仓库更新时间、近期 release 和 README 资料作为活跃度筛选信号。GitHub 公开事件流覆盖有限，下面的排序属于公开信号榜单，不代表完整的 Star 增长排名。 Kortix：把 Agent 任务执行放进开源管理系统 原仓库链接：kortixai/suna kortixai/suna ",
+    "url": "/posts/2026-08-26-github-rising/"
+  },
+  {
+    "slug": "2026-08-26-github-today-hot",
+    "title": "2026-08-26 GITHUB今日热榜",
+    "category": "开源项目",
+    "published": "2026-08-26",
+    "excerpt": "GitHub Trending 页面在本次采集窗口显示，AI 开源项目覆盖训练、生成式视觉和模型推理三个层次。本篇按页面直接显示的 stars today 信号筛选项目，再用仓库 README、代码结构和 LICENSE 核对项目边界。总 Stars 只用于描述项目规模，不能替代 24 小时新增 Stars。 MegatronLM：面向大规模训练的 GPU 优化组件 原仓库链接：NVIDIA/Me",
+    "url": "/posts/2026-08-26-github-today-hot/"
+  },
+  {
+    "slug": "2026-08-26-waymo-custom-ai-chip",
+    "title": "2026-08-26 Waymo 自研芯片进入自动驾驶数据链",
+    "category": "资讯",
+    "published": "2026-08-26",
+    "excerpt": "Waymo 8 月 20 日在官方博客公布了车载计算系统的更多细节。TechCrunch 随后报道，Waymo 的新一代 Robotaxi 使用了一款采用台积电 5 纳米工艺的定制 ASIC，官方称其机器学习计算性能超过 1000 TOPS。芯片已经进入 Waymo 新一代车辆的计算系统。 这个数字只代表官方给出的算力指标，不能直接等同于整车性能或安全结果。Waymo 没有在这次公开中完整列出精度",
+    "url": "/posts/2026-08-26-waymo-custom-ai-chip/"
+  },
+  {
+    "slug": "2026-08-25-ai-recursive-self-improvement",
+    "title": "AI自我改进仍卡在开放式研究",
+    "category": "资讯",
+    "published": "2026-08-25",
+    "excerpt": "递归自我改进经常被用来描述 AI 系统改进自身代码、训练方法或评测流程，并由此获得更强能力。MIT Technology Review 8 月 18 日援引一项研究称，现有 AI agent 还不能稳定开展真正开放式的 AI 研究。这类研究没有预先写好的答案，需要研究者判断哪些方向值得追踪、哪些异常值得解释，以及何时应该放弃原来的假设。 这个结论并不意味着 AI 无法自我改进。模型可以在代码修复、",
+    "url": "/posts/2026-08-25-ai-recursive-self-improvement/"
+  },
+  {
+    "slug": "2026-08-25-china-bci-clinical-reality",
+    "title": "中国脑机接口进入临床现实",
+    "category": "资讯",
+    "published": "2026-08-25",
+    "excerpt": "中国脑机接口正在从实验室演示进入更具体的临床验证阶段。经济观察网 8 月 22 日报道了多名使用脑机接口的患者，内容涉及辅助行走、神经信号采集和康复训练。中国日报此前报道，北脑一号系统已经进入注册临床试验，此前完成了接近 30 例研究者发起的人体植入。 这些进展说明脑机接口的现实价值首先出现在受控医疗场景，而不是科幻式的全面增强。患者能否站立、行走或恢复部分动作，取决于损伤类型、手术路径、训练周期",
+    "url": "/posts/2026-08-25-china-bci-clinical-reality/"
+  },
+  {
+    "slug": "2026-08-25-github-rising",
+    "title": "2026-08-25 GITHUB热度上升",
+    "category": "开源项目",
+    "published": "2026-08-25",
+    "excerpt": "判断 GitHub 项目的“热度上升”，需要同时看总 Stars、今日新增 Stars、GitHub Events、仓库最近更新时间和项目资料。本篇选择三个近期活跃的 AI 开源项目：Apache Maka、Claude Plugins Community 和 Awesome Agent Skills。它们的增长信号分别来自今日新增 Stars、近期代码和目录更新，以及开发者对 Agent 工作流",
+    "url": "/posts/2026-08-25-github-rising/"
+  },
+  {
+    "slug": "2026-08-25-github-today-hot",
+    "title": "2026-08-25 GITHUB今日热榜",
+    "category": "开源项目",
+    "published": "2026-08-25",
+    "excerpt": "GitHub 今日 Trending 页面显示，AI 项目的竞争已经从单纯提供模型接口，扩展到提示词工程、统一编码工具和持续运行的 Agent 系统。本篇从今日榜单中选择三个 AI 相关开源项目：awesomegptimage2、freeclaudecode 和 NousResearch/hermesagent。文章按 GitHub 页面显示的今日新增 Stars 排序，总 Stars 只作为项目",
+    "url": "/posts/2026-08-25-github-today-hot/"
+  },
+  {
+    "slug": "2026-08-24-chinese-ai-africa-business",
+    "title": "中国AI模型进入非洲企业工作流",
+    "category": "资讯",
+    "published": "2026-08-24",
+    "excerpt": "中国 AI 模型正在进入非洲企业的技术选择范围。南华早报 8 月 23 日报道，非洲企业采用中国模型的动因包括较低成本、可下载模型和更灵活的语言支持。报道提到的企业案例显示，模型竞争已经从实验室能力延伸到企业能否负担、部署和改造一套可用工具链。 这不是中国模型已经占据非洲市场的证明。企业的试用、局部部署和长期采购是不同阶段，模型下载量也不能直接等同于生产环境使用量。更稳妥的判断是，开放权重和较低使",
+    "url": "/posts/2026-08-24-chinese-ai-africa-business/"
+  },
+  {
+    "slug": "2026-08-24-nvidia-avo-agent-harness",
+    "title": "NVIDIA AVO把Agent系统设计推到评测前台",
+    "category": "资讯",
+    "published": "2026-08-24",
+    "excerpt": "NVIDIA 8 月 21 日在官方博客介绍 AVO（Agentic Variation Operators）系统，并称它把 Claude Opus 5 在 ARCAGI3 上约 30% 的模型基线提升到完整 agent 系统 100%。TechCrunch 将这次结果概括为 harness 设计的重要性上升，ARC Prize 则把 ARCAGI3 定义为面向前沿智能体能力的挑战。 这个结果首先",
+    "url": "/posts/2026-08-24-nvidia-avo-agent-harness/"
+  },
+  {
+    "slug": "2026-08-23-ai-art-copyright-brainrot",
+    "title": "意大利脑残梗争议检验AI角色版权",
+    "category": "资讯",
+    "published": "2026-08-23",
+    "excerpt": "一场围绕 Italian brainrot 角色的法律争议，正在把 AI 生成内容的版权问题变成具体的司法测试。NPR 报道称，相关争议围绕网络上流行的荒诞角色、角色形象的传播方式以及谁能够主张商业权利展开。这个案例的关注点不只是某个梗的归属，还包括创作者在使用生成式工具后，究竟留下了多少可以被法律保护的人类表达。 网络角色的传播速度让问题更加复杂。一个形象可能先由个人构思，再由生成工具完成视觉草",
+    "url": "/posts/2026-08-23-ai-art-copyright-brainrot/"
+  },
+  {
+    "slug": "2026-08-23-china-ai-infrastructure-apac",
+    "title": "亚洲AI算力扩张重排数据中心产业链",
+    "category": "资讯",
+    "published": "2026-08-23",
+    "excerpt": "亚洲正在迎来一轮由 AI 计算需求驱动的数据中心扩张。财新报道把这轮建设放在亚太算力增长的背景下，指出数据中心不再只是互联网公司的后台设施，而是与电力、网络、芯片供给和区域产业政策同时绑定的基础设施。中国媒体也把东南亚视为 AI 基建竞争的重要区域，关注计算资源如何随企业和云服务需求向新市场分布。 这轮扩张的核心变化，是 AI 产业的竞争单位从模型本身扩展到模型运行所依赖的物理系统。更大的训练集群",
+    "url": "/posts/2026-08-23-china-ai-infrastructure-apac/"
+  },
+  {
+    "slug": "2026-08-22-palantir-public-data",
+    "title": "英国争论是否继续使用 Palantir，AI 公共数据合同进入主权审查",
+    "category": "资讯",
+    "published": "2026-08-22",
+    "excerpt": "英国媒体正在争论公共机构是否应继续使用 Palantir 的数据平台。The Economist 的评论认为，英国如果放弃已经部署的能力可能付出代价；Politico 则把相关合同放进“购买英国”承诺的检验框架。两种报道都说明，争议并不只围绕一家公司，而是围绕公共部门如何采购、运行和控制 AI 时代的数据基础设施。 Palantir 的吸引力在于把分散的数据源、权限规则和业务流程放进一个可操作的系",
+    "url": "/posts/2026-08-22-palantir-public-data/"
+  },
+  {
+    "slug": "2026-08-22-robot-realworld-testing",
+    "title": "北京机器人双线测试把机器从展台推向真实场景",
+    "category": "资讯",
+    "published": "2026-08-22",
+    "excerpt": "北京本周同时迎来世界机器人大会和世界人形机器人运动会。Global Times 报道称，两项活动在时间上短暂重叠，但测试方向不同：世界机器人大会把机器人推向更多应用场景，世界人形机器人运动会则把机器放进竞赛环境，观察它们能否稳定完成任务。经济观察网也把现场机器人描述为不再只是展台上的展品，而是尝试以真实工作状态出现。 这种“双线测试”比单次舞台演示更接近产业真实进度。机器人可以完成一个漂亮动作，不",
+    "url": "/posts/2026-08-22-robot-realworld-testing/"
+  },
+  {
     "slug": "2026-08-20-china-ai-games-player-trust",
     "title": "游戏工作室都在用 AI，但玩家仍在审视它的价值",
     "category": "资讯",
