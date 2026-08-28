@@ -19,14 +19,14 @@ export const tags: TaxonomyItem[] = [
   },
   {
     "name": "大模型",
-    "count": 5
-  },
-  {
-    "name": "AI",
-    "count": 5
+    "count": 6
   },
   {
     "name": "OpenAI",
+    "count": 6
+  },
+  {
+    "name": "AI",
     "count": 5
   },
   {
@@ -51,6 +51,10 @@ export const tags: TaxonomyItem[] = [
   },
   {
     "name": "阿里",
+    "count": 2
+  },
+  {
+    "name": "豆包",
     "count": 2
   },
   {
@@ -82,6 +86,10 @@ export const tags: TaxonomyItem[] = [
     "count": 2
   },
   {
+    "name": "Agent",
+    "count": 2
+  },
+  {
     "name": "AI监管",
     "count": 2
   },
@@ -94,6 +102,14 @@ export const tags: TaxonomyItem[] = [
     "count": 2
   },
   {
+    "name": "Claude",
+    "count": 2
+  },
+  {
+    "name": "Grok",
+    "count": 2
+  },
+  {
     "name": "Meta",
     "count": 2
   },
@@ -103,6 +119,10 @@ export const tags: TaxonomyItem[] = [
   },
   {
     "name": "WAIC",
+    "count": 2
+  },
+  {
+    "name": "xAI",
     "count": 2
   },
   {
@@ -122,7 +142,7 @@ export const tags: TaxonomyItem[] = [
     "count": 1
   },
   {
-    "name": "豆包",
+    "name": "飞书",
     "count": 1
   },
   {
@@ -290,7 +310,7 @@ export const tags: TaxonomyItem[] = [
     "count": 1
   },
   {
-    "name": "Agent",
+    "name": "字节跳动",
     "count": 1
   },
   {
@@ -346,6 +366,10 @@ export const tags: TaxonomyItem[] = [
     "count": 1
   },
   {
+    "name": "AI智能体",
+    "count": 1
+  },
+  {
     "name": "AMD",
     "count": 1
   },
@@ -362,19 +386,11 @@ export const tags: TaxonomyItem[] = [
     "count": 1
   },
   {
-    "name": "Claude",
-    "count": 1
-  },
-  {
     "name": "DRAM",
     "count": 1
   },
   {
     "name": "GPT-5.6",
-    "count": 1
-  },
-  {
-    "name": "Grok",
     "count": 1
   },
   {
@@ -420,10 +436,6 @@ export const tags: TaxonomyItem[] = [
   {
     "name": "V4",
     "count": 1
-  },
-  {
-    "name": "xAI",
-    "count": 1
   }
 ];
 
@@ -445,6 +457,10 @@ export const categories: TaxonomyItem[] = [
     "count": 10
   },
   {
+    "name": "开源项目",
+    "count": 10
+  },
+  {
     "name": "AI核心基础",
     "count": 10
   },
@@ -459,10 +475,6 @@ export const categories: TaxonomyItem[] = [
   {
     "name": "Dify平台",
     "count": 9
-  },
-  {
-    "name": "开源项目",
-    "count": 6
   },
   {
     "name": "运维脚本",

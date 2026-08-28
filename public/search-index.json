@@ -1,5 +1,53 @@
 [
   {
+    "slug": "2026-08-29-github-rising",
+    "title": "2026-08-29 GITHUB热度上升",
+    "category": "开源项目",
+    "published": "2026-08-29",
+    "excerpt": "\"热度上升\"需要完整时间序列才能计算精确增长率。本篇将 GitHub 仓库的最近更新、Star 增长趋势、社区活跃度和 README 资料作为活跃度筛选信号。GitHub 公开事件流覆盖有限，下面的排序属于公开信号榜单，不代表完整的 Star 增长排名。 OpenAI Agents SDK：轻量级多 Agent 工作流框架 原仓库链接：openai/openaiagentspython opena",
+    "url": "/posts/2026-08-29-github-rising/"
+  },
+  {
+    "slug": "2026-08-29-github-today-hot",
+    "title": "2026-08-29 GITHUB今日热榜",
+    "category": "开源项目",
+    "published": "2026-08-29",
+    "excerpt": "GitHub Trending 页面在本次采集窗口显示，AI 开源项目向超级 Agent 编排、终端编码助手和长周期工作流框架三个方向集中。本篇按 GitHub 公开 Star 排序信号筛选项目，再用仓库 README、代码结构和 LICENSE 核对项目边界。总 Stars 只用于描述项目规模，不能替代 24 小时新增 Stars。 DeerFlow：字节跳动的超级 Agent 编排框架 原仓库",
+    "url": "/posts/2026-08-29-github-today-hot/"
+  },
+  {
+    "slug": "2026-08-28-github-rising",
+    "title": "2026-08-28 GITHUB热度上升",
+    "category": "开源项目",
+    "published": "2026-08-28",
+    "excerpt": "\"热度上升\"需要完整时间序列才能计算精确增长率。本篇将 GitHub Events、最近 push、仓库创建时间、近期 release 和 README 资料作为活跃度筛选信号。GitHub 公开事件流覆盖有限，下面的排序属于公开信号榜单，不代表完整的 Star 增长排名。 WorldMonitor：AI 驱动的全球情报仪表板 原仓库链接：koala73/worldmonitor koala73/",
+    "url": "/posts/2026-08-28-github-rising/"
+  },
+  {
+    "slug": "2026-08-28-github-today-hot",
+    "title": "2026-08-28 GITHUB今日热榜",
+    "category": "开源项目",
+    "published": "2026-08-28",
+    "excerpt": "GitHub Trending 页面在本次采集窗口显示，AI 开源项目向本地训练工具、RAG 引擎增强和规约驱动开发三个方向集中。本篇按 GitHub Trending 的直接信号筛选项目，再用仓库 README、代码结构和 LICENSE 核对项目边界。总 Stars 只用于描述项目规模，不能替代 24 小时新增 Stars。 Unsloth：本地 LLM 训练的桌面应用 原仓库链接：unslo",
+    "url": "/posts/2026-08-28-github-today-hot/"
+  },
+  {
+    "slug": "2026-08-28-huawei-ascend-950dt-launch",
+    "title": "2026-08-28 字节跳动推出豆包工作AI智能体，企业办公生产力战场再升级",
+    "category": "",
+    "published": "2026-08-28",
+    "excerpt": "产品发布 2026年8月25日，字节跳动旗下豆包正式推出面向工作场景的全新Agent产品与品牌「豆包工作」。该产品定位为企业级生产力Agent，围绕用户目标自主拆解任务、调用工具及持续推进复杂工作流程。新用户可享30天免费订阅权益，订阅价格细节暂未公布。 豆包工作与集团另一企业协同运作与管理平台「飞书」深度打通。飞书内的原豆包企业版入口升级为豆包工作。Agent可基于企业上下文更准确地完成工作，用",
+    "url": "/posts/2026-08-28-huawei-ascend-950dt-launch/"
+  },
+  {
+    "slug": "2026-08-28-nvidia-huggingface-acquisition",
+    "title": "2026-08-28 xAI发布Grok 4.6旗舰模型，成本仅为Claude Opus 5四分之一",
+    "category": "",
+    "published": "2026-08-28",
+    "excerpt": "模型发布 2026年8月12日，马斯克旗下xAI正式发布新一代大模型Grok 4.6。该模型定位为专为编码、智能体任务及复杂知识工作设计的前沿AI模型。Grok 4.6进行了比Grok 4.5更长的补充训练，加入了大量模型生成的数据、高质量工程数据以及针对推理和高级技术概念的数据。 xAI利用Grok 4.5生成不同推理强度、Agent Harness和不同领域的SFT轨迹，通过模型检查过滤掉存在",
+    "url": "/posts/2026-08-28-nvidia-huggingface-acquisition/"
+  },
+  {
     "slug": "2026-08-27-github-rising",
     "title": "2026-08-27 GITHUB热度上升",
     "category": "开源项目",
