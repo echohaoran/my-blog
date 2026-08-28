@@ -4,94 +4,88 @@
 
 - 任务开始：2026-08-28 06:00:00 CST（2026-08-27 22:00:00 UTC）
 - 24 小时窗口：2026-08-27 22:00:00 UTC 至 2026-08-28 22:00:00 UTC
-- GitHub Repository Search（主题 AI + 推送窗口）：<https://api.github.com/search/repositories?q=topic:ai+pushed:%3E%3D2026-08-27&sort=stars&order=desc&per_page=30>；HTTP 200；返回 7034 条
-- GitHub Repository Search（创建窗口，5天）：<https://api.github.com/search/repositories?q=created:%3E%3D2026-08-23+topic:ai&sort=stars&order=desc&per_page=20>；HTTP 200；返回 1306 条
-- GitHub API 速率限制：公开 API，limit=60，remaining=50
+- GitHub Repository Search（主题 AI + 推送窗口）：https://api.github.com/search/repositories?q=topic:ai+pushed:%3E%3D2026-08-27&sort=stars&order=desc&per_page=30；HTTP 200；返回 7877 条
+- GitHub Repository Search（创建窗口，5天）：https://api.github.com/search/repositories?q=created:%3E%3D2026-08-23+topic:ai&sort=stars&order=desc&per_page=20；HTTP 200；返回 1050 条
+- GitHub API 速率限制：公开 API，limit=60，remaining=49
+
+## 去重说明
+
+- 2026-08-28 已有文章包含：santifer/career-ops、google-gemini/gemini-cli、headroomlabs-ai/headroom、damejan80/tokentab、Merit-Systems/OpenInstinct、LuxorLabs/jardinero
+- 本次任务完全排除上述 6 个仓库，选取全新组合
 
 ## 今日热榜候选
 
 | 候选 | stars | 推送时间 | 许可证 | AI/开源核验 | 处理 |
 |---|---|---|---|---|---|
-| openclaw/openclaw | 387836 | 2026-08-27 | NOASSERTION | 已有2026-08-25报道 | 排除 |
-| NousResearch/hermes-agent | 237306 | 2026-08-27 | MIT | 本项目自身，已有报道 | 排除 |
-| n8n-io/n8n | 202622 | 2026-08-27 | NOASSERTION | 成熟工作流平台，非新报道角度 | 排除 |
-| Significant-Gravitas/AutoGPT | 186935 | 2026-08-27 | NOASSERTION | 已有相关报道 | 排除 |
-| firecrawl/firecrawl | 173204 | 2026-08-27 | AGPL-3.0 | 爬虫工具，与既有报道区分度不足 | 排除 |
-| langgenius/dify | 153684 | 2026-08-27 | NOASSERTION | 成熟Agent平台，角度较常规 | 排除 |
-| santifer/career-ops | 68866 | 2026-08-27 18:15 UTC | MIT | 全新领域：AI求职工具；扫描职位门户、生成A-H评级报告、定制简历、追踪申请；通过Claude Code/Codex等本地运行 | 入选 |
-| google-gemini/gemini-cli | 106717 | 2026-08-27 19:50 UTC | Apache-2.0 | Google官方开源终端AI Agent；免费60 req/min额度、1M token上下文；内置搜索/文件/shell/web fetch；MCP扩展；npm/brew安装 | 入选 |
-| headroomlabs-ai/headroom | 67817 | 2026-08-27 21:32 UTC | Apache-2.0 | Context压缩层：压缩工具输出/日志/RAG结果，60-95%减少JSON token、15-20%减少coding token；Library/Proxy/MCP三种形态；支持跨Agent共享记忆 | 入选 |
-| bytedance/deer-flow | 81016 | 2026-08-27 | MIT | 字节跳动SuperAgent，但2026-08-26已报道同类项目 | 候补 |
-| lobehub/lobehub | 82043 | 2026-08-27 | NOASSERTION | 已有多期覆盖 | 排除 |
-| Fission-AI/OpenSpec | 66451 | 2026-08-27 | MIT | 规格驱动开发工具，角度较窄 | 候补 |
+| unslothai/unsloth | 75011 | 2026-08-28 | Apache-2.0 | 桌面端 LLM 训练 UI；支持 Qwen3.8/Kimi K3/Gemma 4/DeepSeek-V4 等；含 RL/QLoRA/DPO/FP8；npm/pip/brew 安装；README 完整 | 入选 |
+| infiniflow/ragflow | 89445 | 2026-08-28 | Apache-2.0 | RAG 引擎 + Agent 能力；支持 DeepSeek v4/Gemini 3 Pro/GPT-5；MCP/流式工作流；Docker 部署；README 完整 | 入选 |
+| Fission-AI/OpenSpec | 66491 | 2026-08-27 | MIT | 规约驱动开发（SDD）工具；slash commands 集成 30+ AI 编码助手；openspec/ 目录结构；TypeScript；npm install -g 安装；README 完整 | 入选 |
 
 ## 热度上升候选
 
 | 候选 | stars | 创建时间 | 推送时间 | 许可证 | 活跃度证据 | 处理 |
 |---|---|---|---|---|---|---|
-| damejan80/tokentab | 211 | 2026-08-27 | 2026-08-27 14:20 UTC | MIT | 今天创建；211 stars在2天内；Python CLI读Claude Code/Codex/Gemini会话日志统计成本；纯本地无API key | 入选 |
-| Merit-Systems/OpenInstinct | 95 | 2026-08-25 | 2026-08-27 22:02 UTC | MIT | 8月25日创建；95 stars；TypeScript；iMessage个人助手+密码保险箱；自托管Vercel；加密敏感数据；支持Gmail/Calendar/Contacts | 入选 |
-| LuxorLabs/jardinero | 15 | 2026-08-25 | 2026-08-27 21:42 UTC | MIT | 8月25日创建；15 stars；TypeScript；always-on AI工程师；自动读Grafana日志、实现Linear工单、推进PR；每任务在Tenki沙盒中运行 | 入选 |
-| Autobricks-AI/Arlo-AI-Desktop | 20 | 2026-08-27 | 2026-08-27 | NOASSERTION | license无法确认；规模过小 | 排除 |
-| rexadbapp/io | 11 | 2026-08-26 | 2026-08-27 | MIT | 规模过小；Zig语言编写，读者群体有限 | 排除 |
+| koala73/worldmonitor | 84606 | 2026-01-08 | 2026-08-28 | AGPL-3.0 | 持续活跃；MCP Server；npm/ruby/go/python SDK；多语言 UI；Tauri 桌面端；README 完整 | 入选 |
+| shanraisshan/claude-code-best-practice | 65276 | 2025-10-31 | 2026-08-28 | MIT | 持续更新；agentic-engineering 实践指南；tag 分章节；Claude Code 命令/技能示例 | 入选 |
+| Lucas-Xi/IntentRoute-AI | 58 | 2026-08-26 | 2026-08-28 | MIT | 新建仓库；AI 辅助 Windows 网络路由；sing-box TUN；OpenAI/Ollama provider；README 详细 | 入选 |
 
-## 最终分配与去重
+## 最终分配
 
-- `GITHUB今日热榜`：santifer/career-ops、google-gemini/gemini-cli、headroomlabs-ai/headroom
-- `GITHUB热度上升`：damejan80/tokentab、Merit-Systems/OpenInstinct、LuxorLabs/jardinero
-- 两篇文章不复用仓库、组织、项目家族、核心事件或明显改写内容
-- 使用仓库全名、别名和组织扫描2026-08-25至2026-08-27文章，未发现上述六个项目的既有报道
-- 排除无明确AI主题、许可证无法确认且规模过小的候选
+- `GITHUB今日热榜`：unslothai/unsloth、infiniflow/ragflow、Fission-AI/OpenSpec
+- `GITHUB热度上升`：koala73/worldmonitor、shanraisshan/claude-code-best-practice、Lucas-Xi/IntentRoute-AI
+- 两篇文章不复用任何仓库
 
 ## 官方事实资料
 
-### santifer/career-ops
-- 仓库：<https://github.com/santifer/career-ops>
-- README：AI求职工具；扫描职位门户、生成A-H评级报告和全球1-5分评分、定制简历、追踪申请；运行于本地AI编码CLI（Claude Code、Codex、OpenCode、Antigravity）
-- topics：ai, ai-agent, anthropic, ats, automation, beginner-friendly, career, careerops, claude, claude-code, cli, golang, good-first-issue, interview-prep, job-application, job-hunting, job-search, open-source, resume
-- 许可证：MIT
-- 推送时间：2026-08-27T18:15:17Z
-- 限制：依赖外部AI模型API；Job门户扫描受各平台反爬政策限制；A-H评级算法需用户自行评估合理性
-
-### google-gemini/gemini-cli
-- 仓库：<https://github.com/google-gemini/gemini-cli>
-- README：Google官方开源终端AI Agent；免费60 requests/min和1,000 requests/day（个人Google账号）；Gemini 3模型支持1M token上下文；内置Google Search grounding、文件操作、shell命令、web fetching；MCP扩展；npm/npx/brew安装
-- topics：ai, ai-agents, cli, gemini, gemini-api, mcp-client, mcp-server
+### unslothai/unsloth
+- 仓库：<https://github.com/unslothai/unsloth>
+- README：桌面端 LLM 训练 UI；支持 Qwen3.8/Kimi K3/MiniMax-H3/Gemma 4/DeepSeek-V4/FLUX 等模型；含本地 Agent 集成（Claude Code/Codex/MCP）；搜索/RAG/视频生成
 - 许可证：Apache-2.0
-- 推送时间：2026-08-27T19:50:09Z
-- 限制：免费额度有限制；生产使用需付费API；依赖Google账户登录
+- 安装：Unsloth Desktop（exe/dmg/deb/AppImage）；pip install unsloth；Docker
+- 依赖：Python 3.13；PyTorch；可选 CUDA/AMD/Vulkan
+- 维护：2023-11-29 创建，2026-08-28 最近推送；75K stars
+- 限制：需 GPU；部分模型需付费 API key；Windows/macOS/Linux 兼容
 
-### headroomlabs-ai/headroom
-- 仓库：<https://github.com/headroomlabs-ai/headroom>
-- README：Context压缩层；压缩工具输出、日志、RAG chunks、文件，在到达LLM前减少token消耗；JSON数据减少60-95%，coding agent减少15-20%，相同答案；Library/Proxy/MCP Server三种形态；支持跨Agent共享记忆（Claude/Codex/Gemini/Grok）
-- topics：agent, ai, anthropic, claude-code, compression, context-engineering, context-window, cursor, fastapi, langchain, llm, mcp, openai, prompt-engineering, proxy, python, rag, token-optimization, tokens, typescript
+### infiniflow/ragflow
+- 仓库：<https://github.com/infiniflow/ragflow>
+- README：开源 RAG 引擎；融合 Agent 能力；DeepDoc 文档理解；模板化 chunking；可追溯引用；多数据源（Word/Excel/图片/网页）；Agentic workflow + MCP
 - 许可证：Apache-2.0
-- 推送时间：2026-08-27T21:32:16Z
-- 限制：压缩可能丢失细节；需要配置压缩策略；跨Agent记忆共享需额外配置
+- 安装：Docker Compose；cloud.ragflow.io 云服务
+- 依赖：Docker >= 24.0.0；Python >= 3.13；CPU >= 4核；RAM >= 16GB
+- 维护：2023-12-12 创建，2026-08-28 最近推送；89K stars
+- 限制：仅 x86 Docker 镜像（ARM64 需自构建）；需 Elasticsearch；付费模型 API
 
-### damejan80/tokentab
-- 仓库：<https://github.com/damejan80/tokentab>
-- README：CLI读取Claude Code/Codex/Gemini CLI会话日志，按模型/项目/日期统计token用量和成本；纯本地运行，无需API key；内置Web Dashboard（Python标准库HTTP服务器）
-- topics：ai, claude, claude-code, cursor, python, token-optimization, token-usage
+### Fission-AI/OpenSpec
+- 仓库：<https://github.com/Fission-AI/OpenSpec>
+- README：规约驱动开发（SDD）框架；slash command 集成 Claude Code/Cursor/Codex/Gemini 等 30+ 工具；openspec/ 目录结构（specs/、changes/）；跨仓库共享规划（Stores beta）
 - 许可证：MIT
-- 创建时间：2026-08-27T14:16:09Z
-- 推送时间：2026-08-27T14:20:23Z
-- 限制：仅支持已安装的三个工具；价格表手动维护；活动分类为启发式估算
+- 安装：npm install -g @fission-ai/openspec；Node.js >= 20.19.0
+- 依赖：Node.js；npm/pnpm/yarn/bun
+- 维护：2025-08-05 创建，2026-08-27 最近推送；66K stars
+- 限制：Stores 功能为 beta；部分 AI 工具集成路径不同
 
-### Merit-Systems/OpenInstinct
-- 仓库：<https://github.com/Merit-Systems/OpenInstinct>
-- README：iMessage个人助手+密码保险箱；自托管Vercel部署；加密敏感数据（密码、账户）；支持Google Workspace（Gmail/Calendar/Contacts）；使用Kernel云浏览器执行浏览器自动化
-- topics：agent, ai, ai-agents, imessage
-- 许可证：MIT
-- 创建时间：2026-08-25T14:42:47Z
-- 推送时间：2026-08-27T22:02:19Z
-- 限制：依赖Vercel部署；需要Google OAuth配置；iMessage功能受苹果限制；密钥轮换需重新加密现有数据
+### koala73/worldmonitor
+- 仓库：<https://github.com/koala73/worldmonitor>
+- README：实时全球情报仪表板；AI 新闻聚合；地缘政治监控；基础设施追踪；MCP Server；多站点变体（world/tech/finance/commodity/happy/energy）；Tauri 桌面端
+- 许可证：AGPL-3.0
+- 安装：npm install && npm run dev；Docker；Vercel；桌面二进制
+- 依赖：Node.js；TypeScript；globe.gl + Three.js；deck.gl + MapLibre；Redis
+- 维护：2026-01-08 创建，2026-08-28 最近推送；84K stars
+- 限制：部分数据源需 API key；AGPL 许可证限制商业使用；ARM 支持需确认
 
-### LuxorLabs/jardinero
-- 仓库：<https://github.com/LuxorLabs/jardinero>
-- README：Always-on AI工程师；自动读Grafana日志、实现Linear工单、推进PR；每任务在Tenki沙盒中运行；通过Discord/Linear/GitHub/Dashboard访问
-- topics：ai-agent, autonomous-agents, code-review, devtools, github-app, linear, observability, openai-codex, self-hosted, typescript
+### shanraisshan/claude-code-best-practice
+- 仓库：<https://github.com/shanraisshan/claude-code-best-practice>
+- README：Claude Code 最佳实践指南；从 vibe coding 到 agentic engineering；按 tag 分章节（agents/commands/skills/orchestration）；社区贡献维护
 - 许可证：MIT
-- 创建时间：2026-08-25T19:43:31Z
-- 推送时间：2026-08-27T21:42:56Z
-- 限制：需要Node 24；依赖Tenki账户（按沙盒时间和Codex token计费）；Grafana/Loki适配器仅支持Kubernetes；无免费额度
+- 安装：阅读文档；无代码依赖
+- 维护：2025-10-31 创建，2026-08-28 最近推送；65K stars
+- 限制：社区维护非官方；实践随 Claude Code 版本演进可能过时
+
+### Lucas-Xi/IntentRoute-AI
+- 仓库：<https://github.com/Lucass-Xi/IntentRoute-AI>
+- README：Windows AI 网络路由控制面；自然语言意图 → sing-box TUN 配置草稿；OpenAI Responses API / Ollama 本地模型；AI Policy Intelligence / Route Decision Simulator
+- 许可证：MIT
+- 安装：下载 Windows x64 预编译包；独立安装 sing-box v1.13+
+- 依赖：Windows 10/11 x64；.NET 8 SDK（源码构建）；sing-box 二进制
+- 维护：2026-08-26 创建，2026-08-28 最近推送；58 stars；v0.9.0 preview
+- 限制：仅 Windows；预览版；需管理员权限；sing-box 需单独安装
