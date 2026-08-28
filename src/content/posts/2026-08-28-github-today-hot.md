@@ -4,50 +4,50 @@ published: 2026-08-28
 category: "开源项目"
 lang: "zh"
 draft: false
-description: "GitHub 今日 Trending 中，Firecrawl、Dify 和 Mem0 分别代表网页数据提取 API、LLM 应用开发平台和 AI 记忆层三个方向。"
-image: "https://images.echohaoran.top/my-blog/github-ai-20260828/github-today-hot.jpg"
+description: "GitHub 今日 Trending 中，Unsloth、RAGFlow 和 OpenSpec 分别代表本地 LLM 训练桌面端、RAG 引擎增强和规约驱动开发框架。"
+image: "https://images.echohaoran.top/github-ai-20260828/github-today-hot.png"
 tags:
   - "GitHub"
   - "开源项目"
   - "AI"
+  - "LLM"
   - "RAG"
-  - "Agent"
 ---
 
-GitHub Trending 页面在本次采集窗口显示，AI 开源项目向网页数据提取、LLM 应用开发和智能记忆层三个方向集中。本篇按 GitHub API 的直接信号筛选项目，再用仓库 README、代码结构和 LICENSE 核对项目边界。总 Stars 只用于描述项目规模，不能替代 24 小时新增 Stars。
+GitHub Trending 页面在本次采集窗口显示，AI 开源项目向本地训练工具、RAG 引擎增强和规约驱动开发三个方向集中。本篇按 GitHub Trending 的直接信号筛选项目，再用仓库 README、代码结构和 LICENSE 核对项目边界。总 Stars 只用于描述项目规模，不能替代 24 小时新增 Stars。
 
-## Firecrawl：网页数据提取 API
+## Unsloth：本地 LLM 训练的桌面应用
 
-原仓库链接：[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)
+原仓库链接：[unslothai/unsloth](https://github.com/unslothai/unsloth)
 
-[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) 的 README 将项目定义为搜索、抓取和交互网页的 API 服务。它声称覆盖 96% 的网页，包括 JavaScript 重度渲染的页面，P95 延迟为 3.4 秒。项目使用 TypeScript 编写，采用 AGPL-3.0 许可证，当前 Stars 为 173,622，最近一次 push 时间为 2026-08-28。
+[unslothai/unsloth](https://github.com/unslothai/unsloth) 的 README 将项目定义为第一个桌面端 AI 应用，专门用于运行和训练大语言模型及扩散模型。它支持 Qwen3.8、Kimi K3、MiniMax-H3、Gemma 4、DeepSeek-V4、FLUX 等主流模型，并提供本地 Agent 集成（Claude Code、Codex、MCP）、搜索与 RAG、图像和视频生成能力。项目使用 Apache-2.0 许可证，当前 Stars 为 75,011，最近一次 push 时间为 2026-08-28。
 
-Firecrawl 提供 Search、Scrape、Interact、Crawl、Map 和 Batch Scrape 六个核心端点。Search 端点接收查询字符串，返回网页标题、URL 和 Markdown 内容。Scrape 端点将任意 URL 转换为 Markdown、HTML、截图或结构化 JSON。Interact 端点先抓取页面，再用 AI 提示词或代码与页面交互后提取结果。Crawl 端点递归抓取整个网站的所有 URL。Map 端点快速发现网站上的所有链接。Batch Scrape 支持异步批量处理数千个 URL。项目提供 Python、Node.js 和 CLI 三种客户端，CLI 命令为 `firecrawl search/scrape/crawl`。
+Unsloth 提供三种使用方式：Unsloth Desktop（原生桌面应用）、Unsloth Studio（Web UI）和 Unsloth Core（代码版）。Desktop 应用支持 Windows、macOS 和 Linux，提供图形界面管理模型推理、微调和数据集构建。核心训练能力包括 LoRA、QLoRA、DPO、RLHF、FP8 量化和 GRPO，声称训练速度比传统方法快 2 倍且显存占用减少 70%，且精度无损失。项目还内置了 LangChain、LlamaIndex 等框架的集成支持。安装可通过一键脚本或 pip 完成，支持 Docker 容器化部署。
 
-Firecrawl 适合需要大规模网页数据提取的 AI 应用开发者和数据工程师。它的代理旋转、JavaScript 渲染和速率限制处理由服务端完成，客户端无需配置。项目支持 Media Parsing，可以提取 PDF、DOCX 等网页托管文档的内容。AGPL-3.0 许可证限制了商业 SaaS 用途，生产环境建议使用付费云服务 [firecrawl.dev](https://firecrawl.dev)。项目创建于 2024 年 4 月，发展迅速，社区 Discord 活跃。
+Unsloth 适合需要在本地环境快速部署和微调 LLM 的研究者和开发者。它降低了本地 AI 训练的门槛，尤其是没有服务器资源的个人用户。训练速度提升和显存优化的效果基于项目方测试数据，实际表现因硬件和数据集而异。部分模型需要付费 API key 或 Hugging Face 访问权限。项目创建于 2023 年 11 月，目前维护活跃，社区规模较大。
 
-## Dify：LLM 应用开发平台
+## RAGFlow：可追溯引用的 RAG 引擎
 
-原仓库链接：[langgenius/dify](https://github.com/langgenius/dify)
+原仓库链接：[infiniflow/ragflow](https://github.com/infiniflow/ragflow)
 
-[langgenius/dify](https://github.com/langgenius/dify) 的 README 将项目定义为开源 LLM 应用开发平台。它将 AI 工作流、RAG 管道、Agent 能力、模型管理和可观测性功能整合在可视化画布中。项目使用 TypeScript 和 Python 编写，当前 Stars 为 153,773，最近一次 push 时间为 2026-08-28。
+[infiniflow/ragflow](https://github.com/infiniflow/ragflow) 的 README 将项目定位为领先的开源检索增强生成（RAG）引擎，融合了高级 RAG 技术与 Agent 能力。它强调"质量输入、质量输出"的理念，基于 DeepDoc 的深度文档理解能力，能够从 PDF、Word、Excel、图片、网页等非结构化数据中提取知识，并生成可追溯的引用。项目使用 Apache-2.0 许可证，当前 Stars 为 89,445，最近一次 push 时间为 2026-08-28。
 
-Dify 的核心功能包括 Workflow、Prompt IDE、RAG Pipeline、Agent 能力和 LLMOps。Workflow 允许用户在可视化画布上构建和测试 AI 工作流，支持条件分支、循环和工具调用。RAG Pipeline 覆盖从文档摄取到检索的全流程，支持 PDF、PPT 和常见文档格式的文本提取。Agent 能力基于 LLM Function Calling 或 ReAct 模式，内置 50+ 工具（Google Search、DALL-E、Stable Diffusion、WolframAlpha 等）。LLMOps 功能支持监控应用日志和性能，持续改进提示词、数据集和模型。后端即服务架构提供完整的 API，方便集成到现有业务逻辑。
+RAGFlow 提供模板化 chunking 策略，支持多种文档解析方式（包括 MinerU 和 Docling）。它的 agentic workflow 允许用户通过可视化界面编排多步骤 RAG 流程，内置代码执行组件支持 Python 和 JavaScript。项目支持 DeepSeek v4、Gemini 3 Pro、GPT-5 系列等多种 LLM，以及多种 embedding 模型。安装推荐 Docker Compose 方式，提供了完整的后端服务和前端 Web UI。云端服务 https://cloud.ragflow.io 提供免费试用。
 
-Dify 适合需要快速构建和部署 LLM 应用的开发者和团队。它支持数百种专有和开源 LLM，涵盖 GPT、Mistral、Llama3 和任何 OpenAI API 兼容模型。安装通过 Docker Compose 完成，最小系统要求为 2 核 CPU 和 4GB 内存。项目提供 [Dify Cloud](https://dify.ai) 免费试用，包含 200 次免费 GPT-4 调用。企业版提供额外功能，需联系销售。项目创建于 2023 年 4 月，已获得 Linux Foundation 健康度认证，贡献者活跃。
+RAGFlow 适合需要构建生产级 RAG 系统的开发者和企业。它的文档理解能力和可追溯引用机制减少了 AI 幻觉问题，适合金融、法律、医疗等对准确性要求较高的场景。项目依赖 Elasticsearch 作为向量检索后端，部署需要至少 4 核 CPU 和 16GB 内存。目前仅提供 x86 Docker 镜像，ARM64 平台需要自行构建。DeepDoc 文档解析对扫描件和复杂格式的处理效果较好，但深度分析功能需要额外配置。
 
-## Mem0：AI 记忆层
+## OpenSpec：规约驱动的开发框架
 
-原仓库链接：[mem0ai/mem0](https://github.com/mem0ai/mem0)
+原仓库链接：[Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec)
 
-[mem0ai/mem0](https://github.com/mem0ai/mem0) 的 README 将项目定义为 AI 助手和 Agent 的智能记忆层。它记住用户偏好，适应个人需求，并随时间持续学习。项目使用 Python 编写，采用 Apache-2.0 许可证，当前 Stars 为 64,270，最近一次 push 时间为 2026-08-28。Mem0 是 Y Combinator S24 毕业生。
+[Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec) 的 README 将项目定义为规约驱动开发（SDD）框架，专门为 AI 编码助手设计。它通过 slash command 集成超过 30 种 AI 编码工具，包括 Claude Code、Cursor、GitHub Copilot、Codex 等。项目使用 MIT 许可证，当前 Stars 为 66,491，最近一次 push 时间为 2026-08-27。
 
-Mem0 提供三级记忆架构：User（用户级）、Session（会话级）和 Agent（代理级）。2026 年 4 月发布的新一代记忆算法采用单次 ADD-only 提取，每次 LLM 调用只添加新记忆，不覆盖旧记忆。算法引入实体链接（跨记忆提取、嵌入和链接实体）、多信号检索（语义、BM25 关键词和实体匹配并行评分并融合）和时间感知推理（按日期排名，区分当前状态、过去事件和未来计划）。基准测试显示 LoCoMo 得分 92.5（+21 点），LongMemEval 得分 94.4（+27 点），BEAM（1M tokens）得分 64.1。
+OpenSpec 的核心机制是在编写代码之前先通过 AI 生成结构化的规约文档。用户使用 `/opsx:explore` 进行需求探索，用 `/opsx:propose` 创建功能提案，AI 会生成 proposal.md、specs/、design.md 和 tasks.md 等文件。用户审查规约后，通过 `/opsx:apply` 执行实现，完成后用 `/opsx:archive` 归档变更。项目采用扁平的 Markdown 文件格式，无需特殊语法学习。最新的 Stores 功能（beta）允许跨仓库共享规约，解决多仓库协作中的需求同步问题。安装方式简单，只需 `npm install -g @fission-ai/openspec`，要求 Node.js 20.19.0 或更高版本。
 
-Mem0 适合需要个性化 AI 交互的应用开发者。它提供 pip 和 npm 两种 SDK，支持 Claude、ChatGPT、OpenRouter 等多种 LLM 后端。CLI 工具 `mem0` 允许终端管理记忆，命令包括 `mem0 init`、`mem0 add` 和 `mem0 search`。Agent 可以直接注册 API key，无需邮箱或验证码。托管平台提供零运维方案，自托管版本需要 Postgres 和 Redis。项目创建于 2023 年 6 月，维护活跃，文档完善。
+OpenSpec 适合使用 AI 编码助手的开发团队，尤其是需要规范开发流程的中大型项目。它将模糊的需求转化为结构化的技术文档，减少了 AI 生成代码与预期功能的偏差。项目哲学强调"流畅而非僵化、迭代而非瀑布"，适合现有代码库（brownfield）而非仅适用于新项目。Stores 功能仍在 beta 阶段，跨仓库规约共享的实际效果有待验证。部分 AI 工具的集成路径不同，需要查阅文档确认具体配置。
 
 ## 来源
 
-- [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)
-- [langgenius/dify](https://github.com/langgenius/dify)
-- [mem0ai/mem0](https://github.com/mem0ai/mem0)
+- [unslothai/unsloth](https://github.com/unslothai/unsloth)
+- [infiniflow/ragflow](https://github.com/infiniflow/ragflow)
+- [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec)
