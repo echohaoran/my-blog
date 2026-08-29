@@ -4,51 +4,50 @@ published: 2026-08-29
 category: "开源项目"
 lang: "zh"
 draft: false
-description: "近期活跃度信号集中在官方多 Agent 框架、全平台聊天机器人和自托管第二大脑，openai-agents-python、AstrBot 和 khoj 分别展示了 OpenAI、中国社区和欧洲团队的最新开源进展。"
+description: "本期 GitHub 热度上升聚焦近期创建并持续更新的 Agent Harness、跨平台本地去背景工具和单文件分发编码代理，核对 Alego、unbagrnd 与 io 的代码、依赖和限制。"
 image: "https://images.echohaoran.top/my-blog/github-ai-20260829/github-rising.png"
 tags:
   - "GitHub"
   - "开源项目"
   - "AI"
   - "Agent"
-  - "多代理"
-  - "自托管"
+  - "本地AI"
 ---
 
-"热度上升"需要完整时间序列才能计算精确增长率。本篇将 GitHub 仓库的最近更新、Star 增长趋势、社区活跃度和 README 资料作为活跃度筛选信号。GitHub 公开事件流覆盖有限，下面的排序属于公开信号榜单，不代表完整的 Star 增长排名。
+“热度上升”需要连续快照才能计算精确的 24 小时 Star 增量。本期没有把 GitHub Events 的不完整事件数换算成新增 Stars，而是从 2026 年 8 月 22 日以后创建、采用明确开源许可证且在采集窗口仍有代码更新的 AI 仓库中选择三个项目。累计 Stars、创建时间与最近推送时间只作为公开活跃信号，排序不代表完整的增长率榜单。
 
-## OpenAI Agents SDK：轻量级多 Agent 工作流框架
+## Alego：以插件组合 Agent Harness
 
-原仓库链接：[openai/openai-agents-python](https://github.com/openai/openai-agents-python)
+原仓库链接：[singula-ai/alego](https://github.com/singula-ai/alego)
 
-[openai/openai-agents-python](https://github.com/openai/openai-agents-python) 的 README 将项目定义为轻量级但功能强大的多 Agent 工作流框架，由 OpenAI 官方维护。它支持 OpenAI Responses API 和 Chat Completions API，同时兼容 100+ 其他 LLM 提供商。项目使用 MIT 许可证，当前 Stars 为 29,044，最近一次 push 时间为 2026-08-28。
+Alego 解决 Agent 应用底层能力难以替换和组合的问题。项目把模型适配器、工具、会话记录、Agent Loop 和界面都实现为插件，开发者可以通过 Profile、Bundle、外部插件和 `cordis.patch.yml` 组装不同形态的 Agent。现有能力包括 Web UI、一次性 Headless Agent、文件读写、Shell、计划、Todo、Skills、Web、MCP、后台任务、子 Agent、会话恢复与分叉、上下文压缩、遥测和权限审批。它源自 DeepSeek Harness fork，README 明确声明后续已独立开发，与 DeepSeek 没有关联或背书关系。
 
-SDK 提供四个主要 Agent 类型：Text Agent（标准文本工作流）、Sandbox Agent（容器化工作空间，支持文件检查、命令执行、patch 应用）、Realtime Agent（WebSocket 低延迟语音交互）和 Voice Pipeline（STT-Agent-TTS 完整语音链路）。核心概念包括：Agent 配置（指令、工具、守卫、移交）、Handoffs（Agent 间任务委派）、Guardrails（输入输出安全校验）、Sessions（跨会话历史管理）和 Tracing（运行轨迹追踪）。安装通过 `pip install openai-agents` 或 `uv add openai-agents` 完成，可选扩展包括 `[voice]`、`[docker]`、`[redis]`。
+技术底座是 Cordis。插件向共享 Context 注册服务、类型化事件和可逆 effect，卸载时可以回滚注册；启动配置按 Bundle、Profile patch、用户目录 patch 和命令行 patch 叠加。每个模型 step 先组装系统提示与工具 schema，再发起流式模型请求并执行工具，一个 turn 可以包含多个 step。会话采用 append-only `SessionEvent` 日志，模型上下文、恢复、分叉、回放和遥测都从日志投影得到。CLI 入口位于 `apps/cli/src/bin.ts`，Web 前端位于 `apps/web/`，Agent 核心集中在 `packages/core/`，`packages/llm/`、`packages/fs/`、`packages/shell/`、`packages/subagent/` 和 `packages/mcp/` 分别提供可插拔能力。
 
-OpenAI Agents SDK 适合需要构建多 Agent 协作系统的开发者。它的官方维护和与 OpenAI 模型的深度集成是最大优势，Sandbox Agent 为长时间任务提供隔离执行环境。限制包括：主要优化 OpenAI 模型体验、部分高级功能（如 Realtime）需付费 API、Docker 沙盒在 Windows 上需额外配置。项目创建于 2025-03-11，发展迅速，文档齐全。
+最简运行方式是 `npx @singula-ai/alego web`，默认打开本地 3080 端口；源码运行需要 Node.js 22.19 或 24 及以上版本、pnpm 11.7 和 TypeScript，执行 `pnpm install`、`pnpm run build` 与 `pnpm alego web`。项目适合 Agent 框架开发者、插件作者和需要 Web 或 Headless 编码代理的团队，实际模型调用仍需对应服务凭据。许可证为 MIT，并附带第三方许可证清单。采集时仓库未归档，累计 79 Stars，创建于 2026-08-22T17:19:45Z，最近推送为 2026-08-27T08:30:57Z。README 将当前版本标为 Developer Preview，明确提示未来会发生破坏兼容性的变更；Profile patch 按行替换而非深度合并，Plan mode 也只是提示约束，需要另行配置沙盒和审批才能形成强隔离。
 
-## AstrBot：全平台 AI 聊天机器人平台
+## unbagrnd：在桌面端本地执行图片去背景
 
-原仓库链接：[AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot)
+原仓库链接：[zidniryi/unbagrnd](https://github.com/zidniryi/unbagrnd)
 
-[AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) 的 README 将项目定义为开源全能 Agent 聊天机器人平台，集成主流即时通讯应用。它提供可靠可扩展的对话式 AI 基础设施，支持个人 AI 伴侣、智能客服、自动化助手和企业知识库等场景。项目使用 AGPL-3.0 许可证，当前 Stars 为 39,737，最近一次 push 时间为 2026-08-28。
+unbagrnd 解决在线去背景服务需要上传图片、注册账号和持续付费的问题。它提供单图与批量处理，输出保持原分辨率的透明 PNG，并允许用户在 Silueta、U2-Net、BiRefNet Lite、人像、服装和动漫等六类 ONNX 模型之间选择。模型首次使用时下载并缓存，随后可以离线推理；界面还提供处理进度、前后对比、主题切换和模型缓存管理。项目适合重视图片不出设备的普通桌面用户，也适合需要一次处理多个产品图或人物图的个人和小型团队。
 
-AstrBot 支持 15+ IM 平台官方适配：QQ、OneBot v11、Telegram、企业微信、微信订阅号、飞书、钉钉、Slack、Discord、LINE、KOOK、Misskey、Mattermost，社区维护 Matrix 和 Rocket.Chat 适配。内置 Agent 沙箱实现代码、shell 调用的隔离安全执行，支持会话级资源复用。插件市场提供 1000+ 插件一键安装，集成 Dify、阿里云百炼、Coze 等平台。支持的 LLM 服务包括 OpenAI、Anthropic、Google Gemini、Moonshot、智谱 AI、DeepSeek、Ollama、LM Studio 等。
+应用使用 Tauri 2 封装桌面界面，前端由 `src/index.html`、`src/main.js` 和 `src/styles.css` 构成，Rust 后端通过 `ort` 调用 ONNX Runtime。`src-tauri/src/bg_remove.rs` 实现图片解码、缩放、归一化、ONNX 推理、mask 处理、恢复原尺寸和写入 alpha 通道，`models.rs` 负责模型下载、SHA-256 校验与缓存，`commands.rs` 提供单图、批量和模型管理命令，`lib.rs` 注册 Tauri 状态与命令。模型文件先写入临时路径，校验成功后再进入缓存，这一流程降低了下载中断造成损坏文件的风险。
 
-AstrBot 适合需要在多个 IM 平台部署 AI 助手的企业和个人开发者。它的一键部署选项（RainYun、Docker、uv）降低了运维门槛，插件系统提供了丰富的扩展能力。限制包括：AGPL-3.0 许可证限制商业 SaaS 用途、部分 IM 平台需单独配置和认证、企业微信和微信订阅号需要官方账号权限。项目创建于 2022-12-08，社区活跃，中文文档完善。
+用户可从 Releases 下载 macOS、Windows 和 Linux 安装包；开发环境要求 Node.js 20 及以上版本、Rust 1.88 及以上版本和 Tauri 平台依赖，执行 `npm install` 与 `npm run tauri dev`。主要依赖包括 Tauri、`ort`、ONNX Runtime、`ndarray`、Rust `image`、`reqwest`、Tokio 和 SHA-256 库，应用许可证为 MIT。采集时仓库未归档，累计 40 Stars，创建于 2026-08-24T14:30:32Z，最近推送为 2026-08-28T10:40:40Z，并已有 v0.1.0 标签。首次使用每个模型仍需联网下载约 44 MB 至 224 MB 的权重；macOS 发布包只覆盖 Apple Silicon 且未签名，批量任务逐张串行执行，文件夹扫描不递归，CPU 推理速度和边缘质量也会随模型与输入图片变化。
 
-## Khoj：自托管 AI 第二大脑
+## io：用 Zig 构建单二进制编码代理
 
-原仓库链接：[khoj-ai/khoj](https://github.com/khoj-ai/khoj)
+原仓库链接：[rexadbapp/io](https://github.com/rexadbapp/io)
 
-[khoj-ai/khoj](https://github.com/khoj-ai/khoj) 的 README 将项目定义为个人 AI 应用，可从设备端扩展到云规模企业 AI。它支持浏览器、Obsidian、Emacs、桌面客户端、手机和 WhatsApp 多端访问，能直接与任何在线或本地 LLM（GPT、Claude、Gemini、LLaMA、Qwen、Mistral）对话。项目使用 AGPL-3.0 许可证，当前 Stars 为 36,758，最近一次 push 时间为 2026-08-02。
+io 解决终端编码代理运行时依赖多、分发体积大和模型提供商切换复杂的问题。项目用 Zig 构建单一可执行文件，提供流式对话、文件读写与编辑、目录与文本搜索、Shell、Web 搜索和抓取、会话持久化及首次运行配置。Provider 注册表覆盖 OpenAI、Anthropic、Google、Groq、Mistral、DeepSeek、OpenRouter、Together 等 OpenAI-compatible 服务，并支持本地 Ollama。会话自动写入 `~/.ai/sessions.jsonl`，上下文接近窗口限制时可以自动压缩旧消息，也可通过 `/compact` 手动触发。
 
-Khoj 的核心功能包括：基于文档和网络的语义搜索、自定义 Agent 构建（独立知识、人设、聊天模型和工具配置）、定时自动化研究、个人简报邮件推送、图像生成和语音合成。它支持 PDF、Markdown、Notion、Word、org-mode 等多种文档格式。企业版提供云、本地和混合部署方案。项目还衍生出 Pipali（开源 AI 同事应用），运行在用户计算机上。
+代码结构保持紧凑。`src/main.zig` 负责命令行解析和 `ask`、`resume`、`sessions`、`providers`、`models`、`setup` 等子命令，`chat.zig` 实现交互式 REPL 与流式界面，`tools.zig` 执行 Agent 工具，`response.zig` 解析 SSE 与工具调用，`session.zig` 保存 JSONL 会话，`provider.zig` 维护服务地址、认证和默认模型，`registry.zig` 从 models.dev 获取模型目录。HTTP 层在 macOS 使用系统 libcurl，在 Linux 和 Windows 使用 Zig 标准库客户端；Linux 产物采用 musl 静态链接，仓库的 `build.zig.zon` 没有声明第三方 Zig 包依赖。
 
-Khoj 适合需要自托管 AI  assistant、重视隐私和数据主权的用户。它的 Obsidian/Emacs 集成对知识工作者特别有用，自定义 Agent 功能允许为不同角色配置专用助手。限制包括：AGPL-3.0 许可证限制商业 SaaS 用途、自托管需要一定运维知识、高级功能需付费云服务。项目创建于 2021-08-16，是较早的自托管 AI 项目之一，文档和 Discord 社区活跃。
+推荐安装脚本从 GitHub Release 下载对应平台二进制到 `~/.local/bin/io`，源码构建需要 Zig 0.16.0 及以上版本并执行 `zig build -Doptimize=ReleaseFast`。它适合需要轻量终端代理、希望在多个模型服务之间切换或需要把工具代理放入精简环境的开发者。项目采用 MIT 许可证，当前版本为 0.1.0；采集搜索快照显示累计 11 Stars，创建于 2026-08-26T15:25:57Z，代码浅克隆的最新提交时间为 2026-08-27T16:44:10+03:00。现实限制包括项目非常新、缺少长期维护记录和稳定性数据；除 Ollama 外的大多数 Provider 需要外部 API key，Web 能力依赖网络，工具集包含 Shell 和文件写入，使用者仍需在受控目录中运行并自行承担模型兼容性与命令执行风险。
 
 ## 来源
 
-- [openai/openai-agents-python](https://github.com/openai/openai-agents-python)
-- [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot)
-- [khoj-ai/khoj](https://github.com/khoj-ai/khoj)
+- [https://github.com/singula-ai/alego](https://github.com/singula-ai/alego)
+- [https://github.com/zidniryi/unbagrnd](https://github.com/zidniryi/unbagrnd)
+- [https://github.com/rexadbapp/io](https://github.com/rexadbapp/io)
