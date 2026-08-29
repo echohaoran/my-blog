@@ -104,5 +104,7 @@
   - HTTP 200，`Content-Type: image/png`
   - 缓存破坏下载文件 SHA-256 与本地文件一致：`83a7433b327f372fc133d1f50f8dc64ad5ac236b7b9266d0fb84f537a954c6c9`
 - R2 上传对象与本地已提交封面逐字节一致。
-- Git push 状态：待本审核记录补充提交后验证远端引用。
+- Git push 已验证：`origin/main` 与本地均指向 `6cec92d51d465188970b026f686d4b43a339419e`。
+- Terminal-Blog 已收到调度并生成提交 `627b8865897cc12178fe644e78ba172443b3080a`，提交说明引用源提交 `6cec92d51d465188970b026f686d4b43a339419e`。
+- `DEPLOYMENT_NOT_VERIFIED`：在调度提交后持续检查超过 5 分钟，`https://blog.echohaoran.top/posts/2026-08-29-github-today-hot/` 与 `https://blog.echohaoran.top/posts/2026-08-29-github-rising/` 的正常请求和缓存破坏请求均返回 HTTP 200，但正文仍是被替换的旧仓库集合，且没有新的 `github-ai-20260829` 封面引用。Git 推送与 Terminal-Blog 调度已成功，Cloudflare Pages 公共部署仍停留在旧内容。
 - 微信公众号：按任务要求不创建草稿，后续由新闻任务合并发布。
