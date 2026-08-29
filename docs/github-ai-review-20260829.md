@@ -106,5 +106,5 @@
 - R2 上传对象与本地已提交封面逐字节一致。
 - Git push 已验证：`origin/main` 与本地均指向 `6cec92d51d465188970b026f686d4b43a339419e`。
 - Terminal-Blog 已收到调度并生成提交 `627b8865897cc12178fe644e78ba172443b3080a`，提交说明引用源提交 `6cec92d51d465188970b026f686d4b43a339419e`。
-- `DEPLOYMENT_NOT_VERIFIED`：在调度提交后持续检查超过 5 分钟，`https://blog.echohaoran.top/posts/2026-08-29-github-today-hot/` 与 `https://blog.echohaoran.top/posts/2026-08-29-github-rising/` 的正常请求和缓存破坏请求均返回 HTTP 200，但正文仍是被替换的旧仓库集合，且没有新的 `github-ai-20260829` 封面引用。Git 推送与 Terminal-Blog 调度已成功，Cloudflare Pages 公共部署仍停留在旧内容。
+- `PASS_WITH_WARNING_PUBLIC_TEMPLATE_DEFAULT_OG`：Terminal-Blog 调度后的初始检查仍显示旧内容；后续正常请求和缓存破坏请求均返回 HTTP 200，并已读回新正文。今日热榜页面包含 `spec-kit`、`ComfyUI`、`claude-mem`，热度上升页面包含 `singula-ai/alego`、`zidniryi/unbagrnd`、`rexadbapp/io`，旧仓库集合不再出现，来源链接经站点 `/go/?url=` 跳转包装后仍对应六个原仓库。Terminal-Blog 公共模板没有把文章 frontmatter 的 `image` 字段输出到页面或 Open Graph，而是继续使用站点默认 `sticker_03.png`；两张任务封面已通过独立 R2 URL 的 HTTP、MIME、尺寸和字节哈希验证。正文部署已验证，模板的默认 OG 行为作为交付警告保留。
 - 微信公众号：按任务要求不创建草稿，后续由新闻任务合并发布。
