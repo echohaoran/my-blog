@@ -96,6 +96,13 @@
 
 ## 远程交付
 
-- R2 状态：待在本地验收提交形成后上传并读回验证。
-- Git push 状态：待提交后验证远端引用。
+- 本地验收快照提交：`43a7367f9e98fd8c358fee5b2f8026aace3e6203`
+- R2 今日热榜封面：`https://images.echohaoran.top/my-blog/github-ai-20260829/github-today-hot.png`
+  - HTTP 200，`Content-Type: image/png`
+  - 缓存破坏下载文件 SHA-256 与本地文件一致：`3b988e356ca07491315c866b9809fda100b9fa9b188b7b8743f6d7d3eb73300e`
+- R2 热度上升封面：`https://images.echohaoran.top/my-blog/github-ai-20260829/github-rising.png`
+  - HTTP 200，`Content-Type: image/png`
+  - 缓存破坏下载文件 SHA-256 与本地文件一致：`83a7433b327f372fc133d1f50f8dc64ad5ac236b7b9266d0fb84f537a954c6c9`
+- R2 上传对象与本地已提交封面逐字节一致。
+- Git push 状态：待本审核记录补充提交后验证远端引用。
 - 微信公众号：按任务要求不创建草稿，后续由新闻任务合并发布。
