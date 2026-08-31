@@ -24,7 +24,33 @@
 
 ## Image Generation Manifests
 
-(To be filled after image generation)
+### 今日热榜封面 (github-today-hot.png)
+```json
+{
+  "request": {"prompt": "GitHub Octocat logo on the left side; clean blue gradient background from dark blue to cyan-blue; no text at all, pure background image only.", "aspect_ratio": "16:9", "hint": "cover", "label_text": []},
+  "result": {"path": "/tmp/today-hot-bg.png", "provider": "codex", "model": "gpt-image-1", "native_dimensions": [1672, 941], "file_size_bytes": 1002914, "sha256": "f6f34ba668b94fdb573f368c63a33c5cf8d77fb5df07156af297fdbaeca040e5", "label_overlay_applied": false},
+  "chain": [{"step":1,"provider":"codex","status":"ok","reason":null,"duration_ms":45303}],
+  "blocked": false,
+  "blocked_reason": null,
+  "total_duration_ms": 45379
+}
+```
+PIL overlay applied with verified text: `2026-09-01` `今日热榜` `spec-kit` `vllm` `ollama`
+Final SHA-256: `7f34b82fd1caff00efeaf3d91ca0d55424c9326f42b41614f31436e6d99768d1`
+
+### 热度上升封面 (github-rising.png)
+```json
+{
+  "request": {"prompt": "GitHub Octocat logo on the left side; clean blue gradient background from dark blue to cyan-blue; wave accents at bottom; no text, no words, no labels, pure background image only.", "aspect-ratio": "16:9", "hint": "cover", "label_text": []},
+  "result": {"path": "/tmp/rising-bg.png", "provider": "codex", "model": "gpt-image-1", "native_dimensions": [1536, 1024], "file_size_bytes": 1488626, "sha256": "3007e8ac1876072b7e81d7b50bbe92e3b8e0baa12880956a1f6a4ef3c23a7259", "label_overlay_applied": false},
+  "chain": [{"step":1,"provider":"codex","status":"ok","reason":null,"duration_ms":83029}],
+  "blocked": false,
+  "blocked_reason": null,
+  "total_duration_ms": 83106
+}
+```
+PIL overlay applied with verified text: `2026-09-01` `热度趋势榜` `graphify` `browser-use` `unsloth`
+Final SHA-256: `96c54407c485dcbacde2aeefb15afc4cd5c58e1b9b427c470bbec327b23392d5`
 
 ## Deduplication Check
 
