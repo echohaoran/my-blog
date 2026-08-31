@@ -1,46 +1,38 @@
-# GitHub AI Research Record — 2026-08-31
+# GitHub AI Research Record — 2026-08-31 (Redo)
 
 ## Snapshot Timestamp
-- Research run: 2026-08-31T04:00:00Z
-- Rate limit remaining: 52 (before requests)
-- Source: GitHub Repository Search API (unauthenticated)
+- Research run: 2026-08-31T06:00:00Z
+- Rate limit remaining: ~50 (unauthenticated)
+- Source: GitHub Repository Search API
 
 ## Query URLs
-1. `https://api.github.com/search/repositories?q=topic:ai+stars:>5000&sort=stars&order=desc&per_page=50` — Top AI repos by stars
-2. `https://api.github.com/search/repositories?q=topic:ai+created:>=2026-08-25&sort=stars&order=desc&per_page=30` — New AI repos since Aug 25
-3. `https://api.github.com/search/repositories?q=topic:ai+topic:agent&sort=stars&order=desc&per_page=30` — Agent-category AI repos
-4. `https://api.github.com/search/repositories?q=topic:ai+topic:llm&sort=stars&order=desc&per_page=30` — LLM-category AI repos
+1. `https://api.github.com/search/repositories?q=topic:ai+topic:agent+pushed:>=2026-08-29&sort=stars&order=desc&per_page=30`
+2. `https://api.github.com/search/repositories?q=topic:ai+created:>=2026-08-25&sort=stars&order=desc&per_page=20`
+3. `https://api.github.com/search/repositories?q=topic:ai+created:>=2026-08-28&sort=stars&order=desc&per_page=20`
 
-## Selected Repositories
+## Selected Repositories — 今日热榜 (Hot Today)
 
-### 今日热榜 (Hot Today) — Highest Stars
-| # | Repo | Stars | Language | License | Created | Pushed | Description |
-|---|------|-------|----------|---------|---------|--------|-------------|
-| 1 | openclaw/openclaw | 388,105 | TypeScript | MIT (per README) | 2025-11-24 | 2026-08-31 | Personal AI assistant across devices and chat channels |
-| 2 | firecrawl/firecrawl | 174,511 | TypeScript | AGPL-3.0 | 2024-04-15 | 2026-08-30 | Context API to search, scrape, and interact with the web |
-| 3 | useagenthq/useagent | 129 | TypeScript | AGPL-3.0 | 2026-08-29 | 2026-08-30 | Open-source AI coworker for teams; cloud computer + agent orchestration |
+| # | Repo | Stars | Lang | License | Created | Pushed | Description |
+|---|------|-------|------|---------|---------|--------|-------------|
+| 1 | bytedance/deer-flow | 81,150 | Python | MIT | 2025-05-07 | 2026-08-31 | Super Agent harness with sub-agents, memory, sandboxes |
+| 2 | headroomlabs-ai/headroom | 68,132 | Python | Apache-2.0 | 2026-01-07 | 2026-08-31 | Context compression layer for AI agents (60-95% token reduction) |
+| 3 | CopilotKit/CopilotKit | 37,126 | TypeScript | MIT | 2023-06-19 | 2026-08-31 | Frontend SDK for agent-native apps, AG-UI protocol creators |
 
-### 热度上升 (Rising) — Fastest New Repos (created >= 2026-08-25)
-| # | Repo | Stars | Language | License | Created | Pushed | Description |
-|---|------|-------|----------|---------|---------|--------|-------------|
-| 1 | damejan80/tokentab | 399 | Python | MIT | 2026-08-27 | 2026-08-27 | CLI token/cost tracker for Claude Code, Codex, Gemini CLI |
-| 2 | hkqr/my-free-code | 392 | Python | MIT | 2026-08-27 | 2026-08-28 | Multi-provider AI gateway for coding agents; 40+ providers |
-| 3 | Merit-Systems/OpenInstinct | 219 | TypeScript | MIT | 2026-08-25 | 2026-08-28 | iMessage personal assistant + password vault; self-hostable |
+## Selected Repositories — 热度上升 (Rising)
 
-## Deduplication Check
-- Prior articles (2026-08-27, 2026-08-29) covered: github/spec-kit, Comfy-Org/ComfyUI, thedotmack/claude-mem, singula-ai/alego, zidniryi/unbagrnd, rexadbapp/io
-- No overlap with current selections. All 6 repos are new.
+| # | Repo | Stars | Lang | License | Created | Pushed | Description |
+|---|------|-------|------|---------|---------|--------|-------------|
+| 1 | Vincent-Xi08/IntentRoute-AI | 101 | C# | MIT | 2026-08-26 | 2026-08-28 | AI-assisted per-application routing for Windows via sing-box TUN |
+| 2 | dshplugin/dsh-plugin-hub | 75 | TypeScript | MIT | 2026-08-20 | 2026-08-31 | DeepSeek Harness community plugin marketplace (7600+ plugins) |
+| 3 | OMD-123/agent-loop-guard | 11 | TypeScript | MIT | 2026-08-29 | 2026-08-30 | Provider-independent safety guard for AI agent execution loops |
 
 ## Evidence Sources
-- Repository metadata: GitHub REST API (`/repos/{owner}/{repo}`)
-- README content: `raw.githubusercontent.com/{owner}/{repo}/main/README.md`
-- License: GitHub API `license.spdx_id` field; confirmed against README badge
-
-## Selection Rationale
-- 今日热榜: openclaw/openclaw (largest AI assistant repo, actively maintained), firecrawl/firecrawl (critical infrastructure for AI agents needing web context), useagenthq/useagent (new but rapidly growing team-oriented agent platform)
-- 热度上升: tokentab (practical cost-tracking tool for AI coding agents, no existing equivalent), my-free-code (multi-provider gateway solving Claude Code access costs), OpenInstinct (unique iMessage-focused personal agent with strong security model)
+- Repository metadata via GitHub REST API
+- README content via raw.githubusercontent.com
+- License via `/repos/{owner}/{repo}/license` endpoint
+- Star counts at time of collection (2026-08-31)
 
 ## Coverage Exclusions
-- NousResearch/hermes-agent (too meta; this is the tool generating the report)
-- Signficant-Gravitas/AutoGPT (already covered or too generic)
-- langgenius/dify (covered in prior runs)
+- Repos already covered in today's prior run: openclaw/openclaw, firecrawl/firecrawl, useagenthq/useagent, damejan80/tokentab, hkqr/my-free-code, Merit-Systems/OpenInstinct
+- nosql-workbench and other non-AI top repos excluded
+- Continuedev/continue excluded (repository is read-only, no longer maintained)
