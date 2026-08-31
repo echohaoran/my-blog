@@ -1,10 +1,42 @@
 [
   {
+    "slug": "2026-08-31-stripe-openrouter-acquisition",
+    "title": "2026-08-31 Stripe 75亿美元收购OpenRouter，支付巨头布局AI基础设施",
+    "category": "资讯",
+    "published": "2026-08-31T08:00:00.000Z",
+    "excerpt": "全球支付基础设施公司 Stripe 8 月 19 日确认已完成对 AI 模型路由平台 OpenRouter 的收购。多家媒体报道交易估值约 75 亿美元，这一数字较 OpenRouter 在 2026 年 5 月完成的 13 亿美元 B 轮融资估值溢价约 5.8 倍。Stripe 官方未披露精确交易金额，但确认这是该公司历史上规模最大的并购交易。 OpenRouter 是一个聚合多个 AI 模型供",
+    "url": "/posts/2026-08-31-stripe-openrouter-acquisition/"
+  },
+  {
+    "slug": "2026-08-31-zhipu-glm53-flash",
+    "title": "2026-08-31 智谱 GLM-5.3-Flash：匿名测试到开源发布的完整路径",
+    "category": "资讯",
+    "published": "2026-08-31T06:00:00.000Z",
+    "excerpt": "智谱 AI 8 月 26 日晚间正式发布 GLM5.3Flash，并同步开源全部权重。该模型此前以匿名代号 Ox Alpha 在 OpenRouter 平台上线，中文社区将其称为\"牛来\"。测试期间，Ox Alpha 单日调用量刷新平台历史纪录，并在多项第三方基准测试中位居前列。智谱在官方博客中确认，Ox Alpha 即为 GLM5.3Flash 的匿名测试形态。公司表示，选择先匿名后认领的方式，是",
+    "url": "/posts/2026-08-31-zhipu-glm53-flash/"
+  },
+  {
+    "slug": "2026-08-31-github-rising",
+    "title": "2026-08-31 GITHUB热度上升",
+    "category": "开源项目",
+    "published": "2026-08-31",
+    "excerpt": "\"热度上升\"需要连续快照才能计算精确的 24 小时 Star 增量。本期没有把 GitHub Events 的不完整事件数换算成新增 Stars，而是从 2026 年 8 月 25 日以后创建、采用明确开源许可证且在采集窗口仍有代码更新的 AI 仓库中选择三个项目。累计 Stars、创建时间与最近推送时间只作为公开活跃信号，排序不代表完整的增长率榜单。 IntentRoute AI：Windows",
+    "url": "/posts/2026-08-31-github-rising/"
+  },
+  {
+    "slug": "2026-08-31-github-today-hot",
+    "title": "2026-08-31 GITHUB今日热榜",
+    "category": "开源项目",
+    "published": "2026-08-31",
+    "excerpt": "本期\"今日热榜\"依据 2026 年 8 月 31 日采集的 GitHub 仓库搜索快照，从累计 Stars 最高的 AI 开源仓库中选择三个新覆盖项目。榜单中的 Stars 是采集时的累计值，只能描述仓库规模，不能代表过去 24 小时的新增 Stars。项目事实来自官方 README、代码树、依赖清单、LICENSE 与仓库元数据。 DeerFlow 2.0：字节跳动开源的超级 Agent 编排框",
+    "url": "/posts/2026-08-31-github-today-hot/"
+  },
+  {
     "slug": "2026-08-29-github-rising",
     "title": "2026-08-29 GITHUB热度上升",
     "category": "开源项目",
     "published": "2026-08-29",
-    "excerpt": "\"热度上升\"需要完整时间序列才能计算精确增长率。本篇将 GitHub 仓库的最近更新、Star 增长趋势、社区活跃度和 README 资料作为活跃度筛选信号。GitHub 公开事件流覆盖有限，下面的排序属于公开信号榜单，不代表完整的 Star 增长排名。 OpenAI Agents SDK：轻量级多 Agent 工作流框架 原仓库链接：openai/openaiagentspython opena",
+    "excerpt": "“热度上升”需要连续快照才能计算精确的 24 小时 Star 增量。本期没有把 GitHub Events 的不完整事件数换算成新增 Stars，而是从 2026 年 8 月 22 日以后创建、采用明确开源许可证且在采集窗口仍有代码更新的 AI 仓库中选择三个项目。累计 Stars、创建时间与最近推送时间只作为公开活跃信号，排序不代表完整的增长率榜单。 Alego：以插件组合 Agent Harn",
     "url": "/posts/2026-08-29-github-rising/"
   },
   {
@@ -12,40 +44,8 @@
     "title": "2026-08-29 GITHUB今日热榜",
     "category": "开源项目",
     "published": "2026-08-29",
-    "excerpt": "GitHub Trending 页面在本次采集窗口显示，AI 开源项目向超级 Agent 编排、终端编码助手和长周期工作流框架三个方向集中。本篇按 GitHub 公开 Star 排序信号筛选项目，再用仓库 README、代码结构和 LICENSE 核对项目边界。总 Stars 只用于描述项目规模，不能替代 24 小时新增 Stars。 DeerFlow：字节跳动的超级 Agent 编排框架 原仓库",
+    "excerpt": "本期“今日热榜”依据 2026 年 8 月 29 日采集的 GitHub 仓库搜索快照，从近期仍有代码更新的高 Star AI 开源仓库中选择三个项目。榜单中的 Stars 是采集时的累计值，只能描述仓库规模，不能代表过去 24 小时的新增 Stars。项目事实来自官方 README、代码树、依赖清单、LICENSE 与仓库元数据。 Spec Kit：把 AI 编程约束为可核对的规格流程 原仓库链",
     "url": "/posts/2026-08-29-github-today-hot/"
-  },
-  {
-    "slug": "2026-08-28-github-rising",
-    "title": "2026-08-28 GITHUB热度上升",
-    "category": "开源项目",
-    "published": "2026-08-28",
-    "excerpt": "\"热度上升\"需要完整时间序列才能计算精确增长率。本篇将 GitHub Events、最近 push、仓库创建时间、近期 release 和 README 资料作为活跃度筛选信号。GitHub 公开事件流覆盖有限，下面的排序属于公开信号榜单，不代表完整的 Star 增长排名。 WorldMonitor：AI 驱动的全球情报仪表板 原仓库链接：koala73/worldmonitor koala73/",
-    "url": "/posts/2026-08-28-github-rising/"
-  },
-  {
-    "slug": "2026-08-28-github-today-hot",
-    "title": "2026-08-28 GITHUB今日热榜",
-    "category": "开源项目",
-    "published": "2026-08-28",
-    "excerpt": "GitHub Trending 页面在本次采集窗口显示，AI 开源项目向本地训练工具、RAG 引擎增强和规约驱动开发三个方向集中。本篇按 GitHub Trending 的直接信号筛选项目，再用仓库 README、代码结构和 LICENSE 核对项目边界。总 Stars 只用于描述项目规模，不能替代 24 小时新增 Stars。 Unsloth：本地 LLM 训练的桌面应用 原仓库链接：unslo",
-    "url": "/posts/2026-08-28-github-today-hot/"
-  },
-  {
-    "slug": "2026-08-28-huawei-ascend-950dt-launch",
-    "title": "2026-08-28 字节跳动推出豆包工作AI智能体，企业办公生产力战场再升级",
-    "category": "",
-    "published": "2026-08-28",
-    "excerpt": "产品发布 2026年8月25日，字节跳动旗下豆包正式推出面向工作场景的全新Agent产品与品牌「豆包工作」。该产品定位为企业级生产力Agent，围绕用户目标自主拆解任务、调用工具及持续推进复杂工作流程。新用户可享30天免费订阅权益，订阅价格细节暂未公布。 豆包工作与集团另一企业协同运作与管理平台「飞书」深度打通。飞书内的原豆包企业版入口升级为豆包工作。Agent可基于企业上下文更准确地完成工作，用",
-    "url": "/posts/2026-08-28-huawei-ascend-950dt-launch/"
-  },
-  {
-    "slug": "2026-08-28-nvidia-huggingface-acquisition",
-    "title": "2026-08-28 xAI发布Grok 4.6旗舰模型，成本仅为Claude Opus 5四分之一",
-    "category": "",
-    "published": "2026-08-28",
-    "excerpt": "模型发布 2026年8月12日，马斯克旗下xAI正式发布新一代大模型Grok 4.6。该模型定位为专为编码、智能体任务及复杂知识工作设计的前沿AI模型。Grok 4.6进行了比Grok 4.5更长的补充训练，加入了大量模型生成的数据、高质量工程数据以及针对推理和高级技术概念的数据。 xAI利用Grok 4.5生成不同推理强度、Agent Harness和不同领域的SFT轨迹，通过模型检查过滤掉存在",
-    "url": "/posts/2026-08-28-nvidia-huggingface-acquisition/"
   },
   {
     "slug": "2026-08-27-github-rising",

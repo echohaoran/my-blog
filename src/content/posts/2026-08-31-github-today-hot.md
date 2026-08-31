@@ -3,7 +3,7 @@ title: "2026-08-31 GITHUB今日热榜"
 published: 2026-08-31
 category: "开源项目"
 lang: "zh"
-draft: true
+draft: false
 description: "本期 GitHub 今日热榜聚焦字节跳动 DeerFlow 2.0、Headroom 上下文压缩层，以及 CopilotKit 前端代理框架，核对各自的实现入口、依赖、许可证和现实边界。"
 image: "https://images.echohaoran.top/my-blog/github-ai-20260831/github-today-hot.jpg"
 tags:

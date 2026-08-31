@@ -3,7 +3,7 @@ title: "2026-08-31 GITHUB热度上升"
 published: 2026-08-31
 category: "开源项目"
 lang: "zh"
-draft: true
+draft: false
 description: "本期 GitHub 热度上升聚焦 IntentRoute AI 网络路由工具、DSH Plugin Hub 插件市场，以及 Agent Loop Guard 安全监控库，核对各自的实现入口、依赖、许可证和现实边界。"
 image: "https://images.echohaoran.top/my-blog/github-ai-20260831/github-rising.jpg"
 tags:
