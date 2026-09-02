@@ -41,28 +41,34 @@ const metaDescription = `${siteConfig.title} series collection`;
 <Layout title={pageTitle} description={metaDescription}>
 	<div class="min-h-screen pt-24 pb-20 px-6">
 		<div class="max-w-4xl mx-auto">
-			<div class="mb-12">
+			<div class="mb-10 flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
+				<div>
 				<h1 class="text-4xl font-bold tracking-tight text-neutral-900 dark:text-white">{seriesLabel}</h1>
 				<p class="mt-2 text-neutral-500 dark:text-neutral-400">{allSeries.length} series</p>
+				</div>
+				<label class="relative block sm:w-72">
+					<span class="sr-only">搜索专题</span>
+					<input id="series-search" type="search" placeholder="搜索专题..." class="w-full rounded-xl border border-neutral-200 bg-white px-4 py-3 text-sm text-neutral-900 outline-none transition-shadow placeholder:text-neutral-400 focus:ring-2 focus:ring-neutral-300 dark:border-white/10 dark:bg-neutral-900/60 dark:text-white dark:focus:ring-white/20" />
+				</label>
 			</div>
 
 			{allSeries.length > 0 ? (
-				<nav aria-label={seriesLabel} class="divide-y divide-neutral-200 dark:divide-white/10">
+				<nav id="series-list" aria-label={seriesLabel} class="grid gap-4 sm:grid-cols-2">
 					{allSeries.map(seri => (
 						<a
 							href={`/seri/${seri.id}/`}
-							class="group flex origin-left items-center justify-between gap-6 py-5 text-neutral-900 dark:text-white transition-[transform,color] duration-700 [transition-timing-function:cubic-bezier(0.22,1,0.36,1)] will-change-transform hover:translate-x-[5px] hover:scale-[1.2]"
+							data-series-search={`${seri.id} ${seri.data.title} ${seri.data.description ?? ""}`}
+							class="group flex min-h-40 flex-col justify-between rounded-2xl border border-neutral-200 bg-white p-6 text-neutral-900 shadow-sm transition-[transform,box-shadow,border-color] duration-300 ease-out hover:-translate-y-1 hover:border-neutral-300 hover:shadow-lg dark:border-white/10 dark:bg-neutral-900/50 dark:text-white dark:hover:border-white/20"
 						>
-							<div class="min-w-0">
-								<div class="mb-1 flex items-center gap-3 text-xs uppercase tracking-wider text-neutral-400 dark:text-neutral-500">
+							<div>
+								<div class="mb-3 flex items-center justify-between gap-3 text-xs uppercase tracking-wider text-neutral-400 dark:text-neutral-500">
 									<span class="font-mono">{seri.id}</span>
-									<span>{getSeriesPostCount(seri)} posts</span>
-									<span>{seri.data.published.getFullYear()}.{(seri.data.published.getMonth() + 1).toString().padStart(2, "0")}</span>
+									<span>{getSeriesPostCount(seri)} posts · {seri.data.published.getFullYear()}.{(seri.data.published.getMonth() + 1).toString().padStart(2, "0")}</span>
 								</div>
-								<h3 class="text-lg font-semibold group-hover:text-neutral-600 dark:group-hover:text-neutral-300">{seri.data.title}</h3>
+								<h3 class="text-xl font-semibold group-hover:text-neutral-600 dark:group-hover:text-neutral-300">{seri.data.title}</h3>
 								{seri.data.description && <p class="mt-1 truncate text-sm text-neutral-500 dark:text-neutral-400">{seri.data.description}</p>}
 							</div>
-							<span aria-hidden="true" class="shrink-0 text-xl text-neutral-300 transition-colors group-hover:text-neutral-500 dark:text-neutral-600 dark:group-hover:text-neutral-400">→</span>
+							<span aria-hidden="true" class="self-end text-xl text-neutral-300 transition-transform group-hover:translate-x-1 group-hover:text-neutral-500 dark:text-neutral-600 dark:group-hover:text-neutral-400">→</span>
 						</a>
 					))}
 				</nav>
@@ -73,4 +79,12 @@ const metaDescription = `${siteConfig.title} series collection`;
 			)}
 		</div>
 	</div>
+	<script>
+		const search = document.querySelector<HTMLInputElement>("#series-search");
+		const items = document.querySelectorAll<HTMLElement>("[data-series-search]");
+		search?.addEventListener("input", () => {
+			const query = search.value.trim().toLocaleLowerCase();
+			items.forEach((item) => { item.hidden = !item.dataset.seriesSearch?.toLocaleLowerCase().includes(query); });
+		});
+	</script>
 </Layout>
