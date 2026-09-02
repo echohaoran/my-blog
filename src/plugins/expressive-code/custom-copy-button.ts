@@ -42,7 +42,7 @@ export function pluginCustomCopyButton(): ExpressiveCodePlugin {
 					{
 						class: "rhine-copy-btn copy-btn",
 						"aria-label": "Copy",
-						style: "position: absolute; top: 0.6rem; right: 1rem; z-index: 30;",
+						style: "position: absolute; bottom: 0.75rem; right: 0.75rem; z-index: 30; border-radius: 0.35rem;", 
 					},
 					[h("span", { class: "rhine-copy-text" }, "COPY")],
 				);

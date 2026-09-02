@@ -2,6 +2,7 @@
 import { render } from "astro:content";
 import Comments from "../../components/post/Comments.astro";
 import Markdown from "../../components/post/Markdown.astro";
+import Outline from "../../components/post/Outline.astro";
 import { profileConfig, siteConfig, siteYaml } from "../../config";
 import I18nKey from "../../i18n/i18nKey";
 import { i18n } from "../../i18n/translation";
@@ -50,22 +51,23 @@ const readingTime = Math.max(1, Math.ceil(wordCount / 300));
 	wordCount={wordCount}
 >
 	<article class="min-h-screen px-6 pb-20 pt-24">
-		<div class="mx-auto grid max-w-7xl gap-6 lg:grid-cols-[15rem_minmax(0,1fr)_16rem]">
-			<aside class="lg:sticky lg:top-28 lg:self-start">
+		<div class="mx-auto grid max-w-7xl gap-6 lg:grid-cols-[15%_60%_15%] lg:justify-between">
+			<aside id="post-left-rail" class="glass-scrollbar fixed left-[8.5%] top-1/2 z-30 hidden max-h-[calc(100vh-8rem)] w-[15%] max-w-[15rem] -translate-x-1/2 -translate-y-1/2 overflow-y-auto pr-2 lg:block" data-scrollbar-region>
 				<div class="mb-6">
 					<p class="text-xs uppercase tracking-[0.2em] text-neutral-400 dark:text-neutral-500">推荐文章</p>
 					<p class="mt-2 text-sm text-neutral-500 dark:text-neutral-400">10 posts</p>
 				</div>
 				<nav aria-label="推荐文章" class="space-y-1">
 					{recommendedPosts.map((post, index) => (
-						<a href={`/posts/${post.slug}/`} class="group flex h-20 w-full gap-3 overflow-hidden rounded-lg px-3 py-3 transition-colors hover:bg-neutral-100 dark:hover:bg-white/5">
+						<a href={`/posts/${post.slug}/`} class="group flex w-full gap-3 overflow-hidden py-2 text-left transition-colors hover:text-cyan-600 dark:hover:text-cyan-400">
 							<span class="w-6 shrink-0 pt-0.5 font-mono text-xs tabular-nums text-neutral-300 dark:text-neutral-600">{String(index + 1).padStart(2, "0")}</span>
 							<span class="min-w-0"><span class="block text-sm leading-6 text-neutral-600 group-hover:text-neutral-900 dark:text-neutral-400 dark:group-hover:text-white">{post.data.title}</span><time class="mt-1 block text-xs text-neutral-400 dark:text-neutral-600">{post.data.published.toLocaleDateString("zh-CN")}</time></span>
 						</a>
 					))}
 				</nav>
 			</aside>
-			<div class="min-w-0">
+			<div class="hidden lg:block" aria-hidden="true"></div>
+			<div class="relative min-w-0">
 			<!-- Post Header -->
 			<header class="mb-12">
 				<div class="flex items-center gap-3 text-sm text-neutral-500 dark:text-neutral-400 mb-4">
@@ -117,7 +119,8 @@ const readingTime = Math.max(1, Math.ceil(wordCount / 300));
 			</header>
 
 			<!-- Post Content -->
-				<div class="flex justify-end mb-3">
+				<div class="relative flex justify-end mb-3">
+					<Outline />
 					<button class="content-copy-btn inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-medium text-neutral-400 hover:text-neutral-600 dark:hover:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-800 transition-colors cursor-pointer" aria-label="复制全文">
 						<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
 							<rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>

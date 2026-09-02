@@ -14,6 +14,10 @@
   display: none !important;
 }
 
+.expressive-code .frame {
+  position: relative;
+}
+
 .expressive-code pre {
   padding: 1rem 0 !important;
 }

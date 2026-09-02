@@ -8,6 +8,7 @@ import { getSortedPosts } from "../../utils/content-utils";
 
 const allPosts = await getSortedPosts();
 const allSeries = (await getCollection("seri")) as Array<{ id: string; data: { title: string; description?: string; published: Date; filter?: { series?: string } } }>;
+const nonEmptySeries = allSeries.filter((seri) => allPosts.some((post) => post.data.series === seri.id));
 const seriesLabel = i18n(I18nKey.series);
 const pageTitle = `${seriesLabel} - ${siteConfig.title}`;
 const metaDescription = `${siteConfig.title} series collection`;
@@ -16,23 +17,24 @@ const interestPosts = [...allPosts].sort(() => Math.random() - 0.5).slice(0, 10)
 const postPreview = (post: (typeof allPosts)[number]) => ({ title: post.data.title, slug: post.slug, date: post.data.published.toLocaleDateString("zh-CN") });
 const latestPreview = latestPosts.map(postPreview);
 const interestPreview = interestPosts.map(postPreview);
-function getSeriesPostCount(seri: (typeof allSeries)[number]) { return allPosts.filter((post) => post.data.series === seri.id).length; }
+function getSeriesPostCount(seri: (typeof nonEmptySeries)[number]) { return allPosts.filter((post) => post.data.series === seri.id).length; }
 ---
 
 <Layout title={pageTitle} description={metaDescription}>
 	<div class="min-h-screen px-6 pb-20 pt-24">
 		<div class="mx-auto max-w-7xl">
 			<div class="mb-10 flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
-				<div><h1 class="text-4xl font-bold tracking-tight text-neutral-900 dark:text-white">{seriesLabel}</h1><p class="mt-2 text-neutral-500 dark:text-neutral-400">{allSeries.length} series</p></div>
+				<div><h1 class="text-4xl font-bold tracking-tight text-neutral-900 dark:text-white">{seriesLabel}</h1><p class="mt-2 text-neutral-500 dark:text-neutral-400">{nonEmptySeries.length} series</p></div>
 			</div>
 
-			<div class="grid gap-6 lg:grid-cols-[15rem_minmax(0,1fr)]">
-				<section aria-label="系列专题" id="series-list" class="max-h-[calc(100vh-10rem)] space-y-3 overflow-y-auto pr-2 lg:sticky lg:top-24">
-					{allSeries.map((seri) => <button type="button" data-series-id={seri.id} class="series-card group relative flex h-24 w-full cursor-pointer flex-col justify-center overflow-hidden rounded-xl border border-neutral-200 bg-white px-6 py-4 text-left shadow-sm transition-[transform,box-shadow] duration-300 hover:translate-x-1 hover:shadow-md dark:border-white/10 dark:bg-neutral-900/50"><span class="text-xs text-neutral-400">{getSeriesPostCount(seri)} posts</span><span class="truncate text-lg font-semibold">{seri.data.title}</span></button>)}
+			<div class="grid gap-6 lg:grid-cols-[15%_60%_15%] lg:justify-between">
+				<section aria-label="系列专题" id="series-list" class="glass-scrollbar fixed left-[8.5%] top-1/2 z-30 hidden max-h-[calc(100vh-8rem)] w-[15%] max-w-[15rem] -translate-x-1/2 -translate-y-1/2 space-y-3 overflow-y-auto pr-2 lg:block" data-scrollbar-region>
+					{nonEmptySeries.map((seri) => <button type="button" data-series-id={seri.id} class="series-card group relative flex h-24 w-full cursor-pointer flex-col justify-center overflow-hidden rounded-xl border border-neutral-200 bg-white px-6 py-4 text-left shadow-sm transition-[transform,box-shadow] duration-300 hover:translate-x-1 hover:shadow-md dark:border-white/10 dark:bg-neutral-900/50"><span class="text-xs text-neutral-400">{getSeriesPostCount(seri)} posts</span><span class="truncate text-lg font-semibold">{seri.data.title}</span></button>)}
 				</section>
+				<div class="hidden lg:block" aria-hidden="true"></div>
 				<section id="series-content" class="min-w-0">
 					<div id="default-panels" class="grid gap-6">{[{ title: "最新", posts: latestPreview }, { title: "可能感兴趣", posts: interestPreview }].map((panel) => <div class="rounded-2xl border border-neutral-200 bg-white p-7 shadow-sm dark:border-white/10 dark:bg-neutral-900/50"><h2 class="mb-5 text-xs uppercase tracking-[0.2em] text-neutral-400">{panel.title}</h2><div class="space-y-5">{panel.posts.map((post, index) => <a href={`/posts/${post.slug}/`} class="group flex gap-3"><span class="font-mono text-xs text-neutral-300">{String(index + 1).padStart(2, "0")}</span><span class="truncate text-sm text-neutral-700 group-hover:text-neutral-950 dark:text-neutral-300 dark:group-hover:text-white">{post.title}</span></a>)}</div></div>)}</div>
-					{allSeries.map((seri) => <div data-series-content={seri.id} class="hidden rounded-2xl border border-neutral-200 bg-white p-8 shadow-sm dark:border-white/10 dark:bg-neutral-900/50"><button type="button" class="series-back mb-6 text-sm text-neutral-500 hover:text-neutral-900">← 返回最新内容</button><h2 class="mb-2 text-2xl font-bold">{seri.data.title}</h2><div class="space-y-5">{allPosts.filter((post) => post.data.series === seri.id).map((post, index) => <a href={`/posts/${post.slug}/`} class="group flex gap-3"><span class="font-mono text-xs text-neutral-300">{String(index + 1).padStart(2, "0")}</span><span class="truncate text-sm">{post.data.title}</span></a>)}</div></div>)}
+					{nonEmptySeries.map((seri) => <div data-series-content={seri.id} class="hidden rounded-2xl border border-neutral-200 bg-white p-8 shadow-sm dark:border-white/10 dark:bg-neutral-900/50"><button type="button" class="series-back mb-6 text-sm text-neutral-500 hover:text-neutral-900">← 返回最新内容</button><h2 class="mb-2 text-2xl font-bold">{seri.data.title}</h2><div class="space-y-5">{allPosts.filter((post) => post.data.series === seri.id).map((post, index) => <a href={`/posts/${post.slug}/`} class="group flex gap-3"><span class="font-mono text-xs text-neutral-300">{String(index + 1).padStart(2, "0")}</span><span class="truncate text-sm">{post.data.title}</span></a>)}</div></div>)}
 				</section>
 			</div>
 		</div>
