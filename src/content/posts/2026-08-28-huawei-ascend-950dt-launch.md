@@ -3,15 +3,15 @@ title: "2026-08-28 字节跳动推出豆包工作AI智能体，企业办公生�
 published: 2026-08-28
 author: echohaoran
 tags: [字节跳动, 豆包, AI智能体, Agent, 飞书]
-cover: https://images.echohaoran.top/my-blog/ai-news-20260828-retry/domestic-cover.jpg
-image: https://images.echohaoran.top/my-blog/ai-news-20260828-retry/domestic-portrait.jpg
+cover: https://images.echohaoran.top/my-blog/assets/ai-news-20260828-retry/domestic-cover.jpg
+image: https://images.echohaoran.top/my-blog/assets/ai-news-20260828-retry/domestic-portrait.jpg
 draft: false
 series: "其他"
 ---
 
 ## 产品发布
 
-![豆包工作Agent产品界面](https://images.echohaoran.top/my-blog/ai-news-20260828-retry/domestic-section1.jpg)
+![豆包工作Agent产品界面](https://images.echohaoran.top/my-blog/assets/ai-news-20260828-retry/domestic-section1.jpg)
 
 2026年8月25日，字节跳动旗下豆包正式推出面向工作场景的全新Agent产品与品牌「豆包工作」。该产品定位为企业级生产力Agent，围绕用户目标自主拆解任务、调用工具及持续推进复杂工作流程。新用户可享30天免费订阅权益，订阅价格细节暂未公布。
 
@@ -19,7 +19,7 @@ series: "其他"
 
 ## 功能生态
 
-![豆包技能商店连接器生态](https://images.echohaoran.top/my-blog/ai-news-20260828-retry/domestic-section2.jpg)
+![豆包技能商店连接器生态](https://images.echohaoran.top/my-blog/assets/ai-news-20260828-retry/domestic-section2.jpg)
 
 豆包工作已上线技能商店、连接器和等工作伙伴功能，覆盖两百多个现成技能。可连接飞书、钉钉、企业微信等主流办公协作平台。此前一周，豆包已陆续推出多项办公功能：8月17日推出手机远程控制电脑功能，8月18日上线Windows虚拟桌面支持AI在隔离环境中执行任务。
 
@@ -27,7 +27,7 @@ series: "其他"
 
 ## 竞争格局
 
-![AI桌面智能体三强并立格局](https://images.echohaoran.top/my-blog/ai-news-20260828-retry/domestic-section3.jpg)
+![AI桌面智能体三强并立格局](https://images.echohaoran.top/my-blog/assets/ai-news-20260828-retry/domestic-section3.jpg)
 
 2026年被业内称为「桌面Agent元年」。字节、腾讯、阿里在该赛道形成三强并立格局。腾讯推出腾讯元宝企业版，阿里通义千问亦布局企业办公场景。IDC中国AI研究总监王吉伟在《人工智能产业发展报告2026》中指出，未来3年多Agent协同将成为AI办公工具标配功能，企业选择AI办公产品时需关注系统生态兼容性、多角色协同能力和数据安全保障。
 
@@ -35,7 +35,7 @@ series: "其他"
 
 ## 商业化路径
 
-![豆包付费订阅商业模式](https://images.echohaoran.top/my-blog/ai-news-20260828-retry/domestic-section4.jpg)
+![豆包付费订阅商业模式](https://images.echohaoran.top/my-blog/assets/ai-news-20260828-retry/domestic-section4.jpg)
 
 豆包于2026年6月27日正式推出付费版本，这是字节跳动AI战略的重要里程碑。订阅制将成为AI行业发展方向之一。30天免费试用策略旨在降低企业用户尝试门槛，培养使用习惯后再转化付费用户。
 

@@ -40,7 +40,6 @@ for i in range(6):
 
 ## [](https://www.codedex.io/python/19-detention#instructions)说明
 
-![拘留](https://www.codedex.iohttps://images.echohaoran.top/my-blog/detention.png)
 
 假设你被拘留了,老师希望你在白板上写 100 次"我不会在课堂上使用 Snapchat"。
 

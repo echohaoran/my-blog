@@ -1,0 +1,126 @@
+{
+  "objects": 2002,
+  "issues": [
+    {
+      "file": "2026-07-19-ai-memory-chip-shortage.md",
+      "url": "https://images.echohaoran.top/my-blog/illus_20260719_5_2.png",
+      "action": "removed",
+      "replacement": null,
+      "candidates": []
+    },
+    {
+      "file": "2026-07-19-ai-memory-chip-shortage.md",
+      "url": "https://images.echohaoran.top/my-blog/illus_20260719_5_3.png",
+      "action": "removed",
+      "replacement": null,
+      "candidates": []
+    },
+    {
+      "file": "2026-07-19-ai-memory-chip-shortage.md",
+      "url": "https://images.echohaoran.top/my-blog/illus_20260719_5_4.png",
+      "action": "removed",
+      "replacement": null,
+      "candidates": []
+    },
+    {
+      "file": "2026-08-28-huawei-ascend-950dt-launch.md",
+      "url": "https://images.echohaoran.top/my-blog/ai-news-20260828-retry/domestic-section1.jpg",
+      "action": "replaced",
+      "replacement": "https://images.echohaoran.top/my-blog/assets/ai-news-20260828-retry/domestic-section1.jpg",
+      "candidates": [
+        "my-blog/assets/ai-news-20260828-retry/domestic-section1.jpg",
+        "my-blog/assets/ai-news-20260828/domestic-section1.jpg"
+      ]
+    },
+    {
+      "file": "2026-08-28-huawei-ascend-950dt-launch.md",
+      "url": "https://images.echohaoran.top/my-blog/ai-news-20260828-retry/domestic-section2.jpg",
+      "action": "replaced",
+      "replacement": "https://images.echohaoran.top/my-blog/assets/ai-news-20260828-retry/domestic-section2.jpg",
+      "candidates": [
+        "my-blog/assets/ai-news-20260828-retry/domestic-section2.jpg",
+        "my-blog/assets/ai-news-20260828/domestic-section2.jpg"
+      ]
+    },
+    {
+      "file": "2026-08-28-huawei-ascend-950dt-launch.md",
+      "url": "https://images.echohaoran.top/my-blog/ai-news-20260828-retry/domestic-section3.jpg",
+      "action": "replaced",
+      "replacement": "https://images.echohaoran.top/my-blog/assets/ai-news-20260828-retry/domestic-section3.jpg",
+      "candidates": [
+        "my-blog/assets/ai-news-20260828-retry/domestic-section3.jpg",
+        "my-blog/assets/ai-news-20260828/domestic-section3.jpg"
+      ]
+    },
+    {
+      "file": "2026-08-28-huawei-ascend-950dt-launch.md",
+      "url": "https://images.echohaoran.top/my-blog/ai-news-20260828-retry/domestic-section4.jpg",
+      "action": "replaced",
+      "replacement": "https://images.echohaoran.top/my-blog/assets/ai-news-20260828-retry/domestic-section4.jpg",
+      "candidates": [
+        "my-blog/assets/ai-news-20260828-retry/domestic-section4.jpg",
+        "my-blog/assets/ai-news-20260828/domestic-section4.jpg"
+      ]
+    },
+    {
+      "file": "2026-08-28-nvidia-huggingface-acquisition.md",
+      "url": "https://images.echohaoran.top/my-blog/ai-news-20260828-retry/international-section1.jpg",
+      "action": "replaced",
+      "replacement": "https://images.echohaoran.top/my-blog/assets/ai-news-20260828-retry/international-section1.jpg",
+      "candidates": [
+        "my-blog/assets/ai-news-20260828-retry/international-section1.jpg",
+        "my-blog/assets/ai-news-20260828/international-section1.jpg"
+      ]
+    },
+    {
+      "file": "2026-08-28-nvidia-huggingface-acquisition.md",
+      "url": "https://images.echohaoran.top/my-blog/ai-news-20260828-retry/international-section2.jpg",
+      "action": "replaced",
+      "replacement": "https://images.echohaoran.top/my-blog/assets/ai-news-20260828-retry/international-section2.jpg",
+      "candidates": [
+        "my-blog/assets/ai-news-20260828-retry/international-section2.jpg",
+        "my-blog/assets/ai-news-20260828/international-section2.jpg"
+      ]
+    },
+    {
+      "file": "2026-08-28-nvidia-huggingface-acquisition.md",
+      "url": "https://images.echohaoran.top/my-blog/ai-news-20260828-retry/international-section3.jpg",
+      "action": "replaced",
+      "replacement": "https://images.echohaoran.top/my-blog/assets/ai-news-20260828-retry/international-section3.jpg",
+      "candidates": [
+        "my-blog/assets/ai-news-20260828-retry/international-section3.jpg",
+        "my-blog/assets/ai-news-20260828/international-section3.jpg"
+      ]
+    },
+    {
+      "file": "2026-08-28-nvidia-huggingface-acquisition.md",
+      "url": "https://images.echohaoran.top/my-blog/ai-news-20260828-retry/international-section4.jpg",
+      "action": "replaced",
+      "replacement": "https://images.echohaoran.top/my-blog/assets/ai-news-20260828-retry/international-section4.jpg",
+      "candidates": [
+        "my-blog/assets/ai-news-20260828-retry/international-section4.jpg",
+        "my-blog/assets/ai-news-20260828/international-section4.jpg"
+      ]
+    },
+    {
+      "file": "Hexo博客NexT主题进阶配置指南.md",
+      "url": "https://images.echohaoran.top/my-blog/pic1.png",
+      "action": "removed",
+      "replacement": null,
+      "candidates": []
+    },
+    {
+      "file": "Hexo博客NexT主题进阶配置指南.md",
+      "url": "https://images.echohaoran.top/my-blog/pic2.png",
+      "action": "removed",
+      "replacement": null,
+      "candidates": []
+    }
+  ],
+  "changed_files": [
+    "2026-07-19-ai-memory-chip-shortage.md",
+    "2026-08-28-huawei-ascend-950dt-launch.md",
+    "2026-08-28-nvidia-huggingface-acquisition.md",
+    "Hexo博客NexT主题进阶配置指南.md"
+  ]
+}

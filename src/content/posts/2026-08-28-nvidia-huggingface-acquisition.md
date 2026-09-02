@@ -3,15 +3,15 @@ title: "2026-08-28 xAI发布Grok 4.6旗舰模型，成本仅为Claude Opus 5四�
 published: 2026-08-28
 author: echohaoran
 tags: [xAI, Grok, 大模型, Claude, OpenAI]
-cover: https://images.echohaoran.top/my-blog/ai-news-20260828-retry/international-cover.jpg
-image: https://images.echohaoran.top/my-blog/ai-news-20260828-retry/international-portrait.jpg
+cover: https://images.echohaoran.top/my-blog/assets/ai-news-20260828-retry/international-cover.jpg
+image: https://images.echohaoran.top/my-blog/assets/ai-news-20260828-retry/international-portrait.jpg
 draft: false
 series: "其他"
 ---
 
 ## 模型发布
 
-![Grok 4.6旗舰模型发布](https://images.echohaoran.top/my-blog/ai-news-20260828-retry/international-section1.jpg)
+![Grok 4.6旗舰模型发布](https://images.echohaoran.top/my-blog/assets/ai-news-20260828-retry/international-section1.jpg)
 
 2026年8月12日，马斯克旗下xAI正式发布新一代大模型Grok 4.6。该模型定位为专为编码、智能体任务及复杂知识工作设计的前沿AI模型。Grok 4.6进行了比Grok 4.5更长的补充训练，加入了大量模型生成的数据、高质量工程数据以及针对推理和高级技术概念的数据。
 
@@ -19,7 +19,7 @@ xAI利用Grok 4.5生成不同推理强度、Agent Harness和不同领域的SFT�
 
 ## 性能实测
 
-![Grok 4.6代码编程能力测试](https://images.echohaoran.top/my-blog/ai-news-20260828-retry/international-section2.jpg)
+![Grok 4.6代码编程能力测试](https://images.echohaoran.top/my-blog/assets/ai-news-20260828-retry/international-section2.jpg)
 
 Grok 4.6在GPQA Diamond基准测试中斩获94.9%的高分，在CursorBench代码能力评测中表现优异。该模型在视觉上限、长流程代码抗打能力方面具有明显优势。在实际应用场景中，Grok 4.6在游戏开发、视频分析以及GitHub Copilot任务处理等方面展现出显著的效率优势。
 
@@ -27,7 +27,7 @@ Grok 4.6在GPQA Diamond基准测试中斩获94.9%的高分，在CursorBench代�
 
 ## 成本优势
 
-![Grok 4.6成本定价策略分析](https://images.echohaoran.top/my-blog/ai-news-20260828-retry/international-section3.jpg)
+![Grok 4.6成本定价策略分析](https://images.echohaoran.top/my-blog/assets/ai-news-20260828-retry/international-section3.jpg)
 
 Grok 4.6的API定价策略为每百万tokens 2/2/6美元（输入/输出/缓存），显著低于主要竞品。Claude Opus 5定价为每百万tokens 15美元输入、75美元输出。GPT-5.6 Sol定价同样处于高位。
 
@@ -35,7 +35,7 @@ Grok 4.6的API定价策略为每百万tokens 2/2/6美元（输入/输出/缓存�
 
 ## 竞争格局
 
-![AI头部厂商大模型技术竞赛](https://images.echohaoran.top/my-blog/ai-news-20260828-retry/international-section4.jpg)
+![AI头部厂商大模型技术竞赛](https://images.echohaoran.top/my-blog/assets/ai-news-20260828-retry/international-section4.jpg)
 
 Grok 4.6的发布加剧了AI头部厂商的技术竞争。2026年8月中旬，AI圈经历了密集发布潮：DeepSeek V4 Pro正式版、xAI Grok 4.6、智谱GLM 5.3、谷歌Gemini 3.7 Flash在短短48小时内接连亮相。五款模型同台竞技，技术迭代速度显著加快。
 
