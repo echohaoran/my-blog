@@ -3,7 +3,7 @@ import type { CollectionEntry } from "astro:content";
 import type { GetStaticPaths, Page } from "astro";
 import { siteConfig } from "../../config";
 import { PAGE_SIZE } from "../../constants/constants";
-import { categories } from "../../data/taxonomies";
+
 import Layout from "../../layouts/Layout.astro";
 import { getSortedPosts } from "../../utils/content-utils";
 
@@ -29,11 +29,12 @@ const fullPostsData = allSortedPosts.map((entry) => ({
 		day: "2-digit",
 	}),
 	category: entry.data.category || "",
+	series: entry.data.series || "",
 	tags: entry.data.tags || [],
 	description: entry.data.description || "",
 }));
 
-const allCats = categories.map((c) => c.name);
+const allCats = ["AI基础", "AI应用", "Linux和命令行", "系统运维与自动化", "Python", "前端开发", "网络安全", "容器、自部署", "桌面和操作系统", "效率工具", "资讯", "其他"];
 const totalPages = Math.ceil(page.total / PAGE_SIZE);
 ---
 
@@ -148,7 +149,7 @@ const totalPages = Math.ceil(page.total / PAGE_SIZE);
 			function update() {
 				var q = (searchInput && searchInput.value || '').trim();
 				if (activeCat) {
-					var cats = allPosts.filter(function(p){ return p.category === activeCat; });
+					var cats = allPosts.filter(function(p){ return p.series === activeCat; });
 					render(cats, q);
 				} else if (q) {
 					render(allPosts, q);
