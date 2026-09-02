@@ -18,7 +18,10 @@ export async function getStaticPaths() {
 
 const { entry, posts } = Astro.props;
 const { Content } = await render(entry);
-const recommendedPosts = posts.filter((post) => post.slug !== entry.slug).slice(0, 5);
+const recommendedPosts = posts
+	.filter((post) => post.slug !== entry.slug)
+	.sort(() => Math.random() - 0.5)
+	.slice(0, 10);
 
 const currentIndex = posts.findIndex((p) => p.slug === entry.slug);
 const prevPost =
@@ -51,7 +54,7 @@ const readingTime = Math.max(1, Math.ceil(wordCount / 300));
 			<aside class="lg:sticky lg:top-28 lg:self-start">
 				<div class="mb-6">
 					<p class="text-xs uppercase tracking-[0.2em] text-neutral-400 dark:text-neutral-500">推荐文章</p>
-					<p class="mt-2 text-sm text-neutral-500 dark:text-neutral-400">{Math.min(posts.length, 10)} posts</p>
+					<p class="mt-2 text-sm text-neutral-500 dark:text-neutral-400">10 posts</p>
 				</div>
 				<nav aria-label="推荐文章" class="space-y-1">
 					{recommendedPosts.map((post, index) => (
