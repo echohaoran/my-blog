@@ -7,6 +7,7 @@ draft: false
 tags:
   - "计划任务"
   - "预备项目"
+series: "容器、自部署"
 ---
 
 #  PhotoPrism智能相册 | 告别Google照片存储限制！

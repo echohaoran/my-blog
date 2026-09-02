@@ -6,6 +6,7 @@ lang: "zh"
 draft: false
 tags:
   - "StudyProject"
+series: "Linux和命令行"
 ---
 
 # 格式与执行方式

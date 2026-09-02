@@ -6,6 +6,7 @@ lang: "zh"
 draft: false
 tags:
   - "StudyProject"
+series: "Python"
 ---
 
 - [link](https://connect.huaweicloud.com/courses/learn/course-v1:HuaweiX+CBUCNXX121+Self-paced/about)
@@ -396,7 +397,7 @@ ___
 
 输出应如下所示：
 
-```output
+```text
 1
 2
 Fizz
@@ -513,7 +514,7 @@ def add(x, y):
 print(answer)
 ```
 当我们运行此代码时，我们会收到一个错误：
-```output
+```text
 NameError: name 'answer' is not defined
 ```
 这是由于所谓的范围。

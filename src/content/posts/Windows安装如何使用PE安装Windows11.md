@@ -6,6 +6,7 @@ lang: "zh"
 draft: false
 tags:
   - "完成任务"
+series: "桌面和操作系统"
 ---
 
 # Windows PE安装教程 | 手把手教你完整安装Windows系统

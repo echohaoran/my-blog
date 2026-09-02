@@ -2,6 +2,7 @@
 title: "OpenClaw保姆级部署教程"
 published: 2026-04-08
 category: "OpenClaw"
+series: "AI应用"
 ---
 
 # 环境准备

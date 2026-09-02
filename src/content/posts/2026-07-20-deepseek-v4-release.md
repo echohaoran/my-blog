@@ -6,6 +6,7 @@ lang: zh
 draft: false
 image: https://images.echohaoran.top/my-blog/cover_20260720_1.png
 tags: [DeepSeek, V4, AI模型, 开源]
+series: "资讯"
 ---
 
 ## 三个月的靴子，终于要落地了

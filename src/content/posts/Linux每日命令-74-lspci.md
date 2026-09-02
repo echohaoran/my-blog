@@ -6,6 +6,7 @@ lang: "zh"
 draft: false
 tags:
   - "计划任务"
+series: "Linux和命令行"
 ---
 
 # Linux每日一篇 - 74 - lspci

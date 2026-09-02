@@ -6,6 +6,7 @@ tags: [xAI, Grok, 大模型, Claude, OpenAI]
 cover: https://images.echohaoran.top/my-blog/ai-news-20260828-retry/international-cover.jpg
 image: https://images.echohaoran.top/my-blog/ai-news-20260828-retry/international-portrait.jpg
 draft: false
+series: "其他"
 ---
 
 ## 模型发布

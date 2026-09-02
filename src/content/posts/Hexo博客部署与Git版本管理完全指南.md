@@ -6,6 +6,7 @@ lang: "zh"
 draft: false
 tags:
   - "完成任务"
+series: "效率工具"
 ---
 
 本指南总结了您从零开始创建 Hexo 博客，解决配置问题，并最终实现双仓库（Source + Pages）分离管理的全部流程。
@@ -25,7 +26,7 @@ tags:
 2. 创建博客文件夹并初始化项目：
     （假设新目录为 C:\Users\EchoWang\Documents\WEb\EchoSpace）
     
-    ```Bash
+    ```bash
     # 切换到目标目录
     cd C:\Users\EchoWang\Documents\WEb\
     
@@ -39,7 +40,7 @@ tags:
     
 3. **安装部署插件：**
     
-    ```Bash
+    ```bash
 	npm install hexo-deployer-git --save
     ```
     
@@ -52,7 +53,7 @@ tags:
     
     打开博客根目录下的`_config.yml`，修改基本信息和部署设置。
     
-    ```YAML
+    ```yaml
     # URL (确保正确配置)
     url: https://blog.echospace.top
     root: /
@@ -76,7 +77,7 @@ tags:
         
 3. **部署上线测试：**
     
-    ```Bash
+    ```bash
     hexo clean
     hexo generate
     hexo deploy
@@ -104,7 +105,7 @@ tags:
     
 1. **初始化本地 Git 仓库并提交：**
     
-    ```Bash
+    ```bash
     git init
     git add .
     git commit -m "Initial commit for Hexo source files"
@@ -112,7 +113,7 @@ tags:
     
 1. **连接并推送到您的 Source 仓库：**    
     
-    ```Bash
+    ```bash
     # 移除旧的远程仓库（如果存在）
     git remote remove origin
     

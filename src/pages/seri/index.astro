@@ -4,6 +4,19 @@ import { siteConfig } from "../../config";
 import I18nKey from "../../i18n/i18nKey";
 import { i18n } from "../../i18n/translation";
 import Layout from "../../layouts/Layout.astro";
+import { getSortedPosts } from "../../utils/content-utils";
+
+const allPosts = await getSortedPosts();
+
+function getSeriesPostCount(seri: SeriesEntry) {
+	return allPosts.filter((post) => {
+		if (!seri.data.filter) return false;
+		if (seri.data.filter?.series && post.data.series === seri.data.filter.series) return true;
+		if (seri.data.filter?.tag && post.data.tags?.includes(seri.data.filter.tag)) return true;
+		if (seri.data.filter?.category && post.data.category === seri.data.filter.category && post.data.series) return true;
+		return false;
+	}).length;
+}
 
 type SeriesEntry = {
 	id: string;
@@ -12,6 +25,7 @@ type SeriesEntry = {
 		description?: string;
 		subtitle?: string;
 		published: Date;
+		filter?: { tag?: string; category?: string; series?: string };
 	};
 };
 
@@ -33,32 +47,25 @@ const metaDescription = `${siteConfig.title} series collection`;
 			</div>
 
 			{allSeries.length > 0 ? (
-				<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+				<nav aria-label={seriesLabel} class="divide-y divide-neutral-200 dark:divide-white/10">
 					{allSeries.map(seri => (
-						<a href={`/seri/${seri.id}/`} class="group rounded-xl border border-neutral-200 bg-white p-6 shadow-sm transition-all hover:shadow-md dark:border-white/10 dark:bg-neutral-900/50 dark:shadow-none">
-							<div class="flex flex-col gap-3">
-								<div class="flex items-start justify-between">
-									<div class="space-y-1">
-										<span class="text-xs text-neutral-400 dark:text-neutral-500 uppercase tracking-wider font-mono">
-											{seri.id}
-										</span>
-										<h3 class="text-lg font-semibold text-neutral-900 dark:text-white group-hover:text-neutral-600 dark:group-hover:text-neutral-300 transition-colors">
-											{seri.data.title}
-										</h3>
-									</div>
-									<span class="text-neutral-300 dark:text-neutral-600 group-hover:text-neutral-500 dark:group-hover:text-neutral-400 transition-colors text-xl">→</span>
+						<a
+							href={`/seri/${seri.id}/`}
+							class="group flex origin-left items-center justify-between gap-6 py-5 text-neutral-900 dark:text-white transition-[transform,color] duration-700 [transition-timing-function:cubic-bezier(0.22,1,0.36,1)] will-change-transform hover:translate-x-[5px] hover:scale-[1.2]"
+						>
+							<div class="min-w-0">
+								<div class="mb-1 flex items-center gap-3 text-xs uppercase tracking-wider text-neutral-400 dark:text-neutral-500">
+									<span class="font-mono">{seri.id}</span>
+									<span>{getSeriesPostCount(seri)} posts</span>
+									<span>{seri.data.published.getFullYear()}.{(seri.data.published.getMonth() + 1).toString().padStart(2, "0")}</span>
 								</div>
-								<p class="text-sm text-neutral-500 dark:text-neutral-400 line-clamp-2 leading-relaxed">
-									{seri.data.description}
-								</p>
-								<div class="pt-2 flex items-center justify-between text-xs text-neutral-400 dark:text-neutral-500 border-t border-neutral-100 dark:border-neutral-800">
-									<span>{seri.data.subtitle || "Series"}</span>
-									<span>{seri.data.published.getFullYear()}.{(seri.data.published.getMonth()+1).toString().padStart(2, '0')}</span>
-								</div>
+								<h3 class="text-lg font-semibold group-hover:text-neutral-600 dark:group-hover:text-neutral-300">{seri.data.title}</h3>
+								{seri.data.description && <p class="mt-1 truncate text-sm text-neutral-500 dark:text-neutral-400">{seri.data.description}</p>}
 							</div>
+							<span aria-hidden="true" class="shrink-0 text-xl text-neutral-300 transition-colors group-hover:text-neutral-500 dark:text-neutral-600 dark:group-hover:text-neutral-400">→</span>
 						</a>
 					))}
-				</div>
+				</nav>
 			) : (
 				<div class="rounded-xl border border-neutral-200 bg-white p-8 text-center dark:border-white/10 dark:bg-neutral-900/50">
 					<p class="text-neutral-400 dark:text-neutral-500">No series yet.</p>

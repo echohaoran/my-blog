@@ -11,6 +11,7 @@ tags:
   - "开源项目"
   - "AI Agent"
   - "AI基础设施"
+series: "其他"
 ---
 
 GitHub Trending 页面在本次采集窗口显示，AI 开源项目继续向 Agent 操作系统、本地上下文录制和电池级 Agent 框架三个方向集中。本篇按 GitHub Trending 的直接信号筛选项目，再用仓库 README、代码结构和 LICENSE 核对项目边界。总 Stars 只用于描述项目规模，不能替代 24 小时新增 Stars。

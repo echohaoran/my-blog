@@ -4,6 +4,7 @@ published: 2026-04-08
 tags:
   - "技术手册"
 category: "OpenClaw"
+series: "AI应用"
 ---
 
 # 阿里云 OpenClaw 一键部署教程

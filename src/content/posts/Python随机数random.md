@@ -9,6 +9,7 @@ tags:
   - "技术学习路径"
   - "Python"
   - "笔记"
+series: "Python"
 ---
 
 ## [#](https://www.codedex.io/python/14-magic-8-ball#random) 随机的

@@ -10,6 +10,7 @@ tags:
   - "GitHub"
   - "开源项目"
   - "AI基础设施"
+series: "其他"
 ---
 
 GitHub Trending 页面在本次采集窗口显示，AI 开源项目覆盖训练、生成式视觉和模型推理三个层次。本篇按页面直接显示的 `stars today` 信号筛选项目，再用仓库 README、代码结构和 LICENSE 核对项目边界。总 Stars 只用于描述项目规模，不能替代 24 小时新增 Stars。

@@ -6,6 +6,7 @@ tags: [字节跳动, 豆包, AI智能体, Agent, 飞书]
 cover: https://images.echohaoran.top/my-blog/ai-news-20260828-retry/domestic-cover.jpg
 image: https://images.echohaoran.top/my-blog/ai-news-20260828-retry/domestic-portrait.jpg
 draft: false
+series: "其他"
 ---
 
 ## 产品发布

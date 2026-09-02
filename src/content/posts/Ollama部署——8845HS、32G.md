@@ -2,6 +2,7 @@
 title: "Ollama部署——8845HS、32G"
 published: 2026-03-24
 category: "Ollama本地模型"
+series: "AI应用"
 ---
 
 # 简介：

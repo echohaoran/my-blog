@@ -6,6 +6,7 @@ lang: zh
 draft: false
 image: https://images.echohaoran.top/my-blog/cover_20260720_2.png
 tags: [Kimi, K3, OpenAI, Anthropic, AI定价]
+series: "资讯"
 ---
 
 ## 凌晨炸场：开源AI的第二次DeepSeek时刻

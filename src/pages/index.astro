@@ -20,15 +20,9 @@ const avatarPaths = [
 	"/images/avatars/sticker_05.png",
 ];
 
-const topics = [
-	{ name: "AI & LLM", icon: "🧠", desc: "大模型、Prompt Engineering、Agent、MCP", count: "160+" },
-	{ name: "Linux & 运维", icon: "🐧", desc: "系统管理、容器化、网络、脚本", count: "80+" },
-	{ name: "自托管服务", icon: "🏗️", desc: "Nextcloud、Jellyfin、Bitwarden 等部署", count: "40+" },
-	{ name: "桌面与工具", icon: "🛠️", desc: "Windows、浏览器、开发工具效率", count: "50+" },
-];
-
 // Top 6 categories by count
 const categories = taxonomyCategories
+	.filter(cat => !["阿里CoPaw", "选题素材", "资讯"].includes(cat.name))
 	.sort((a, b) => b.count - a.count)
 	.slice(0, 6)
 	.map(cat => ({
@@ -58,7 +52,7 @@ function getCatDesc(name: string): string {
 <Layout description={`${profileConfig.name} 的个人技术博客 — ${siteConfig.subtitle}`}>
 	<div class="min-h-screen">
 		<!-- Hero Section -->
-			<section id="hero-banner" class="hero-banner hero-active relative fixed inset-0 z-[60] flex min-h-screen cursor-pointer flex-col items-center justify-center bg-slate-50 text-center px-6 transition-all duration-700 ease-out dark:bg-[#030303]">
+			<section id="hero-banner" class="hero-banner relative flex min-h-screen flex-col items-center justify-center bg-slate-50 text-center px-6 dark:bg-[#030303]">
 			<div class="relative z-10 mb-6">
 				<span class="inline-flex items-center gap-2 rounded-full border border-neutral-200 bg-white/50 px-4 py-1.5 text-xs font-medium text-neutral-600 backdrop-blur-md dark:border-white/10 dark:bg-white/5 dark:text-neutral-400">
 					<span class="relative flex h-2 w-2">
@@ -69,7 +63,7 @@ function getCatDesc(name: string): string {
 				</span>
 			</div>
 				<div class="relative z-10 mb-8 h-28 w-28">
-					<img id="random-avatar" src={avatarPaths[0]} data-avatar-paths={JSON.stringify(avatarPaths)} alt={profileConfig.name} class="h-full w-full object-contain" />
+					<img id="random-avatar" src={avatarPaths[0]} data-avatar-paths={JSON.stringify(avatarPaths)} alt={profileConfig.name} class="h-full w-full object-contain opacity-100 transition-opacity duration-1000 ease-in-out" />
 				</div>
 			<div class="relative z-10 space-y-6">
 				<h1 class="text-4xl font-bold tracking-tight text-neutral-900 dark:text-white md:text-6xl">{profileConfig.name}</h1>
@@ -83,12 +77,12 @@ function getCatDesc(name: string): string {
 					</a>
 				</div>
 				</div>
-				<p id="hero-hint" class="absolute bottom-10 left-0 right-0 z-10 text-sm text-neutral-400 dark:text-neutral-500 animate-pulse">点击任意处进入博客</p>
 			</section>
 
 			<!-- 最新文章 Section -->
-		<section class="px-6 py-20" style="order: -1;">
-			<div class="max-w-4xl mx-auto">
+		<section class="px-6 py-20">
+			<div class="mx-auto grid max-w-6xl gap-12 lg:grid-cols-[1.15fr_0.85fr]">
+				<div>
 				<div class="flex items-center justify-between mb-12">
 					<div>
 						<h2 class="text-3xl font-bold tracking-tight text-neutral-900 dark:text-white">最新文章</h2>
@@ -122,95 +116,39 @@ function getCatDesc(name: string): string {
 						</article>
 					))}
 				</div>
-			</div>
-		</section>
-
-		<!-- 文章分类 Section -->
-		<section class="px-6 pb-20">
-			<div class="max-w-6xl mx-auto">
-				<div class="text-center mb-12">
-					<h2 class="text-3xl font-bold tracking-tight text-neutral-900 dark:text-white">文章分类</h2>
-					<p class="mt-2 text-neutral-500 dark:text-neutral-400">按主题探索 426+ 篇文章</p>
 				</div>
-<div class="grid grid-cols-2 md:grid-cols-3 gap-6">
+				<div class="lg:pt-2">
+					<div class="mb-8 text-center lg:text-left">
+						<h2 class="text-3xl font-bold tracking-tight text-neutral-900 dark:text-white">文章分类</h2>
+						<p class="mt-2 text-neutral-500 dark:text-neutral-400">按主题探索文章</p>
+					</div>
+					<div class="grid grid-cols-2 gap-4">
 						{categories.map(cat => (
-							<a href={`/categories/${encodeURIComponent(cat.slug)}/`}
-							   class="mouse-tilt-card group rounded-xl border border-neutral-200 bg-white p-8 shadow-sm transition-all hover:shadow-md dark:border-white/10 dark:bg-neutral-900/50 dark:shadow-none">
-								<div class="flex flex-col gap-3">
-									<h3 class="text-xl font-semibold text-neutral-900 dark:text-white group-hover:text-neutral-600 dark:group-hover:text-neutral-300 transition-colors">
-										{cat.name}
-									</h3>
-									<p class="text-sm text-neutral-500 dark:text-neutral-400">{cat.desc}</p>
-									<span class="text-xs text-neutral-400 dark:text-neutral-500">{cat.count} 篇</span>
-								</div>
+							<a href={`/categories/${encodeURIComponent(cat.slug)}/`} class="mouse-tilt-card group rounded-xl border border-neutral-200 bg-white p-5 shadow-sm transition-all hover:shadow-md dark:border-white/10 dark:bg-neutral-900/50 dark:shadow-none">
+								<h3 class="text-lg font-semibold text-neutral-900 dark:text-white">{cat.name}</h3>
+								<p class="mt-2 text-sm text-neutral-500 dark:text-neutral-400">{cat.desc}</p>
+								<span class="mt-3 block text-xs text-neutral-400 dark:text-neutral-500">{cat.count} 篇</span>
 							</a>
 						))}
 					</div>
-					<div class="mt-8 text-center">
-						<a href="/seri/" class="inline-flex items-center justify-center rounded-full border border-neutral-200 px-8 py-3 text-sm font-medium text-neutral-900 transition-all hover:border-neutral-300 hover:bg-neutral-50 dark:border-white/20 dark:text-white dark:hover:border-white/40 dark:hover:bg-white/5">
-							查看更多 →
-						</a>
-					</div>
-			</div>
-		</section>
-
-		<!-- 技术栈 / 主题 Section -->
-		<section class="px-6 pb-20 bg-white/50 dark:bg-white/[0.02] py-20">
-			<div class="max-w-6xl mx-auto">
-				<div class="text-center mb-12">
-					<h2 class="text-3xl font-bold tracking-tight text-neutral-900 dark:text-white">技术栈与话题</h2>
-					<p class="mt-2 text-neutral-500 dark:text-neutral-400">长期关注的领域</p>
-				</div>
-	<div class="grid grid-cols-2 gap-4">
-						{topics.map(topic => (
-								<a href="/blog/" class="mouse-tilt-card group rounded-xl border border-neutral-200 bg-white p-5 shadow-sm transition-all hover:shadow-md dark:border-white/10 dark:bg-neutral-900/50 dark:shadow-none">
-									<div class="flex items-start justify-between gap-3">
-										<div class="text-2xl mb-1">{topic.icon}</div>
-										<span class="text-neutral-300 dark:text-neutral-600 group-hover:text-neutral-500 dark:group-hover:text-neutral-400 group-hover:translate-x-1 transition-all text-lg shrink-0 mt-1">→</span>
-									</div>
-									<h3 class="text-base font-semibold text-neutral-900 dark:text-white group-hover:text-neutral-600 dark:group-hover:text-neutral-300 transition-colors mb-1">{topic.name}</h3>
-									<p class="text-sm text-neutral-500 dark:text-neutral-400 leading-relaxed">{topic.desc}</p>
-									<p class="text-xs text-neutral-400 dark:text-neutral-500 mt-2 pt-2 border-t border-neutral-100 dark:border-neutral-800">{topic.count} 篇</p>
-								</a>
-							))}
-						</div>
-</div>
-			</section>
-
-
-
-		<!-- CTA Section -->
-			<section class="flex min-h-[50vh] items-center justify-center px-6 pb-24">
-				<div class="w-full max-w-xl text-center">
-				<div class="rounded-xl border border-neutral-200 bg-white/50 p-10 dark:border-white/10 dark:bg-white/[0.02]">
-					<h2 class="text-2xl font-bold tracking-tight text-neutral-900 dark:text-white mb-4">探索更多</h2>
-					<p class="text-neutral-500 dark:text-neutral-400 mb-8">426+ 篇文章，覆盖 AI、Linux、自托管与开发工具</p>
-					<div class="flex flex-wrap justify-center gap-4">
-						<a href="/blog/" class="inline-flex items-center justify-center rounded-full bg-neutral-900 px-8 py-3 text-sm font-medium text-white transition-all hover:bg-neutral-800 dark:bg-white dark:text-neutral-950 dark:hover:bg-neutral-100">浏览全部文章</a>
-						<a href="/archive/" class="inline-flex items-center justify-center rounded-full border border-neutral-200 px-8 py-3 text-sm font-medium text-neutral-900 transition-all hover:border-neutral-300 hover:bg-neutral-50 dark:border-white/20 dark:text-white dark:hover:border-white/40 dark:hover:bg-white/5">按时间归档</a>
-					</div>
 				</div>
 			</div>
 		</section>
+
+
 		</div>
 			<script>
-				const hero = document.querySelector<HTMLElement>('#hero-banner');
-				document.body.style.overflow = 'hidden';
-				let heroEntered = false;
-				hero?.addEventListener('click', event => {
-					if (heroEntered || (event.target as HTMLElement).closest('a')) return;
-					heroEntered = true;
-					document.body.style.overflow = '';
-					document.body.classList.add('hero-entered');
-					document.querySelector<HTMLElement>('#hero-hint')?.remove();
-					hero.classList.remove('hero-active', 'fixed', 'inset-0', 'z-[60]', 'min-h-screen', 'bg-slate-50', 'dark:bg-[#030303]');
-					hero.classList.add('min-h-[63vh]', 'relative', 'opacity-80', 'scale-[0.98]');
-					window.setTimeout(() => hero.classList.remove('opacity-80', 'scale-[0.98]'), 700);
-				});
 
 				const avatar = document.querySelector<HTMLImageElement>('#random-avatar');
 				const avatarPaths = avatar?.dataset.avatarPaths ? JSON.parse(avatar.dataset.avatarPaths) as string[] : [];
-				if (avatar && avatarPaths.length) avatar.src = avatarPaths[Math.floor(Math.random() * avatarPaths.length)];
+				if (avatar && avatarPaths.length) {
+					const nextAvatar = avatarPaths[Math.floor(Math.random() * avatarPaths.length)];
+					avatar.style.opacity = '0';
+					window.setTimeout(() => {
+						avatar.src = nextAvatar;
+						avatar.addEventListener('load', () => { avatar.style.opacity = '1'; }, { once: true });
+					}, 500);
+				}
 
 				const cards = document.querySelectorAll<HTMLElement>('.mouse-tilt-card');
 			const canHover = window.matchMedia('(hover: hover) and (pointer: fine)').matches;

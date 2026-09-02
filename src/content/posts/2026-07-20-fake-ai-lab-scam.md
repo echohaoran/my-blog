@@ -6,6 +6,7 @@ lang: zh
 draft: false
 image: https://images.echohaoran.top/my-blog/cover_20260720_4.png
 tags: [AI骗局, Basalt Labs, Monolith, 开源]
+series: "资讯"
 ---
 
 ## 空降的"世界第一"：全网沸腾

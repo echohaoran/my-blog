@@ -154,7 +154,7 @@ const giscusConfig = {
 ---
 
 <!DOCTYPE html>
-<html lang={siteLang} class="scroll-smooth">
+<html lang={siteLang}>
 	<head>
 		<!-- Inline theme script to prevent flash -->
 		<script is:inline>
@@ -214,7 +214,7 @@ const giscusConfig = {
 
 			<Header links={links} siteTitle={siteConfig.title} avatar={profileConfig.avatar ?? ""} />
 
-			<main class="flex-grow pt-16">
+			<main class="pt-16">
 				<slot />
 				<PostHog />
 			</main>

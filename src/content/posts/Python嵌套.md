@@ -6,6 +6,7 @@ lang: "zh"
 draft: false
 tags:
   - "StudyProject"
+series: "Python"
 ---
 
 # 嵌套 If 语句
@@ -68,13 +69,13 @@ else:
 
 这将打印以下内容:
 
-```output
+```text
 Let's go to the beach! 🏖️
 ```
 
 如果 `humidity` 为 65,则输出为:
 
-```output
+```text
 Hmm, it's a little humid for a beach day.
 ```
 

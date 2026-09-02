@@ -11,6 +11,7 @@ tags:
   - "开源项目"
   - "AI Agent"
   - "AI图像生成"
+series: "其他"
 ---
 
 GitHub 今日 Trending 页面显示，AI 项目的竞争已经从单纯提供模型接口，扩展到提示词工程、统一编码工具和持续运行的 Agent 系统。本篇从今日榜单中选择三个 AI 相关开源项目：`awesome-gpt-image-2`、`free-claude-code` 和 `NousResearch/hermes-agent`。文章按 GitHub 页面显示的今日新增 Stars 排序，总 Stars 只作为项目规模参考。

@@ -6,6 +6,7 @@ lang: zh
 draft: false
 image: https://images.echohaoran.top/my-blog/cover_20260719_5.png
 tags: [News, 内存芯片, DRAM, AI]
+series: "资讯"
 ---
 
 

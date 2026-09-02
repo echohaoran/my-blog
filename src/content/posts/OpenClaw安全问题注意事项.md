@@ -4,6 +4,7 @@ published: 2026-04-08
 tags:
   - "技术手册"
 category: "OpenClaw"
+series: "AI应用"
 ---
 
 # OpenClaw 安全问题注意事项

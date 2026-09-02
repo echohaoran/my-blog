@@ -10,6 +10,7 @@ tags:
   - OpenAI
   - GPT-5.6
   - AI
+series: "资讯"
 ---
 
 ## GPT-5.6来了：OpenAI交出最强答卷

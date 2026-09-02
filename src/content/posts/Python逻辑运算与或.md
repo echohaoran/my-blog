@@ -6,6 +6,7 @@ lang: "zh"
 draft: false
 tags:
   - "StudyProject"
+series: "Python"
 ---
 
 ## [#](https://www.codedex.io/python/15-the-cyclone#logical-operators) 逻辑运算符

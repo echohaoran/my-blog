@@ -4,6 +4,7 @@ published: 2026-04-08
 category: "系统管理"
 lang: "zh"
 draft: false
+series: "系统运维与自动化"
 ---
 
 # Linux 磁盘分区自动挂载配置指南

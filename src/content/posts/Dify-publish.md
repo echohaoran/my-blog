@@ -5,6 +5,7 @@ tags:
   - "Dify"
   - "应用发布"
 category: "Dify平台"
+series: "AI应用"
 ---
 
 # Dify 应用发布

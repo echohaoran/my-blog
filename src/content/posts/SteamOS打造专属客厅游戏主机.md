@@ -6,6 +6,7 @@ lang: "zh"
 draft: false
 tags:
   - "完成任务"
+series: "桌面和操作系统"
 ---
 
 # SteamOS-2300元打造专属客厅游戏主机

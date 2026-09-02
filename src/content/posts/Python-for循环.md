@@ -9,6 +9,7 @@ tags:
   - "技术学习路径"
   - "Python"
   - "笔记"
+series: "Python"
 ---
 
 ## [#](https://www.codedex.io/python/19-detention#range) 范围()
@@ -65,7 +66,7 @@ for n in range(3, 0, -1):
 
 这将打印出:
 
-```terminal
+```text
 3
 2
 1

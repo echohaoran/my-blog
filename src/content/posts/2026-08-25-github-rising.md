@@ -11,6 +11,7 @@ tags:
   - "开源项目"
   - "AI Agent"
   - "开发工具"
+series: "其他"
 ---
 
 判断 GitHub 项目的“热度上升”，需要同时看总 Stars、今日新增 Stars、GitHub Events、仓库最近更新时间和项目资料。本篇选择三个近期活跃的 AI 开源项目：Apache Maka、Claude Plugins Community 和 Awesome Agent Skills。它们的增长信号分别来自今日新增 Stars、近期代码和目录更新，以及开发者对 Agent 工作流基础设施的关注。

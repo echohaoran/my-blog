@@ -12,6 +12,7 @@ tags:
   - "AI"
   - "LLM"
   - "RAG"
+series: "其他"
 ---
 
 GitHub Trending 页面在本次采集窗口显示，AI 开源项目向本地训练工具、RAG 引擎增强和规约驱动开发三个方向集中。本篇按 GitHub Trending 的直接信号筛选项目，再用仓库 README、代码结构和 LICENSE 核对项目边界。总 Stars 只用于描述项目规模，不能替代 24 小时新增 Stars。

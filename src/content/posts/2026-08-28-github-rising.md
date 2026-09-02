@@ -12,6 +12,7 @@ tags:
   - "AI"
   - "Agent"
   - "MCP"
+series: "其他"
 ---
 
 "热度上升"需要完整时间序列才能计算精确增长率。本篇将 GitHub Events、最近 push、仓库创建时间、近期 release 和 README 资料作为活跃度筛选信号。GitHub 公开事件流覆盖有限，下面的排序属于公开信号榜单，不代表完整的 Star 增长排名。

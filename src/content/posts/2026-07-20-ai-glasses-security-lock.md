@@ -6,6 +6,7 @@ lang: zh
 draft: false
 image: https://images.echohaoran.top/my-blog/cover_20260720_3.png
 tags: [Meta, AI眼镜, 隐私, Ray-Ban]
+series: "资讯"
 ---
 
 ## 裁判头顶的微型镜头，照亮了一场全民隐私恐慌

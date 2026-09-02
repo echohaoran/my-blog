@@ -6,6 +6,7 @@ lang: zh
 draft: false
 image: https://images.echohaoran.top/my-blog/cover_20260720_5.png
 tags: [Suno, AI音乐, 版权, 源码泄露]
+series: "资讯"
 ---
 
 ## 一扇不该打开的门

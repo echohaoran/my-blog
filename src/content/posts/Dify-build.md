@@ -5,6 +5,7 @@ tags:
   - "Dify"
   - "构建应用"
 category: "Dify平台"
+series: "AI应用"
 ---
 
 # Dify 构建应用

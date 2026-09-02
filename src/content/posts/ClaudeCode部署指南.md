@@ -4,6 +4,7 @@ published: 2026-04-08
 tags:
   - "技术手册"
 category: "AI开发工具"
+series: "其他"
 ---
 
 # ClaudeCode 部署指南：如何安装并使用第三方模型
