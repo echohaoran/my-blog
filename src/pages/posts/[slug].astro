@@ -18,6 +18,7 @@ export async function getStaticPaths() {
 
 const { entry, posts } = Astro.props;
 const { Content } = await render(entry);
+const recommendedPosts = posts.filter((post) => post.slug !== entry.slug).slice(0, 5);
 
 const currentIndex = posts.findIndex((p) => p.slug === entry.slug);
 const prevPost =
@@ -46,14 +47,14 @@ const readingTime = Math.max(1, Math.ceil(wordCount / 300));
 	wordCount={wordCount}
 >
 	<article class="min-h-screen px-6 pb-20 pt-24">
-		<div class="mx-auto grid max-w-6xl gap-12 lg:grid-cols-[17rem_minmax(0,1fr)]">
+		<div class="mx-auto grid max-w-7xl gap-10 lg:grid-cols-[15rem_minmax(0,1fr)]">
 			<aside class="lg:sticky lg:top-28 lg:self-start">
 				<div class="mb-6">
 					<p class="text-xs uppercase tracking-[0.2em] text-neutral-400 dark:text-neutral-500">推荐文章</p>
 					<p class="mt-2 text-sm text-neutral-500 dark:text-neutral-400">{Math.min(posts.length, 10)} posts</p>
 				</div>
 				<nav aria-label="推荐文章" class="space-y-1">
-					{posts.filter((post) => post.slug !== entry.slug).slice(0, 10).map((post, index) => (
+					{recommendedPosts.map((post, index) => (
 						<a href={`/posts/${post.slug}/`} class="group flex gap-3 rounded-lg px-3 py-3 transition-colors hover:bg-neutral-100 dark:hover:bg-white/5">
 							<span class="w-6 shrink-0 pt-0.5 font-mono text-xs tabular-nums text-neutral-300 dark:text-neutral-600">{String(index + 1).padStart(2, "0")}</span>
 							<span class="min-w-0"><span class="block text-sm leading-6 text-neutral-600 group-hover:text-neutral-900 dark:text-neutral-400 dark:group-hover:text-white">{post.data.title}</span><time class="mt-1 block text-xs text-neutral-400 dark:text-neutral-600">{post.data.published.toLocaleDateString("zh-CN")}</time></span>
