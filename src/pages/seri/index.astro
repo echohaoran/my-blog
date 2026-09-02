@@ -58,7 +58,7 @@ const metaDescription = `${siteConfig.title} series collection`;
 						<a
 							href={`/seri/${seri.id}/`}
 							data-series-search={`${seri.id} ${seri.data.title} ${seri.data.description ?? ""}`}
-							class="group flex min-h-40 flex-col justify-between rounded-2xl border border-neutral-200 bg-white p-6 text-neutral-900 shadow-sm transition-[transform,box-shadow,border-color] duration-300 ease-out hover:-translate-y-1 hover:border-neutral-300 hover:shadow-lg dark:border-white/10 dark:bg-neutral-900/50 dark:text-white dark:hover:border-white/20"
+							class="group relative flex min-h-[280px] flex-col justify-between rounded-[28px] border border-neutral-200 bg-white p-10 text-neutral-900 shadow-[0_3px_6px_rgba(0,0,0,0.08)] transition-[transform,box-shadow,border-color] duration-300 ease-out hover:-translate-y-1 hover:border-neutral-300 hover:shadow-lg dark:border-white/10 dark:bg-neutral-900/50 dark:text-white dark:hover:border-white/20 sm:p-11"
 						>
 							<div>
 								<div class="mb-3 flex items-center justify-between gap-3 text-xs uppercase tracking-wider text-neutral-400 dark:text-neutral-500">
@@ -68,7 +68,7 @@ const metaDescription = `${siteConfig.title} series collection`;
 								<h3 class="text-xl font-semibold group-hover:text-neutral-600 dark:group-hover:text-neutral-300">{seri.data.title}</h3>
 								{seri.data.description && <p class="mt-1 truncate text-sm text-neutral-500 dark:text-neutral-400">{seri.data.description}</p>}
 							</div>
-							<span aria-hidden="true" class="self-end text-xl text-neutral-300 transition-transform group-hover:translate-x-1 group-hover:text-neutral-500 dark:text-neutral-600 dark:group-hover:text-neutral-400">→</span>
+							<span aria-hidden="true" class="absolute bottom-11 right-11 text-2xl text-neutral-300 transition-transform group-hover:translate-x-1 group-hover:text-neutral-500 dark:text-neutral-600 dark:group-hover:text-neutral-400">→</span>
 						</a>
 					))}
 				</nav>
