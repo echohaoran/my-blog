@@ -58,7 +58,7 @@ const readingTime = Math.max(1, Math.ceil(wordCount / 300));
 				</div>
 				<nav aria-label="推荐文章" class="space-y-1">
 					{recommendedPosts.map((post, index) => (
-						<a href={`/posts/${post.slug}/`} class="group flex gap-3 rounded-lg px-3 py-3 transition-colors hover:bg-neutral-100 dark:hover:bg-white/5">
+						<a href={`/posts/${post.slug}/`} class="group flex h-20 w-full gap-3 overflow-hidden rounded-lg px-3 py-3 transition-colors hover:bg-neutral-100 dark:hover:bg-white/5">
 							<span class="w-6 shrink-0 pt-0.5 font-mono text-xs tabular-nums text-neutral-300 dark:text-neutral-600">{String(index + 1).padStart(2, "0")}</span>
 							<span class="min-w-0"><span class="block text-sm leading-6 text-neutral-600 group-hover:text-neutral-900 dark:text-neutral-400 dark:group-hover:text-white">{post.data.title}</span><time class="mt-1 block text-xs text-neutral-400 dark:text-neutral-600">{post.data.published.toLocaleDateString("zh-CN")}</time></span>
 						</a>
