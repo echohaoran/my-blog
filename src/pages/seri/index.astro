@@ -11,8 +11,8 @@ const allSeries = (await getCollection("seri")) as Array<{ id: string; data: { t
 const seriesLabel = i18n(I18nKey.series);
 const pageTitle = `${seriesLabel} - ${siteConfig.title}`;
 const metaDescription = `${siteConfig.title} series collection`;
-const latestPosts = allPosts.slice(0, 5);
-const interestPosts = [...allPosts].sort(() => Math.random() - 0.5).slice(0, 5);
+const latestPosts = allPosts.slice(0, 10);
+const interestPosts = [...allPosts].sort(() => Math.random() - 0.5).slice(0, 10);
 const postPreview = (post: (typeof allPosts)[number]) => ({ title: post.data.title, slug: post.slug, date: post.data.published.toLocaleDateString("zh-CN") });
 const latestPreview = latestPosts.map(postPreview);
 const interestPreview = interestPosts.map(postPreview);
@@ -24,11 +24,10 @@ function getSeriesPostCount(seri: (typeof allSeries)[number]) { return allPosts.
 		<div class="mx-auto max-w-7xl">
 			<div class="mb-10 flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
 				<div><h1 class="text-4xl font-bold tracking-tight text-neutral-900 dark:text-white">{seriesLabel}</h1><p class="mt-2 text-neutral-500 dark:text-neutral-400">{allSeries.length} series</p></div>
-				<label class="relative block sm:w-72"><span class="sr-only">搜索专题</span><input id="series-search" type="search" placeholder="搜索专题..." class="w-full rounded-xl border border-neutral-200 bg-white px-4 py-3 text-sm text-neutral-900 outline-none transition-shadow placeholder:text-neutral-400 focus:ring-2 focus:ring-neutral-300 dark:border-white/10 dark:bg-neutral-900/60 dark:text-white dark:focus:ring-white/20" /></label>
 			</div>
 
 			<div class="grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
-				<section aria-label="系列专题" id="series-list" class="space-y-3">
+				<section aria-label="系列专题" id="series-list" class="w-1/2 space-y-3">
 					{allSeries.map((seri) => <button type="button" data-series-id={seri.id} data-series-search={`${seri.id} ${seri.data.title} ${seri.data.description ?? ""}`} class="series-card group relative flex h-24 w-full cursor-pointer flex-col justify-center overflow-hidden rounded-xl border border-neutral-200 bg-white px-6 py-4 text-left text-neutral-900 shadow-sm transition-[transform,box-shadow,border-color] duration-300 hover:translate-x-1 hover:border-neutral-300 hover:shadow-md dark:border-white/10 dark:bg-neutral-900/50 dark:text-white"><span><span class="mb-3 flex items-center justify-between gap-3 text-xs uppercase tracking-wider text-neutral-400 dark:text-neutral-500"><span class="font-mono">{seri.id}</span><span>{getSeriesPostCount(seri)} posts · {seri.data.published.getFullYear()}.{String(seri.data.published.getMonth() + 1).padStart(2, "0")}</span></span><span class="block text-xl font-semibold">{seri.data.title}</span><span class="mt-1 block truncate text-sm text-neutral-500 dark:text-neutral-400">{seri.data.description}</span></span><span class="absolute bottom-11 right-11 text-2xl text-neutral-300 transition-transform group-hover:translate-x-1">→</span></button>)}
 				</section>
 
@@ -42,13 +41,11 @@ function getSeriesPostCount(seri: (typeof allSeries)[number]) { return allPosts.
 		</div>
 	</div>
 	<script>
-		const search = document.querySelector<HTMLInputElement>("#series-search");
 		const cards = document.querySelectorAll<HTMLElement>(".series-card");
 		const defaultPanels = document.querySelector<HTMLElement>("#default-panels");
 		const contents = document.querySelectorAll<HTMLElement>("[data-series-content]");
 		const showSeries = (id: string) => { defaultPanels?.classList.add("hidden"); contents.forEach((item) => item.classList.toggle("hidden", item.dataset.seriesContent !== id)); };
 		cards.forEach((card) => card.addEventListener("click", () => showSeries(card.dataset.seriesId ?? "")));
 		document.querySelectorAll<HTMLButtonElement>(".series-back").forEach((button) => button.addEventListener("click", () => { defaultPanels?.classList.remove("hidden"); contents.forEach((item) => item.classList.add("hidden")); }));
-		search?.addEventListener("input", () => { const query = search.value.trim().toLocaleLowerCase(); cards.forEach((card) => { card.hidden = !card.dataset.seriesSearch?.toLocaleLowerCase().includes(query); }); });
 	</script>
 </Layout>
