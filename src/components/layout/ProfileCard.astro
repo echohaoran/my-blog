@@ -1,0 +1,25 @@
+---
+import { profileConfig, siteConfig } from "../../config";
+
+const links = [
+	{ name: "GitHub", url: "https://github.com/echohaoran" },
+	{ name: "Gitee", url: "https://gitee.com/echohaoran" },
+	{ name: "CNB", url: "https://cnb.cool/echohaoran" },
+];
+---
+
+<aside class="fixed bottom-6 right-6 z-40 hidden w-64 rounded-2xl border border-neutral-200 bg-white/90 p-5 shadow-xl shadow-neutral-900/10 backdrop-blur-xl dark:border-white/10 dark:bg-neutral-900/90 lg:block" aria-label="博客信息">
+	<div class="flex items-center gap-3">
+		{profileConfig.avatar && <img src={profileConfig.avatar} alt={profileConfig.name} class="h-12 w-12 rounded-full object-cover" />}
+		<div class="min-w-0">
+			<h2 class="truncate font-semibold text-neutral-900 dark:text-white">{profileConfig.name}</h2>
+			<p class="mt-0.5 truncate text-xs text-neutral-500 dark:text-neutral-400">{siteConfig.title}</p>
+		</div>
+	</div>
+	<p class="mt-4 text-sm leading-6 text-neutral-600 dark:text-neutral-300">{siteConfig.subtitle}</p>
+	{links.length > 0 && (
+		<nav class="mt-4 flex flex-wrap gap-x-3 gap-y-2 border-t border-neutral-100 pt-4 dark:border-white/10" aria-label="作者链接">
+			{links.slice(0, 4).map((link) => <a href={link.url} target="_blank" rel="noopener noreferrer" class="text-xs text-neutral-500 transition-colors hover:text-neutral-900 dark:text-neutral-400 dark:hover:text-white">{link.name}</a>)}
+		</nav>
+	)}
+</aside>
