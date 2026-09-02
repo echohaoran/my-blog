@@ -1,5 +1,53 @@
 [
   {
+    "slug": "2026-09-02-desens-01-quickstart",
+    "title": "DESENS 快速开始",
+    "category": "脱敏工具",
+    "published": "2026-09-02",
+    "excerpt": "多步骤脱敏系统 / MultiStep Desensitization System 介绍 DESENS 是面向任意行业和组织的本机优先型敏感数据脱敏工具。无论是金融、医疗、政务、制造、教育、零售、互联网还是一般企业文档场景，都可以在本地定义并管理适用的敏感字段规则。 架构 当前桌面版采用 Vue 3 + Rust + Tauri 2，提供“脱敏”“还原”“敏感字段管理”和“设置”页面，支持自动识",
+    "url": "/posts/2026-09-02-desens-01-quickstart/"
+  },
+  {
+    "slug": "2026-09-02-desens-02-usage",
+    "title": "DESENS 使用方式",
+    "category": "脱敏工具",
+    "published": "2026-09-02",
+    "excerpt": "界面功能介绍 首页 首页卡片可以快速跳转到各个功能页。 脱敏页 上传 点击上传图标进行文档上传。为获得更稳定的处理效果，建议将文本文档转换为 Markdown，将表格转换为 CSV。 检测结果 在检测结果窗口中查看完整脱敏列表。 原始文件与脱敏文件 可以在此窗口可视化对比脱敏效果；取消脱敏时，在左侧检测结果中点击 x 删除对应结果。 AI 智能脱敏 需要先在“设置”页面下载模型并打开 AI 功能。",
+    "url": "/posts/2026-09-02-desens-02-usage/"
+  },
+  {
+    "slug": "2026-09-02-desens-03-sensitive-fields",
+    "title": "DESENS 敏感字段管理",
+    "category": "脱敏工具",
+    "published": "2026-09-02",
+    "excerpt": "敏感字段管理 敏感字段管理用于维护本地脱敏规则。规则保存在当前设备的浏览器本地存储中，提交文件时会一并传给本机后端。 支持的预置类型 类型 说明 检测方式 chinesename 中文姓名 百家姓库与 jieba 分词 phone 手机号 正则表达式 idcard 身份证号 正则表达式 bankcard 银行卡号 正则表达式 email 邮箱地址 Presidio 与正则 landline 固定电",
+    "url": "/posts/2026-09-02-desens-03-sensitive-fields/"
+  },
+  {
+    "slug": "2026-09-02-desens-04-ai",
+    "title": "DESENS AI 功能",
+    "category": "脱敏工具",
+    "published": "2026-09-02",
+    "excerpt": "AI 功能 DESENS 的 AI 功能默认不参与脱敏。启用本地模型后，AI 仅生成候选敏感区间和置信度，最终结果仍必须人工复核。 启用本地模型 1. 打开“设置”页面。 2. 从 Hugging Face（默认使用 hfmirror.com）或魔搭社区下载模型，或登记本地 GGUF 文件。 3. 等待模型完成 magic、可读性和 SHA256 校验。 4. 点击“应用模型”。 5. 打开顶部 ",
+    "url": "/posts/2026-09-02-desens-04-ai/"
+  },
+  {
+    "slug": "2026-09-02-desens-05-restore",
+    "title": "DESENS 还原要求",
+    "category": "脱敏工具",
+    "published": "2026-09-02",
+    "excerpt": "还原要求 还原依赖脱敏时生成的映射关系。脱敏文件中的占位符必须与本机保存的脱敏历史和映射表对应，否则无法准确恢复原始内容。 还原流程 1. 打开“还原”页面。 2. 在左侧选择对应的脱敏历史，可按文件名或时间搜索、排序。 3. 上传脱敏后的文件。 4. 执行还原，系统根据映射关系替换占位符。 5. 预览结果并下载还原文件。 如果同一文件被重复脱敏、修改过占位符，或映射表缺失，可能导致部分内容无法还",
+    "url": "/posts/2026-09-02-desens-05-restore/"
+  },
+  {
+    "slug": "2026-09-02-desens-06-notes",
+    "title": "DESENS 注意事项",
+    "category": "脱敏工具",
+    "published": "2026-09-02",
+    "excerpt": "注意事项 文件准备 文本文档建议先转换为 Markdown。 表格建议转换为 CSV，以获得更稳定的识别和预览效果。 支持 TXT、CSV、JSON、Markdown、PDF、DOCX、XLSX 和 XLS；复杂排版文件应在导出后检查结构。 测试时使用虚构数据，不要把真实敏感文件提交到代码仓库或问题反馈中。 脱敏确认 自动检测结果不是最终结果。规则引擎、Rust 引擎和 AI 结果都需要人工确认：",
+    "url": "/posts/2026-09-02-desens-06-notes/"
+  },
+  {
     "slug": "2026-08-18-anthropic-risk-low-model-2-shelved",
     "title": "Anthropic风险报告将AI失准风险评级上调至低",
     "category": "资讯",
