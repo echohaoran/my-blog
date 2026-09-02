@@ -7,84 +7,48 @@ import Layout from "../../layouts/Layout.astro";
 import { getSortedPosts } from "../../utils/content-utils";
 
 const allPosts = await getSortedPosts();
-
-function getSeriesPostCount(seri: SeriesEntry) {
-	return allPosts.filter((post) => {
-		if (!seri.data.filter) return false;
-		if (seri.data.filter?.series && post.data.series === seri.data.filter.series) return true;
-		if (seri.data.filter?.tag && post.data.tags?.includes(seri.data.filter.tag)) return true;
-		if (seri.data.filter?.category && post.data.category === seri.data.filter.category && post.data.series) return true;
-		return false;
-	}).length;
-}
-
-type SeriesEntry = {
-	id: string;
-	data: {
-		title: string;
-		description?: string;
-		subtitle?: string;
-		published: Date;
-		filter?: { tag?: string; category?: string; series?: string };
-	};
-};
-
-const allSeries = ((await getCollection("seri")) as SeriesEntry[]).sort(
-	(a, b) => b.data.published.getTime() - a.data.published.getTime(),
-);
-
+const allSeries = (await getCollection("seri")) as Array<{ id: string; data: { title: string; description?: string; published: Date; filter?: { series?: string } } }>;
 const seriesLabel = i18n(I18nKey.series);
 const pageTitle = `${seriesLabel} - ${siteConfig.title}`;
 const metaDescription = `${siteConfig.title} series collection`;
+const latestPosts = allPosts.slice(0, 5);
+const interestPosts = [...allPosts].sort(() => Math.random() - 0.5).slice(0, 5);
+const postPreview = (post: (typeof allPosts)[number]) => ({ title: post.data.title, slug: post.slug, date: post.data.published.toLocaleDateString("zh-CN") });
+const latestPreview = latestPosts.map(postPreview);
+const interestPreview = interestPosts.map(postPreview);
+function getSeriesPostCount(seri: (typeof allSeries)[number]) { return allPosts.filter((post) => post.data.series === seri.id).length; }
 ---
 
 <Layout title={pageTitle} description={metaDescription}>
-	<div class="min-h-screen pt-24 pb-20 px-6">
-		<div class="max-w-4xl mx-auto">
+	<div class="min-h-screen px-6 pb-20 pt-24">
+		<div class="mx-auto max-w-7xl">
 			<div class="mb-10 flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
-				<div>
-				<h1 class="text-4xl font-bold tracking-tight text-neutral-900 dark:text-white">{seriesLabel}</h1>
-				<p class="mt-2 text-neutral-500 dark:text-neutral-400">{allSeries.length} series</p>
-				</div>
-				<label class="relative block sm:w-72">
-					<span class="sr-only">搜索专题</span>
-					<input id="series-search" type="search" placeholder="搜索专题..." class="w-full rounded-xl border border-neutral-200 bg-white px-4 py-3 text-sm text-neutral-900 outline-none transition-shadow placeholder:text-neutral-400 focus:ring-2 focus:ring-neutral-300 dark:border-white/10 dark:bg-neutral-900/60 dark:text-white dark:focus:ring-white/20" />
-				</label>
+				<div><h1 class="text-4xl font-bold tracking-tight text-neutral-900 dark:text-white">{seriesLabel}</h1><p class="mt-2 text-neutral-500 dark:text-neutral-400">{allSeries.length} series</p></div>
+				<label class="relative block sm:w-72"><span class="sr-only">搜索专题</span><input id="series-search" type="search" placeholder="搜索专题..." class="w-full rounded-xl border border-neutral-200 bg-white px-4 py-3 text-sm text-neutral-900 outline-none transition-shadow placeholder:text-neutral-400 focus:ring-2 focus:ring-neutral-300 dark:border-white/10 dark:bg-neutral-900/60 dark:text-white dark:focus:ring-white/20" /></label>
 			</div>
 
-			{allSeries.length > 0 ? (
-				<nav id="series-list" aria-label={seriesLabel} class="grid gap-4 sm:grid-cols-2">
-					{allSeries.map(seri => (
-						<a
-							href={`/seri/${seri.id}/`}
-							data-series-search={`${seri.id} ${seri.data.title} ${seri.data.description ?? ""}`}
-							class="group relative flex min-h-[280px] flex-col justify-between rounded-[28px] border border-neutral-200 bg-white p-10 text-neutral-900 shadow-[0_3px_6px_rgba(0,0,0,0.08)] transition-[transform,box-shadow,border-color] duration-300 ease-out hover:-translate-y-1 hover:border-neutral-300 hover:shadow-lg dark:border-white/10 dark:bg-neutral-900/50 dark:text-white dark:hover:border-white/20 sm:p-11"
-						>
-							<div>
-								<div class="mb-3 flex items-center justify-between gap-3 text-xs uppercase tracking-wider text-neutral-400 dark:text-neutral-500">
-									<span class="font-mono">{seri.id}</span>
-									<span>{getSeriesPostCount(seri)} posts · {seri.data.published.getFullYear()}.{(seri.data.published.getMonth() + 1).toString().padStart(2, "0")}</span>
-								</div>
-								<h3 class="text-xl font-semibold group-hover:text-neutral-600 dark:group-hover:text-neutral-300">{seri.data.title}</h3>
-								{seri.data.description && <p class="mt-1 truncate text-sm text-neutral-500 dark:text-neutral-400">{seri.data.description}</p>}
-							</div>
-							<span aria-hidden="true" class="absolute bottom-11 right-11 text-2xl text-neutral-300 transition-transform group-hover:translate-x-1 group-hover:text-neutral-500 dark:text-neutral-600 dark:group-hover:text-neutral-400">→</span>
-						</a>
-					))}
-				</nav>
-			) : (
-				<div class="rounded-xl border border-neutral-200 bg-white p-8 text-center dark:border-white/10 dark:bg-neutral-900/50">
-					<p class="text-neutral-400 dark:text-neutral-500">No series yet.</p>
-				</div>
-			)}
+			<div class="grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
+				<section aria-label="系列专题" id="series-list" class="space-y-3">
+					{allSeries.map((seri) => <button type="button" data-series-id={seri.id} data-series-search={`${seri.id} ${seri.data.title} ${seri.data.description ?? ""}`} class="series-card group relative flex h-24 w-full flex-col justify-center overflow-hidden rounded-xl border border-neutral-200 bg-white px-6 py-4 text-left text-neutral-900 shadow-sm transition-[transform,box-shadow,border-color] duration-300 hover:translate-x-1 hover:border-neutral-300 hover:shadow-md dark:border-white/10 dark:bg-neutral-900/50 dark:text-white"><span><span class="mb-3 flex items-center justify-between gap-3 text-xs uppercase tracking-wider text-neutral-400 dark:text-neutral-500"><span class="font-mono">{seri.id}</span><span>{getSeriesPostCount(seri)} posts · {seri.data.published.getFullYear()}.{String(seri.data.published.getMonth() + 1).padStart(2, "0")}</span></span><span class="block text-xl font-semibold">{seri.data.title}</span><span class="mt-1 block truncate text-sm text-neutral-500 dark:text-neutral-400">{seri.data.description}</span></span><span class="absolute bottom-11 right-11 text-2xl text-neutral-300 transition-transform group-hover:translate-x-1">→</span></button>)}
+				</section>
+
+				<section id="series-content" class="min-w-0">
+					<div id="default-panels" class="grid gap-6">
+						{[{ title: "最新", posts: latestPreview }, { title: "可能感兴趣", posts: interestPreview }].map((panel) => <div class="rounded-2xl border border-neutral-200 bg-white p-7 shadow-sm dark:border-white/10 dark:bg-neutral-900/50"><h2 class="mb-5 text-xs uppercase tracking-[0.2em] text-neutral-400 dark:text-neutral-500">{panel.title}</h2><div class="space-y-5">{panel.posts.map((post, index) => <a href={`/posts/${post.slug}/`} class="group flex gap-3"><span class="font-mono text-xs text-neutral-300 dark:text-neutral-600">{String(index + 1).padStart(2, "0")}</span><span><span class="block text-sm text-neutral-700 group-hover:text-neutral-950 dark:text-neutral-300 dark:group-hover:text-white">{post.title}</span><time class="mt-1 block text-xs text-neutral-400 dark:text-neutral-500">{post.date}</time></span></a>)}</div></div>)}
+					</div>
+					{allSeries.map((seri) => <div data-series-content={seri.id} class="hidden rounded-2xl border border-neutral-200 bg-white p-8 shadow-sm dark:border-white/10 dark:bg-neutral-900/50"><button type="button" class="series-back mb-6 text-sm text-neutral-500 hover:text-neutral-900 dark:text-neutral-400 dark:hover:text-white">← 返回最新内容</button><h2 class="mb-2 text-2xl font-bold text-neutral-900 dark:text-white">{seri.data.title}</h2><p class="mb-8 text-sm text-neutral-500 dark:text-neutral-400">{getSeriesPostCount(seri)} posts</p><div class="space-y-5">{allPosts.filter((post) => post.data.series === seri.id).map((post, index) => <a href={`/posts/${post.slug}/`} class="group flex gap-3"><span class="font-mono text-xs text-neutral-300 dark:text-neutral-600">{String(index + 1).padStart(2, "0")}</span><span class="block text-sm text-neutral-700 group-hover:text-neutral-950 dark:text-neutral-300 dark:group-hover:text-white">{post.data.title}<time class="mt-1 block text-xs text-neutral-400 dark:text-neutral-500">{post.data.published.toLocaleDateString("zh-CN")}</time></span></a>)}</div></div>)}
+				</section>
+			</div>
 		</div>
 	</div>
 	<script>
 		const search = document.querySelector<HTMLInputElement>("#series-search");
-		const items = document.querySelectorAll<HTMLElement>("[data-series-search]");
-		search?.addEventListener("input", () => {
-			const query = search.value.trim().toLocaleLowerCase();
-			items.forEach((item) => { item.hidden = !item.dataset.seriesSearch?.toLocaleLowerCase().includes(query); });
-		});
+		const cards = document.querySelectorAll<HTMLElement>(".series-card");
+		const defaultPanels = document.querySelector<HTMLElement>("#default-panels");
+		const contents = document.querySelectorAll<HTMLElement>("[data-series-content]");
+		const showSeries = (id: string) => { defaultPanels?.classList.add("hidden"); contents.forEach((item) => item.classList.toggle("hidden", item.dataset.seriesContent !== id)); };
+		cards.forEach((card) => card.addEventListener("click", () => showSeries(card.dataset.seriesId ?? "")));
+		document.querySelectorAll<HTMLButtonElement>(".series-back").forEach((button) => button.addEventListener("click", () => { defaultPanels?.classList.remove("hidden"); contents.forEach((item) => item.classList.add("hidden")); }));
+		search?.addEventListener("input", () => { const query = search.value.trim().toLocaleLowerCase(); cards.forEach((card) => { card.hidden = !card.dataset.seriesSearch?.toLocaleLowerCase().includes(query); }); });
 	</script>
 </Layout>
