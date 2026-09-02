@@ -214,8 +214,7 @@ const giscusConfig = {
 		<div id="cursor-follower" class="fixed pointer-events-none z-[9999] w-[300px] h-[300px] rounded-full opacity-0 transition-opacity duration-500" style="background: radial-gradient(circle, var(--cursor-1) 0%, var(--cursor-2) 40%, transparent 70%); filter: blur(60px); transform: translate(-50%, -50%);"></div>
 
 			<Header links={links} siteTitle={siteConfig.title} avatar={profileConfig.avatar ?? ""} />
-			{!isHomePage && !isPostPage && !currentPath.startsWith(makeUrl("/about").replace(trailingSlashNormalizer, "/")) && <ProfileCard />}
-			{isPostPage && <ProfileCard />}
+			{!isHomePage && !currentPath.startsWith(makeUrl("/about").replace(trailingSlashNormalizer, "/")) && <ProfileCard />}
 
 			<main class="pt-16">
 				<slot />
