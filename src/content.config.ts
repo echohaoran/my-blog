@@ -41,6 +41,7 @@ const postsCollection = defineCollection({
 			description: z.string().optional().default(""),
 			image: z.string().optional().default(""),
 			image_portrait: z.string().optional().default(""),
+			image_square: z.string().optional().default(""),
 			tags: z.array(z.string()).optional().default([]),
 			category: z.string().optional().nullable().default(""),
 			series: z.string().optional().default(""),
