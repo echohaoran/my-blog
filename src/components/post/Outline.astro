@@ -1,0 +1,51 @@
+---
+---
+<div id="post-outline" class="post-outline pointer-events-none fixed left-[82.5%] top-1/2 z-30 hidden max-h-[calc(100vh-8rem)] -translate-x-1/2 -translate-y-1/2 items-center justify-center lg:flex" data-outline>
+  <nav class="pointer-events-auto flex flex-col items-center justify-center gap-2" aria-label="文章大纲" data-outline-list></nav>
+</div>
+<script is:inline>
+(() => {
+  const build = () => {
+    const root = document.querySelector('[data-outline]');
+    const list = root?.querySelector('[data-outline-list]');
+    const article = document.querySelector('article');
+    if (!root || !list || !article) return;
+    const headings = [...article.querySelectorAll('h2, h3, h4')].filter((h) => h.textContent?.trim() && !h.closest('[data-outline]'));
+    if (!headings.length) { root.remove(); return; }
+    list.innerHTML = headings.map((heading, index) => {
+      if (!heading.id) heading.id = `outline-${index}-${Math.random().toString(36).slice(2, 7)}`;
+      const level = heading.tagName === 'H3' ? 'pl-3' : '';
+      return `<a href="#${heading.id}" data-outline-index="${index}" class="outline-item ${level} group relative flex h-2 w-24 cursor-default items-center justify-end"><span class="outline-line h-1 w-12 origin-right rounded-full bg-neutral-300 opacity-35 transition-[width,background-color,opacity,transform] duration-300 ease-out dark:bg-white/30"></span><span class="outline-title pointer-events-none absolute bottom-4 right-0 w-max max-w-48 translate-y-1 text-right text-xs text-neutral-700 opacity-0 transition-all duration-200 group-hover:translate-y-0 group-hover:opacity-100 dark:text-neutral-200">${heading.textContent.replace(/[&<>"']/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}</span></a>`;
+    }).join('');
+    list.querySelectorAll('a').forEach((link) => link.addEventListener('mouseenter', () => {
+      document.querySelector(link.getAttribute('href'))?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }));
+    const items = [...list.querySelectorAll('.outline-item')];
+    let activeIndex = 0;
+    const paint = () => items.forEach((item, index) => {
+      const line = item.querySelector('.outline-line');
+      if (!line) return;
+      line.classList.toggle('w-24', index === activeIndex);
+      line.classList.toggle('w-16', index < activeIndex);
+      line.classList.toggle('w-12', index > activeIndex);
+      line.classList.toggle('bg-cyan-500', index === activeIndex);
+      line.classList.toggle('opacity-100', index === activeIndex);
+      line.classList.toggle('opacity-60', index < activeIndex);
+      line.classList.toggle('opacity-35', index > activeIndex);
+    });
+    const syncWithScroll = () => {
+      const marker = window.innerHeight * .32;
+      let next = 0;
+      headings.forEach((heading, index) => { if (heading.getBoundingClientRect().top <= marker) next = index; });
+      if (next !== activeIndex) { activeIndex = next; paint(); }
+    };
+    paint();
+    window.addEventListener('scroll', syncWithScroll, { passive: true });
+    syncWithScroll();
+  };
+  const start = () => requestAnimationFrame(() => requestAnimationFrame(build));
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start, { once: true });
+  else start();
+  document.addEventListener('astro:page-load', start);
+})();
+</script>

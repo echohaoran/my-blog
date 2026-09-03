@@ -4,6 +4,7 @@ published: 2026-03-24
 tags:
   - "技术手册"
 category: "Ollama本地模型"
+series: "AI应用"
 ---
 
 ## 概述

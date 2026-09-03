@@ -11,6 +11,7 @@ tags:
   - Google
   - AI
   - DMA
+series: "资讯"
 ---
 
 ## 一封来自布鲁塞尔的"拆墙令"

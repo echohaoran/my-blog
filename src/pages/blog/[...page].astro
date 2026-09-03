@@ -3,7 +3,7 @@ import type { CollectionEntry } from "astro:content";
 import type { GetStaticPaths, Page } from "astro";
 import { siteConfig } from "../../config";
 import { PAGE_SIZE } from "../../constants/constants";
-import { categories } from "../../data/taxonomies";
+
 import Layout from "../../layouts/Layout.astro";
 import { getSortedPosts } from "../../utils/content-utils";
 
@@ -29,11 +29,12 @@ const fullPostsData = allSortedPosts.map((entry) => ({
 		day: "2-digit",
 	}),
 	category: entry.data.category || "",
+	series: entry.data.series || "",
 	tags: entry.data.tags || [],
 	description: entry.data.description || "",
 }));
 
-const allCats = categories.map((c) => c.name);
+const allCats = ["AI基础", "AI应用", "Linux和命令行", "系统运维与自动化", "Python", "前端开发", "网络安全", "容器、自部署", "桌面和操作系统", "效率工具", "资讯", "其他"];
 const totalPages = Math.ceil(page.total / PAGE_SIZE);
 ---
 
@@ -58,21 +59,16 @@ const totalPages = Math.ceil(page.total / PAGE_SIZE);
 				</div>
 			</div>
 
-			<div class="grid grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4" id="post-grid"></div>
+			<div class="flex flex-col gap-4" id="post-grid"></div>
 
 			<!-- Pagination -->
-			<div id="pagination" class="mt-12 flex items-center justify-center gap-4">
-				{page.url.prev ? (
-					<a href={page.url.prev} data-scroll="keep" class="inline-flex items-center justify-center rounded-full border border-neutral-200 px-5 py-2 text-sm font-medium text-neutral-700 transition-colors hover:border-neutral-300 hover:bg-neutral-50 dark:border-white/20 dark:text-neutral-300 dark:hover:border-white/40 dark:hover:bg-white/5">← 上一页</a>
-				) : (
-					<span class="inline-flex items-center justify-center rounded-full border border-neutral-200 px-5 py-2 text-sm font-medium text-neutral-400 cursor-not-allowed dark:border-white/10 dark:text-neutral-600">← 上一页</span>
-				)}
-				<span class="text-sm text-neutral-500 dark:text-neutral-400">第 {String(page.currentPage).padStart(2, '0')} / {String(totalPages).padStart(2, '0')} 页</span>
-				{page.url.next ? (
-					<a href={page.url.next} data-scroll="keep" class="inline-flex items-center justify-center rounded-full border border-neutral-200 px-5 py-2 text-sm font-medium text-neutral-700 transition-colors hover:border-neutral-300 hover:bg-neutral-50 dark:border-white/20 dark:text-neutral-300 dark:hover:border-white/40 dark:hover:bg-white/5">下一页 →</a>
-				) : (
-					<span class="inline-flex items-center justify-center rounded-full border border-neutral-200 px-5 py-2 text-sm font-medium text-neutral-400 cursor-not-allowed dark:border-white/10 dark:text-neutral-600">下一页 →</span>
-				)}
+			<div id="pagination" class="mt-12 grid grid-cols-[1fr_auto_1fr] items-center gap-4">
+				<div>{page.url.prev && <a href={page.url.prev} data-scroll="keep" class="inline-flex items-center justify-center rounded-full border border-neutral-200 px-5 py-2 text-sm font-medium text-neutral-700 transition-colors hover:border-neutral-300 hover:bg-neutral-50 dark:border-white/20 dark:text-neutral-300 dark:hover:border-white/40 dark:hover:bg-white/5">← 上一页</a>}</div>
+				<div class="flex items-center gap-3 text-sm text-neutral-500 dark:text-neutral-400">
+					<span>第 {String(page.currentPage).padStart(2, "0")} / {String(totalPages).padStart(2, "0")} 页</span>
+					<form id="page-jump" class="flex items-center gap-2"><label for="page-number" class="sr-only">跳转页码</label><input id="page-number" type="number" min="1" max={totalPages} placeholder="页码" class="w-20 rounded-lg border border-neutral-200 bg-white px-2 py-1.5 text-center text-sm dark:border-white/10 dark:bg-neutral-900/60" /><button type="submit" class="rounded-lg border border-neutral-200 px-3 py-1.5 text-sm dark:border-white/10">跳转</button></form>
+				</div>
+				<div class="flex justify-end">{page.url.next && <a href={page.url.next} data-scroll="keep" class="inline-flex items-center justify-center rounded-full border border-neutral-200 px-5 py-2 text-sm font-medium text-neutral-700 transition-colors hover:border-neutral-300 hover:bg-neutral-50 dark:border-white/20 dark:text-neutral-300 dark:hover:border-white/40 dark:hover:bg-white/5">下一页 →</a>}</div>
 			</div>
 
 			<div id="empty-state" class="hidden text-center py-20">
@@ -121,7 +117,7 @@ const totalPages = Math.ceil(page.total / PAGE_SIZE);
 
 			function cardHTML(p) {
 				var tags = (p.tags || []).slice(0,3).map(function(t){ return '<span class="inline-flex items-center rounded-full border border-neutral-100 bg-neutral-50 px-2 py-0.5 text-[10px] font-medium text-neutral-500 dark:border-white/5 dark:bg-white/[0.03] dark:text-neutral-400">'+t.replace(/</g,'&lt;')+'</span>'; }).join('');
-				return '<article class="post-card group rounded-xl border border-neutral-200 bg-white p-4 shadow-sm transition-all hover:shadow-md dark:border-white/10 dark:bg-neutral-900/50 dark:shadow-none"><a href="/posts/'+p.slug+'/" class="flex flex-col h-full gap-2.5"><div class="flex items-center gap-2 text-xs text-neutral-400 dark:text-neutral-500"><time datetime="'+p.date+'">'+p.dateDisplay+'</time><span class="text-neutral-300 dark:text-neutral-600">·</span><span class="text-neutral-500 dark:text-neutral-400 truncate">'+(p.category||'未分类')+'</span></div><h2 class="text-sm font-semibold text-neutral-900 dark:text-white group-hover:text-neutral-600 dark:group-hover:text-neutral-300 transition-colors leading-snug line-clamp-2">'+p.title.replace(/</g,'&lt;')+'</h2>'+(p.description?'<p class="text-xs text-neutral-500 dark:text-neutral-400 line-clamp-2 leading-relaxed flex-1">'+p.description.replace(/</g,'&lt;')+'</p>':'')+(tags?'<div class="flex flex-wrap gap-1.5 mt-auto pt-1">'+tags+'</div>':'')+'</a></article>';
+				return '<article class="post-card group overflow-hidden rounded-xl border border-neutral-200 bg-white shadow-sm transition-all hover:-translate-y-0.5 hover:shadow-md dark:border-white/10 dark:bg-neutral-900/50 dark:shadow-none"><a href="/posts/'+p.slug+'/" class="flex min-h-28 items-center gap-5 p-4"><div class="min-w-0 flex-1"><div class="flex items-center gap-2 text-xs text-neutral-400 dark:text-neutral-500"><time datetime="'+p.date+'">'+p.dateDisplay+'</time><span>·</span><span class="truncate">'+(p.category||'未分类')+'</span></div><h2 class="mt-2 truncate text-base font-semibold text-neutral-900 group-hover:text-neutral-600 dark:text-white dark:group-hover:text-neutral-300">'+p.title.replace(/</g,'&lt;')+'</h2>'+(p.description?'<p class="mt-1 line-clamp-2 text-sm leading-relaxed text-neutral-500 dark:text-neutral-400">'+p.description.replace(/</g,'&lt;')+'</p>':'')+(tags?'<div class="mt-2 flex flex-wrap gap-1.5">'+tags+'</div>':'')+'</div><span class="shrink-0 font-mono text-xs text-neutral-300 dark:text-neutral-600">'+p.slug.slice(0,2).toUpperCase()+'</span></a></article>';
 			}
 
 			function render(source, query) {
@@ -148,7 +144,7 @@ const totalPages = Math.ceil(page.total / PAGE_SIZE);
 			function update() {
 				var q = (searchInput && searchInput.value || '').trim();
 				if (activeCat) {
-					var cats = allPosts.filter(function(p){ return p.category === activeCat; });
+					var cats = allPosts.filter(function(p){ return p.series === activeCat; });
 					render(cats, q);
 				} else if (q) {
 					render(allPosts, q);
@@ -224,10 +220,21 @@ window.resetFilters = function() {
 				update();
 			};
 
-			// Pagination: navigate without scroll
-			window.navigatePagination = function(url) {
-				window.location.href = url;
-			};
+			var pageJump = document.getElementById('page-jump');
+			if (pageJump) pageJump.addEventListener('submit', function(e) {
+				e.preventDefault();
+				var input = document.getElementById('page-number');
+				var n = parseInt(input && input.value || '0', 10);
+				if (n >= 1 && n <= totalPages) window.location.href = n === 1 ? '/blog/' : '/blog/' + n + '/';
+			});
+			var pageSize = document.getElementById('page-size');
+			if (pageSize) pageSize.addEventListener('change', function() {
+				localStorage.setItem('blog-page-size', pageSize.value);
+				window.location.reload();
+			});
+			var savedSize = localStorage.getItem('blog-page-size');
+			if (savedSize && pageSize) pageSize.value = savedSize;
+			window.navigatePagination = function(url) { window.location.href = url; };
 		})();
 	</script>
 </Layout>

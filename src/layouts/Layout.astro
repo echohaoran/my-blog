@@ -11,10 +11,12 @@ import { ClientRouter } from "astro:transitions";
 import { navBarConfig, profileConfig, siteConfig, siteYaml } from "@/config";
 import Header from "../components/Header.astro";
 import Footer from "../components/layout/Footer.astro";
+import ProfileCard from "../components/layout/ProfileCard.astro";
 import { defaultFavicons } from "../constants/icon";
 import { LinkPresets } from "../constants/link-presets";
 import { type Favicon, LinkPreset, type NavBarLink } from "../types/config";
 import { isHomePath, makeUrl } from "../utils/url-utils";
+import { getSortedPosts } from "../utils/content-utils";
 
 interface Props {
 	title?: string;
@@ -62,6 +64,10 @@ const trailingSlashNormalizer = /\/?$/;
 const postsBasePath = makeUrl("/posts/").replace(trailingSlashNormalizer, "/");
 const currentPath = Astro.url.pathname.replace(trailingSlashNormalizer, "/");
 const isPostPage = currentPath.startsWith(postsBasePath);
+const isSeriesPage = currentPath.startsWith(makeUrl("/seri/").replace(trailingSlashNormalizer, "/"));
+const showGlobalSidebars = !isHomePage && !currentPath.startsWith(makeUrl("/about").replace(trailingSlashNormalizer, "/"));
+const showGlobalLeftSidebar = showGlobalSidebars && !isPostPage && !isSeriesPage;
+const sidebarPosts = showGlobalLeftSidebar ? (await getSortedPosts()).sort(() => Math.random() - 0.5).slice(0, 10) : [];
 let canonicalURL = new URL(Astro.url.pathname, Astro.site).toString();
 if (!canonicalURL.endsWith("/")) {
 	const lastPart = canonicalURL.split("/").pop();
@@ -154,7 +160,7 @@ const giscusConfig = {
 ---
 
 <!DOCTYPE html>
-<html lang={siteLang} class="scroll-smooth">
+<html lang={siteLang}>
 	<head>
 		<!-- Inline theme script to prevent flash -->
 		<script is:inline>
@@ -213,13 +219,37 @@ const giscusConfig = {
 		<div id="cursor-follower" class="fixed pointer-events-none z-[9999] w-[300px] h-[300px] rounded-full opacity-0 transition-opacity duration-500" style="background: radial-gradient(circle, var(--cursor-1) 0%, var(--cursor-2) 40%, transparent 70%); filter: blur(60px); transform: translate(-50%, -50%);"></div>
 
 			<Header links={links} siteTitle={siteConfig.title} avatar={profileConfig.avatar ?? ""} />
+			{showGlobalSidebars && <ProfileCard />}
 
-			<main class="flex-grow pt-16">
-				<slot />
+			<main class:list={["pt-16", showGlobalLeftSidebar && "px-6"]}>
+				{showGlobalLeftSidebar ? (
+					<div class="mx-auto grid max-w-7xl gap-6 lg:grid-cols-[15%_60%_15%] lg:justify-between">
+						<aside id="global-left-rail" class="glass-scrollbar fixed left-[8.5%] top-1/2 z-30 hidden max-h-[calc(100vh-8rem)] w-[15%] max-w-[15rem] -translate-x-1/2 -translate-y-1/2 overflow-y-auto pr-2 lg:block" data-scrollbar-region>
+							<p class="mb-5 text-xs uppercase tracking-[0.2em] text-neutral-400 dark:text-neutral-500">推荐文章</p>
+							<nav aria-label="推荐文章" class="space-y-1">
+								{sidebarPosts.map((post, index) => (
+									<a href={`/posts/${post.slug}/`} class="group flex w-full gap-3 overflow-hidden py-2 text-left transition-colors hover:text-cyan-600 dark:hover:text-cyan-400">
+										<span class="w-6 shrink-0 pt-0.5 font-mono text-xs tabular-nums text-neutral-300 dark:text-neutral-600">{String(index + 1).padStart(2, "0")}</span>
+										<span class="min-w-0"><span class="block truncate text-sm leading-6 text-neutral-600 group-hover:text-neutral-900 dark:text-neutral-400 dark:group-hover:text-white">{post.data.title}</span><time class="mt-1 block text-xs text-neutral-400 dark:text-neutral-600">{post.data.published.toLocaleDateString("zh-CN")}</time></span>
+									</a>
+								))}
+							</nav>
+						</aside>
+						<div class="hidden lg:block" aria-hidden="true"></div>
+						<div class="min-w-0"><slot /></div>
+						<div aria-hidden="true"></div>
+					</div>
+				) : <slot />}
 				<PostHog />
 			</main>
+			<script is:inline>
+				document.querySelectorAll('[data-scrollbar-region]').forEach((region) => {
+					let timer;
+					region.addEventListener('scroll', () => { region.classList.add('is-scrolling'); clearTimeout(timer); timer = setTimeout(() => region.classList.remove('is-scrolling'), 700); }, { passive: true });
+				});
+			</script>
 
-				<Footer />
+				{!isHomePage && !currentPath.startsWith(makeUrl("/about").replace(trailingSlashNormalizer, "/")) && <Footer />}
 
 			<!-- Copy Toast -->
 			<div id="copy-toast" class="fixed bottom-6 right-6 z-[9999] bg-neutral-900 dark:bg-white text-white dark:text-neutral-900 px-4 py-2.5 rounded-xl shadow-lg select-none" style="opacity: 0; transform: translateY(8px); transition: opacity 0.3s ease, transform 0.3s ease; pointer-events: none;">

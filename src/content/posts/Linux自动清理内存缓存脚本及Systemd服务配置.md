@@ -4,6 +4,7 @@ published: 2026-04-08
 category: "系统管理"
 lang: "zh"
 draft: false
+series: "系统运维与自动化"
 ---
 
 # 🛡️ Linux 自动内存缓存清理方案 (Systemd 版本)

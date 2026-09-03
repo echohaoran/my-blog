@@ -6,6 +6,7 @@ lang: "zh"
 draft: false
 tags:
   - "StudyProject"
+series: "前端开发"
 ---
 
 ## 语法规范:
@@ -25,7 +26,7 @@ tags:
 	- 基础选择器:
 		- 标签选择器:使用标签名选择,如`p` `h1` `div`等,将整个选择类型都进行修改
 		- **类选择器**:单独指定某个或者某几个
-			```CSS
+			```css
 			/*头文件head内
 				#指定一个属性并命名为sample*/
 			 <style>
@@ -110,7 +111,7 @@ tags:
 							- *必须按照`link` `visited` `hover` `active`顺序编写
 							- *链接都有默认颜色,所以要单独指定样式*
 							- <b>最常用的</b>👇
-							```CSS
+							```css
 							 /*a是标签选择器 所有的链接*/
 							a {
 							color:gray;
@@ -126,7 +127,7 @@ tags:
 ## 字体属性
 - 字体系列
 	- `font-family:"微软雅黑"`
-		```CSS
+		```css
 			<head>
 			    <style>
 			        h2 {

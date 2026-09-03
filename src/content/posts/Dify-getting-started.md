@@ -5,6 +5,7 @@ tags:
   - "Dify"
   - "快速入门"
 category: "Dify平台"
+series: "AI应用"
 ---
 
 # Dify 快速入门

@@ -7,6 +7,7 @@ draft: false
 tags:
   - "计划任务"
   - "预备项目"
+series: "网络安全"
 ---
 
 # Obsidian笔记同步服务 | 告别付费同步服务！

@@ -7,6 +7,7 @@ draft: false
 tags:
   - "计划任务"
   - "预备项目"
+series: "网络安全"
 ---
 
 > 今天推荐的软件是Bitwarden，一款开源安全的自部署密码管理工具。

@@ -9,6 +9,7 @@ tags:
   - "技术学习路径"
   - "Python"
   - "笔记"
+series: "Python"
 ---
 
 # 嵌套循环

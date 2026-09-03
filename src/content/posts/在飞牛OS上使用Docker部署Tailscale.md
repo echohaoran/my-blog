@@ -6,6 +6,7 @@ lang: "zh"
 draft: false
 tags:
   - "完成任务"
+series: "网络安全"
 ---
 
 # 在飞牛 OS 上部署 Tailscale

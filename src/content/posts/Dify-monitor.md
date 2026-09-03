@@ -5,6 +5,7 @@ tags:
   - "Dify"
   - "监控与运维"
 category: "Dify平台"
+series: "AI应用"
 ---
 
 # Dify 监控与运维

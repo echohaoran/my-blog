@@ -6,6 +6,7 @@ lang: "zh"
 draft: false
 tags:
   - "完成任务"
+series: "桌面和操作系统"
 ---
 
 # Linux发行版-AnduinOS让Windows用户无痛转型Linux

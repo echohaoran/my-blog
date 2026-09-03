@@ -6,6 +6,7 @@ lang: "zh"
 draft: false
 tags:
   - "完成任务"
+series: "系统运维与自动化"
 ---
 
 ## 概述

@@ -7,6 +7,7 @@ draft: false
 tags:
   - "计划任务"
   - "预备项目"
+series: "效率工具"
 ---
 
 # Nextcloud私有云部署教程 | 告别网盘刺客！

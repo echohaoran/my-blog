@@ -5,6 +5,7 @@ tags:
   - "Dify"
   - "节点详解"
 category: "Dify平台"
+series: "AI应用"
 ---
 
 # Dify 节点详解

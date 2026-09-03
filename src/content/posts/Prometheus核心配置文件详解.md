@@ -4,6 +4,7 @@ published: 2026-04-08
 category: "监控与日志"
 lang: "zh"
 draft: false
+series: "系统运维与自动化"
 ---
 
 *此贴仅进行`yml`文件的解析,需要知道怎么部署点击:[[在 Ubuntu 上部署 Prometheus 和 Grafana 到 K8s]]*

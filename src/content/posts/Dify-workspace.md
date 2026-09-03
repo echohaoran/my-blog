@@ -5,6 +5,7 @@ tags:
   - "Dify"
   - "工作区配置"
 category: "Dify平台"
+series: "AI应用"
 ---
 
 # Dify 工作区配置

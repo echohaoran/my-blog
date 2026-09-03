@@ -6,6 +6,7 @@ lang: zh
 draft: false
 image: https://images.echohaoran.top/my-blog/cover_20260719_1.png
 tags: [News, DeepSeek, 估值, IPO]
+series: "资讯"
 ---
 
 ![illustration](https://images.echohaoran.top/my-blog/illus_20260719_1_1.png)

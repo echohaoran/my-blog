@@ -4,6 +4,7 @@ published: 2026-03-21
 tags:
   - "技术手册"
 category: "AI核心基础"
+series: "AI基础"
 ---
 
 ## 概述

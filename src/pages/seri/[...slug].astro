@@ -13,7 +13,7 @@ type SeriesEntry = {
 		title: string;
 		subtitle?: string;
 		description?: string;
-		filter?: { tag?: string; category?: string };
+		filter?: { tag?: string; category?: string; series?: string };
 		sortOrder?: "asc" | "desc";
 	};
 };
@@ -28,13 +28,12 @@ export async function getStaticPaths() {
 
 const { seri } = Astro.props as { seri: SeriesEntry };
 const { title, subtitle, description, filter } = seri.data;
-const { Content } = await render(seri);
-
 const allPosts = await getSortedPosts();
 const filteredPosts = allPosts.filter((post) => {
 	if (!filter) return false;
+	if (filter.series && post.data.series === filter.series) return true;
 	if (filter.tag && post.data.tags?.includes(filter.tag)) return true;
-	if (filter.category && post.data.category === filter.category) return true;
+	if (filter.category && post.data.category === filter.category && post.data.series) return true;
 	return false;
 });
 
@@ -42,61 +41,65 @@ const sortOrder = seri.data.sortOrder || "desc";
 const sortedPosts =
 	sortOrder === "asc" ? [...filteredPosts].reverse() : filteredPosts;
 
+const renderedPosts = await Promise.all(sortedPosts.map(async (post) => ({
+	post,
+	Content: (await render(post)).Content,
+})));
 const pageTitle = `${title} - ${subtitle || i18n(I18nKey.series)}`;
 ---
 
 <Layout title={pageTitle} description={description}>
-	<div class="min-h-screen pt-24 pb-20 px-6">
-		<div class="max-w-4xl mx-auto">
-			<!-- Series Header -->
-			<div class="mb-12">
-				<div class="flex items-center gap-3 text-sm text-neutral-400 dark:text-neutral-500 mb-2">
-					<span class="font-mono uppercase tracking-wider">{seri.id}</span>
-					<span class="text-neutral-300 dark:text-neutral-600">/</span>
-					<span>{i18n(I18nKey.series)}</span>
+	<div class="min-h-screen px-6 pb-20 pt-24">
+		<div class="mx-auto grid max-w-7xl gap-6 lg:grid-cols-[15%_60%_15%] lg:justify-between">
+			<aside id="series-left-rail" class="glass-scrollbar fixed left-[8.5%] top-1/2 z-30 hidden max-h-[calc(100vh-8rem)] w-[15%] max-w-[15rem] -translate-x-1/2 -translate-y-1/2 overflow-y-auto pr-2 lg:block" data-scrollbar-region>
+				<div class="mb-6">
+					<p class="text-xs uppercase tracking-[0.2em] text-neutral-400 dark:text-neutral-500">文章列表</p>
+					<p class="mt-2 text-sm text-neutral-500 dark:text-neutral-400">{filteredPosts.length} posts</p>
 				</div>
-				<h1 class="text-4xl font-bold tracking-tight text-neutral-900 dark:text-white">{title}</h1>
-				{subtitle && (
-					<p class="mt-2 text-lg text-neutral-500 dark:text-neutral-400">{subtitle}</p>
-				)}
-				{description && (
-					<div class="mt-4 prose prose-sm max-w-none text-neutral-600 dark:text-neutral-400">
-						<Markdown>
-							<Content />
-						</Markdown>
-					</div>
-				)}
-				<p class="mt-4 text-sm text-neutral-400 dark:text-neutral-500">{filteredPosts.length} posts</p>
-			</div>
+				<nav aria-label={`${title} 文章列表`} class="space-y-1">
+					{renderedPosts.map(({ post }, index) => (
+						<button type="button" data-series-index={index} class={`series-post-button group flex w-full gap-3 overflow-hidden py-2 text-left transition-colors hover:text-cyan-600 dark:hover:text-cyan-400 ${index === 0 ? "text-cyan-600 dark:text-cyan-400" : ""}`}>
+							<span class="w-6 shrink-0 pt-0.5 font-mono text-xs tabular-nums text-neutral-300 dark:text-neutral-600">{String(index + 1).padStart(2, "0")}</span>
+							<span class="min-w-0"><span class="block text-sm leading-6 text-neutral-600 group-hover:text-neutral-900 dark:text-neutral-400 dark:group-hover:text-white">{post.data.title}</span><time class="mt-1 block text-xs text-neutral-400 dark:text-neutral-600">{post.data.published.toLocaleDateString("zh-CN")}</time></span>
+						</button>
+					))}
+				</nav>
+			</aside>
+			<div class="hidden lg:block" aria-hidden="true"></div>
 
-			<!-- Posts in Series -->
-			<div class="space-y-6">
-				{sortedPosts.map((post, index) => (
-					<article class="group">
-						<a href={`/posts/${post.slug}/`} class="block">
-							<div class="flex items-baseline gap-4">
-								<span class="text-sm text-neutral-300 dark:text-neutral-600 font-mono w-8 shrink-0 tabular-nums">
-									{String(index + 1).padStart(2, '0')}
-								</span>
-								<div class="flex flex-col gap-1">
-									<h2 class="text-lg font-medium text-neutral-700 dark:text-neutral-300 group-hover:text-neutral-900 dark:group-hover:text-white transition-colors">
-										{post.data.title}
-									</h2>
-									<time class="text-sm text-neutral-400 dark:text-neutral-500">
-										{post.data.published.toLocaleDateString('zh-CN', { year: 'numeric', month: '2-digit', day: '2-digit' })}
-									</time>
-								</div>
-							</div>
-						</a>
-					</article>
-				))}
-			</div>
-
-			{filteredPosts.length === 0 && (
-				<div class="rounded-xl border border-neutral-200 bg-white p-8 text-center dark:border-white/10 dark:bg-neutral-900/50">
-					<p class="text-neutral-400 dark:text-neutral-500">No posts in this series yet.</p>
+			<main class="min-w-0">
+				<div class="mb-14 border-b border-neutral-200 pb-10 dark:border-white/10">
+					<div class="mb-2 flex items-center gap-3 text-sm text-neutral-400 dark:text-neutral-500"><span class="font-mono uppercase tracking-wider">{seri.id}</span><span class="text-neutral-300 dark:text-neutral-600">/</span><span>{i18n(I18nKey.series)}</span></div>
+					<h1 class="text-4xl font-bold tracking-tight text-neutral-900 dark:text-white">{title}</h1>
+					{subtitle && <p class="mt-2 text-lg text-neutral-500 dark:text-neutral-400">{subtitle}</p>}
+					{description && <p class="mt-4 text-neutral-600 dark:text-neutral-400">{description}</p>}
+					<p class="mt-4 text-sm text-neutral-400 dark:text-neutral-500">{filteredPosts.length} posts</p>
 				</div>
-			)}
+
+				<section aria-label="当前文章内容">
+					{renderedPosts.map(({ post, Content }, index) => (
+						<article data-series-content={index} class={index === 0 ? "series-content" : "series-content hidden"}>
+							<h2 class="text-3xl font-bold text-neutral-900 dark:text-white">{post.data.title}</h2>
+							<time class="mt-3 block text-sm text-neutral-400 dark:text-neutral-500">{post.data.published.toLocaleDateString("zh-CN")}</time>
+							<div class="prose prose-neutral mt-8 max-w-none dark:prose-invert"><Markdown><Content /></Markdown></div>
+						</article>
+					))}
+				</section>
+			</main>
 		</div>
 	</div>
+	<script>
+		const setupSeriesReader = () => {
+			const buttons = document.querySelectorAll<HTMLButtonElement>(".series-post-button");
+			const contents = document.querySelectorAll<HTMLElement>("[data-series-content]");
+			buttons.forEach((button) => button.onclick = () => {
+				const index = button.dataset.seriesIndex;
+				buttons.forEach((item) => item.classList.remove("bg-neutral-100", "dark:bg-white/5"));
+				button.classList.add("bg-neutral-100", "dark:bg-white/5");
+				contents.forEach((content) => content.classList.toggle("hidden", content.dataset.seriesContent !== index));
+			});
+		};
+		document.addEventListener("astro:page-load", setupSeriesReader);
+		setupSeriesReader();
+	</script>
 </Layout>

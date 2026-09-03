@@ -4,6 +4,7 @@ published: 2026-04-08
 category: "Windows技巧"
 lang: "zh"
 draft: false
+series: "桌面和操作系统"
 ---
 
 # QuickLook-让Windows拥有Mac般文件预览体验

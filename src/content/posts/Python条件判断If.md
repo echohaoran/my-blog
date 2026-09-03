@@ -6,6 +6,7 @@ lang: "zh"
 draft: false
 tags:
   - "StudyProject"
+series: "Python"
 ---
 
 ## [#](https://www.codedex.io/python/12-grades#if-statement) 如果声明

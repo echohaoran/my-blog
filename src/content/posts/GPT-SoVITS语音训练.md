@@ -4,6 +4,7 @@ published: 2026-04-08
 tags:
   - "技术手册"
 category: "AI开发工具"
+series: "其他"
 ---
 
 # 如何使用 GPT-SoVITS 训练专属语音模型

@@ -5,6 +5,7 @@ tags:
   - "Dify"
   - "知识库管理"
 category: "Dify平台"
+series: "AI应用"
 ---
 
 # Dify 知识库管理

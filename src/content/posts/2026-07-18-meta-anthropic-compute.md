@@ -6,6 +6,7 @@ lang: zh
 draft: false
 image: https://images.echohaoran.top/my-blog/cover_20260718_4.png
 tags: [News, Meta, Anthropic, AI, 算力]
+series: "资讯"
 ---
 
 ## 从自用到出租：Meta的算力帝国转向

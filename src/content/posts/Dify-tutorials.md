@@ -5,6 +5,7 @@ tags:
   - "Dify"
   - "实战教程"
 category: "Dify平台"
+series: "AI应用"
 ---
 
 # Dify 实战教程

@@ -5,6 +5,7 @@ tags:
   - "Dify"
   - "调试与测试"
 category: "Dify平台"
+series: "AI应用"
 ---
 
 # Dify 调试与测试

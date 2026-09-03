@@ -6,6 +6,7 @@ lang: "zh"
 draft: false
 tags:
   - "StudyProject"
+series: "Python"
 ---
 
 ## [#](https://www.codedex.io/python/20-99-bottles#squares) 正方形

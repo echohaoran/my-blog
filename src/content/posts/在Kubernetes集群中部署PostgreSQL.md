@@ -4,6 +4,7 @@ published: 2026-04-08
 category: "容器与编排"
 lang: "zh"
 draft: false
+series: "容器、自部署"
 ---
 
 ## 🚀 一、准备环境

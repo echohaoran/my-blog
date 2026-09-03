@@ -6,6 +6,7 @@ lang: "zh"
 draft: false
 tags:
   - "10办公协作"
+series: "效率工具"
 ---
 
 > 本文详解NextCloud的部署配置，打造功能完善的私有云存储服务。
@@ -303,7 +304,7 @@ Android：Play商店或F-Droid
 
 ### 问题
 
-```undefined
+```text
 NextCloud部署在家里/公司内网
 如何从外网访问？
 ```

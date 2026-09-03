@@ -68,7 +68,7 @@ const monthNames = [
 											<div class="space-y-2">
 												{posts.map(post => (
 													<article class="group">
-														<a href={`/posts/${post.slug}/`} class="flex items-baseline gap-4">
+														<a href={`/posts/${post.slug}/`} class="group flex min-h-12 items-center gap-4 rounded-xl px-4 py-2 transition-[transform,background-color,color] duration-200 ease-out hover:translate-x-1 hover:bg-white hover:shadow-sm dark:hover:bg-white/5">
 															<time class="text-sm text-neutral-400 dark:text-neutral-500 shrink-0 w-12 tabular-nums">
 																{String(post.data.published.getMonth() + 1).padStart(2, '0')}/{String(post.data.published.getDate()).padStart(2, '0')}
 															</time>

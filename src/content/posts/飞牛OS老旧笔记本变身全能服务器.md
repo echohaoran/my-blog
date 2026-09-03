@@ -4,6 +4,7 @@ published: 2026-04-08
 category: "媒体与存储"
 lang: "zh"
 draft: false
+series: "容器、自部署"
 ---
 
 ***

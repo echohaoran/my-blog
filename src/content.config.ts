@@ -43,6 +43,7 @@ const postsCollection = defineCollection({
 			image_portrait: z.string().optional().default(""),
 			tags: z.array(z.string()).optional().default([]),
 			category: z.string().optional().nullable().default(""),
+			series: z.string().optional().default(""),
 			lang: z.string().optional().default(""),
 			prevTitle: z.string().optional().default(""),
 			prevSlug: z.string().optional().default(""),
@@ -87,6 +88,7 @@ const seriCollection = defineCollection({
 			.object({
 				tag: z.string().optional(),
 				category: z.string().optional(),
+				series: z.string().optional(),
 			})
 			.optional(),
 		sortOrder: z.enum(["asc", "desc"]).optional().default("desc"),

@@ -16,12 +16,9 @@ import Layout from "../../layouts/Layout.astro";
 					<div id="target-url" data-invalid={i18n(I18nKey.invalidParams)} class="text-sm font-mono text-neutral-700 dark:text-neutral-300 break-all">{i18n(I18nKey.loading)}</div>
 				</div>
 
-				<div class="flex flex-col sm:flex-row gap-3">
-					<button id="cancel-btn" class="flex-1 rounded-full border border-neutral-200 px-5 py-2.5 text-sm font-medium text-neutral-700 transition-colors hover:bg-neutral-50 dark:border-white/20 dark:text-neutral-300 dark:hover:bg-white/5 cursor-pointer">
-						{i18n(I18nKey.redirectBack)}
-					</button>
-					<a id="continue-link" href="#" target="_blank" rel="nofollow noopener noreferrer" class="flex-1 rounded-full bg-neutral-900 px-5 py-2.5 text-sm font-medium text-white text-center transition-all hover:bg-neutral-800 dark:bg-white dark:text-neutral-950 dark:hover:bg-neutral-100">
-						{i18n(I18nKey.redirectContinue)} →
+				<div class="flex justify-end">
+					<a id="continue-link" href="#" target="_blank" rel="nofollow noopener noreferrer" class="rounded-full bg-neutral-900 px-5 py-2.5 text-sm font-medium text-white text-center transition-all hover:bg-neutral-800 dark:bg-white dark:text-neutral-950 dark:hover:bg-neutral-100">
+						继续访问 →
 					</a>
 				</div>
 			</div>
@@ -40,7 +37,6 @@ import Layout from "../../layouts/Layout.astro";
 				} catch { /* optional base64 fallback */ }
 			}
 			const continueLink = document.getElementById("continue-link") as HTMLAnchorElement;
-			const cancelBtn = document.getElementById("cancel-btn");
 			if (!targetUrl) {
 				targetDisplay.innerText = targetDisplay.dataset.invalid || "Invalid Link";
 				return;
@@ -48,12 +44,6 @@ import Layout from "../../layouts/Layout.astro";
 			targetDisplay.innerText = decodeURIComponent(targetUrl);
 			if (continueLink) {
 				continueLink.href = targetUrl;
-			}
-			if (cancelBtn) {
-				cancelBtn.onclick = () => {
-					if (window.history.length > 1) window.history.back();
-					else window.location.href = "/";
-				};
 			}
 		};
 

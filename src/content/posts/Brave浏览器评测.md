@@ -4,6 +4,7 @@ published: 2026-03-21
 category: "桌面与工具"
 lang: "zh"
 draft: false
+series: "桌面和操作系统"
 ---
 
 # **1. Brave Shields（广告与跟踪一键屏蔽）**

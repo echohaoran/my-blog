@@ -6,6 +6,7 @@ lang: zh
 draft: false
 image: https://images.echohaoran.top/my-blog/cover_20260719_4.png
 tags: [News, 商汤, 银河计划, 智算]
+series: "资讯"
 ---
 
 ![illustration](https://images.echohaoran.top/my-blog/illus_20260719_4_1.png)

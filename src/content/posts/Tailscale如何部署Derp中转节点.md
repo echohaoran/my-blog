@@ -4,6 +4,7 @@ published: 2026-04-08
 category: "网络与安全"
 lang: "zh"
 draft: false
+series: "网络安全"
 ---
 
 ## 🚀 阿里云 DERP 节点全自动部署手册 (IP 版)
@@ -16,7 +17,7 @@ draft: false
     
 - **UDP 3478** (STUN 探测)
     
-```Bash
+```bash
 # 更新系统并安装必要工具
 sudo apt update && sudo apt install wget curl openssl net-tools -y
 ```
@@ -27,7 +28,7 @@ sudo apt update && sudo apt install wget curl openssl net-tools -y
 
 不使用系统自带的旧版，直接安装 Go 1.22+ 以支持最新的 `derper` 编译。
 
-```Bash
+```bash
 # 下载并解压
 wget https://go.dev/dl/go1.22.1.linux-amd64.tar.gz
 sudo rm -rf /usr/local/go && sudo tar -C /usr/local -xzf go1.22.1.linux-amd64.tar.gz
@@ -48,7 +49,7 @@ go version
 
 使用国内镜像加速编译过程。
 
-```Bash
+```bash
 # 开启 Go Proxy 加速
 go env -w GO111MODULE=on
 go env -w GOPROXY=https://goproxy.cn,direct
@@ -63,7 +64,7 @@ go install tailscale.com/cmd/derper@main
 
 这是关键步骤，解决了现代 Go 语言对 IP 证书的严格安全校验。
 
-```Bash
+```bash
 # 创建证书存放目录
 mkdir -p ~/derp-certs
 
@@ -81,13 +82,13 @@ openssl req -x509 -nodes -days 3650 -newkey rsa:2048 \
 
 创建并启用服务，确保服务器重启后节点自动上线，并开启 `--verify-clients` 防止流量盗用。
 
-```Bash
+```bash
 sudo nano /etc/systemd/system/derp.service
 ```
 
 **粘贴以下配置内容：**
 
-```TOML
+```toml
 [Unit]
 Description=Tailscale DERP Server
 After=network.target
@@ -116,7 +117,7 @@ WantedBy=multi-user.target
 
 **启动服务：**
 
-```Bash
+```bash
 sudo systemctl daemon-reload
 sudo systemctl enable derp
 sudo systemctl start derp
@@ -131,7 +132,7 @@ sudo systemctl status derp
 
 将以下 JSON 填入 [Tailscale 控制台](https://login.tailscale.com/admin/acls) 的 `derpMap` 字段。
 
-```JSON
+```json
 "derpMap": {
     "OmitDefaultRegions": false,
     "Regions": {

@@ -4,6 +4,7 @@ published: 2026-04-08
 category: "系统管理"
 lang: "zh"
 draft: false
+series: "系统运维与自动化"
 ---
 
 ## 通过磁盘ID直通

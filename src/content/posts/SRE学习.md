@@ -6,6 +6,7 @@ lang: "zh"
 draft: false
 tags:
   - "StudyProject"
+series: "效率工具"
 ---
 
 # .Shell
@@ -220,7 +221,7 @@ crontab -e
     - 打印当前时间、磁盘、内存使用率
     - 写入日志 `~/sre-lab/logs/summary.log`
 2. 设置它*每 5 分钟*运行一次（用于测试）：
-    ```cron
+    ```text
 	*/5 * * * * /home/你的用户名/system-summary.sh
     ```
 3. 运行 10 分钟后，检查日志是否每 5 分钟追加一次
@@ -282,7 +283,7 @@ echo "$SUMMARY" >> "$LOG_FILE"
 
 - **所有路径用绝对路径**：crontab 环境变量少，相对路径容易失败
 - **重定向输出**：建议加 `>> /path/to/log 2>&1` 收集错误
-    ```cron
+    ```text
     0 2 * * * /home/wang/disk-check.sh >> /home/wang/sre-lab/logs/cron.log 2>&1
     ```
 - **不要频繁运行**：每分钟任务慎用，避免系统负载过高

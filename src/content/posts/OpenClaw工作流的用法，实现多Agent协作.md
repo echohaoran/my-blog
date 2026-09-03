@@ -4,6 +4,7 @@ published: 2026-04-08
 tags:
   - "技术手册"
 category: "OpenClaw"
+series: "AI应用"
 ---
 
 # OpenClaw 工作流的用法，实现多 Agent 协作

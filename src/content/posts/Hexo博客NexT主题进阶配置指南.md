@@ -6,6 +6,7 @@ lang: "zh"
 draft: false
 tags:
   - "完成任务"
+series: "效率工具"
 ---
 
 这是一个非常详尽的 Hexo Next 主题进阶配置指南。
@@ -32,13 +33,13 @@ hexo deploy
 通过两步完成“关于”页面的创建和菜单显示。
 
 1. **新建页面：**
-    ```Bash
+    ```bash
     hexo new page "about"
     ```
     
 2. **菜单显示：** 在主题配置文件（`_config.next.yml`）中，取消 `menu` 下 `about` 的注释。
     
-    ```YAML
+    ```yaml
     # _config.next.yml
     menu:
       home: /
@@ -65,7 +66,7 @@ hexo deploy
     
 - **修改模板：** 找到 `scaffolds/draft.md`，添加 `date` 字段。
     
-    ```Markdown
+    ```markdown
     ---
     title: {{ title }}
     tags: 
@@ -82,7 +83,7 @@ hexo deploy
 
 - **示例：**
     
-    ```Bash
+    ```bash
     # 复制 page 模板并重命名为 test.md
     cp scaffolds/page.md scaffolds/test.md 
     
@@ -98,13 +99,13 @@ hexo deploy
 
 1. **启用截断功能：** 在主题配置文件（`_config.next.yml`）中设置：
     
-    ```YAML
+    ```yaml
     excerpt_description: true
     ```
     
 2. **在文章中插入标记：** 在 Markdown 文件中您希望截断的位置插入 ``。
     
-    ```Markdown
+    ```markdown
     这是文章摘要部分。
     这是文章的剩余部分，只在文章页显示。
     ```
@@ -120,13 +121,13 @@ hexo deploy
 
 1. **安装插件：**
     
-    ```Bash
+    ```bash
     npm install hexo-related-popular-posts --save
     ```
     
 2. **配置 NexT 主题：** 在主题配置文件（`_config.next.yml`）中启用并设置推荐参数：
     
-    ```YAML
+    ```yaml
     related_posts:
       enable: true
       title: 猜你喜欢 # 自定义标题
@@ -143,13 +144,13 @@ hexo deploy
 
 1. **安装插件：**
     
-    ```Bash
+    ```bash
     npm install hexo-generator-searchdb --save
     ```
     
 2. **配置站点文件 (`_config.yml`)：** 在博客根目录的 `_config.yml` 中添加搜索配置：
     
-    ```YAML
+    ```yaml
     search:
       path: search.xml
       field: post
@@ -159,7 +160,7 @@ hexo deploy
     
 3. **配置主题文件 (`_config.next.yml`)：** 启用本地搜索功能：
     
-    ```YAML
+    ```yaml
     local_search:
       enable: true
       trigger: manual # 或 auto
@@ -174,7 +175,7 @@ hexo deploy
 
 1. **新建专题页：**
     
-    ```Bash
+    ```bash
     hexo new page series
     ```
     
@@ -182,7 +183,7 @@ hexo deploy
     
 3. **编辑专题内容：** 编辑 `source/series/index.md`，使用 Hexo 语法引用站内文章：
     
-    ```Markdown
+    ```markdown
     ## 专题系列目录
     {% post_link post-name 链接标题 %}
     ```
@@ -196,7 +197,7 @@ hexo deploy
 
 - **添加代码：** 找到主题的页脚模板文件（通常是 `themes/next/layout/_partials/footer.swig` 或类似的模板），添加以下代码：
     
-    ```HTML
+    ```html
     <div class="powered-by">
       <script async src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
       <i class="fa fa-user-md"></i>
@@ -217,7 +218,7 @@ hexo deploy
 
 - **配置主题文件 (`_config.next.yml`)：**
     
-    ```YAML
+    ```yaml
     reading_progress:
       enable: true
       position: top # 或 bottom
@@ -232,20 +233,20 @@ hexo deploy
 
 1. **安装插件：**
     
-    ```Bash
+    ```bash
     npm install hexo-generator-sitemap --save
     ```
     
 2. **Hexo 配置 (`_config.yml`)：** 在站点配置文件中添加插件：
     
-    ```YAML
+    ```yaml
     # Extensions
     plugins: hexo-generator-sitemap
     ```
     
 3. **NexT 配置 (`_config.next.yml`)：** 在菜单中添加站点地图链接：
     
-    ```YAML
+    ```yaml
     menu: 
       # ...其他菜单项
       sitemap: /sitemap.xml || sitemap
@@ -260,7 +261,7 @@ hexo deploy
 
 1. **新建相册页：**
     
-    ```Bash
+    ```bash
     hexo new page photos
     ```
     
@@ -268,11 +269,11 @@ hexo deploy
     
 2. **编辑图片：** 在 `source/photos/index.md` 中使用 `group picture` 标签组织图片：
     
-    ```Markdown
+    ```markdown
     ## 某某地方玩
     {% gp 6-3 %}
-      ![](https://images.echohaoran.top/my-blog/pic1.png)
-      ![](https://images.echohaoran.top/my-blog/pic2.png)
+      
+      
       ...
     {% endgp %}
     ```
@@ -294,7 +295,7 @@ hexo deploy
         
     - 在 `mycss.styl` 中添加广告的 CSS 样式，例如：
         
-        ```CSS
+        ```css
         .sidebar-ads {
           border-top: 1px dotted #ccc;
           width: 100%;

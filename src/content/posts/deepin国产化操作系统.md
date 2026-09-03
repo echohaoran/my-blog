@@ -4,6 +4,7 @@ published: 2026-04-08
 category: "操作系统体验"
 lang: "zh"
 draft: false
+series: "桌面和操作系统"
 ---
 
 # 全面转向国产化的今天，它是你最好的入口——deepin
