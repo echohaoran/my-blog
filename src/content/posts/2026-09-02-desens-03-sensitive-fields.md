@@ -8,6 +8,7 @@ tags:
   - Rust
   - AI
 category: "脱敏工具"
+series: "desens"
 ---
 
 # 敏感字段管理

@@ -8,6 +8,7 @@ tags:
   - Rust
   - AI
 category: "脱敏工具"
+series: "desens"
 ---
 
 # 界面功能介绍

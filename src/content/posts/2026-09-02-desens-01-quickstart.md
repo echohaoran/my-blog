@@ -8,6 +8,7 @@ tags:
   - Rust
   - AI
 category: "脱敏工具"
+series: "desens"
 ---
 
 # 多步骤脱敏系统 / Multi-Step Desensitization System
