@@ -26,9 +26,6 @@ AI Coding 在鸿蒙研发中的价值，取决于生成结果能否进入真实�
 
 <u>跨模块重构、支付、身份认证、隐私数据处理和正式发布</u>不应由智能体自行提交。它可以整理调用链、生成候选改动、补充测试和定位构建错误；技术负责人仍需确认架构边界、数据流和发布范围。
 
-![鸿蒙AI Coding落地，先把验证链路交给智能体：第1节](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-05/%25E9%25B8%25BF%25E8%2592%2599AI%2520Coding%25E8%2590%25BD%25E5%259C%25B0%25EF%25BC%258C%25E5%2585%2588%25E6%258A%258A%25E9%25AA%258C%25E8%25AF%2581%25E9%2593%25BE%25E8%25B7%25AF%25E4%25BA%25A4%25E7%25BB%2599%25E6%2599%25BA%25E8%2583%25BD%25E4%25BD%2593/illustration-01.png)
-*将 IDE 能力拆成可调用工具，智能体才能进入受控的工程流程。*
-
 ![鸿蒙AI Coding落地，先把验证链路交给智能体：第1节](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-05/%E9%B8%BF%E8%92%99AI%20Coding%E8%90%BD%E5%9C%B0%EF%BC%8C%E5%85%88%E6%8A%8A%E9%AA%8C%E8%AF%81%E9%93%BE%E8%B7%AF%E4%BA%A4%E7%BB%99%E6%99%BA%E8%83%BD%E4%BD%93/illustration-01.png)
 *将 IDE 能力拆成可调用工具，智能体才能进入受控的工程流程。*
 ## 构建通过以后，UI 与业务意图仍需验证
@@ -39,9 +36,6 @@ AI Coding 在鸿蒙研发中的价值，取决于生成结果能否进入真实�
 
 <u>涉及资金、交易、医疗建议、合同承诺和对外通知的流程</u>需要人工确认最终页面与业务结果。自动化测试可覆盖界面和规则路径，无法代替责任人对例外、合规表述和真实用户影响的判断。
 
-![鸿蒙AI Coding落地，先把验证链路交给智能体：第2节](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-05/%25E9%25B8%25BF%25E8%2592%2599AI%2520Coding%25E8%2590%25BD%25E5%259C%25B0%25EF%25BC%258C%25E5%2585%2588%25E6%258A%258A%25E9%25AA%258C%25E8%25AF%2581%25E9%2593%25BE%25E8%25B7%25AF%25E4%25BA%25A4%25E7%25BB%2599%25E6%2599%25BA%25E8%2583%25BD%25E4%25BD%2593/illustration-02.png)
-*编译成功之外，还需要用可重复的操作和证据验证真实界面行为。*
-
 ![鸿蒙AI Coding落地，先把验证链路交给智能体：第2节](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-05/%E9%B8%BF%E8%92%99AI%20Coding%E8%90%BD%E5%9C%B0%EF%BC%8C%E5%85%88%E6%8A%8A%E9%AA%8C%E8%AF%81%E9%93%BE%E8%B7%AF%E4%BA%A4%E7%BB%99%E6%99%BA%E8%83%BD%E4%BD%93/illustration-02.png)
 *编译成功之外，还需要用可重复的操作和证据验证真实界面行为。*
 ## 管理层应把试点指标放在返工与可控性上
@@ -51,9 +45,6 @@ AI Coding 在鸿蒙研发中的价值，取决于生成结果能否进入真实�
 建议先选择边界清楚、测试资产较完整的模块，例如内部运营工具、非核心页面改造或已有回归脚本的功能维护。为智能体配置最小权限，只开放测试环境与目标仓库的必要目录；构建失败、截图差异超阈值或权限请求超出任务范围时，自动停止并转人工接管。<strong>可恢复的执行设计决定了 AI Coding 能否从试用走到日常研发</strong>。
 
 模型和工具可以缩短资料整理、初稿生成、重复修改与回归执行的时间。架构取舍、风险签字、数据分类和发布责任仍由团队承担。把这些边界写入流程，研发效能才有稳定基础。
-
-![鸿蒙AI Coding落地，先把验证链路交给智能体：第3节](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-05/%25E9%25B8%25BF%25E8%2592%2599AI%2520Coding%25E8%2590%25BD%25E5%259C%25B0%25EF%25BC%258C%25E5%2585%2588%25E6%258A%258A%25E9%25AA%258C%25E8%25AF%2581%25E9%2593%25BE%25E8%25B7%25AF%25E4%25BA%25A4%25E7%25BB%2599%25E6%2599%25BA%25E8%2583%25BD%25E4%25BD%2593/illustration-03.png)
-*权限、审计和回退机制决定了智能体执行能否被团队安全接管。*
 
 ![鸿蒙AI Coding落地，先把验证链路交给智能体：第3节](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-05/%E9%B8%BF%E8%92%99AI%20Coding%E8%90%BD%E5%9C%B0%EF%BC%8C%E5%85%88%E6%8A%8A%E9%AA%8C%E8%AF%81%E9%93%BE%E8%B7%AF%E4%BA%A4%E7%BB%99%E6%99%BA%E8%83%BD%E4%BD%93/illustration-03.png)
 *权限、审计和回退机制决定了智能体执行能否被团队安全接管。*
