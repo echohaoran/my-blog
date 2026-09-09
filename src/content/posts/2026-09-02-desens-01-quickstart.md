@@ -29,4 +29,4 @@ DESENS 是面向任意行业和组织的本机优先型敏感数据脱敏工具�
 
 ## 下载地址
 
-- [GitHub Releases v0.1.16](https://github.com/echohaoran/File_desensitization/releases/tag/v0.1.16)
+- [GitHub Releases](https://github.com/echohaoran/File_desensitization/releases)

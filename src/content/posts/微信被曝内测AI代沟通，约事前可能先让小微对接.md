@@ -7,15 +7,15 @@ series: 日常AI工具
 lang: zh-CN
 draft: false
 description: 微信小微AI社交仍属媒体报道的小范围内测，了解代理沟通如何运作、哪些事情仍要本人确认。
-image: https://images.echohaoran.top/my-blog/article-covers/2026-09-08/%E5%BE%AE%E4%BF%A1%E8%A2%AB%E6%9B%9D%E5%86%85%E6%B5%8BAI%E4%BB%A3%E6%B2%9F%E9%80%9A%EF%BC%8C%E7%BA%A6%E4%BA%8B%E5%89%8D%E5%8F%AF%E8%83%BD%E5%85%88%E8%AE%A9%E5%B0%8F%E5%BE%AE%E5%AF%B9%E6%8E%A5/de0da67f6180b0a5-cover-wide.png
-image_portrait: https://images.echohaoran.top/my-blog/article-covers/2026-09-08/%E5%BE%AE%E4%BF%A1%E8%A2%AB%E6%9B%9D%E5%86%85%E6%B5%8BAI%E4%BB%A3%E6%B2%9F%E9%80%9A%EF%BC%8C%E7%BA%A6%E4%BA%8B%E5%89%8D%E5%8F%AF%E8%83%BD%E5%85%88%E8%AE%A9%E5%B0%8F%E5%BE%AE%E5%AF%B9%E6%8E%A5/2fd35f1e59c06bc9-cover-portrait.png
-image_square: https://images.echohaoran.top/my-blog/article-covers/2026-09-08/%E5%BE%AE%E4%BF%A1%E8%A2%AB%E6%9B%9D%E5%86%85%E6%B5%8BAI%E4%BB%A3%E6%B2%9F%E9%80%9A%EF%BC%8C%E7%BA%A6%E4%BA%8B%E5%89%8D%E5%8F%AF%E8%83%BD%E5%85%88%E8%AE%A9%E5%B0%8F%E5%BE%AE%E5%AF%B9%E6%8E%A5/43a29e52149cff37-cover-square.png
+image: https://images.echohaoran.top/my-blog/article-covers/2026-09-08/%E5%BE%AE%E4%BF%A1%E8%A2%AB%E6%9B%9D%E5%86%85%E6%B5%8BAI%E4%BB%A3%E6%B2%9F%E9%80%9A%EF%BC%8C%E7%BA%A6%E4%BA%8B%E5%89%8D%E5%8F%AF%E8%83%BD%E5%85%88%E8%AE%A9%E5%B0%8F%E5%BE%AE%E5%AF%B9%E6%8E%A5/04ea08a0dad0472e-cover-headline-wide.png
+image_portrait: https://images.echohaoran.top/my-blog/article-covers/2026-09-08/%E5%BE%AE%E4%BF%A1%E8%A2%AB%E6%9B%9D%E5%86%85%E6%B5%8BAI%E4%BB%A3%E6%B2%9F%E9%80%9A%EF%BC%8C%E7%BA%A6%E4%BA%8B%E5%89%8D%E5%8F%AF%E8%83%BD%E5%85%88%E8%AE%A9%E5%B0%8F%E5%BE%AE%E5%AF%B9%E6%8E%A5/872349bbd53e8b37-cover-headline-portrait.png
+image_square: https://images.echohaoran.top/my-blog/article-covers/2026-09-08/%E5%BE%AE%E4%BF%A1%E8%A2%AB%E6%9B%9D%E5%86%85%E6%B5%8BAI%E4%BB%A3%E6%B2%9F%E9%80%9A%EF%BC%8C%E7%BA%A6%E4%BA%8B%E5%89%8D%E5%8F%AF%E8%83%BD%E5%85%88%E8%AE%A9%E5%B0%8F%E5%BE%AE%E5%AF%B9%E6%8E%A5/b8cb8e571d4a4993-cover-headline-square.png
 tags:
 - AI办公
 - 小企业
 - 微信
 source_url: https://www.aibase.com/zh/news/30869
-image_wechat: https://images.echohaoran.top/my-blog/article-covers/2026-09-08/%E5%BE%AE%E4%BF%A1%E8%A2%AB%E6%9B%9D%E5%86%85%E6%B5%8BAI%E4%BB%A3%E6%B2%9F%E9%80%9A%EF%BC%8C%E7%BA%A6%E4%BA%8B%E5%89%8D%E5%8F%AF%E8%83%BD%E5%85%88%E8%AE%A9%E5%B0%8F%E5%BE%AE%E5%AF%B9%E6%8E%A5/6064804eae6a9035-cover-wechat.png
+image_wechat: https://images.echohaoran.top/my-blog/article-covers/2026-09-08/%E5%BE%AE%E4%BF%A1%E8%A2%AB%E6%9B%9D%E5%86%85%E6%B5%8BAI%E4%BB%A3%E6%B2%9F%E9%80%9A%EF%BC%8C%E7%BA%A6%E4%BA%8B%E5%89%8D%E5%8F%AF%E8%83%BD%E5%85%88%E8%AE%A9%E5%B0%8F%E5%BE%AE%E5%AF%B9%E6%8E%A5/4eaaff71fe9bc1b2-cover-headline-wechat.png
 ---
 
 
