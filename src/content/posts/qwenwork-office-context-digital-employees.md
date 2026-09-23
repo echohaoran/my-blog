@@ -9,10 +9,10 @@ lang: zh-CN
 draft: false
 description: 阿里千问办公发布企业上下文、数字员工、协作空间等升级，QwenNote A2售价1199元。了解这些变化怎样减少查资料与跨工具搬运，以及小企业试用前应确认的接入、收费和权限。
 source_url: https://www.ithome.com/1/005/744.htm
-image: https://images.echohaoran.top/article-covers/2026-09-23/qwenwork/cover-wide-90c8cb3c70ed.png
-image_portrait: https://images.echohaoran.top/article-covers/2026-09-23/qwenwork/cover-portrait-b0ef6897c824.png
-image_square: https://images.echohaoran.top/article-covers/2026-09-23/qwenwork/cover-square-5eb1dcc8b89a.png
-image_wechat: https://images.echohaoran.top/article-covers/2026-09-23/qwenwork/cover-wechat-25a4a8664e84.png
+image: https://images.echohaoran.top/my-blog/article-covers/2026-09-23/qwenwork/cover-wide-65a0f3e2aefa.png
+image_portrait: https://images.echohaoran.top/my-blog/article-covers/2026-09-23/qwenwork/cover-portrait-901e4c96466a.png
+image_square: https://images.echohaoran.top/my-blog/article-covers/2026-09-23/qwenwork/cover-square-eb6ec5ab0761.png
+image_wechat: https://images.echohaoran.top/my-blog/article-covers/2026-09-23/qwenwork/cover-wechat-6bb2d2537edd.png
 tags:
 - 千问办公
 - QwenWork
