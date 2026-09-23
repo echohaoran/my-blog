@@ -7,10 +7,10 @@ series: AI办公观察
 lang: zh-CN
 draft: false
 description: Seedance 2.5新增Draft样片模式，可在即梦先选480P镜头，再生成1080P成片。了解操作入口、细节变化和官方节省数字的条件，判断营销团队是否值得试用。
-image: https://images.echohaoran.top/article-covers/2026-09-23/seedance-25-draft/cover-wide-18c638d451b9.png
-image_portrait: https://images.echohaoran.top/article-covers/2026-09-23/seedance-25-draft/cover-portrait-4f803df32bf8.png
-image_square: https://images.echohaoran.top/article-covers/2026-09-23/seedance-25-draft/cover-square-3faca5bd9393.png
-image_wechat: https://images.echohaoran.top/article-covers/2026-09-23/seedance-25-draft/cover-wechat-8792cd9506d4.png
+image: https://images.echohaoran.top/article-covers/2026-09-23/seedance-25-draft/cover-wide-8580f7c387cd.png
+image_portrait: https://images.echohaoran.top/article-covers/2026-09-23/seedance-25-draft/cover-portrait-534c6ae842c0.png
+image_square: https://images.echohaoran.top/article-covers/2026-09-23/seedance-25-draft/cover-square-ad494c4ec85c.png
+image_wechat: https://images.echohaoran.top/article-covers/2026-09-23/seedance-25-draft/cover-wechat-caf96d2b0f24.png
 tags:
 - Seedance 2.5
 - AI视频
