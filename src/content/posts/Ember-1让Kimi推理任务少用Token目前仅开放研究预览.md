@@ -9,7 +9,7 @@ draft: false
 description: Fireworks称Ember-1在部分评测与客户编码任务中减少推理token，但目前仅开放API研究预览。了解它如何影响多轮AI任务成本，以及企业采用前应核对哪些数据。
 image: https://images.echohaoran.top/my-blog/article-covers/2026-09-28/Ember-1/cover-wide-a87d1943d9cfef0e346fe430fbbafaf69dafd6276d288d12b46865b14b1e9958.png
 image_portrait: https://images.echohaoran.top/my-blog/article-covers/2026-09-28/Ember-1/cover-portrait-0a8bf2acb46f419b1966843fcbe1a67fa136b248c1fd59c0bb220951864eee19.png
-image_square: https://images.echohaoran.top/my-blog/article-covers/2026-09-28/Ember-1/cover-square-9841bdcb57056469082706535b330570b4ae4ead95f99a56fda9ae0140a0c4e6.png
+image_square: https://images.echohaoran.top/my-blog/article-covers/2026-09-28/Ember-1/cover-square-f9b271c13978824d2205edbcddaa797189ddfc0abc0675c1288f10c5b81b8d7d.png
 wechat_cover: https://images.echohaoran.top/my-blog/article-covers/2026-09-28/Ember-1/cover-wechat-1410x600-6ea33f8d1110.png
 tags: [大模型, AI成本, 推理模型, Fireworks]
 source_url: https://aihot.news/items/zkdby2t1m0py60rlf2cyevbl5
