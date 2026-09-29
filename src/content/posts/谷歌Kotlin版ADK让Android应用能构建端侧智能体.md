@@ -10,6 +10,7 @@ description: 谷歌发布Kotlin版ADK 1.0，支持Android与JVM应用构建可�
 image: https://images.echohaoran.top/my-blog/article-covers/2026-09-28/Kotlin-ADK/cover-wide-79a22757e6c5.png
 image_portrait: https://images.echohaoran.top/my-blog/article-covers/2026-09-28/Kotlin-ADK/cover-portrait-2c66eef12055.png
 image_square: https://images.echohaoran.top/my-blog/article-covers/2026-09-28/Kotlin-ADK/cover-square-696521b6ac10.png
+wechat_cover: https://images.echohaoran.top/my-blog/article-covers/2026-09-28/Kotlin-ADK/cover-wechat-1410x600-9e3493f281a3.png
 tags: [Google ADK, Kotlin, Android, 端侧AI, 智能体]
 source_url: https://www.infoq.cn/article/sQV4EomjPP0J3hM3lyF9
 ---
@@ -26,6 +27,9 @@ Android 应用还可使用 Room 保存会话、用 AppSearch 建立可查找的�
 
 ![移动工程师在Android设备上测试AI智能体工作流](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-28/Kotlin-ADK/illustration-01-61b517274fec.png)
 *端侧与云端模型可按任务需求协同，但设备和权限边界仍需评估。*
+
+![现场人员在设备上核对智能体即将执行的敏感操作](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-28/Kotlin-ADK/illustration-02-1d8cd1e8345e.png)
+*要求用户确认高影响操作，有助于保留清晰的责任边界。*
 
 对做 Android 应用的企业来说，Kotlin 版框架减少了在现有应用里引入智能体逻辑时的语言切换。比如服务人员在外巡检时，应用可以在设备上整理用户已授权的现场记录，网络恢复后再把需要复杂模型处理的内容交给云端。<u>这是基于框架能力的应用设计示例，不代表谷歌已经提供了现成巡检产品。</u>
 
