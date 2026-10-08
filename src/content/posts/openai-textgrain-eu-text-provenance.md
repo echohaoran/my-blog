@@ -20,17 +20,17 @@ OpenAI的textGrain会在生成时把不可见的统计信号加入选词过程�
 
 API客户可为部分模型选择启用水印，默认关闭；欧盟符合条件的ChatGPT与Codex输出预计分阶段加入。检测器初期只向获批研究者和专家组织开放。文本水印与OpenAI已有的图像、音频验证工具分开。
 
-![](https://images.echohaoran.top/my-blog/article-illustrations/2026-10-06/openai-textgrain-eu-text-provenance/body-01-75faab525fc05087.png)
+![](https://images.echohaoran.top/my-blog/article-illustrations/2026-10-06/openai-textgrain-eu-text-provenance/body-01-b77b47c5827fb06a.png)
 
-*textGrain水印只能提供有限的文本来源线索。*
+*textGrain把不可见的统计信号嵌入生成文本，检测器据此寻找水印。*
 
 ## 检测率会受哪些因素影响
 
 OpenAI测试把目标误报率设为1%。在心理学类英文文本中，检测器约能识别80%的200-token段落和95%的400-token段落；数学等选词范围较窄的文本更难识别。针对400-token段落，同义词替换10%后检测率由约92%降至66%，替换25%后降至17%。这些数据来自OpenAI对ELI5英文回答的自测，不能代表所有语言和企业文件。缩短、编辑或翻译也会削弱信号；没有检测到水印不能证明文本由人撰写。OpenAI还称，其Astra基准测试中加水印与不加水印没有出现有意义的性能差异；这一结论只适用于公告列出的测试。
 
-![](https://images.echohaoran.top/my-blog/article-illustrations/2026-10-06/openai-textgrain-eu-text-provenance/body-02-e077201cb4a8d827.png)
+![](https://images.echohaoran.top/my-blog/article-illustrations/2026-10-06/openai-textgrain-eu-text-provenance/body-02-53915e6080834df1.png)
 
-*短文本与编辑会降低水印检测效果。*
+*短文本和编辑会削弱检测信号。*
 
 **消息参考来源**
 
