@@ -20,7 +20,7 @@ OpenAI的textGrain会在生成时把不可见的统计信号加入选词过程�
 
 API客户可为部分模型选择启用水印，默认关闭；欧盟符合条件的ChatGPT与Codex输出预计分阶段加入。检测器初期只向获批研究者和专家组织开放。文本水印与OpenAI已有的图像、音频验证工具分开。
 
-![](https://images.echohaoran.top/my-blog/article-illustrations/2026-10-06/openai-textgrain-eu-text-provenance/body-01-0603cca8f40b8282.png)
+![](https://images.echohaoran.top/my-blog/article-illustrations/2026-10-06/openai-textgrain-eu-text-provenance/body-01-9820a28a433abe01.png)
 
 *textGrain把不可见的统计信号嵌入生成文本，检测器据此寻找水印。*
 
