@@ -221,7 +221,7 @@ const giscusConfig = {
 			<Header links={links} siteTitle={siteConfig.title} avatar={profileConfig.avatar ?? ""} />
 			{showGlobalSidebars && <ProfileCard />}
 
-			<main class:list={["pt-16", showGlobalLeftSidebar && "px-6"]}>
+			<main class:list={[!isHomePage && "pt-16", showGlobalLeftSidebar && "px-6"]}>
 				{showGlobalLeftSidebar ? (
 					<div class="mx-auto grid max-w-7xl gap-6 lg:grid-cols-[15%_60%_15%] lg:justify-between">
 						<aside id="global-left-rail" class="glass-scrollbar fixed left-[8.5%] top-1/2 z-30 hidden max-h-[calc(100vh-8rem)] w-[15%] max-w-[15rem] -translate-x-1/2 -translate-y-1/2 overflow-y-auto pr-2 lg:block" data-scrollbar-region>

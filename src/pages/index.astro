@@ -50,7 +50,7 @@ function getCatDesc(name: string): string {
 }---
 
 <Layout description={`${profileConfig.name} 的个人技术博客 — ${siteConfig.subtitle}`}>
-	<div class="min-h-screen">
+	<div class="home-page min-h-screen">
 		<!-- Hero Section -->
 			<section id="hero-banner" class="hero-banner relative flex min-h-screen flex-col items-center justify-center overflow-hidden bg-white text-center px-6 dark:bg-black" style="--hero-x: 50%; --hero-y: 50%; --ink-radius: 0px;">
 			<div class="hero-image-layer pointer-events-none absolute inset-0 z-0" aria-hidden="true"></div>
@@ -142,15 +142,22 @@ function getCatDesc(name: string): string {
 		</div>
 			<script>
 
+			let cleanupHome: (() => void) | undefined;
+			function initHome() {
+				cleanupHome?.();
+				const controller = new AbortController();
+				const cleanups: Array<() => void> = [];
+				cleanupHome = () => { controller.abort(); cleanups.forEach(cleanup => cleanup()); };
 				const avatar = document.querySelector<HTMLImageElement>('#random-avatar');
 				const avatarPaths = avatar?.dataset.avatarPaths ? JSON.parse(avatar.dataset.avatarPaths) as string[] : [];
 				if (avatar && avatarPaths.length) {
 					const nextAvatar = avatarPaths[Math.floor(Math.random() * avatarPaths.length)];
 					avatar.style.opacity = '0';
-					window.setTimeout(() => {
+					const avatarTimer = window.setTimeout(() => {
 						avatar.src = nextAvatar;
 						avatar.addEventListener('load', () => { avatar.style.opacity = '1'; }, { once: true });
 					}, 500);
+					cleanups.push(() => window.clearTimeout(avatarTimer));
 				}
 
 				const hero = document.querySelector<HTMLElement>('#hero-banner');
@@ -194,10 +201,13 @@ function getCatDesc(name: string): string {
 						marks.push({ x: event.clientX - rect.left, y: event.clientY - rect.top, born: performance.now() });
 						if (!frame) frame = requestAnimationFrame(drawInk);
 					};
-					resizeInk(); requestAnimationFrame(drawInk);
-					hero.addEventListener('pointermove', reveal, { passive: true });
-					window.addEventListener('resize', () => { resizeInk(); requestAnimationFrame(drawInk); }, { passive: true });
-					new MutationObserver(() => requestAnimationFrame(drawInk)).observe(document.documentElement, { attributes: true, attributeFilter: ['class'] });
+					const redraw = () => { cancelAnimationFrame(frame); frame = 0; drawInk(performance.now()); };
+					resizeInk(); redraw();
+					hero.addEventListener('pointermove', reveal, { passive: true, signal: controller.signal });
+					window.addEventListener('resize', () => { resizeInk(); redraw(); }, { passive: true, signal: controller.signal });
+					const observer = new MutationObserver(redraw);
+					observer.observe(document.documentElement, { attributes: true, attributeFilter: ['class'] });
+					cleanups.push(() => { cancelAnimationFrame(frame); observer.disconnect(); });
 				}
 
 				const cards = document.querySelectorAll<HTMLElement>('.mouse-tilt-card');
@@ -217,6 +227,10 @@ function getCatDesc(name: string): string {
 					});
 				});
 			}
+			}
+			initHome();
+			document.addEventListener('astro:page-load', initHome);
+			document.addEventListener('astro:before-swap', () => cleanupHome?.());
 		</script>
 	</Layout>
 

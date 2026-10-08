@@ -75,6 +75,7 @@ const { links, siteTitle, avatar } = Astro.props;
 
 		const updateScrollState = () => {
 			const atTop = window.scrollY <= 8;
+			document.documentElement.classList.toggle('home-header-transparent', atTop && !!document.getElementById('hero-banner'));
 			desktopNav?.classList.toggle('-translate-y-24', !atTop);
 			rope?.classList.toggle('invisible', atTop);
 			rope?.classList.toggle('opacity-0', atTop);
@@ -96,6 +97,7 @@ const { links, siteTitle, avatar } = Astro.props;
 			};
 
 			window.addEventListener('scroll', updateScrollState, { passive: true });
+		document.addEventListener('astro:page-load', updateScrollState);
 		updateScrollState();
 
 		ropeKnot?.addEventListener('pointerdown', event => {

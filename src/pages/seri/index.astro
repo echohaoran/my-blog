@@ -1,50 +1,122 @@
 ---
 import { getCollection } from "astro:content";
 import { siteConfig } from "../../config";
-import I18nKey from "../../i18n/i18nKey";
-import { i18n } from "../../i18n/translation";
 import Layout from "../../layouts/Layout.astro";
 import { getSortedPosts } from "../../utils/content-utils";
-
 const allPosts = await getSortedPosts();
-const allSeries = (await getCollection("seri")) as Array<{ id: string; data: { title: string; description?: string; published: Date; filter?: { series?: string } } }>;
-const nonEmptySeries = allSeries.filter((seri) => allPosts.some((post) => post.data.series === seri.id));
-const seriesLabel = i18n(I18nKey.series);
-const pageTitle = `${seriesLabel} - ${siteConfig.title}`;
-const metaDescription = `${siteConfig.title} series collection`;
-const latestPosts = allPosts.slice(0, 10);
-const interestPosts = [...allPosts].sort(() => Math.random() - 0.5).slice(0, 10);
-const postPreview = (post: (typeof allPosts)[number]) => ({ title: post.data.title, slug: post.slug, date: post.data.published.toLocaleDateString("zh-CN") });
-const latestPreview = latestPosts.map(postPreview);
-const interestPreview = interestPosts.map(postPreview);
-function getSeriesPostCount(seri: (typeof nonEmptySeries)[number]) { return allPosts.filter((post) => post.data.series === seri.id).length; }
+const allSeries = await getCollection("seri");
+const seriesPosts = (seri: (typeof allSeries)[number]) => allPosts.filter(post => post.data.series === (seri.data.filter?.series || seri.id) || post.data.series === seri.data.title);
+const nonEmptySeries = allSeries.filter(seri => seriesPosts(seri).length > 0);
+const panels = [{ title: "最新", posts: allPosts.slice(0, 10) }, { title: "可能感兴趣", posts: [...allPosts].sort(() => Math.random() - .5).slice(0, 10) }];
 ---
-
-<Layout title={pageTitle} description={metaDescription}>
-	<div class="min-h-screen px-6 pb-20 pt-24">
-		<div class="mx-auto max-w-7xl">
-			<div class="mb-10 flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
-				<div><h1 class="text-4xl font-bold tracking-tight text-neutral-900 dark:text-white">{seriesLabel}</h1><p class="mt-2 text-neutral-500 dark:text-neutral-400">{nonEmptySeries.length} series</p></div>
-			</div>
-
-			<div class="grid gap-6 lg:grid-cols-[15%_60%_15%] lg:justify-between">
-				<section aria-label="系列专题" id="series-list" class="glass-scrollbar fixed left-[8.5%] top-1/2 z-30 hidden max-h-[calc(100vh-8rem)] w-[15%] max-w-[15rem] -translate-x-1/2 -translate-y-1/2 space-y-3 overflow-y-auto pr-2 lg:block" data-scrollbar-region>
-					{nonEmptySeries.map((seri) => <button type="button" data-series-id={seri.id} class="series-card group relative flex h-24 w-full cursor-pointer flex-col justify-center overflow-hidden rounded-xl border border-neutral-200 bg-white px-6 py-4 text-left shadow-sm transition-[transform,box-shadow] duration-300 hover:translate-x-1 hover:shadow-md dark:border-white/10 dark:bg-neutral-900/50"><span class="text-xs text-neutral-400">{getSeriesPostCount(seri)} posts</span><span class="truncate text-lg font-semibold">{seri.data.title}</span></button>)}
-				</section>
-				<div class="hidden lg:block" aria-hidden="true"></div>
-				<section id="series-content" class="min-w-0">
-					<div id="default-panels" class="grid gap-6">{[{ title: "最新", posts: latestPreview }, { title: "可能感兴趣", posts: interestPreview }].map((panel) => <div class="rounded-2xl border border-neutral-200 bg-white p-7 shadow-sm dark:border-white/10 dark:bg-neutral-900/50"><h2 class="mb-5 text-xs uppercase tracking-[0.2em] text-neutral-400">{panel.title}</h2><div class="space-y-5">{panel.posts.map((post, index) => <a href={`/posts/${post.slug}/`} class="group flex gap-3"><span class="font-mono text-xs text-neutral-300">{String(index + 1).padStart(2, "0")}</span><span class="truncate text-sm text-neutral-700 group-hover:text-neutral-950 dark:text-neutral-300 dark:group-hover:text-white">{post.title}</span></a>)}</div></div>)}</div>
-					{nonEmptySeries.map((seri) => <div data-series-content={seri.id} class="hidden rounded-2xl border border-neutral-200 bg-white p-8 shadow-sm dark:border-white/10 dark:bg-neutral-900/50"><button type="button" class="series-back mb-6 text-sm text-neutral-500 hover:text-neutral-900">← 返回最新内容</button><h2 class="mb-2 text-2xl font-bold">{seri.data.title}</h2><div class="space-y-5">{allPosts.filter((post) => post.data.series === seri.id).map((post, index) => <a href={`/posts/${post.slug}/`} class="group flex gap-3"><span class="font-mono text-xs text-neutral-300">{String(index + 1).padStart(2, "0")}</span><span class="truncate text-sm">{post.data.title}</span></a>)}</div></div>)}
-				</section>
-			</div>
-		</div>
-	</div>
-	<script>
-		const cards = document.querySelectorAll<HTMLElement>(".series-card");
-		const defaultPanels = document.querySelector<HTMLElement>("#default-panels");
-		const contents = document.querySelectorAll<HTMLElement>("[data-series-content]");
-		const showSeries = (id: string) => { defaultPanels?.classList.add("hidden"); contents.forEach((item) => item.classList.toggle("hidden", item.dataset.seriesContent !== id)); };
-		cards.forEach((card) => card.addEventListener("click", () => showSeries(card.dataset.seriesId ?? "")));
-		document.querySelectorAll<HTMLButtonElement>(".series-back").forEach((button) => button.addEventListener("click", () => { defaultPanels?.classList.remove("hidden"); contents.forEach((item) => item.classList.add("hidden")); }));
-	</script>
+<Layout title={`专题 - ${siteConfig.title}`} description="按专题浏览教程、工具与技术文章">
+  <div class="topics-page">
+    <div class="topics-layout">
+      <aside class="topics-nav glass-scrollbar" data-scrollbar-region aria-label="专题导航">
+        <div class="topics-nav-heading">浏览专题 <span>{nonEmptySeries.length}</span></div>
+        <div class="topics-nav-scroll glass-scrollbar" data-scrollbar-region>
+          <button class="topic-choice" data-topic="" aria-pressed="true"><span>最新与推荐</span><span>全部</span></button>
+          {nonEmptySeries.map(seri => <button class="topic-choice" data-topic={seri.id} aria-pressed="false"><span>{seri.data.title}</span><span>{seriesPosts(seri).length}</span></button>)}
+        </div>
+        <button class="topics-scroll-more" hidden aria-label="向下滚动专题列表" title="向下查看更多专题"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16m-6-6 6 6 6-6" /></svg></button>
+      </aside>
+      <main class="topics-main">
+        <header class="topics-heading"><h1>专题</h1><p>按主题探索，找到值得深入阅读的内容。</p></header>
+        <div id="default-panels" class="topics-panels">
+          {panels.map(panel => <section class="topics-panel"><h2>{panel.title}<span>10 篇</span></h2><div class="topics-posts">{panel.posts.map((post,index) => <a class="topic-post" href={`/posts/${post.slug}/`}><span class="topic-number">{String(index+1).padStart(2,"0")}</span><span><strong>{post.data.title}</strong><time>{post.data.published.toLocaleDateString("zh-CN")}</time></span></a>)}</div></section>)}
+        </div>
+        {nonEmptySeries.map(seri => <section data-topic-content={seri.id} class="topics-panel" hidden><h2>{seri.data.title}<span>{seriesPosts(seri).length} 篇</span></h2>{seri.data.description && <p class="topic-description">{seri.data.description}</p>}<div class="topics-posts">{seriesPosts(seri).map((post,index) => <a class="topic-post" href={`/posts/${post.slug}/`}><span class="topic-number">{String(index+1).padStart(2,"0")}</span><span><strong>{post.data.title}</strong><time>{post.data.published.toLocaleDateString("zh-CN")}</time></span></a>)}</div></section>)}
+      </main>
+    </div>
+  </div>
+  <script>
+    function initTopics() {
+      const page = document.querySelector('.topics-page');
+      if (!page || page.hasAttribute('data-ready')) return;
+      page.setAttribute('data-ready', '');
+      const scroller = page.querySelector<HTMLElement>('.topics-nav-scroll');
+      const more = page.querySelector<HTMLButtonElement>('.topics-scroll-more');
+      if (scroller && more) {
+        let hideTimer: ReturnType<typeof setTimeout>;
+        let scrolling = false;
+        const updateHint = () => { more.hidden = !scrolling || scroller.scrollHeight - scroller.clientHeight - scroller.scrollTop <= 2; };
+        scroller.addEventListener('scroll', () => {
+          scrolling = true;
+          clearTimeout(hideTimer);
+          updateHint();
+          hideTimer = setTimeout(() => { scrolling = false; updateHint(); }, 700);
+        }, { passive: true });
+        const observer = new ResizeObserver(updateHint);
+        observer.observe(scroller);
+        more.addEventListener('click', () => scroller.scrollBy({ top: scroller.clientHeight * .7, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }));
+        updateHint();
+        document.addEventListener('astro:before-swap', () => observer.disconnect(), { once: true });
+      }
+      const buttons = page.querySelectorAll<HTMLButtonElement>('[data-topic]');
+      buttons.forEach(button => button.addEventListener('click', () => {
+        const id = button.dataset.topic || '';
+        const defaults = page.querySelector<HTMLElement>('#default-panels');
+        if (defaults) defaults.hidden = !!id;
+        page.querySelectorAll<HTMLElement>('[data-topic-content]').forEach(panel => panel.hidden = panel.dataset.topicContent !== id);
+        buttons.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+      }));
+    }
+    initTopics();
+    document.addEventListener('astro:page-load', initTopics);
+  </script>
 </Layout>
+<style>
+.topics-page { padding: 64px 24px 80px; }
+.topics-layout { display:grid; grid-template-columns:240px minmax(0,1fr); gap:32px; max-width:1280px; margin:auto; align-items:start; }
+.topics-nav { position:fixed; top:50%; left:max(24px,calc((100vw - 1336px)/2)); transform:translateY(-50%); width:240px; padding:12px 8px; z-index:30; }
+.topics-main { grid-column:2; }
+.topics-scroll-more { position:absolute; top:100%; left:50%; transform:translateX(-50%); display:flex; align-items:center; justify-content:center; width:36px; height:32px; color:var(--text-secondary); border-radius:12px; }
+.topics-scroll-more:hover { background:rgba(115,115,115,.1); }
+.topics-scroll-more:focus-visible { outline:2px solid var(--text-secondary); outline-offset:2px; }
+.topics-scroll-more { opacity:.5; }
+.topics-nav-scroll.glass-scrollbar,
+.topics-nav-scroll.glass-scrollbar.is-scrolling { scrollbar-width:none; padding-right:8px; }
+.topics-nav-scroll.glass-scrollbar::-webkit-scrollbar,
+.topics-nav-scroll.glass-scrollbar.is-scrolling::-webkit-scrollbar { width:0; height:0; }
+.topics-nav-scroll { --topic-row-height:44px; height:calc(10 * var(--topic-row-height)); max-height:calc(100dvh - 180px); overflow-y:auto; overscroll-behavior:contain; }
+.topics-nav-scroll .topic-choice { height:var(--topic-row-height); padding-block:0; align-items:center; }
+.topics-nav-scroll .topic-choice span:first-child { white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+@media(min-width:1280px) { .topics-nav { left:max(24px,calc((100vw - 1568px)/2)); } }
+.topics-nav-heading { display:flex; justify-content:space-between; padding:0 10px 18px; color:#737373; font-size:12px; }
+.topic-choice { display:flex; justify-content:space-between; gap:12px; width:100%; padding:12px 10px; text-align:left; font-size:14px; line-height:1.5; border-radius:8px; color:#737373; transition:color .2s,background .2s; }
+.topic-choice span:first-child { overflow-wrap:anywhere; }
+.topic-choice span:last-child { flex-shrink:0; font-size:12px; opacity:.65; }
+.topic-choice:hover,.topic-choice[aria-pressed=true] { background:rgba(0,0,0,.045); color:#171717; }
+.topics-main { min-width:0; }
+.topics-heading { margin:0 0 28px; }
+.topics-heading h1 { font-size:36px; font-weight:700; line-height:1.2; }
+.topics-heading p { margin-top:10px; font-size:14px; color:#737373; }
+.topics-panels { display:grid; gap:24px; }
+.topics-panel { border:1px solid rgba(115,115,115,.18); border-radius:16px; background:rgba(255,255,255,.7); padding:24px; }
+.topics-panel h2 { display:flex; justify-content:space-between; align-items:center; gap:16px; font-size:18px; font-weight:600; margin-bottom:18px; }
+.topics-panel h2 span { font-size:12px; font-weight:400; color:#737373; flex-shrink:0; }
+.topics-posts { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px 20px; }
+.topic-post { display:flex; gap:12px; padding:12px 8px; border-radius:8px; transition:background .2s; min-width:0; }
+.topic-post:hover { background:rgba(0,0,0,.035); }
+.topic-number { color:#a3a3a3; font-size:12px; padding-top:3px; flex-shrink:0; }
+.topic-post strong { display:block; font-weight:500; font-size:14px; line-height:1.6; overflow-wrap:anywhere; }
+.topic-post time { display:block; margin-top:6px; font-size:12px; color:#a3a3a3; }
+.topic-description { color:#737373; font-size:14px; margin-bottom:20px; }
+[hidden] { display:none!important; }
+:global(html.dark) .topics-panel { background:rgba(23,23,23,.65); border-color:rgba(255,255,255,.12); }
+:global(html.dark) .topic-choice:hover,:global(html.dark) .topic-choice[aria-pressed=true] { background:rgba(255,255,255,.06); color:#fafafa; }
+:global(html.dark) .topic-post:hover { background:rgba(255,255,255,.04); }
+@media(min-width:1280px) { .topics-page { padding-right:312px; } }
+@media(max-width:1279px) { :global(body:has(.topics-page) aside[aria-label="博客信息"]) { display:none!important; } }
+@media(max-width:767px) {
+.topics-page { padding:76px 16px 48px; }
+.topics-layout { grid-template-columns:minmax(0,1fr); gap:24px; }
+.topics-nav { position:relative; top:auto; left:auto; transform:none; width:100%; padding:0; }
+.topics-main { grid-column:1; }
+.topics-nav-scroll { max-height:240px; }
+.topics-heading h1 { font-size:28px; }
+.topics-posts { grid-template-columns:minmax(0,1fr); }
+.topics-panel { padding:18px; }
+}
+@media(prefers-reduced-motion:reduce) { .topic-choice,.topic-post { transition:none; } }
+</style>
