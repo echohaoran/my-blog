@@ -7,9 +7,9 @@ series: ""
 lang: zh-CN
 draft: false
 description: "OpenAI的textGrain为部分文本提供水印来源线索；检测效果会受文本长度、语言与编辑影响。"
-image: "https://images.echohaoran.top/my-blog/article-covers/2026-10-06/openai-textgrain-eu-text-provenance/cover-wide-b0802c8a21ccd87a.png"
-image_portrait: "https://images.echohaoran.top/my-blog/article-covers/2026-10-06/openai-textgrain-eu-text-provenance/cover-portrait-3abdf05f880202a2.png"
-image_square: "https://images.echohaoran.top/my-blog/article-covers/2026-10-06/openai-textgrain-eu-text-provenance/cover-square-a5ab47ed6beb895f.png"
+image: "https://images.echohaoran.top/my-blog/article-covers/2026-10-06/openai-textgrain-eu-text-provenance/wide-10d414ef8607bcb3.png"
+image_portrait: "https://images.echohaoran.top/my-blog/article-covers/2026-10-06/openai-textgrain-eu-text-provenance/portrait-d9892fc187902c3c.png"
+image_square: "https://images.echohaoran.top/my-blog/article-covers/2026-10-06/openai-textgrain-eu-text-provenance/square-7a794756b128d699.png"
 tags: ["OpenAI", "文本水印", "内容溯源"]
 source_url: https://openai.com/index/eu-text-provenance/
 ---

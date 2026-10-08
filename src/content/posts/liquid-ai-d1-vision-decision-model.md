@@ -7,9 +7,9 @@ series: ""
 lang: zh-CN
 draft: false
 description: "Liquid AI的d1决策模型增加图像输入，可返回结构化分类概率；公开结果来自有限的厂商测试。"
-image: "https://images.echohaoran.top/my-blog/article-covers/2026-10-06/liquid-ai-d1-vision-decision-model/cover-wide-fea96b3c862af43b.png"
-image_portrait: "https://images.echohaoran.top/my-blog/article-covers/2026-10-06/liquid-ai-d1-vision-decision-model/cover-portrait-835c1aee27abe026.png"
-image_square: "https://images.echohaoran.top/my-blog/article-covers/2026-10-06/liquid-ai-d1-vision-decision-model/cover-square-973412e1315ced25.png"
+image: "https://images.echohaoran.top/my-blog/article-covers/2026-10-06/liquid-ai-d1-vision-decision-model/wide-062ba72a61b8333c.png"
+image_portrait: "https://images.echohaoran.top/my-blog/article-covers/2026-10-06/liquid-ai-d1-vision-decision-model/portrait-73eda2d30fcdfcad.png"
+image_square: "https://images.echohaoran.top/my-blog/article-covers/2026-10-06/liquid-ai-d1-vision-decision-model/square-0315dcc422837b7c.png"
 tags: ["Liquid AI", "视觉识别", "企业AI"]
 source_url: https://www.liquid.ai/blog/d1-decision-model
 ---
