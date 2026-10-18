@@ -12,6 +12,8 @@ source_run_id: 20261018T122942948532+0800-a4a01afa4cbf
 
 <div class="pedia-article" style="font-size:16px;line-height:1.85;letter-spacing:0.5px">
 
+![DeepSeek更新让资料检索多了新选择](https://images.echohaoran.top/my-blog/article-covers/2026-10-18/2026-10-18-deepseek-flash-search/cover-blog.png)
+
 ## 官网和App已更新，复杂任务表现仍要自己验
 
 想让AI整理资料、搭一个活动页面，常见的麻烦是：回答看起来完整，交到手上的东西却还要反复修改。DeepSeek在10月17日发布V4.1-Flash-1017，重点改善任务完成速度、输出长度和从零搭建项目的能力。官方确认官网、App和API同步上线，普通用户可以先从现成入口了解变化。
