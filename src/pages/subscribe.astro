@@ -11,11 +11,13 @@ const metaDescription = `${siteConfig.title} - ${subscribeLabel}`;
 ---
 
 <Layout title={pageTitle} description={metaDescription}>
-	<div class="min-h-screen pt-24 pb-20 px-6">
-		<div class="max-w-3xl mx-auto">
-			<div class="mb-12">
-				<h1 class="text-4xl font-bold tracking-tight text-neutral-900 dark:text-white">{subscribeLabel}</h1>
-			</div>
+	<div class="site-page">
+		<div class="site-shell">
+			<header class="site-page-header">
+				<p class="site-eyebrow">STAY IN THE LOOP</p>
+				<h1 class="site-title">{subscribeLabel}</h1>
+				<p class="site-description">订阅更新，不错过新的教程、实践与思考。</p>
+			</header>
 			<SubscribePage client:load />
 		</div>
 	</div>

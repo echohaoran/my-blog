@@ -13,7 +13,7 @@ const { links, siteTitle, avatar } = Astro.props;
 <!-- Desktop Header (left) -->
 <header class="hidden md:block fixed top-6 left-6 lg:left-12 z-50">
 	<nav class="flex items-center gap-1 rounded-full border border-neutral-200/50 bg-white/60 p-1.5 backdrop-blur-md shadow-sm dark:border-white/10 dark:bg-neutral-900/60 transition-all hover:bg-white/80 dark:hover:bg-neutral-900/80 pl-2 pr-3">
-		<a class="flex items-center gap-2 rounded-full transition-colors" href="/">
+		<a class="flex items-center gap-2 rounded-full transition-colors" href="/?no-intro=1">
 			<div class="flex items-center gap-2">
 				<div class="relative h-7 w-7 flex-shrink-0 overflow-hidden rounded-full border border-neutral-200 dark:border-white/10 bg-neutral-100 dark:bg-neutral-800 flex items-center justify-center">
 					<img src={avatar} alt={siteTitle} class="object-cover w-full h-full" />
@@ -132,7 +132,7 @@ const { links, siteTitle, avatar } = Astro.props;
 	<header class="fixed top-0 left-0 right-0 z-50 md:hidden">
 		<div class="flex items-center justify-between px-4 py-3">
 			<!-- Left: Logo -->
-			<a class="flex items-center gap-2 rounded-full bg-white/60 backdrop-blur-md border border-neutral-200/50 px-3 py-1.5 shadow-sm dark:border-white/10 dark:bg-neutral-900/60" href="/">
+			<a class="flex items-center gap-2 rounded-full bg-white/60 backdrop-blur-md border border-neutral-200/50 px-3 py-1.5 shadow-sm dark:border-white/10 dark:bg-neutral-900/60" href="/?no-intro=1">
 				<div class="relative h-6 w-6 flex-shrink-0 overflow-hidden rounded-full border border-neutral-200 dark:border-white/10">
 					<img src={avatar} alt={siteTitle} class="object-cover w-full h-full" />
 				</div>

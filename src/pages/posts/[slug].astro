@@ -66,9 +66,9 @@ const readingTime = Math.max(1, Math.ceil(wordCount / 300));
 	tags={entry.data.tags}
 	wordCount={wordCount}
 >
-	<article class="min-h-screen px-6 pb-20 pt-24">
-		<div class="mx-auto grid max-w-7xl gap-6 lg:grid-cols-[15%_60%_15%] lg:justify-between">
-			<aside id="post-left-rail" class="glass-scrollbar fixed left-[8.5%] top-1/2 z-30 hidden max-h-[calc(100vh-8rem)] w-[15%] max-w-[15rem] -translate-x-1/2 -translate-y-1/2 overflow-y-auto pr-2 lg:block" data-scrollbar-region>
+	<article class="site-page">
+		<div class="reading-grid">
+			<aside id="post-left-rail" class="reading-rail glass-scrollbar" data-scrollbar-region>
 				<div class="mb-6">
 					<p class="text-xs uppercase tracking-[0.2em] text-neutral-400 dark:text-neutral-500">{leftRailLabel}</p>
 					<p class="mt-2 text-sm text-neutral-500 dark:text-neutral-400">{leftRailPosts.length} posts</p>
@@ -83,10 +83,9 @@ const readingTime = Math.max(1, Math.ceil(wordCount / 300));
 					))}
 				</nav>
 			</aside>
-			<div class="hidden lg:block" aria-hidden="true"></div>
-			<div class="relative min-w-0">
+			<div class="relative reading-main article-main min-w-0">
 			<!-- Post Header -->
-			<header class="mb-12">
+			<header class="site-prose-header">
 				<div class="flex items-center gap-3 text-sm text-neutral-500 dark:text-neutral-400 mb-4">
 					<time datetime={entry.data.published.toISOString().split('T')[0]}>
 						{entry.data.published.toLocaleDateString('zh-CN', { year: 'numeric', month: 'long', day: 'numeric' })}
@@ -104,7 +103,7 @@ const readingTime = Math.max(1, Math.ceil(wordCount / 300));
 				</div>
 
 				<div class="flex items-start justify-between gap-3">
-					<h1 class="text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight text-neutral-900 dark:text-white leading-tight">
+					<h1 class="site-title">
 						{entry.data.title}
 					</h1>
 					<button class="title-copy-btn flex-shrink-0 mt-2 p-1.5 rounded-lg text-neutral-400 hover:text-neutral-600 dark:hover:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-800 transition-colors cursor-pointer" aria-label="复制标题">
@@ -126,7 +125,7 @@ const readingTime = Math.max(1, Math.ceil(wordCount / 300));
 						{entry.data.tags.map((tag) => (
 							<a
 								href={`/tags/${tag}/`}
-								class="inline-flex items-center rounded-full border border-neutral-200 bg-white/50 px-3 py-1 text-xs font-medium text-neutral-600 transition-colors hover:bg-neutral-100 hover:text-neutral-900 dark:border-white/10 dark:bg-white/5 dark:text-neutral-400 dark:hover:bg-white/10 dark:hover:text-white"
+								class="site-chip"
 							>
 								{tag}
 							</a>

@@ -1,26 +1,42 @@
 ---
-import { copyrightConfig, siteConfig } from "../../config";
+import { copyrightConfig, profileConfig, siteConfig } from "../../config";
 ---
 
-<footer class="py-12 px-6 border-t border-neutral-200 dark:border-neutral-800 mt-16">
-	<div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
-		<div class="flex flex-col items-center md:items-start gap-2 text-center md:text-left">
-			<span class="text-lg font-semibold text-neutral-900 dark:text-white">{siteConfig.title}</span>
-			<p class="text-sm text-neutral-500 dark:text-neutral-400">{siteConfig.subtitle}</p>
-			<span class="text-xs text-neutral-400 dark:text-neutral-600 mt-2">
-				&copy; {copyrightConfig.startYear}-{copyrightConfig.endYear} {copyrightConfig.siteName}. Built with Astro.
-			</span>
+<footer class="site-footer">
+	<div class="footer-shell">
+		<div class="footer-brand">
+			<a href="/" class="footer-identity"><img src={profileConfig.avatar} alt="" /><span>{siteConfig.title}</span></a>
+			<p>{siteConfig.subtitle}</p>
 		</div>
-		<div class="flex items-center gap-6">
-			<a target="_blank" rel="noopener noreferrer" class="text-neutral-500 hover:text-neutral-900 dark:text-neutral-400 dark:hover:text-white transition-colors" href="https://github.com/echohaoran">
-				<span class="text-sm font-medium">GitHub</span>
-			</a>
-			<a class="text-neutral-500 hover:text-neutral-900 dark:text-neutral-400 dark:hover:text-white transition-colors" href="mailto:echohaoran@gmail.com">
-				<span class="text-sm font-medium">Email</span>
-			</a>
-			<a target="_blank" rel="noopener noreferrer" class="text-neutral-500 hover:text-neutral-900 dark:text-neutral-400 dark:hover:text-white transition-colors" href="https://t.me/Echohaoran1130">
-				<span class="text-sm font-medium">Telegram</span>
-			</a>
-		</div>
+		<nav class="footer-links" aria-label="页脚链接">
+			<a href="/blog/">文章</a>
+			<a href="/seri/">专题</a>
+			<a href="/archive/">归档</a>
+			<a href="https://github.com/echohaoran" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+			<a href="mailto:echohaoran@gmail.com">Email</a>
+		</nav>
+	</div>
+	<div class="footer-shell footer-bottom">
+		<span>&copy; {copyrightConfig.startYear}–{copyrightConfig.endYear} {profileConfig.name}</span>
+		<span>保持好奇，持续构建。<i></i></span>
 	</div>
 </footer>
+
+<style>
+	.site-footer { margin-top: 72px; padding: 42px 0 26px; border-top: 1px solid var(--border-color); background: var(--page-bg); }
+	.footer-shell { display: flex; align-items: center; justify-content: space-between; gap: 28px; width: min(1080px, calc(100% - 48px)); margin-inline: auto; }
+	.footer-identity { display: inline-flex; align-items: center; gap: 10px; color: var(--text-primary); font-size: 16px; font-weight: 650; text-decoration: none; }
+	.footer-identity img { width: 30px; height: 30px; object-fit: contain; }
+	.footer-brand p { margin: 10px 0 0; color: var(--text-muted); font-size: 11px; }
+	.footer-links { display: flex; flex-wrap: wrap; gap: 22px; }
+	.footer-links a { color: var(--text-secondary); font-size: 12px; text-decoration: none; transition: color .2s; }
+	.footer-links a:hover { color: var(--accent); }
+	.footer-bottom { margin-top: 34px; padding-top: 20px; border-top: 1px solid var(--border-subtle); color: var(--text-muted); font: 400 10px var(--font-mono); }
+	.footer-bottom i { display: inline-block; width: 5px; height: 5px; margin-left: 8px; border-radius: 50%; background: var(--accent); }
+	@media (max-width: 700px) {
+		.footer-shell { width: calc(100% - 32px); }
+		.footer-shell:first-child { align-items: flex-start; flex-direction: column; }
+		.footer-links { gap: 16px; }
+		.footer-bottom { align-items: flex-start; flex-direction: column; gap: 8px; }
+	}
+</style>

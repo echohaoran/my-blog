@@ -58,7 +58,15 @@ export const tags: TaxonomyItem[] = [
     "count": 5
   },
   {
+    "name": "企业AI",
+    "count": 5
+  },
+  {
     "name": "技术学习路径",
+    "count": 5
+  },
+  {
+    "name": "智能体",
     "count": 5
   },
   {
@@ -67,18 +75,26 @@ export const tags: TaxonomyItem[] = [
   },
   {
     "name": "Anthropic",
-    "count": 2
+    "count": 3
   },
   {
     "name": "DeepSeek",
+    "count": 3
+  },
+  {
+    "name": "OpenAI",
+    "count": 3
+  },
+  {
+    "name": "权限治理",
+    "count": 3
+  },
+  {
+    "name": "Agent",
     "count": 2
   },
   {
     "name": "Meta",
-    "count": 2
-  },
-  {
-    "name": "OpenAI",
     "count": 2
   },
   {
@@ -90,7 +106,15 @@ export const tags: TaxonomyItem[] = [
     "count": 2
   },
   {
+    "name": "企业应用",
+    "count": 2
+  },
+  {
     "name": "开源",
+    "count": 2
+  },
+  {
+    "name": "数据库",
     "count": 2
   },
   {
@@ -102,7 +126,23 @@ export const tags: TaxonomyItem[] = [
     "count": 1
   },
   {
+    "name": "AI Coding",
+    "count": 1
+  },
+  {
+    "name": "AI办公",
+    "count": 1
+  },
+  {
     "name": "AI定价",
+    "count": 1
+  },
+  {
+    "name": "AI成本",
+    "count": 1
+  },
+  {
+    "name": "AI搜索",
     "count": 1
   },
   {
@@ -119,6 +159,14 @@ export const tags: TaxonomyItem[] = [
   },
   {
     "name": "AI骗局",
+    "count": 1
+  },
+  {
+    "name": "Android",
+    "count": 1
+  },
+  {
+    "name": "Apple Intelligence",
     "count": 1
   },
   {
@@ -142,11 +190,19 @@ export const tags: TaxonomyItem[] = [
     "count": 1
   },
   {
+    "name": "Fireworks",
+    "count": 1
+  },
+  {
     "name": "GLM",
     "count": 1
   },
   {
     "name": "Google",
+    "count": 1
+  },
+  {
+    "name": "Google ADK",
     "count": 1
   },
   {
@@ -166,11 +222,31 @@ export const tags: TaxonomyItem[] = [
     "count": 1
   },
   {
+    "name": "Kotlin",
+    "count": 1
+  },
+  {
+    "name": "Liquid AI",
+    "count": 1
+  },
+  {
     "name": "Monolith",
     "count": 1
   },
   {
+    "name": "PHP",
+    "count": 1
+  },
+  {
     "name": "Ray-Ban",
+    "count": 1
+  },
+  {
+    "name": "Siri AI",
+    "count": 1
+  },
+  {
+    "name": "SRE",
     "count": 1
   },
   {
@@ -182,11 +258,31 @@ export const tags: TaxonomyItem[] = [
     "count": 1
   },
   {
+    "name": "企业软件",
+    "count": 1
+  },
+  {
     "name": "估值",
     "count": 1
   },
   {
+    "name": "公益基金",
+    "count": 1
+  },
+  {
     "name": "内存芯片",
+    "count": 1
+  },
+  {
+    "name": "内容溯源",
+    "count": 1
+  },
+  {
+    "name": "办公助手",
+    "count": 1
+  },
+  {
+    "name": "可靠性",
     "count": 1
   },
   {
@@ -198,7 +294,15 @@ export const tags: TaxonomyItem[] = [
     "count": 1
   },
   {
+    "name": "大模型",
+    "count": 1
+  },
+  {
     "name": "字节跳动",
+    "count": 1
+  },
+  {
+    "name": "安全漏洞",
     "count": 1
   },
   {
@@ -206,7 +310,15 @@ export const tags: TaxonomyItem[] = [
     "count": 1
   },
   {
+    "name": "审计",
+    "count": 1
+  },
+  {
     "name": "工作区配置",
+    "count": 1
+  },
+  {
+    "name": "工作流",
     "count": 1
   },
   {
@@ -214,7 +326,23 @@ export const tags: TaxonomyItem[] = [
     "count": 1
   },
   {
+    "name": "开源模型",
+    "count": 1
+  },
+  {
     "name": "快速入门",
+    "count": 1
+  },
+  {
+    "name": "推理模型",
+    "count": 1
+  },
+  {
+    "name": "数据治理",
+    "count": 1
+  },
+  {
+    "name": "文本水印",
     "count": 1
   },
   {
@@ -226,7 +354,15 @@ export const tags: TaxonomyItem[] = [
     "count": 1
   },
   {
+    "name": "权限管理",
+    "count": 1
+  },
+  {
     "name": "构建应用",
+    "count": 1
+  },
+  {
+    "name": "流程自动化",
     "count": 1
   },
   {
@@ -246,11 +382,35 @@ export const tags: TaxonomyItem[] = [
     "count": 1
   },
   {
+    "name": "研发效能",
+    "count": 1
+  },
+  {
+    "name": "视觉识别",
+    "count": 1
+  },
+  {
+    "name": "端侧AI",
+    "count": 1
+  },
+  {
     "name": "算力",
     "count": 1
   },
   {
     "name": "节点详解",
+    "count": 1
+  },
+  {
+    "name": "苹果",
+    "count": 1
+  },
+  {
+    "name": "计算机操作",
+    "count": 1
+  },
+  {
+    "name": "语音合成",
     "count": 1
   },
   {
@@ -262,11 +422,27 @@ export const tags: TaxonomyItem[] = [
     "count": 1
   },
   {
+    "name": "质量工程",
+    "count": 1
+  },
+  {
+    "name": "运维",
+    "count": 1
+  },
+  {
+    "name": "远程代码执行",
+    "count": 1
+  },
+  {
     "name": "银河计划",
     "count": 1
   },
   {
     "name": "隐私",
+    "count": 1
+  },
+  {
+    "name": "鸿蒙",
     "count": 1
   }
 ];
@@ -277,11 +453,19 @@ export const categories: TaxonomyItem[] = [
     "count": 89
   },
   {
+    "name": "AI应用",
+    "count": 14
+  },
+  {
+    "name": "资讯",
+    "count": 13
+  },
+  {
     "name": "OpenClaw",
     "count": 12
   },
   {
-    "name": "资讯",
+    "name": "企业AI",
     "count": 12
   },
   {
@@ -297,6 +481,10 @@ export const categories: TaxonomyItem[] = [
     "count": 9
   },
   {
+    "name": "人工智能",
+    "count": 9
+  },
+  {
     "name": "系统管理",
     "count": 9
   },
@@ -309,12 +497,20 @@ export const categories: TaxonomyItem[] = [
     "count": 6
   },
   {
+    "name": "AI办公",
+    "count": 5
+  },
+  {
     "name": "Ollama本地模型",
     "count": 5
   },
   {
     "name": "Windows技巧",
     "count": 4
+  },
+  {
+    "name": "企业AI日报",
+    "count": 3
   },
   {
     "name": "办公协作",
@@ -335,6 +531,14 @@ export const categories: TaxonomyItem[] = [
   {
     "name": "网络与安全",
     "count": 3
+  },
+  {
+    "name": "AI与企业",
+    "count": 2
+  },
+  {
+    "name": "AI应用观察",
+    "count": 2
   },
   {
     "name": "Shell学习",
@@ -365,11 +569,23 @@ export const categories: TaxonomyItem[] = [
     "count": 2
   },
   {
+    "name": "AI产品",
+    "count": 1
+  },
+  {
+    "name": "AI工具",
+    "count": 1
+  },
+  {
     "name": "AI开发工具",
     "count": 1
   },
   {
     "name": "AI日报",
+    "count": 1
+  },
+  {
+    "name": "AI资讯",
     "count": 1
   },
   {

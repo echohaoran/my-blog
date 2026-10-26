@@ -1,0 +1,105 @@
+<canvas class="particle-field" aria-hidden="true"></canvas>
+
+<style>
+	.particle-field {
+		position: fixed;
+		inset: 0;
+		z-index: 45;
+		width: 100vw;
+		height: 100vh;
+		pointer-events: none;
+		opacity: 0;
+		transition: opacity .6s ease;
+	}
+	body:has(.home-page) .particle-field { opacity: 1; }
+	@media (prefers-reduced-motion: reduce) {
+		.particle-field { display: none; }
+	}
+</style>
+
+<script>
+	let cleanupParticles: (() => void) | undefined;
+
+	function initParticleField() {
+		cleanupParticles?.();
+		if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+		const canvas = document.querySelector<HTMLCanvasElement>('.particle-field');
+		const ctx = canvas?.getContext('2d');
+		if (!canvas || !ctx) return;
+
+		const colors = ['#7cc7ff', '#a78bfa', '#ffffff', '#60a5fa', '#c4b5fd'];
+		const particles: Array<{ x: number; y: number; vx: number; vy: number; life: number; decay: number; size: number; color: string }> = [];
+		let raf = 0;
+
+		const resize = () => {
+			const dpr = Math.min(window.devicePixelRatio || 1, 2);
+			canvas.width = Math.max(1, Math.round(canvas.clientWidth * dpr));
+			canvas.height = Math.max(1, Math.round(canvas.clientHeight * dpr));
+		};
+
+		const spawn = (x: number, y: number, ambient = false) => {
+			if (particles.length > 220) return;
+			const rect = canvas.getBoundingClientRect();
+			const px = x - rect.left;
+			const py = ambient
+				? rect.height - Math.random() * 12
+				: Math.min(Math.max(y - rect.top, 0), rect.height);
+			if (px < -20 || px > rect.width + 20) return;
+			particles.push({
+				x: px,
+				y: py,
+				vx: (Math.random() - .5) * .75,
+				vy: ambient ? -(.45 + Math.random() * .95) : -(.7 + Math.random() * 1.5),
+				life: 1,
+				decay: ambient ? .005 + Math.random() * .007 : .008 + Math.random() * .013,
+				size: ambient ? 1 + Math.random() * 1.9 : 1.1 + Math.random() * 2.4,
+				color: colors[Math.floor(Math.random() * colors.length)],
+			});
+		};
+
+		const onMove = (event: PointerEvent) => {
+			for (let i = 0; i < 3; i++) spawn(event.clientX, event.clientY);
+		};
+
+		const tick = () => {
+			const dpr = canvas.width / Math.max(canvas.clientWidth, 1);
+			ctx.clearRect(0, 0, canvas.width, canvas.height);
+			ctx.globalCompositeOperation = 'lighter';
+			if (particles.length < 70 && Math.random() < .22) spawn(Math.random() * canvas.clientWidth, 0, true);
+			for (let i = particles.length - 1; i >= 0; i--) {
+				const p = particles[i];
+				p.x += p.vx;
+				p.y += p.vy;
+				p.vy -= .004;
+				p.vx += (Math.random() - .5) * .018;
+				p.life -= p.decay;
+				if (p.life <= 0 || p.y < -20) { particles.splice(i, 1); continue; }
+				ctx.globalAlpha = Math.max(0, Math.min(1, p.life)) * .85;
+				ctx.shadowBlur = 12 * dpr;
+				ctx.shadowColor = p.color;
+				ctx.fillStyle = p.color;
+				ctx.beginPath();
+				ctx.arc(p.x * dpr, p.y * dpr, p.size * dpr, 0, Math.PI * 2);
+				ctx.fill();
+			}
+			ctx.globalAlpha = 1;
+			ctx.shadowBlur = 0;
+			raf = requestAnimationFrame(tick);
+		};
+
+		resize();
+		window.addEventListener('resize', resize, { passive: true });
+		document.addEventListener('pointermove', onMove, { passive: true });
+		raf = requestAnimationFrame(tick);
+		cleanupParticles = () => {
+			cancelAnimationFrame(raf);
+			window.removeEventListener('resize', resize);
+			document.removeEventListener('pointermove', onMove);
+			particles.length = 0;
+		};
+	}
+
+	initParticleField();
+	document.addEventListener('astro:page-load', initParticleField);
+	document.addEventListener('astro:before-swap', () => cleanupParticles?.());
+</script>

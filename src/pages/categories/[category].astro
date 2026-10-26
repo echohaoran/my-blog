@@ -1,29 +1,46 @@
 ---
 import { categories } from "../../data/taxonomies";
 import Layout from "../../layouts/Layout.astro";
+import { getSortedPosts } from "../../utils/content-utils";
 
 export async function getStaticPaths() {
-	return categories.map((cat) => ({
-		params: { category: cat.name },
-		props: { name: cat.name, count: cat.count },
-	}));
+	return categories.map((cat) => ({ params: { category: cat.name }, props: { name: cat.name, count: cat.count } }));
 }
-
 const { name, count } = Astro.props;
+const posts = (await getSortedPosts()).filter((post) => post.data.category === name);
+const formatDate = (date: Date) => date.toLocaleDateString("zh-CN", { year: "numeric", month: "2-digit", day: "2-digit" });
 ---
 
-<Layout title={name}>
-	<div class="min-h-screen pt-24 pb-20 px-6">
-		<div class="max-w-4xl mx-auto">
-			<div class="mb-12">
-				<h1 class="text-4xl font-bold tracking-tight text-neutral-900 dark:text-white">{name}</h1>
-				<p class="mt-2 text-neutral-500 dark:text-neutral-400">{count} posts</p>
-			</div>
-			<div class="rounded-xl border border-neutral-200 bg-white p-8 dark:border-white/10 dark:bg-neutral-900/50">
-				<p class="text-neutral-500 dark:text-neutral-400">
-					Browse all posts on the <a href="/" class="underline underline-offset-2 hover:text-neutral-900 dark:hover:text-white transition-colors">home page</a>.
-				</p>
-			</div>
+<Layout title={`${name} - 文章分类`} description={`浏览 ${name} 分类下的 ${count} 篇文章`}>
+	<div class="site-page">
+		<div class="site-shell">
+			<header class="site-page-header taxonomy-header">
+				<div>
+					<p class="site-eyebrow">TOPIC / CATEGORY</p>
+					<h1 class="site-title">{name}</h1>
+					<p class="site-description">这个主题下共有 {count} 篇文章，按发布时间从近到远排列。</p>
+				</div>
+				<a href="/blog/" class="site-button">全部文章 ↗</a>
+			</header>
+			{posts.length > 0 ? (
+				<div class="site-post-list">
+					{posts.map((post) => (
+						<article>
+							<a href={`/posts/${post.slug}/`} class="site-post-row">
+								<time datetime={post.data.published.toISOString()}>{formatDate(post.data.published)}</time>
+								<div><h2>{post.data.title}</h2>{post.data.description && <p>{post.data.description}</p>}</div>
+								<span class="row-arrow">↗</span>
+							</a>
+						</article>
+					))}
+				</div>
+			) : <div class="site-empty">这个分类暂时还没有公开文章。</div>}
 		</div>
 	</div>
 </Layout>
+
+<style>
+	.taxonomy-header { display: flex; align-items: end; justify-content: space-between; gap: 24px; }
+	.taxonomy-header .site-button { flex-shrink: 0; text-decoration: none; }
+	@media (max-width: 640px) { .taxonomy-header { align-items: start; flex-direction: column; } }
+</style>

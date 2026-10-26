@@ -15,16 +15,16 @@ const pageTitle = `关于 - ${siteConfig.title}`;
 ---
 
 <Layout title={pageTitle} description={`${profileConfig.name} - ${profileConfig.bio}`}>
-	<div class="min-h-screen pt-24 pb-20 px-6">
-		<div class="max-w-2xl mx-auto">
+	<div class="site-page about-page">
+		<div class="site-shell-reading about-shell">
 
 			<!-- 个人介绍 -->
-			<section class="mb-20">
-				<div class="mb-8">
-					<img src={profileConfig.avatar} alt={profileConfig.name} class="w-20 h-20 rounded-full border border-neutral-200 dark:border-white/10 object-cover" />
+			<section class="about-intro">
+				<p class="site-eyebrow">ABOUT THE AUTHOR</p>
+				<div class="about-author">
+					<div class="about-avatar"><img src={profileConfig.avatar} alt={profileConfig.name} /></div>
+					<div><h1>{profileConfig.name}</h1><p>“{profileConfig.bio}”</p></div>
 				</div>
-				<h1 class="text-3xl font-bold tracking-tight text-neutral-900 dark:text-white mb-2">{profileConfig.name}</h1>
-				<p class="text-lg text-neutral-500 dark:text-neutral-400 italic mb-10">"{profileConfig.bio}"</p>
 
 <div class="prose prose-neutral dark:prose-invert max-w-none text-base leading-relaxed space-y-6">
 					<p>
@@ -153,7 +153,7 @@ const pageTitle = `关于 - ${siteConfig.title}`;
 
 				<div class="mt-8">
 					<a href="/blog/" class="text-sm font-medium text-neutral-600 hover:text-neutral-900 dark:text-neutral-400 dark:hover:text-white transition-colors underline underline-offset-2">
-						浏览全部 426 篇文章 →
+						浏览全部 {totalPosts} 篇文章 →
 					</a>
 				</div>
 			</section>
@@ -193,3 +193,28 @@ const pageTitle = `关于 - ${siteConfig.title}`;
 		</div>
 	</div>
 </Layout>
+
+<style>
+	.about-shell { width: min(var(--reading-width), calc(100% - (var(--site-gutter) * 2))); }
+	.about-intro { margin-bottom: 72px; }
+	.about-author { display: flex; align-items: center; gap: 28px; margin: 28px 0 44px; padding-bottom: 36px; border-bottom: 1px solid var(--border-color); }
+	.about-avatar { display: grid; place-items: center; flex-shrink: 0; width: 112px; height: 112px; border: 1px dashed var(--accent); border-radius: 50%; background: var(--accent-soft); }
+	.about-avatar img { width: 92px; height: 92px; object-fit: contain; }
+	.about-author h1 { margin: 0; color: var(--text-primary); font-size: clamp(30px,4vw,44px); line-height: 1.2; letter-spacing: -.045em; }
+	.about-author p { margin: 12px 0 0; color: var(--text-secondary); font-size: 14px; }
+	.about-page section > h2 { padding-bottom: 12px; border-bottom: 1px solid var(--border-color); color: var(--text-primary) !important; font-size: 25px !important; letter-spacing: -.035em; }
+	.about-page section > h2 + p { color: var(--text-muted) !important; font-family: var(--font-mono); font-size: 11px !important; }
+	.about-page section h3 { letter-spacing: -.015em; }
+	.about-page hr { border-color: var(--border-color) !important; }
+	.about-page a { transition: color .2s, border-color .2s; }
+	.about-page a:hover { color: var(--accent) !important; }
+	.about-page .prose strong { color: var(--accent); }
+	.about-page .prose a { color: var(--accent); text-decoration-color: color-mix(in srgb, var(--accent) 35%, transparent); }
+	.about-page section > div.mt-10.p-6 { border-color: var(--border-color) !important; border-radius: 8px; background: var(--accent-soft); }
+	.about-page section > div.mt-10.p-6 p:last-child { color: var(--accent) !important; font-family: var(--font-mono); }
+	@media (max-width: 560px) {
+		.about-author { align-items: flex-start; gap: 18px; }
+		.about-avatar { width: 76px; height: 76px; }
+		.about-avatar img { width: 64px; height: 64px; }
+	}
+</style>

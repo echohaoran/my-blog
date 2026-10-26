@@ -49,9 +49,9 @@ const pageTitle = `${title} - ${subtitle || i18n(I18nKey.series)}`;
 ---
 
 <Layout title={pageTitle} description={description}>
-	<div class="min-h-screen px-6 pb-20 pt-24">
-		<div class="mx-auto grid max-w-7xl gap-6 lg:grid-cols-[15%_60%_15%] lg:justify-between">
-			<aside id="series-left-rail" class="glass-scrollbar fixed left-[8.5%] top-1/2 z-30 hidden max-h-[calc(100vh-8rem)] w-[15%] max-w-[15rem] -translate-x-1/2 -translate-y-1/2 overflow-y-auto pr-2 lg:block" data-scrollbar-region>
+	<div class="site-page">
+		<div class="reading-grid">
+			<aside id="series-left-rail" class="reading-rail glass-scrollbar" data-scrollbar-region>
 				<div class="mb-6">
 					<p class="text-xs uppercase tracking-[0.2em] text-neutral-400 dark:text-neutral-500">文章列表</p>
 					<p class="mt-2 text-sm text-neutral-500 dark:text-neutral-400">{filteredPosts.length} posts</p>
@@ -65,12 +65,10 @@ const pageTitle = `${title} - ${subtitle || i18n(I18nKey.series)}`;
 					))}
 				</nav>
 			</aside>
-			<div class="hidden lg:block" aria-hidden="true"></div>
-
-			<main class="min-w-0">
-				<div class="mb-14 border-b border-neutral-200 pb-10 dark:border-white/10">
+			<main class="reading-main article-main min-w-0">
+				<div class="site-prose-header">
 					<div class="mb-2 flex items-center gap-3 text-sm text-neutral-400 dark:text-neutral-500"><span class="font-mono uppercase tracking-wider">{seri.id}</span><span class="text-neutral-300 dark:text-neutral-600">/</span><span>{i18n(I18nKey.series)}</span></div>
-					<h1 class="text-4xl font-bold tracking-tight text-neutral-900 dark:text-white">{title}</h1>
+					<h1 class="site-title">{title}</h1>
 					{subtitle && <p class="mt-2 text-lg text-neutral-500 dark:text-neutral-400">{subtitle}</p>}
 					{description && <p class="mt-4 text-neutral-600 dark:text-neutral-400">{description}</p>}
 					<p class="mt-4 text-sm text-neutral-400 dark:text-neutral-500">{filteredPosts.length} posts</p>

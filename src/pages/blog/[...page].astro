@@ -3,7 +3,6 @@ import type { CollectionEntry } from "astro:content";
 import type { GetStaticPaths, Page } from "astro";
 import { siteConfig } from "../../config";
 import { PAGE_SIZE } from "../../constants/constants";
-
 import Layout from "../../layouts/Layout.astro";
 import { getSortedPosts } from "../../utils/content-utils";
 
@@ -12,229 +11,138 @@ export const getStaticPaths = (async ({ paginate }) => {
 	return paginate(allBlogPosts, { pageSize: PAGE_SIZE });
 }) satisfies GetStaticPaths;
 
-interface Props {
-	page: Page<CollectionEntry<"posts">>;
-}
-
+interface Props { page: Page<CollectionEntry<"posts">>; }
 const { page } = Astro.props;
-
 const allSortedPosts = await getSortedPosts();
 const fullPostsData = allSortedPosts.map((entry) => ({
 	title: entry.data.title,
 	slug: entry.slug,
 	date: entry.data.published.toISOString().split("T")[0],
-	dateDisplay: entry.data.published.toLocaleDateString("zh-CN", {
-		year: "numeric",
-		month: "2-digit",
-		day: "2-digit",
-	}),
+	dateDisplay: entry.data.published.toLocaleDateString("zh-CN", { year: "numeric", month: "2-digit", day: "2-digit" }),
 	category: entry.data.category || "",
 	series: entry.data.series || "",
 	tags: entry.data.tags || [],
 	description: entry.data.description || "",
 }));
-
 const allCats = ["AI基础", "AI应用", "Linux和命令行", "系统运维与自动化", "Python", "前端开发", "网络安全", "容器、自部署", "桌面和操作系统", "效率工具", "资讯", "其他"];
 const totalPages = Math.ceil(page.total / PAGE_SIZE);
 ---
 
-<Layout description={siteConfig.subtitle}>
-	<div class="min-h-screen pt-24 pb-20 px-6">
-		<div class="max-w-7xl mx-auto">
-			<div class="mb-10">
-				<h1 class="text-4xl font-bold tracking-tight text-neutral-900 dark:text-white">博客</h1>
-				<p class="mt-2 text-neutral-500 dark:text-neutral-400">共 <span id="post-count">{page.total}</span> 篇文章</p>
-			</div>
-
-			<div class="mb-8 space-y-4">
-				<div class="relative">
-					<svg class="absolute left-3.5 top-1/2 -translate-y-1/2 w-4 h-4 text-neutral-400 dark:text-neutral-500" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
-					<input id="search-input" type="text" placeholder="搜索文章标题、描述或标签..." class="w-full rounded-full border border-neutral-200 bg-white/70 py-2.5 pl-10 pr-4 text-sm text-neutral-900 placeholder-neutral-400 backdrop-blur-sm dark:border-white/10 dark:bg-neutral-900/50 dark:text-white dark:placeholder-neutral-500"/>
+<Layout title={`博客 - ${siteConfig.title}`} description={siteConfig.subtitle}>
+	<div class="site-page">
+		<div class="site-shell-wide">
+			<header class="site-page-header blog-header">
+				<div>
+					<p class="site-eyebrow">THE COMPLETE ARCHIVE</p>
+					<h1 class="site-title">所有文章</h1>
+					<p class="site-description">教程、实践与灵感，都按时间整理在这里。当前共 <span id="post-count">{page.total}</span> 篇。</p>
 				</div>
-				<div class="flex flex-wrap gap-2" id="cat-filters">
-					<button data-cat="" class="cat-chip inline-flex items-center rounded-full border px-3 py-1 text-xs font-medium border-neutral-900 bg-neutral-900 text-white dark:border-white dark:bg-white dark:text-neutral-950">全部</button>
-					{allCats.map(cat => (
-						<button data-cat={cat} class="cat-chip inline-flex items-center rounded-full border px-3 py-1 text-xs font-medium border-neutral-200 bg-white/50 text-neutral-600 hover:bg-neutral-100 hover:text-neutral-900 dark:border-white/10 dark:bg-white/5 dark:text-neutral-400 dark:hover:bg-white/10 dark:hover:text-white">{cat}</button>
-					))}
+				<span class="header-index">INDEX / {String(page.currentPage).padStart(2, "0")}</span>
+			</header>
+
+			<div class="blog-tools">
+				<div class="search-wrap">
+					<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+					<input id="search-input" type="search" placeholder="搜索标题、描述、分类或标签…" class="site-input" />
+				</div>
+				<div class="blog-filters" id="cat-filters" aria-label="按分类筛选">
+					<button data-cat="" class="site-chip cat-chip is-active" aria-pressed="true">全部</button>
+					{allCats.map((cat) => <button data-cat={cat} class="site-chip cat-chip" aria-pressed="false">{cat}</button>)}
 				</div>
 			</div>
 
-			<div class="flex flex-col gap-4" id="post-grid"></div>
+			<div id="post-grid" class="post-grid" aria-live="polite"></div>
+			<div id="empty-state" class="site-empty" hidden>
+				<p>没有找到匹配的文章</p>
+				<button id="reset-filters" class="site-button">重置筛选</button>
+			</div>
 
-			<!-- Pagination -->
-			<div id="pagination" class="mt-12 grid grid-cols-[1fr_auto_1fr] items-center gap-4">
-				<div>{page.url.prev && <a href={page.url.prev} data-scroll="keep" class="inline-flex items-center justify-center rounded-full border border-neutral-200 px-5 py-2 text-sm font-medium text-neutral-700 transition-colors hover:border-neutral-300 hover:bg-neutral-50 dark:border-white/20 dark:text-neutral-300 dark:hover:border-white/40 dark:hover:bg-white/5">← 上一页</a>}</div>
-				<div class="flex items-center gap-3 text-sm text-neutral-500 dark:text-neutral-400">
-					<span>第 {String(page.currentPage).padStart(2, "0")} / {String(totalPages).padStart(2, "0")} 页</span>
-					<form id="page-jump" class="flex items-center gap-2"><label for="page-number" class="sr-only">跳转页码</label><input id="page-number" type="number" min="1" max={totalPages} placeholder="页码" class="w-20 rounded-lg border border-neutral-200 bg-white px-2 py-1.5 text-center text-sm dark:border-white/10 dark:bg-neutral-900/60" /><button type="submit" class="rounded-lg border border-neutral-200 px-3 py-1.5 text-sm dark:border-white/10">跳转</button></form>
+			<nav id="pagination" class="blog-pagination" aria-label="分页">
+				<div>{page.url.prev && <a href={page.url.prev} data-scroll="keep" class="site-button">← 上一页</a>}</div>
+				<div class="page-status">
+					<span>{String(page.currentPage).padStart(2, "0")} / {String(totalPages).padStart(2, "0")}</span>
+					<form id="page-jump"><label for="page-number" class="sr-only">跳转页码</label><input id="page-number" type="number" min="1" max={totalPages} placeholder="页码" class="site-input" /><button type="submit" class="site-button">跳转</button></form>
 				</div>
-				<div class="flex justify-end">{page.url.next && <a href={page.url.next} data-scroll="keep" class="inline-flex items-center justify-center rounded-full border border-neutral-200 px-5 py-2 text-sm font-medium text-neutral-700 transition-colors hover:border-neutral-300 hover:bg-neutral-50 dark:border-white/20 dark:text-neutral-300 dark:hover:border-white/40 dark:hover:bg-white/5">下一页 →</a>}</div>
-			</div>
-
-			<div id="empty-state" class="hidden text-center py-20">
-				<p class="text-neutral-400 dark:text-neutral-500 text-lg">没有找到匹配的文章</p>
-				<button onclick="resetFilters()" class="mt-4 inline-flex items-center justify-center rounded-full border border-neutral-200 px-5 py-2 text-sm font-medium text-neutral-600 hover:bg-neutral-50 dark:border-white/10 dark:text-neutral-400 dark:hover:bg-white/5">重置筛选</button>
-			</div>
+				<div class="next-page">{page.url.next && <a href={page.url.next} data-scroll="keep" class="site-button">下一页 →</a>}</div>
+			</nav>
 		</div>
 	</div>
 
-<div id="posts-data" style="display:none">{JSON.stringify(fullPostsData)}</div>
-
-<script is:inline>
+	<div id="posts-data" style="display:none">{JSON.stringify(fullPostsData)}</div>
+	<script is:inline define:vars={{ totalPages }}>
 		(function() {
-			// Restore scroll position across pagination
 			var savedScroll = parseInt(sessionStorage.getItem('blog-scroll') || '0', 10);
 			if (savedScroll > 0) {
 				setTimeout(function() { window.scrollTo(0, savedScroll); }, 50);
 				sessionStorage.removeItem('blog-scroll');
 			}
-
-			// Save scroll on pagination click
 			document.addEventListener('click', function(e) {
-				var link = e.target.closest('#pagination a');
-				if (link) {
-					sessionStorage.setItem('blog-scroll', String(window.scrollY));
-				}
+				if (e.target.closest('#pagination a')) sessionStorage.setItem('blog-scroll', String(window.scrollY));
 			});
-
-			var el = document.getElementById('posts-data');
 			var allPosts = [];
-			try { allPosts = JSON.parse(el.textContent || el.innerText || '[]'); } catch(e) { console.error('Parse error:',e); }
-			if (allPosts.length === 0) return;
-
-			var grid = document.getElementById('post-grid');
-			var postCount = document.getElementById('post-count');
-			var emptyState = document.getElementById('empty-state');
-			var pagination = document.getElementById('pagination');
-			var searchInput = document.getElementById('search-input');
-			var chips = document.querySelectorAll('.cat-chip');
+			try { allPosts = JSON.parse(document.getElementById('posts-data').textContent || '[]'); } catch(e) {}
 			var activeCat = '';
-
-			function limit() {
-				var w = window.innerWidth;
-				return w >= 1280 ? 20 : w >= 1024 ? 15 : 10;
-			}
-
+			var debounce;
+			function esc(value) { return String(value || '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
 			function cardHTML(p) {
-				var tags = (p.tags || []).slice(0,3).map(function(t){ return '<span class="inline-flex items-center rounded-full border border-neutral-100 bg-neutral-50 px-2 py-0.5 text-[10px] font-medium text-neutral-500 dark:border-white/5 dark:bg-white/[0.03] dark:text-neutral-400">'+t.replace(/</g,'&lt;')+'</span>'; }).join('');
-				return '<article class="post-card group overflow-hidden rounded-xl border border-neutral-200 bg-white shadow-sm transition-all hover:-translate-y-0.5 hover:shadow-md dark:border-white/10 dark:bg-neutral-900/50 dark:shadow-none"><a href="/posts/'+p.slug+'/" class="flex min-h-28 items-center gap-5 p-4"><div class="min-w-0 flex-1"><div class="flex items-center gap-2 text-xs text-neutral-400 dark:text-neutral-500"><time datetime="'+p.date+'">'+p.dateDisplay+'</time><span>·</span><span class="truncate">'+(p.category||'未分类')+'</span></div><h2 class="mt-2 truncate text-base font-semibold text-neutral-900 group-hover:text-neutral-600 dark:text-white dark:group-hover:text-neutral-300">'+p.title.replace(/</g,'&lt;')+'</h2>'+(p.description?'<p class="mt-1 line-clamp-2 text-sm leading-relaxed text-neutral-500 dark:text-neutral-400">'+p.description.replace(/</g,'&lt;')+'</p>':'')+(tags?'<div class="mt-2 flex flex-wrap gap-1.5">'+tags+'</div>':'')+'</div><span class="shrink-0 font-mono text-xs text-neutral-300 dark:text-neutral-600">'+p.slug.slice(0,2).toUpperCase()+'</span></a></article>';
+				var tags = (p.tags || []).slice(0,3).map(function(t){ return '<span>#'+esc(t)+'</span>'; }).join('');
+				return '<article class="site-post-card"><a href="/posts/'+encodeURIComponent(p.slug)+'/"><div class="card-meta"><time datetime="'+p.date+'">'+p.dateDisplay+'</time><span>'+esc(p.category||'未分类')+'</span></div><h2>'+esc(p.title)+'</h2>'+(p.description?'<p class="card-description">'+esc(p.description)+'</p>':'')+(tags?'<div class="card-tags">'+tags+'</div>':'')+'</a></article>';
 			}
-
-			function render(source, query) {
-				var L = limit();
-				var filtered = source;
-				var isFiltering = !!(query || activeCat);
-				if (query) {
-					var q = query.toLowerCase();
-					filtered = source.filter(function(p){
-						var t = (p.title||'').toLowerCase();
-						var d = (p.description||'').toLowerCase();
-						var tg = (p.tags||[]).join(' ').toLowerCase();
-						var c = (p.category||'').toLowerCase();
-						return t.indexOf(q)>=0 || d.indexOf(q)>=0 || tg.indexOf(q)>=0 || c.indexOf(q)>=0;
-					});
-				}
-				var shown = isFiltering ? filtered.slice(0, L) : filtered.slice(0, L);
-				grid.innerHTML = shown.map(cardHTML).join('');
-				postCount.textContent = isFiltering ? String(filtered.length) : String(allPosts.length);
-				emptyState.classList.toggle('hidden', filtered.length > 0);
-				if (pagination) pagination.style.display = isFiltering ? 'none' : '';
+			function render() {
+				var grid = document.getElementById('post-grid');
+				if (!grid) return;
+				var query = (document.getElementById('search-input')?.value || '').trim().toLowerCase();
+				var filtered = allPosts.filter(function(p) {
+					var matchesCat = !activeCat || p.category === activeCat;
+					var haystack = [p.title,p.description,p.category,(p.tags||[]).join(' ')].join(' ').toLowerCase();
+					return matchesCat && (!query || haystack.includes(query));
+				});
+				grid.innerHTML = filtered.map(cardHTML).join('');
+				document.getElementById('post-count').textContent = String(filtered.length);
+				document.getElementById('empty-state').hidden = filtered.length > 0;
+				document.getElementById('pagination').style.display = (query || activeCat) ? 'none' : '';
 			}
-
-			function update() {
-				var q = (searchInput && searchInput.value || '').trim();
-				if (activeCat) {
-					var cats = allPosts.filter(function(p){ return p.series === activeCat; });
-					render(cats, q);
-				} else if (q) {
-					render(allPosts, q);
-				} else {
-					render(allPosts.slice(0, 500), '');
-				}
-			}
-
-			function init() {
-				grid = document.getElementById('post-grid');
-				postCount = document.getElementById('post-count');
-				emptyState = document.getElementById('empty-state');
-				pagination = document.getElementById('pagination');
-				searchInput = document.getElementById('search-input');
-				bindSearch();
-				update();
-			}
-
-// Event delegation on document for category buttons (survives view transitions)
-			document.addEventListener('click', function(e) {
-				var btn = e.target.closest('#cat-filters .cat-chip');
-				if (!btn) return;
-				e.preventDefault();
-				var cat = btn.dataset.cat || '';
-				activeCat = (activeCat === cat ? '' : cat);
-				var container = document.getElementById('cat-filters');
-				if (container) {
-					container.querySelectorAll('.cat-chip').forEach(function(c){
-						var isActive = c.dataset.cat === activeCat;
-						c.className = isActive
-							? 'cat-chip inline-flex items-center rounded-full border px-3 py-1 text-xs font-medium border-neutral-900 bg-neutral-900 text-white dark:border-white dark:bg-white dark:text-neutral-950'
-							: 'cat-chip inline-flex items-center rounded-full border px-3 py-1 text-xs font-medium border-neutral-200 bg-white/50 text-neutral-600 hover:bg-neutral-100 hover:text-neutral-900 dark:border-white/10 dark:bg-white/5 dark:text-neutral-400 dark:hover:bg-white/10 dark:hover:text-white';
-					});
-				}
-				if (pagination) pagination.style.display = activeCat ? 'none' : '';
-				update();
-			});
-
-// Search & resize
-			var debounce, resizeTimer;
-			function bindSearch() {
-				if (!searchInput) return;
-				searchInput.addEventListener('input', function(){
-					clearTimeout(debounce);
-					debounce = setTimeout(update, 150);
+			function syncChips() {
+				document.querySelectorAll('#cat-filters .cat-chip').forEach(function(chip) {
+					var active = (chip.dataset.cat || '') === activeCat;
+					chip.classList.toggle('is-active', active);
+					chip.setAttribute('aria-pressed', String(active));
 				});
 			}
-
-			// Resize listener (only needs to be bound once globally)
-			window.addEventListener('resize', function(){
-				clearTimeout(resizeTimer);
-				resizeTimer = setTimeout(update, 80);
+			document.addEventListener('click', function(e) {
+				var chip = e.target.closest('#cat-filters .cat-chip');
+				if (chip) { activeCat = activeCat === (chip.dataset.cat || '') ? '' : (chip.dataset.cat || ''); syncChips(); render(); }
+				if (e.target.closest('#reset-filters')) { activeCat = ''; document.getElementById('search-input').value = ''; syncChips(); render(); }
 			});
-
-// Init
-			init();
-			document.addEventListener('astro:page-load', init);
-
-			// Global reset function
-window.resetFilters = function() {
-				activeCat = '';
-				if (searchInput) searchInput.value = '';
-				var container = document.getElementById('cat-filters');
-				if (container) {
-					container.querySelectorAll('.cat-chip').forEach(function(c){
-						var isActive = c.dataset.cat === '';
-						c.className = isActive
-							? 'cat-chip inline-flex items-center rounded-full border px-3 py-1 text-xs font-medium border-neutral-900 bg-neutral-900 text-white dark:border-white dark:bg-white dark:text-neutral-950'
-							: 'cat-chip inline-flex items-center rounded-full border px-3 py-1 text-xs font-medium border-neutral-200 bg-white/50 text-neutral-600 hover:bg-neutral-100 hover:text-neutral-900 dark:border-white/10 dark:bg-white/5 dark:text-neutral-400 dark:hover:bg-white/10 dark:hover:text-white';
-					});
-				}
-				if (pagination) pagination.style.display = '';
-				update();
-			};
-
-			var pageJump = document.getElementById('page-jump');
-			if (pageJump) pageJump.addEventListener('submit', function(e) {
+			document.addEventListener('input', function(e) { if (e.target.id === 'search-input') { clearTimeout(debounce); debounce = setTimeout(render, 140); } });
+			document.getElementById('page-jump')?.addEventListener('submit', function(e) {
 				e.preventDefault();
-				var input = document.getElementById('page-number');
-				var n = parseInt(input && input.value || '0', 10);
+				var n = parseInt(document.getElementById('page-number').value || '0', 10);
 				if (n >= 1 && n <= totalPages) window.location.href = n === 1 ? '/blog/' : '/blog/' + n + '/';
 			});
-			var pageSize = document.getElementById('page-size');
-			if (pageSize) pageSize.addEventListener('change', function() {
-				localStorage.setItem('blog-page-size', pageSize.value);
-				window.location.reload();
-			});
-			var savedSize = localStorage.getItem('blog-page-size');
-			if (savedSize && pageSize) pageSize.value = savedSize;
-			window.navigatePagination = function(url) { window.location.href = url; };
+			render();
+			document.addEventListener('astro:page-load', render);
 		})();
 	</script>
 </Layout>
+
+<style>
+	.blog-header { display: flex; align-items: end; justify-content: space-between; gap: 24px; }
+	.header-index { flex-shrink: 0; padding-bottom: 5px; color: var(--text-muted); font: 400 11px var(--font-mono); letter-spacing: .1em; }
+	.blog-tools { margin-bottom: 34px; }
+	.search-wrap { position: relative; max-width: 620px; }
+	.search-wrap svg { position: absolute; left: 15px; top: 14px; z-index: 1; width: 18px; height: 18px; color: var(--text-muted); }
+	.search-wrap .site-input { padding-left: 44px; }
+	.blog-filters { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+	.blog-filters button { cursor: pointer; }
+	.post-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+	.site-empty p { margin: 0 0 18px; }
+	.blog-pagination { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 20px; margin-top: 44px; }
+	.next-page { display: flex; justify-content: end; }
+	.page-status { display: flex; align-items: center; gap: 20px; color: var(--text-muted); font: 400 11px var(--font-mono); }
+	.page-status form { display: flex; gap: 7px; }
+	.page-status .site-input { width: 64px; min-height: 36px; padding: 0 8px; text-align: center; }
+	.page-status .site-button { min-height: 36px; padding: 0 12px; }
+	@media (max-width: 800px) { .post-grid { grid-template-columns: 1fr; } .page-status form { display: none; } }
+	@media (max-width: 640px) { .header-index { display: none; } .blog-pagination { gap: 10px; } .page-status { justify-content: center; } }
+</style>

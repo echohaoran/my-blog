@@ -1,87 +1,43 @@
 ---
 import { siteConfig } from "../config";
-import I18nKey from "../i18n/i18nKey";
-import { i18n } from "../i18n/translation";
 import Layout from "../layouts/Layout.astro";
 import { getSortedPosts } from "../utils/content-utils";
 
 const sortedPosts = await getSortedPosts();
-
-const archiveLabel = i18n(I18nKey.archive);
-const pageTitle = `${archiveLabel} - ${siteConfig.title}`;
-
-// Group by year → month
-const grouped: Map<string, Map<string, typeof sortedPosts>> = new Map();
+const grouped = new Map<string, typeof sortedPosts>();
 for (const post of sortedPosts) {
-	const d = post.data.published;
-	const year = d.getFullYear().toString();
-	const month = String(d.getMonth() + 1).padStart(2, "0");
-	if (!grouped.has(year)) grouped.set(year, new Map());
-	const months = grouped.get(year)!;
-	if (!months.has(month)) months.set(month, []);
-	months.get(month)!.push(post);
+	const year = String(post.data.published.getFullYear());
+	if (!grouped.has(year)) grouped.set(year, []);
+	grouped.get(year)!.push(post);
 }
-const years = Array.from(grouped.keys()).sort(
-	(a, b) => Number.parseInt(b) - Number.parseInt(a),
-);
-
-const monthNames = [
-	"一月",
-	"二月",
-	"三月",
-	"四月",
-	"五月",
-	"六月",
-	"七月",
-	"八月",
-	"九月",
-	"十月",
-	"十一月",
-	"十二月",
-];
+const years = Array.from(grouped.keys()).sort((a, b) => Number(b) - Number(a));
+const formatDate = (date: Date) => date.toLocaleDateString("zh-CN", { month: "2-digit", day: "2-digit" });
 ---
 
-<Layout title={pageTitle} description={`${siteConfig.title} ${archiveLabel} - ${sortedPosts.length} records`}>
-	<div class="min-h-screen pt-24 pb-20 px-6">
-		<div class="max-w-4xl mx-auto">
-			<div class="mb-12">
-				<h1 class="text-4xl font-bold tracking-tight text-neutral-900 dark:text-white">{archiveLabel}</h1>
-				<p class="mt-2 text-neutral-500 dark:text-neutral-400">{sortedPosts.length} records</p>
-			</div>
-
-			<div class="space-y-16">
-				{years.map(year => {
-					const months = grouped.get(year)!;
-					const monthKeys = Array.from(months.keys()).sort((a, b) => parseInt(b) - parseInt(a));
+<Layout title={`归档 - ${siteConfig.title}`} description={`按时间浏览 ${siteConfig.title} 的 ${sortedPosts.length} 篇文章`}>
+	<div class="site-page">
+		<div class="site-shell">
+			<header class="site-page-header">
+				<p class="site-eyebrow">A TIMELINE OF IDEAS</p>
+				<h1 class="site-title">文章归档</h1>
+				<p class="site-description">一共 {sortedPosts.length} 篇公开文章。每一次实践、每一个想法，都留在时间线上。</p>
+			</header>
+			<div class="archive-timeline">
+				{years.map((year) => {
+					const posts = grouped.get(year)!;
 					return (
-						<section>
-							<h2 class="text-3xl font-bold text-neutral-900 dark:text-white mb-8">{year}</h2>
-							<div class="space-y-10">
-								{monthKeys.map(month => {
-									const posts = months.get(month)!;
-									return (
-										<div>
-											<h3 class="text-lg font-semibold text-neutral-500 dark:text-neutral-400 mb-3">
-												{monthNames[parseInt(month) - 1]}
-												<span class="ml-2 text-sm font-normal text-neutral-400 dark:text-neutral-500">({posts.length})</span>
-											</h3>
-											<div class="space-y-2">
-												{posts.map(post => (
-													<article class="group">
-														<a href={`/posts/${post.slug}/`} class="group flex min-h-12 items-center gap-4 rounded-xl px-4 py-2 transition-[transform,background-color,color] duration-200 ease-out hover:translate-x-1 hover:bg-white hover:shadow-sm dark:hover:bg-white/5">
-															<time class="text-sm text-neutral-400 dark:text-neutral-500 shrink-0 w-12 tabular-nums">
-																{String(post.data.published.getMonth() + 1).padStart(2, '0')}/{String(post.data.published.getDate()).padStart(2, '0')}
-															</time>
-															<span class="text-base font-medium text-neutral-700 dark:text-neutral-300 group-hover:text-neutral-900 dark:group-hover:text-white transition-colors">
-																{post.data.title}
-															</span>
-														</a>
-													</article>
-												))}
-											</div>
-										</div>
-									);
-								})}
+						<section class="archive-year">
+							<div class="year-label"><strong>{year}</strong><span>{posts.length} 篇</span></div>
+							<div class="site-post-list">
+								{posts.map((post) => (
+									<article>
+										<a href={`/posts/${post.slug}/`} class="site-post-row">
+											<time datetime={post.data.published.toISOString()}>{formatDate(post.data.published)}</time>
+											<div><h2>{post.data.title}</h2><p>{post.data.category || "技术笔记"}</p></div>
+											<span class="row-arrow">↗</span>
+										</a>
+									</article>
+								))}
 							</div>
 						</section>
 					);
@@ -90,3 +46,22 @@ const monthNames = [
 		</div>
 	</div>
 </Layout>
+
+<style>
+	.archive-timeline { display: grid; gap: 64px; }
+	.archive-year { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 38px; }
+	.year-label { display: flex; flex-direction: column; gap: 8px; padding-top: 2px; }
+	.year-label strong { color: var(--accent); font: 600 30px/1 var(--font-mono); letter-spacing: -.06em; }
+	.year-label span { color: var(--text-muted); font-size: 11px; }
+	.archive-year .site-post-list { border-top-color: var(--text-primary); }
+	.archive-year .site-post-row { grid-template-columns: 60px minmax(0, 1fr) auto; padding: 20px 0; }
+	.archive-year .site-post-row p { margin-top: 4px; font-size: 11px; -webkit-line-clamp: 1; }
+	@media (max-width: 640px) {
+		.archive-timeline { gap: 48px; }
+		.archive-year { grid-template-columns: 1fr; gap: 18px; }
+		.year-label { flex-direction: row; align-items: baseline; gap: 12px; }
+		.year-label strong { font-size: 26px; }
+		.archive-year .site-post-row { grid-template-columns: 46px minmax(0, 1fr) auto; gap: 12px; }
+		.archive-year .site-post-row time { grid-column: auto; }
+	}
+</style>

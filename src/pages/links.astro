@@ -24,16 +24,17 @@ const totalLinks = links.reduce(
 ---
 
 <Layout title={pageTitle} description={metaDescription}>
-	<div class="min-h-screen pt-24 pb-20 px-6">
-		<div class="max-w-4xl mx-auto">
-			<div class="mb-12">
-				<h1 class="text-4xl font-bold tracking-tight text-neutral-900 dark:text-white">{linksLabel}</h1>
-				<p class="mt-2 text-neutral-500 dark:text-neutral-400">{totalLinks} friends</p>
-			</div>
+	<div class="site-page">
+		<div class="site-shell">
+			<header class="site-page-header">
+				<p class="site-eyebrow">FRIENDS & NEIGHBORS</p>
+				<h1 class="site-title">{linksLabel}</h1>
+				<p class="site-description">互联网很大，幸好能在这些地方遇见同类。共收录 {totalLinks} 个站点。</p>
+			</header>
 
 			{links.map((category: any) => (
 				<section class="mb-12">
-					<h2 class="text-lg font-semibold text-neutral-900 dark:text-white mb-6">{category.title}</h2>
+					<h2 class="site-section-title mb-6">{category.title}</h2>
 					<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
 						{category.links.map((friend: any, i: number) => (
 							<a href={`/go/?url=${encodeURIComponent(friend.link)}`} target="_blank"
@@ -68,3 +69,11 @@ const totalLinks = links.reduce(
 		</div>
 	</div>
 </Layout>
+
+<style>
+	.site-page section > .grid > a { border-color: var(--border-color) !important; border-radius: 9px !important; background: var(--card-bg) !important; }
+	.site-page section > .grid > a:hover { border-color: var(--accent) !important; box-shadow: none !important; transform: translateY(-2px); }
+	.site-page section > .grid > a h3 { color: var(--text-primary) !important; }
+	.site-page section > .grid > a:hover h3 { color: var(--accent) !important; }
+	.site-page section > .grid > a p { color: var(--text-secondary) !important; }
+</style>

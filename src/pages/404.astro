@@ -5,17 +5,18 @@ import Layout from "../layouts/Layout.astro";
 ---
 
 <Layout title={`404 - ${i18n(I18nKey.notFound)}`}>
-	<div class="min-h-screen pt-24 pb-20 px-6 flex items-center justify-center">
-		<div class="max-w-md mx-auto text-center">
-			<h1 class="text-8xl font-bold tracking-tight text-neutral-200 dark:text-neutral-800">404</h1>
-			<h2 class="mt-4 text-2xl font-semibold text-neutral-900 dark:text-white">{i18n(I18nKey.notFound)}</h2>
+	<div class="site-page not-found-page">
+		<div class="site-shell not-found-content">
+			<p class="site-eyebrow">LOST IN THE GARDEN</p>
+			<h1 class="not-found-code">404</h1>
+			<h2 class="site-title">{i18n(I18nKey.notFound)}</h2>
 			<p class="mt-4 text-neutral-500 dark:text-neutral-400">
 				{i18n(I18nKey.notFoundDesc)}
 			</p>
 			<div class="mt-8">
 				<a
 					href="/"
-					class="inline-flex items-center justify-center rounded-full bg-neutral-900 px-8 py-3 text-sm font-medium text-white transition-all hover:bg-neutral-800 dark:bg-white dark:text-neutral-950 dark:hover:bg-neutral-100"
+					class="site-button site-button-primary"
 				>
 					{i18n(I18nKey.returnHome)}
 				</a>
@@ -23,3 +24,12 @@ import Layout from "../layouts/Layout.astro";
 		</div>
 	</div>
 </Layout>
+
+<style>
+	.not-found-page { display: grid; place-items: center; min-height: 82vh; }
+	.not-found-content { max-width: 560px; text-align: center; }
+	.not-found-content .site-eyebrow { justify-content: center; }
+	.not-found-code { margin: 0 0 18px; color: var(--accent); font: 700 clamp(96px,18vw,180px)/.9 var(--font-mono); letter-spacing: -.1em; opacity: .16; }
+	.not-found-content > p:not(.site-eyebrow) { color: var(--text-secondary); line-height: 1.8; }
+	.not-found-content .site-button { margin-top: 12px; text-decoration: none; }
+</style>
