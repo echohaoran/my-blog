@@ -12,13 +12,15 @@ const panels = [{ title: "最新发布", posts: allPosts.slice(0, 10) }, { title
 <Layout title={`专题 - ${siteConfig.title}`} description="按专题浏览教程、工具与技术文章">
   <div class="topics-page">
     <div class="topics-layout">
-      <aside class="topics-nav glass-scrollbar" data-scrollbar-region aria-label="专题导航">
-        <div class="topics-nav-heading">浏览专题 <span>{nonEmptySeries.length}</span></div>
-        <div class="topics-nav-scroll glass-scrollbar" data-scrollbar-region>
-          <button class="topic-choice" data-topic="" aria-pressed="true"><span>最新与推荐</span><span>全部</span></button>
-          {nonEmptySeries.map(seri => <button class="topic-choice" data-topic={seri.id} aria-pressed="false"><span>{seri.data.title}</span><span>{seriesPosts(seri).length}</span></button>)}
+      <aside class="topics-nav" aria-label="专题导航">
+        <div class="topics-nav-content">
+          <div class="topics-nav-heading">浏览专题 <span>{nonEmptySeries.length}</span></div>
+          <div class="topics-nav-scroll glass-scrollbar" data-scrollbar-region>
+            <button class="topic-choice" data-topic="" aria-pressed="true"><span>最新与推荐</span><span>全部</span></button>
+            {nonEmptySeries.map(seri => <button class="topic-choice" data-topic={seri.id} aria-pressed="false"><span>{seri.data.title}</span><span>{seriesPosts(seri).length}</span></button>)}
+          </div>
+          <button class="topics-scroll-more" hidden aria-label="向下滚动专题列表"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 4v16m-6-6 6 6 6-6" /></svg></button>
         </div>
-        <button class="topics-scroll-more" hidden aria-label="向下滚动专题列表"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 4v16m-6-6 6 6 6-6" /></svg></button>
       </aside>
       <main class="topics-main">
         <header class="topics-heading"><p class="site-eyebrow">CURATED COLLECTIONS</p><h1>专题</h1><p>不按时间，而按问题组织内容。选择一个方向，系统地读下去。</p></header>
@@ -63,13 +65,14 @@ const panels = [{ title: "最新发布", posts: allPosts.slice(0, 10) }, { title
 <style>
 .topics-page { padding: 132px 0 88px; }
 .topics-layout { display:grid; grid-template-columns:220px minmax(0,1fr); gap:48px; width:min(var(--site-width), calc(100% - (var(--site-gutter) * 2))); margin:auto; align-items:start; }
-.topics-nav { position:sticky; top:110px; width:220px; padding:0; z-index:30; }
+.topics-nav { position:sticky; top:72px; display:flex; align-items:center; height:calc(100dvh - 72px); width:220px; margin-top:-60px; padding:0; z-index:30; }
+.topics-nav-content { position:relative; width:100%; }
 .topics-main { min-width:0; }
 .topics-scroll-more { position:absolute; top:100%; left:50%; transform:translateX(-50%); display:flex; align-items:center; justify-content:center; width:36px; height:32px; color:var(--accent); border-radius:6px; opacity:.7; }
 .topics-scroll-more:hover { background:var(--accent-soft); }
 .topics-nav-scroll.glass-scrollbar, .topics-nav-scroll.glass-scrollbar.is-scrolling { scrollbar-width:none; padding-right:8px; }
 .topics-nav-scroll.glass-scrollbar::-webkit-scrollbar, .topics-nav-scroll.glass-scrollbar.is-scrolling::-webkit-scrollbar { width:0; height:0; }
-.topics-nav-scroll { --topic-row-height:44px; height:calc(10 * var(--topic-row-height)); max-height:calc(100dvh - 180px); overflow-y:auto; overscroll-behavior:contain; }
+.topics-nav-scroll { --topic-row-height:44px; height:calc(10 * var(--topic-row-height)); max-height:calc(100dvh - 150px); overflow-y:auto; overscroll-behavior:contain; }
 .topics-nav-scroll .topic-choice { height:var(--topic-row-height); padding-block:0; align-items:center; }
 .topics-nav-scroll .topic-choice span:first-child { white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
 .topics-nav-heading { display:flex; justify-content:space-between; padding:0 10px 18px; color:var(--accent); font:600 10px var(--font-mono); letter-spacing:.12em; }
@@ -96,7 +99,7 @@ const panels = [{ title: "最新发布", posts: allPosts.slice(0, 10) }, { title
 @media(max-width:900px) {
 .topics-page { padding: 156px 0 64px; }
 .topics-layout { grid-template-columns:minmax(0,1fr); gap:34px; }
-.topics-nav { position:relative; top:auto; width:100%; }
+.topics-nav { position:relative; top:auto; width:100%; height:auto; margin-top:0; }
 .topics-nav-scroll { max-height:220px; }
 .topics-posts { grid-template-columns:minmax(0,1fr); }
 .topics-panel { padding:20px; }

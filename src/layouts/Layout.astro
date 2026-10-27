@@ -220,16 +220,18 @@ const giscusConfig = {
 			<main>
 				{showGlobalLeftSidebar ? (
 					<div class="reading-grid">
-						<aside id="global-left-rail" class="reading-rail glass-scrollbar" data-scrollbar-region>
-							<p class="mb-5 text-xs uppercase tracking-[0.2em] text-neutral-400 dark:text-neutral-500">推荐文章</p>
-							<nav aria-label="推荐文章" class="space-y-1">
-								{sidebarPosts.map((post, index) => (
-									<a href={`/posts/${post.slug}/`} class="group flex w-full gap-3 overflow-hidden py-2 text-left transition-colors hover:text-cyan-600 dark:hover:text-cyan-400">
-										<span class="w-6 shrink-0 pt-0.5 font-mono text-xs tabular-nums text-neutral-300 dark:text-neutral-600">{String(index + 1).padStart(2, "0")}</span>
-										<span class="min-w-0"><span class="block truncate text-sm leading-6 text-neutral-600 group-hover:text-neutral-900 dark:text-neutral-400 dark:group-hover:text-white">{post.data.title}</span><time class="mt-1 block text-xs text-neutral-400 dark:text-neutral-600">{post.data.published.toLocaleDateString("zh-CN")}</time></span>
-									</a>
-								))}
-							</nav>
+						<aside id="global-left-rail" class="reading-rail">
+							<div class="reading-rail-content glass-scrollbar" data-scrollbar-region>
+								<p class="mb-5 text-xs uppercase tracking-[0.2em] text-neutral-400 dark:text-neutral-500">推荐文章</p>
+								<nav aria-label="推荐文章" class="space-y-1">
+									{sidebarPosts.map((post, index) => (
+										<a href={`/posts/${post.slug}/`} class="group flex w-full gap-3 overflow-hidden py-2 text-left transition-colors hover:text-cyan-600 dark:hover:text-cyan-400">
+											<span class="w-6 shrink-0 pt-0.5 font-mono text-xs tabular-nums text-neutral-300 dark:text-neutral-600">{String(index + 1).padStart(2, "0")}</span>
+											<span class="min-w-0"><span class="block truncate text-sm leading-6 text-neutral-600 group-hover:text-neutral-900 dark:text-neutral-400 dark:group-hover:text-white">{post.data.title}</span><time class="mt-1 block text-xs text-neutral-400 dark:text-neutral-600">{post.data.published.toLocaleDateString("zh-CN")}</time></span>
+										</a>
+									))}
+								</nav>
+							</div>
 						</aside>
 						<div class="reading-main min-w-0"><slot /></div>
 					</div>
