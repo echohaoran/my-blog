@@ -1,0 +1,60 @@
+/* Product colors and component behavior from the Binance Reference design system. */
+:root {
+  --page-bg: #ffffff;
+  --card-bg: #ffffff;
+  --surface-secondary: #f5f6f7;
+  --surface-hover: #eaecef;
+  --text-primary: #202630;
+  --text-secondary: #5e6673;
+  --text-muted: #5e6673;
+  --border-color: #e6e8ea;
+  --border-subtle: #f0f1f2;
+  --accent: #795c00;
+  --accent-hover: #5f4900;
+  --accent-soft: #fff9df;
+  --selection-bg: #fcd535;
+  --selection-text: #181a20;
+  --prose-body: #202630;
+  --prose-headings: #202630;
+  --prose-links: #795c00;
+  --prose-links-hover: #5f4900;
+  --prose-underline: #d5bd70;
+  --prose-bold: #202630;
+  --prose-code: #202630;
+  --prose-quotes: #5e6673;
+  --prose-quote-borders: #fcd535;
+  --font-sans: "SF Pro Text", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+}
+.dark {
+  --page-bg: #181a20;
+  --card-bg: #1e2329;
+  --surface-secondary: #1e2329;
+  --surface-hover: #29313d;
+  --text-primary: #eaecef;
+  --text-secondary: #b4bcc7;
+  --text-muted: #b4bcc7;
+  --border-color: #333b47;
+  --border-subtle: #29313d;
+  --accent: #fcd535;
+  --accent-hover: #ffe55e;
+  --accent-soft: #343024;
+  --prose-body: #eaecef;
+  --prose-headings: #eaecef;
+  --prose-links: #fcd535;
+  --prose-links-hover: #ffe55e;
+  --prose-underline: #795c00;
+  --prose-bold: #eaecef;
+  --prose-code: #eaecef;
+  --prose-quotes: #b4bcc7;
+  --prose-quote-borders: #fcd535;
+}
+.site-title, .site-section-title, .site-post-card h2 { letter-spacing: normal; }
+.site-card, .site-post-card { border-radius: 16px; }
+.site-card:hover, .site-post-card:hover, .site-button:hover, .site-chip:hover { transform: none; box-shadow: none; }
+.site-post-card::before, .site-post-card::after, .site-button::after { display: none; }
+.site-button { min-height: 44px; border-radius: 8px; }
+.site-button-primary, .site-button-primary:hover { color: #181a20; border-color: #fcd535; background: #fcd535; }
+.site-button-primary:hover { background: #ffe55e; }
+.site-input { border-radius: 8px; }
+:focus-visible { outline: 2px solid #c99400; outline-offset: 3px; }
+.dark :focus-visible { outline-color: #fcd535; }

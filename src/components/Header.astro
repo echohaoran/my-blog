@@ -2,158 +2,54 @@
 import type { NavBarLink } from "../types/config";
 
 export interface Props {
-	links: NavBarLink[];
-	siteTitle: string;
-	avatar: string;
+  links: NavBarLink[];
+  siteTitle: string;
+  avatar: string;
 }
 
 const { links, siteTitle, avatar } = Astro.props;
+const currentPath = Astro.url.pathname.replace(/\/$/, "") || "/";
 ---
 
-<!-- Desktop Header (left) -->
-<header class="hidden md:block fixed top-6 left-6 lg:left-12 z-50">
-	<nav class="flex items-center gap-1 rounded-full border border-neutral-200/50 bg-white/60 p-1.5 backdrop-blur-md shadow-sm dark:border-white/10 dark:bg-neutral-900/60 transition-all hover:bg-white/80 dark:hover:bg-neutral-900/80 pl-2 pr-3">
-		<a class="flex items-center gap-2 rounded-full transition-colors" href="/?no-intro=1">
-			<div class="flex items-center gap-2">
-				<div class="relative h-7 w-7 flex-shrink-0 overflow-hidden rounded-full border border-neutral-200 dark:border-white/10 bg-neutral-100 dark:bg-neutral-800 flex items-center justify-center">
-					<img src={avatar} alt={siteTitle} class="object-cover w-full h-full" />
-				</div>
-				<span class="text-sm font-semibold text-neutral-900 dark:text-white whitespace-nowrap">{siteTitle}</span>
-			</div>
-		</a>
-	</nav>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="header-brand" href="/" aria-label={`${siteTitle}，返回首页`}>
+      <img src={avatar} alt="" width="32" height="32" />
+      <span>{siteTitle}</span>
+    </a>
+    <nav class="header-nav" aria-label="主导航">
+      {links.map((link) => {
+        const linkPath = link.url.replace(/\/$/, "") || "/";
+        const active = linkPath === "/" ? currentPath === "/" : currentPath === linkPath || currentPath.startsWith(`${linkPath}/`);
+        return <a href={link.url} aria-current={active ? "page" : undefined}>{link.name}</a>;
+      })}
+    </nav>
+    <button class="theme-toggle header-theme" type="button" aria-label="切换明暗主题" title="切换明暗主题">
+      <svg class="theme-sun" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42m0-14.14-1.42 1.42M6.35 17.65l-1.42 1.42"/></svg>
+      <svg class="theme-moon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.9 12.5A9 9 0 1 1 11.5 3a6 6 0 0 0 9.4 9.5Z"/></svg>
+    </button>
+  </div>
 </header>
 
-<!-- Desktop Header (right) -->
-<header id="desktop-nav-header" class="hidden md:block fixed top-6 right-6 lg:right-12 z-50 transition-transform duration-300 ease-out">
-		<nav class="flex items-center gap-1 rounded-full border border-neutral-200/50 bg-white/60 p-1.5 backdrop-blur-md shadow-sm dark:border-white/10 dark:bg-neutral-900/60 transition-all hover:bg-white/80 dark:hover:bg-neutral-900/80 pl-2 pr-2">
-		<div class="flex items-center gap-1">
-				{links.map((link) => {
-					const icon = link.name === "博客" ? "M3 10.5 12 3l9 7.5v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1v-9Z" : link.name === "系列" ? "M4 5h16v14H4zM8 9h8M8 13h5" : link.name === "归档" ? "M4 4h16v16H4zM8 8h8M8 12h8M8 16h5" : link.name === "关于我" ? "M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm-7 8a7 7 0 0 1 14 0" : "M4 5h16v14H4zM8 9l3 3-3 3m5 0h3";
-					return <a class="group relative flex shrink-0 items-center gap-2 whitespace-nowrap rounded-full px-3 py-2 text-sm font-medium text-neutral-500 transition-all hover:bg-neutral-100 hover:text-neutral-900 dark:text-neutral-400 dark:hover:bg-white/10 dark:hover:text-white" href={link.url}><svg aria-hidden="true" class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d={icon} /></svg>{link.name}</a>;
-				})}
-			</div>
-		<div class="h-4 w-[1px] bg-neutral-200 dark:bg-white/10 mx-1"></div>
-		<div class="pl-1">
-			<button class="theme-toggle rounded-full p-2 text-neutral-500 hover:bg-neutral-100 dark:hover:bg-neutral-800 transition-colors cursor-pointer" aria-label="Toggle theme">
-				<!-- Sun icon (light mode) -->
-				<svg class="h-5 w-5 block dark:hidden" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-					<circle cx="12" cy="12" r="4"></circle>
-					<path d="M12 2v2"></path>
-					<path d="M12 20v2"></path>
-					<path d="m4.93 4.93 1.41 1.41"></path>
-					<path d="m17.66 17.66 1.41 1.41"></path>
-					<path d="M2 12h2"></path>
-					<path d="M20 12h2"></path>
-					<path d="m6.34 17.66-1.41 1.41"></path>
-					<path d="m19.07 4.93-1.41 1.41"></path>
-				</svg>
-				<!-- Moon icon (dark mode) -->
-				<svg class="h-5 w-5 hidden dark:block" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-					<path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"></path>
-				</svg>
-			</button>
-		</div>
-	</nav>
-	</header>
-
-	<div id="scroll-rope" class="pointer-events-none invisible fixed bottom-4 right-4 z-40 origin-bottom-right scale-50 opacity-0 transition-opacity duration-300 md:block" aria-hidden="true">
-		<svg class="h-16 w-20 overflow-visible" viewBox="0 0 1365 1024" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="返回顶部箭头">
-			<path id="scroll-rope-knot" d="M97.52381 975.238095L704.707048 390.095238 1267.809524 975.238095c-241.468952-167.253333-433.980952-250.928762-577.536-250.928762C546.718476 724.309333 349.135238 807.936 97.52381 975.238095z" fill="#00A0B8" class="pointer-events-auto cursor-grab active:cursor-grabbing" />
-			<path d="M683.154286 284.281905a70.070857 70.070857 0 0 0-57.051429 19.846095L69.144381 856.990476a68.949333 68.949333 0 0 0 0 97.962667 70.119619 70.119619 0 0 0 98.694095 0L683.154286 443.928381l515.169524 511.463619c27.696762 26.575238 71.875048 25.795048 98.645333-1.706667a68.900571 68.900571 0 0 0 0-96.256L740.10819 304.566857a70.070857 70.070857 0 0 0-56.953904-20.23619zM174.421333 48.761905h1018.88c38.521905 0 69.729524 31.012571 69.729524 69.241905 0 38.278095-31.207619 69.339429-69.729524 69.339428H174.421333c-38.521905 0-69.778286-31.061333-69.778285-69.290667 0-38.278095 31.207619-69.290667 69.778285-69.290666z" fill="#FFFFFF" />
-		</svg>
-	</div>
-
-	<script>
-		const desktopNav = document.querySelector<HTMLElement>('#desktop-nav-header');
-		const rope = document.querySelector<HTMLElement>('#scroll-rope');
-		const ropeKnot = document.querySelector<SVGPathElement>('#scroll-rope-knot');
-		const ropeGraphic = rope?.querySelector('svg');
-		let dragging = false;
-		let dragStartY = 0;
-		let dragDistance = 0;
-
-		const updateScrollState = () => {
-			const atTop = window.scrollY <= 8;
-			document.documentElement.classList.toggle('home-header-transparent', atTop && !!document.getElementById('hero-banner'));
-			desktopNav?.classList.toggle('-translate-y-24', !atTop);
-			rope?.classList.toggle('invisible', atTop);
-			rope?.classList.toggle('opacity-0', atTop);
-			rope?.classList.toggle('pointer-events-none', atTop);
-			rope?.classList.toggle('opacity-100', !atTop);
-		};
-
-			const resetRope = () => {
-				if (!ropeGraphic) return;
-				ropeGraphic.animate(
-					[{ transform: 'translateY(0)' }, { transform: 'translateY(34px)' }, { transform: 'translateY(0)' }],
-					{ duration: 520, easing: 'cubic-bezier(0.22, 1, 0.36, 1)', fill: 'forwards' },
-				);
-			};
-
-			const returnToTop = () => {
-				resetRope();
-				window.scrollTo({ top: 0, left: 0, behavior: 'auto' });
-			};
-
-			window.addEventListener('scroll', updateScrollState, { passive: true });
-		document.addEventListener('astro:page-load', updateScrollState);
-		updateScrollState();
-
-		ropeKnot?.addEventListener('pointerdown', event => {
-			dragging = true;
-			dragStartY = event.clientY;
-			dragDistance = 0;
-			ropeKnot.setPointerCapture(event.pointerId);
-		});
-
-		ropeKnot?.addEventListener('pointermove', event => {
-			if (!dragging) return;
-			dragDistance = Math.max(0, event.clientY - dragStartY);
-			const pull = Math.min(dragDistance, 44);
-			if (ropeGraphic) ropeGraphic.style.transform = `translateY(${pull}px)`;
-		});
-
-			const releaseRope = () => {
-				if (!dragging) return;
-				dragging = false;
-				if (dragDistance > 20) returnToTop();
-				else resetRope();
-			};
-
-			ropeKnot?.addEventListener('pointerup', releaseRope);
-			ropeKnot?.addEventListener('pointercancel', releaseRope);
-			ropeKnot?.addEventListener('click', () => {
-				if (!dragDistance) returnToTop();
-			});
-	</script>
-
-	<!-- Mobile Header -->
-	<header class="fixed top-0 left-0 right-0 z-50 md:hidden">
-		<div class="flex items-center justify-between px-4 py-3">
-			<!-- Left: Logo -->
-			<a class="flex items-center gap-2 rounded-full bg-white/60 backdrop-blur-md border border-neutral-200/50 px-3 py-1.5 shadow-sm dark:border-white/10 dark:bg-neutral-900/60" href="/?no-intro=1">
-				<div class="relative h-6 w-6 flex-shrink-0 overflow-hidden rounded-full border border-neutral-200 dark:border-white/10">
-					<img src={avatar} alt={siteTitle} class="object-cover w-full h-full" />
-				</div>
-				<span class="text-sm font-semibold text-neutral-900 dark:text-white whitespace-nowrap">{siteTitle}</span>
-			</a>
-			<!-- Right: Theme toggle -->
-			<button class="theme-toggle rounded-full p-2 text-neutral-500 bg-white/60 backdrop-blur-md border border-neutral-200/50 shadow-sm dark:border-white/10 dark:bg-neutral-900/60 cursor-pointer" aria-label="Toggle theme">
-				<svg class="h-5 w-5 block dark:hidden" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-					<circle cx="12" cy="12" r="4"></circle>
-					<path d="M12 2v2"></path><path d="M12 20v2"></path><path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path><path d="M2 12h2"></path><path d="M20 12h2"></path><path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path>
-				</svg>
-				<svg class="h-5 w-5 hidden dark:block" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-					<path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"></path>
-				</svg>
-			</button>
-		</div>
-		<!-- Bottom nav bar -->
-		<nav class="flex max-w-full items-center justify-start gap-1 overflow-x-auto mx-4 rounded-full border border-neutral-200/50 bg-white/60 p-1.5 backdrop-blur-md shadow-sm dark:border-white/10 dark:bg-neutral-900/60">
-				{links.map((link) => {
-					const icon = "M4 5h16v14H4zM8 9h8M8 13h5";
-					return <a class="group relative flex shrink-0 items-center gap-2 whitespace-nowrap rounded-full px-3 py-2 text-sm font-medium text-neutral-500 transition-all hover:bg-neutral-100 hover:text-neutral-900 dark:text-neutral-400 dark:hover:bg-white/10 dark:hover:text-white" href={link.url}><svg aria-hidden="true" class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d={icon} /></svg>{link.name}</a>;
-				})}
-			</nav>
-		</header>
+<style>
+  .site-header { position: fixed; top: 0; inset-inline: 0; z-index: 50; background: var(--page-bg); border-bottom: 1px solid var(--border-color); }
+  .header-inner { width: min(1280px, calc(100% - 48px)); min-height: 72px; margin: auto; display: flex; align-items: center; gap: 40px; }
+  .header-brand { display: inline-flex; align-items: center; gap: 10px; flex: none; color: var(--text-primary); font-weight: 700; font-size: 17px; text-decoration: none; white-space: nowrap; }
+  .header-brand img { width: 32px; height: 32px; border-radius: 50%; object-fit: cover; }
+  .header-nav { display: flex; align-items: center; gap: 28px; flex: 1; min-width: 0; overflow-x: auto; scrollbar-width: none; }
+  .header-nav::-webkit-scrollbar { display: none; }
+  .header-nav a { display: flex; align-items: center; min-height: 44px; color: var(--text-secondary); font-size: 14px; font-weight: 500; text-decoration: none; white-space: nowrap; }
+  .header-nav a:hover, .header-nav a[aria-current="page"] { color: var(--accent); }
+  .header-theme { display: grid; place-items: center; width: 44px; height: 44px; flex: none; color: var(--text-primary); border: 0; border-radius: 8px; background: transparent; cursor: pointer; }
+  .header-theme:hover { background: var(--surface-secondary); }
+  .header-theme svg { width: 20px; height: 20px; }
+  .theme-moon { display: none; }
+  :global(.dark) .theme-sun { display: none; }
+  :global(.dark) .theme-moon { display: block; }
+  @media (max-width: 767px) {
+    .header-inner { width: calc(100% - 32px); min-height: 0; display: grid; grid-template-columns: 1fr auto; gap: 0; }
+    .header-brand, .header-theme { margin-block: 8px; }
+    .header-nav { grid-column: 1 / -1; grid-row: 2; width: 100%; gap: 24px; border-top: 1px solid var(--border-subtle); }
+    .header-nav a { min-height: 44px; }
+  }
+</style>

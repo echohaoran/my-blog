@@ -6,13 +6,12 @@ import "../styles/tokens.css";
 import "../styles/markdown.css";
 import "../styles/transition.css";
 import "../styles/expressive-code.css";
+import "../styles/binance-reference.css";
 import { Font } from "astro:assets";
 import { ClientRouter } from "astro:transitions";
 import { navBarConfig, profileConfig, siteConfig, siteYaml } from "@/config";
 import Header from "../components/Header.astro";
 import Footer from "../components/layout/Footer.astro";
-import ParticleField from "../components/home/ParticleField.astro";
-import TownIntro from "../components/home/TownIntro.astro";
 import { defaultFavicons } from "../constants/icon";
 import { LinkPresets } from "../constants/link-presets";
 import { type Favicon, LinkPreset, type NavBarLink } from "../types/config";
@@ -216,12 +215,6 @@ const giscusConfig = {
 		<ClientRouter />
 	</head>
 <body class="antialiased min-h-screen flex flex-col transition-colors duration-300">
-		<!-- Cursor Follower -->
-		<div id="cursor-follower" class="fixed pointer-events-none z-[9999] w-[300px] h-[300px] rounded-full opacity-0 transition-opacity duration-500" style="background: radial-gradient(circle, var(--cursor-1) 0%, var(--cursor-2) 40%, transparent 70%); filter: blur(60px); transform: translate(-50%, -50%);"></div>
-
-		<ParticleField />
-		<TownIntro />
-
 			<Header links={links} siteTitle={siteConfig.title} avatar={profileConfig.avatar ?? ""} />
 
 			<main>
@@ -248,17 +241,6 @@ const giscusConfig = {
 					let timer;
 					region.addEventListener('scroll', () => { region.classList.add('is-scrolling'); clearTimeout(timer); timer = setTimeout(() => region.classList.remove('is-scrolling'), 700); }, { passive: true });
 				});
-			</script>
-
-			<!-- Hover glow coordinates -->
-			<script is:inline>
-				document.addEventListener('pointermove', function(e) {
-					var card = e.target.closest && e.target.closest('.site-post-card, .site-card, .topic-card, .featured-visual');
-					if (!card) return;
-					var rect = card.getBoundingClientRect();
-					card.style.setProperty('--hover-x', ((e.clientX - rect.left) / rect.width * 100).toFixed(2) + '%');
-					card.style.setProperty('--hover-y', ((e.clientY - rect.top) / rect.height * 100).toFixed(2) + '%');
-				}, { passive: true });
 			</script>
 
 				{!isHomePage && !currentPath.startsWith(makeUrl("/about").replace(trailingSlashNormalizer, "/")) && <Footer />}
@@ -377,51 +359,13 @@ const giscusConfig = {
 					if (html.classList.contains('dark')) {
 						html.classList.remove('dark');
 						localStorage.setItem('theme', 'light');
+						html.setAttribute('data-color-scheme', 'light');
 					} else {
 						html.classList.add('dark');
 						localStorage.setItem('theme', 'dark');
+						html.setAttribute('data-color-scheme', 'dark');
 					}
 				});
-
-				// ===== Cursor follower (re-init on view transitions) =====
-				function initCursor() {
-					var follower = document.getElementById('cursor-follower');
-					if (!follower) return;
-					if (follower._animating) return;
-					follower._animating = true;
-					var mouseX = -200, mouseY = -200;
-					var currentX = -200, currentY = -200;
-					var visible = false;
-
-					function onMove(e) {
-						mouseX = e.clientX;
-						mouseY = e.clientY;
-						if (!visible) {
-							visible = true;
-							follower.style.opacity = '1';
-							currentX = mouseX;
-							currentY = mouseY;
-						}
-					}
-					function onLeave() {
-						visible = false;
-						follower.style.opacity = '0';
-					}
-					document.addEventListener('mousemove', onMove);
-					document.addEventListener('mouseleave', onLeave);
-
-					function step() {
-						if (visible) {
-							currentX += (mouseX - currentX) * 0.08;
-							currentY += (mouseY - currentY) * 0.08;
-							follower.style.transform = 'translate(' + currentX + 'px, ' + currentY + 'px) translate(-50%, -50%)';
-						}
-						requestAnimationFrame(step);
-					}
-					step();
-				}
-				initCursor();
-				document.addEventListener('astro:after-swap', initCursor);
 
 				// ===== Theme sync after view transitions =====
 				document.addEventListener('astro:after-swap', function() {
@@ -430,25 +374,6 @@ const giscusConfig = {
 					document.documentElement.classList.toggle('dark', isDark);
 				});
 
-				// ===== Responsive header: show/hide based on viewport =====
-				function initHeaders() {
-					var w = window.innerWidth;
-					var mobileHeader = document.querySelector('header.fixed.top-0');
-					var desktopHeaders = document.querySelectorAll('header.fixed.hidden');
-					if (mobileHeader) {
-						mobileHeader.style.display = w < 768 ? 'block' : 'none';
-					}
-					desktopHeaders.forEach(function(el) {
-						var isLeft = el.classList.contains('left-6');
-						var isRight = el.classList.contains('right-6');
-						if (isLeft || isRight) {
-							el.style.display = w >= 768 ? 'flex' : 'none';
-						}
-					});
-				}
-				initHeaders();
-				window.addEventListener('resize', initHeaders);
-				document.addEventListener('astro:after-swap', initHeaders);
 			</script>
 
 			<!-- Giscus comments loader -->
