@@ -127,9 +127,6 @@ const formatDate = (date: Date) =>
 			</div>
 		</section>
 
-		<footer class="home-footer">
-			<div class="home-shell"><span>© 2026 {profileConfig.name}</span><span>保持好奇，持续构建。<i></i></span></div>
-		</footer>
 	</div>
 </Layout>
 
@@ -198,8 +195,6 @@ const formatDate = (date: Date) =>
   .topic-top, .topic-bottom { display: flex; justify-content: space-between; color: var(--home-muted); font-size: 12px; }
   .topic-card h3 { margin: 24px 0; font-size: 19px; }
   .topic-bottom span { color: var(--home-accent); }
-  .home-footer { border-top: 1px solid var(--home-line); padding: 24px 0; color: var(--home-muted); font-size: 12px; }
-  .home-footer .home-shell { display: flex; justify-content: space-between; gap: 16px; }
   @media (max-width: 900px) { .hero-grid { gap: 32px; grid-template-columns: minmax(0, 1fr) 280px; } .editorial-grid { gap: 32px; } }
   @media (max-width: 767px) { .home-hero { padding: 170px 0 64px; } .hero-grid, .editorial-grid { grid-template-columns: 1fr; } .hero-note { max-width: 100%; } .hero-stats { gap: 24px; flex-wrap: wrap; } .home-section { padding: 56px 0; } .section-heading { align-items: start; } .section-aside { display: none; } .topic-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .topic-card { min-height: 140px; padding: 18px; } }
   @media (max-width: 400px) { .topic-grid { grid-template-columns: 1fr; } .section-heading { flex-wrap: wrap; } }

@@ -1,42 +1,68 @@
 ---
 import { copyrightConfig, profileConfig, siteConfig } from "../../config";
+import { personalLinks, qrContacts } from "../../data/contacts";
 ---
 
 <footer class="site-footer">
-	<div class="footer-shell">
-		<div class="footer-brand">
-			<a href="/" class="footer-identity"><img src={profileConfig.avatar} alt="" /><span>{siteConfig.title}</span></a>
-			<p>{siteConfig.subtitle}</p>
-		</div>
-		<nav class="footer-links" aria-label="页脚链接">
-			<a href="/blog/">文章</a>
-			<a href="/seri/">专题</a>
-			<a href="/archive/">归档</a>
-			<a href="https://github.com/echohaoran" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-			<a href="mailto:echohaoran@gmail.com">Email</a>
-		</nav>
-	</div>
-	<div class="footer-shell footer-bottom">
-		<span>&copy; {copyrightConfig.startYear}–{copyrightConfig.endYear} {profileConfig.name}</span>
-		<span>保持好奇，持续构建。<i></i></span>
-	</div>
+  <div class="footer-shell footer-main">
+    <div class="footer-brand">
+      <a href="/" class="footer-identity"><img src={profileConfig.avatar} alt="" /><span>{siteConfig.title}</span></a>
+      <p>{siteConfig.subtitle}</p>
+    </div>
+    <nav class="footer-links" aria-label="页脚导航">
+      <a href="/blog/">文章</a>
+      <a href="/seri/">专题</a>
+      <a href="/archive/">归档</a>
+    </nav>
+  </div>
+  <div class="footer-shell footer-contact">
+    <p>联系与关注</p>
+    <nav class="footer-contact-links" aria-label="联系方式">
+      {qrContacts.map((contact, index) => (
+        <div class="footer-contact-item">
+          <a href={contact.url} target="_blank" rel="noopener noreferrer" aria-describedby={`footer-qr-${index}`}>{contact.name} ↗</a>
+          <div class="footer-qr" id={`footer-qr-${index}`} role="tooltip">
+            <strong>{contact.name}</strong>
+            <img src={contact.image} alt={`${contact.name}二维码`} width="200" height="200" loading="lazy" />
+            <span>扫码查看，或点击链接打开</span>
+          </div>
+        </div>
+      ))}
+      {personalLinks.map((link) => <a href={link.url} target="_blank" rel="noopener noreferrer">{link.name} ↗</a>)}
+      <a href="mailto:echohaoran@gmail.com">Email</a>
+    </nav>
+  </div>
+  <div class="footer-shell footer-bottom">
+    <span>&copy; {copyrightConfig.startYear}–{copyrightConfig.endYear} {profileConfig.name}</span>
+    <span>保持好奇，持续构建。<i></i></span>
+  </div>
 </footer>
 
 <style>
-	.site-footer { margin-top: 72px; padding: 42px 0 26px; border-top: 1px solid var(--border-color); background: var(--page-bg); }
-	.footer-shell { display: flex; align-items: center; justify-content: space-between; gap: 28px; width: min(1080px, calc(100% - 48px)); margin-inline: auto; }
-	.footer-identity { display: inline-flex; align-items: center; gap: 10px; color: var(--text-primary); font-size: 16px; font-weight: 650; text-decoration: none; }
-	.footer-identity img { width: 30px; height: 30px; object-fit: contain; }
-	.footer-brand p { margin: 10px 0 0; color: var(--text-muted); font-size: 11px; }
-	.footer-links { display: flex; flex-wrap: wrap; gap: 22px; }
-	.footer-links a { color: var(--text-secondary); font-size: 12px; text-decoration: none; transition: color .2s; }
-	.footer-links a:hover { color: var(--accent); }
-	.footer-bottom { margin-top: 34px; padding-top: 20px; border-top: 1px solid var(--border-subtle); color: var(--text-muted); font: 400 10px var(--font-mono); }
-	.footer-bottom i { display: inline-block; width: 5px; height: 5px; margin-left: 8px; border-radius: 50%; background: var(--accent); }
-	@media (max-width: 700px) {
-		.footer-shell { width: calc(100% - 32px); }
-		.footer-shell:first-child { align-items: flex-start; flex-direction: column; }
-		.footer-links { gap: 16px; }
-		.footer-bottom { align-items: flex-start; flex-direction: column; gap: 8px; }
-	}
+  .site-footer { margin-top: 72px; padding: 42px 0 26px; border-top: 1px solid var(--border-color); background: var(--page-bg); }
+  .footer-shell { width: min(1080px, calc(100% - 48px)); margin-inline: auto; }
+  .footer-main, .footer-bottom { display: flex; align-items: center; justify-content: space-between; gap: 28px; }
+  .footer-identity { display: inline-flex; align-items: center; gap: 10px; color: var(--text-primary); font-size: 16px; font-weight: 650; text-decoration: none; }
+  .footer-identity img { width: 30px; height: 30px; object-fit: contain; }
+  .footer-brand p { margin: 10px 0 0; color: var(--text-muted); font-size: 11px; }
+  .footer-links, .footer-contact-links { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 22px; }
+  .footer-links a, .footer-contact-links a { display: inline-flex; align-items: center; min-height: 32px; color: var(--text-secondary); font-size: 12px; text-decoration: none; transition: color .2s; }
+  .footer-links a:hover, .footer-contact-links a:hover { color: var(--accent); }
+  .footer-contact { margin-top: 32px; }
+  .footer-contact > p { margin: 0 0 8px; color: var(--text-primary); font-size: 13px; font-weight: 600; }
+  .footer-contact-item { position: relative; }
+  .footer-qr { position: absolute; bottom: 100%; left: 0; z-index: 40; display: none; width: 224px; padding: 12px; border: 1px solid var(--border-color); border-radius: 12px; background: var(--card-bg); box-shadow: 0 8px 24px rgba(0, 0, 0, .14); text-align: center; }
+  .footer-contact-item:hover .footer-qr, .footer-contact-item:focus-within .footer-qr { display: block; }
+  .footer-qr strong { display: block; margin-bottom: 8px; color: var(--text-primary); font-size: 14px; }
+  .footer-qr img { display: block; width: 200px; height: 200px; object-fit: contain; border-radius: 4px; }
+  .footer-qr span { display: block; margin-top: 8px; color: var(--text-secondary); font-size: 12px; line-height: 1.5; }
+  .footer-bottom { margin-top: 26px; padding-top: 20px; border-top: 1px solid var(--border-subtle); color: var(--text-muted); font: 400 10px var(--font-mono); }
+  .footer-bottom i { display: inline-block; width: 5px; height: 5px; margin-left: 8px; border-radius: 50%; background: var(--accent); }
+  @media (max-width: 700px) {
+    .footer-shell { width: calc(100% - 32px); }
+    .footer-main, .footer-bottom { align-items: flex-start; flex-direction: column; gap: 16px; }
+    .footer-links, .footer-contact-links { gap: 8px 16px; }
+    .footer-bottom { gap: 8px; }
+    .footer-contact-item:nth-child(3) .footer-qr { left: auto; right: 0; }
+  }
 </style>
