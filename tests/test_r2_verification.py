@@ -32,6 +32,21 @@ class R2VerificationTests(unittest.TestCase):
         self.assertEqual((merged["success_count"], merged["failure_count"], merged["missing_count"]), (1103, 43, 0))
         self.assertEqual(rechecked["exact_sha256"], 43)
 
+    def test_production_references_are_fully_verified(self):
+        production = json.loads((ROOT / "r2-image-production-audit.json").read_text())
+        self.assertTrue(production["production_ok"])
+        self.assertEqual(production["canonical_unverified"], [])
+        self.assertEqual(production["unverified_image_keys"], [])
+        self.assertEqual(production["image_page_failures"], [])
+        self.assertEqual(production["pages_with_image_references"], 428)
+
+    def test_local_targets_match_source_hashes(self):
+        report = json.loads((ROOT / "r2-image-local-target-verification.json").read_text())
+        self.assertEqual(report["checked"], 7)
+        self.assertEqual(report["success"], 7)
+        self.assertEqual(report["failure"], 0)
+        self.assertTrue(all(x["sha256_matches"] for x in report["results"]))
+
     def test_cleanup_requires_deployment_confirmation(self):
         state_before = (ROOT / "r2-image-migration-state.json").read_bytes()
         result = subprocess.run(

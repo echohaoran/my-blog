@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Safe, resumable flat-key migration for this Astro site's image assets."""
 from __future__ import annotations
-import argparse, hashlib, json, mimetypes, os, re, sys, time
+import argparse, hashlib, json, mimetypes, os, re, subprocess, sys, time
 from pathlib import Path
 from urllib.parse import quote, unquote, urlparse
 
@@ -238,7 +238,6 @@ def main():
             if digest.hexdigest()!=x["sha256"]: failures.append(x["target"]+":sha256")
         if failures: raise RuntimeError("Verification failed: "+json.dumps(failures))
         # Verify every mapped new URL via curl GET (urllib can be rejected by the CDN).
-        import subprocess
         from concurrent.futures import ThreadPoolExecutor, as_completed
         keys=sorted({x["target"] for x in state["assets"]}|{x["target"] for x in state["remote"]})
         url_failures=[]
@@ -320,22 +319,90 @@ def main():
         canonical=json.loads(canonical_path.read_text())
         if verification.get("canonical_sha256")!=canonical.get("canonical_sha256"):
             raise RuntimeError("Deployment evidence is not bound to the canonical manifest")
+        production_path=ROOT/"r2-image-production-audit.json"
+        if not production_path.exists(): raise RuntimeError("Production image audit is missing")
+        production=json.loads(production_path.read_text())
+        if production.get("canonical_sha256")!=canonical.get("canonical_sha256") or not production.get("production_ok"):
+            raise RuntimeError("Production pages do not prove canonical image coverage")
+        local_proof_path=ROOT/"r2-image-local-target-verification.json"
+        if not local_proof_path.exists(): raise RuntimeError("Local target SHA-256 audit is missing")
+        local_proof=json.loads(local_proof_path.read_text())
+        if local_proof.get("canonical_sha256")!=canonical.get("canonical_sha256") or local_proof.get("checked")!=len(state["assets"]) or local_proof.get("success")!=len(state["assets"]) or local_proof.get("failure"):
+            raise RuntimeError("Local target hashes are not fully verified against the canonical manifest")
+        local_hashes={x["target"]:x.get("sha256") for x in local_proof.get("results",[]) if x.get("http_status")==200 and x.get("magic_format") and x.get("sha256_matches")}
+        if any(local_hashes.get(x["target"])!=x.get("sha256") for x in state["assets"]):
+            raise RuntimeError("Local target public SHA-256 evidence does not match migration state")
+        canonical_targets={x["target"] for x in canonical.get("targets",[])}
+        verified_targets=set(json.loads((ROOT/"r2-image-merged-verification.json").read_text()).get("success_targets",[]))
+        verified_targets.update(x["target"] for x in json.loads((ROOT/"r2-image-targeted-recheck.json").read_text()).get("results",[]) if x.get("http_status")==200 and x.get("magic_format") and x.get("sha256_matches") is True)
+        verified_roots={x["target"] for x in json.loads((ROOT/"r2-image-root-reference-verification.json").read_text()).get("results",[]) if x.get("http_status")==200 and x.get("magic_format")}
+        if set(production.get("image_keys",[]))-verified_targets-verified_roots:
+            raise RuntimeError("Production references include unverified image keys")
+        audited_commit=production.get("commit")
+        if not audited_commit: raise RuntimeError("Production audit has no source commit")
+        if subprocess.run(["git","merge-base","--is-ancestor",audited_commit,"HEAD"],cwd=ROOT).returncode:
+            raise RuntimeError("Production audit source commit is not in the current branch")
+        later_content=subprocess.run(["git","diff","--name-only",f"{audited_commit}..HEAD","--","src/content/posts"],cwd=ROOT,capture_output=True,text=True,check=True).stdout.strip()
+        if later_content: raise RuntimeError("Article content changed after production audit; rerun audit first")
+        sources=[x["source"] for x in state["remote"] if x.get("copied") and x["target"].startswith("my-blog/")]
+        if len(sources)!=len(state["remote"]): raise RuntimeError("Not every remote source has a verified destination")
+        if a.confirm!="delete-listed-sources": raise RuntimeError("Pass --confirm delete-listed-sources after reviewing the canonical manifest")
+        current={x["Key"]:x for x in list_all(s3,bucket)}
+        inventory_keys={x["key"] for x in state["inventory"]}
+        destinations={x["target"] for x in state["remote"]}|{x["target"] for x in state["assets"]}
+        unexpected=sorted(set(current)-inventory_keys-destinations)
+        if unexpected: raise RuntimeError("New unmanifested objects appeared; preserve and re-inventory first: "+json.dumps(unexpected[:30],ensure_ascii=False))
+        missing=[k for k in sources if k not in current]
+        if missing: raise RuntimeError("Manifest source disappeared; refresh inventory before cleanup: "+json.dumps(missing[:30],ensure_ascii=False))
+        missing_destinations=sorted(destinations-set(current))
+        if missing_destinations: raise RuntimeError("A verified destination is missing: "+json.dumps(missing_destinations[:30],ensure_ascii=False))
+        inventory={x["key"]:x for x in state["inventory"]}
+        source_mismatches=[]
         for x in state["remote"]:
+            live=current.get(x["source"]); expected=inventory.get(x["source"])
+            if not live or not expected or live["Size"]!=x.get("size") or live["ETag"].strip('"')!=x.get("etag","").strip('"') or expected["size"]!=x.get("size") or expected["etag"]!=x.get("etag"):
+                source_mismatches.append(x["source"])
+        if source_mismatches: raise RuntimeError("Source object version changed since the canonical manifest: "+json.dumps(source_mismatches[:30],ensure_ascii=False))
+        # Reuse recorded SHA-256 only after bounded concurrent HEAD checks confirm the same target versions.
+        from concurrent.futures import ThreadPoolExecutor
+        def check_remote_version(x):
             h=s3.head_object(Bucket=bucket,Key=x["target"])
-            if h.get("ContentLength")!=x.get("size") or sha256_object(s3,bucket,x["target"])!=x.get("sha256"):
-                raise RuntimeError("Destination changed since verification: "+x["target"])
+            if h.get("ContentLength")!=x.get("size") or h.get("ETag","").strip('"')!=x.get("etag","").strip('"'):
+                return x["target"]
+            return None
+        with ThreadPoolExecutor(max_workers=8) as pool:
+            changed=list(pool.map(check_remote_version,state["remote"]))
+        changed=[x for x in changed if x]
+        if changed: raise RuntimeError("Destination version changed since SHA-256 verification: "+json.dumps(changed[:30],ensure_ascii=False))
         for x in state["assets"]:
             h=s3.head_object(Bucket=bucket,Key=x["target"])
-            if h.get("ContentLength")!=(ROOT/x["path"]).stat().st_size or sha256_object(s3,bucket,x["target"])!=x.get("sha256"):
+            if not x.get("uploaded") or h.get("ContentLength")!=(ROOT/x["path"]).stat().st_size or sha256_object(s3,bucket,x["target"])!=x.get("sha256"):
                 raise RuntimeError("Local asset destination changed since verification: "+x["target"])
-        if not a.apply: log("cleanup-dry-run",count=len(sources),bytes=sum(current[k]["Size"] for k in sources),before=len(current),after=len(current)-len(sources),sources=sources); return
+        before_nonmyblog=sum(not k.startswith("my-blog/") for k in current)
+        before_nested=sum(k.startswith("my-blog/") and k.count("/")>1 for k in current)
+        source_manifest_sha256=hashlib.sha256(json.dumps(sorted(sources),separators=(",",":")).encode()).hexdigest()
+        if not a.apply:
+            log("cleanup-dry-run",source_count=len(sources),source_bytes=sum(current[k]["Size"] for k in sources),source_manifest_sha256=source_manifest_sha256,before=len(current),before_nonmyblog=before_nonmyblog,before_myblog_nested=before_nested,after=len(current)-len(sources),canonical_targets=len(destinations))
+            return
         deleted=0
-        for src in sources:
-            s3.delete_object(Bucket=bucket,Key=src); state["deleted"].append(src); deleted+=1; save(state); log("deleted",source=src)
-        final={x["Key"] for x in list_all(s3,bucket)}
-        state["cleanup_result"]={"deleted":deleted,"before":len(current),"after":len(final),"remaining_prefixes":sorted({k.split("/")[0] for k in final})}
-        if any(not k.startswith("my-blog/") or k.count("/")!=1 for k in final): raise RuntimeError("Final bucket layout violates flat my-blog invariant")
-        save(state); log("cleanup-complete",**state["cleanup_result"]); return
+        batch_size=100
+        for start in range(0,len(sources),batch_size):
+            batch=sources[start:start+batch_size]
+            response=s3.delete_objects(Bucket=bucket,Delete={"Objects":[{"Key":src} for src in batch],"Quiet":False})
+            deleted_keys=[x["Key"] for x in response.get("Deleted",[])]
+            state["deleted"].extend(deleted_keys); deleted+=len(deleted_keys); save(state)
+            errors=response.get("Errors",[])
+            if errors or set(deleted_keys)!=set(batch):
+                raise RuntimeError("Batch source deletion incomplete: "+json.dumps({"deleted":len(deleted_keys),"requested":len(batch),"errors":errors[:20]},ensure_ascii=False))
+            log("delete-progress",deleted=deleted,total=len(sources))
+        final_objects=list_all(s3,bucket); final={x["Key"] for x in final_objects}
+        missing_destinations=sorted(destinations-final)
+        after_nonmyblog=sum(not k.startswith("my-blog/") for k in final)
+        after_nested=sum(k.startswith("my-blog/") and k.count("/")>1 for k in final)
+        state["cleanup_result"]={"deleted":deleted,"deleted_sources":state["deleted"],"source_manifest_sha256":source_manifest_sha256,"before":len(current),"after":len(final),"before_nonmyblog":before_nonmyblog,"after_nonmyblog":after_nonmyblog,"before_myblog_nested":before_nested,"after_myblog_nested":after_nested,"canonical_targets":len(destinations),"missing_targets":missing_destinations,"remaining_prefixes":sorted({k.split("/")[0] for k in final})}
+        if after_nonmyblog or after_nested or missing_destinations:
+            raise RuntimeError("Final bucket audit failed: "+json.dumps({"nonmyblog":after_nonmyblog,"nested_myblog":after_nested,"missing_targets":missing_destinations[:30]},ensure_ascii=False))
+        save(state); log("cleanup-complete",deleted=deleted,before=len(current),after=len(final),before_nonmyblog=before_nonmyblog,after_nonmyblog=after_nonmyblog,before_myblog_nested=before_nested,after_myblog_nested=after_nested,canonical_targets=len(destinations)); return
 if __name__=="__main__":
     try: main()
     except Exception as e: log("error",error=f"{type(e).__name__}: {e}"); sys.exit(1)
