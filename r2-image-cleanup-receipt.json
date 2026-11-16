@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "completed_at": "2026-11-16T20:53:24+0800",
+  "canonical_sha256": "3761f44297fedda5ac2509cc77d17e0717726244e9951d01bc1b067cf3247acb",
+  "remote": {
+    "deleted": 1139,
+    "failed": 0,
+    "objects_before": 3775,
+    "objects_after": 2636,
+    "root_non_my_blog_before": 44,
+    "root_non_my_blog_after": 0,
+    "my_blog_nested_before": 1095,
+    "my_blog_nested_after": 0,
+    "canonical_targets": 1146,
+    "missing_targets": [],
+    "remaining_prefixes": [
+      "my-blog"
+    ],
+    "source_manifest_sha256": "3e01fe7ca11c9d2e71538b4aedfe3d93d2384a8790302c7cbf8f938a8a664233"
+  },
+  "local": {
+    "deleted": 7,
+    "paths": [
+      "public/images/avatars/sticker_03-transparent.png",
+      "public/images/contact/qq-group.png",
+      "public/images/contact/wechat-public.png",
+      "public/images/contact/xiaohongshu.png",
+      "public/images/support/alipay.png",
+      "public/images/support/wechat-pay.png",
+      "public/og.webp"
+    ],
+    "public_targets_verified": 7,
+    "remaining_references": 0
+  },
+  "production_audit": {
+    "commit": "6c0e5135d03471d89cb9b7b97302b08407abbaf8",
+    "pages_requested": 523,
+    "pages_success": 428,
+    "image_page_failures": 0,
+    "unique_image_keys": 205
+  },
+  "notes": [
+    "95 category/tag routes returned 404 with zero image references; excluded from image migration failure count."
+  ],
+  "final_bucket_audit": {
+    "pagination_complete": true,
+    "objects": 2636,
+    "non_my_blog_root": 0,
+    "my_blog_nested": 0,
+    "canonical_targets_present": 1146,
+    "head_size_etag_matches": 1146,
+    "sha256_matches_reused_from_validated_records": 1146,
+    "remaining_prefixes": [
+      "my-blog"
+    ]
+  }
+}
