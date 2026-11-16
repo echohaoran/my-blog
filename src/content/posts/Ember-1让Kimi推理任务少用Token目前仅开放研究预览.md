@@ -7,9 +7,6 @@ series: AI应用观察
 lang: zh-CN
 draft: false
 description: Fireworks称Ember-1在部分评测与客户编码任务中减少推理token，但目前仅开放API研究预览。了解它如何影响多轮AI任务成本，以及企业采用前应核对哪些数据。
-image: https://images.echohaoran.top/my-blog/article-covers/2026-09-28/Ember-1/cover-wide-a87d1943d9cfef0e346fe430fbbafaf69dafd6276d288d12b46865b14b1e9958.png
-image_portrait: https://images.echohaoran.top/my-blog/article-covers/2026-09-28/Ember-1/cover-portrait-0a8bf2acb46f419b1966843fcbe1a67fa136b248c1fd59c0bb220951864eee19.png
-image_square: https://images.echohaoran.top/my-blog/article-covers/2026-09-28/Ember-1/cover-square-f9b271c13978824d2205edbcddaa797189ddfc0abc0675c1288f10c5b81b8d7d.png
 wechat_cover: https://images.echohaoran.top/my-blog/cover-wechat-1410x600-6ea33f8d1110.png
 tags: [大模型, AI成本, 推理模型, Fireworks]
 source_url: https://aihot.news/items/zkdby2t1m0py60rlf2cyevbl5
@@ -35,7 +32,7 @@ Fireworks 表示 Ember-1 的输入、缓存输入和输出单价与 Kimi K3 相�
 对常用代码助手、资料分析或客服流程的团队来说，值得记录的是每项任务总费用、成功率、人工返工时间和完成步骤，而不只是模型的 token 数。可挑一批已脱敏、结果可核对的真实任务，与现用模型并行比较；先限制调用预算和可访问的数据，再让业务人员盲评输出质量。若省下的调用费被额外复核、失败重跑抵消，就没有必要为了“更省 token”迁移。
 
 ## 现在能不能直接用
-![开发团队在受控环境中评估AI编码API的接入与成本](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-28/Ember-1/illustration-01-464657ed9f92.png)
+开发团队在受控环境中评估AI编码API的接入与成本
 *研究预览阶段，团队应先核实可用权限与自身任务的成本质量。*
 Ember-1 目前只能通过 Fireworks Serverless API 以研究预览形式调用。Fireworks 尚未发布权重、训练代码和确切算法，也没有公开到所有用户都能直接接入的本地部署方式。对没有模型集成能力的小企业而言，这还不是安装一个应用就能试用的功能；对已有 API 工作流的团队，是否可用、价格和服务条件应以账户内实际开放情况为准。
 
