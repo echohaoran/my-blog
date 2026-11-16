@@ -12,9 +12,9 @@ tags:
 - OpenAI
 - GPT-Live-1
 - 语音客服
-image: https://images.echohaoran.top/my-blog/article-covers/2026-09-11/gpt-live-1/cover-wide-709766b64865.png
-image_portrait: https://images.echohaoran.top/my-blog/article-covers/2026-09-11/gpt-live-1/cover-portrait-1f42b3101c66.png
-image_square: https://images.echohaoran.top/my-blog/article-covers/2026-09-11/gpt-live-1/cover-square-bd1c030197da.png
+image: https://images.echohaoran.top/my-blog/cover-wide-709766b64865.png
+image_portrait: https://images.echohaoran.top/my-blog/cover-portrait-1f42b3101c66.png
+image_square: https://images.echohaoran.top/my-blog/cover-square-bd1c030197da.png
 ---
 
 电话客服还没说完，客户就想改预约时间。据9月10日发布、本文于9月11日采集的材料，OpenAI新开放的GPT-Live-1语音接口允许系统一边说、一边听，并处理停顿和打断。这项能力已经用于ChatGPT，现在开发者可以把它接到自己的服务里。<strong>普通商家仍需通过软件供应商或开发接入，不能把接口当作下载即用的客服应用。</strong>
@@ -29,7 +29,7 @@ GPT-Live-1负责维持现场对话，遇到需要深入思考或执行的任务�
 
 社区帖子还介绍了与Codex SDK连接的方式：应用把对话上下文交给代码助手处理任务，再将结果送回当前语音会话。<u>客户打断说话，不会自动取消后台正在执行的工作。</u>
 
-![电话客服业务场景1](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-11/gpt-live-1/body-01-313c872f13c6.png)
+![电话客服业务场景1](https://images.echohaoran.top/my-blog/body-01-313c872f13c6.png)
 *语音交谈与后台处理分开，取消动作需要应用另行管理。*
 
 ## 等待缩短了，测试成绩仍有适用条件
@@ -42,7 +42,7 @@ GPT-Live-1负责维持现场对话，遇到需要深入思考或执行的任务�
 
 语音会话价格为每分钟0.05美元，按秒计费；后台模型和工具另收费。这只覆盖语音层，不能当作完整电话客服的最终报价。已核验材料未说明国内可用地区和具体商家产品入口，也未给出部署后的中文客服效果。
 
-![电话客服业务场景2](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-11/gpt-live-1/body-02-247ae87f4d70.png)
+![电话客服业务场景2](https://images.echohaoran.top/my-blog/body-02-247ae87f4d70.png)
 *不同评估各有测试条件，门店仍需验证自己的来电场景。*
 
 ## 先试预约登记，别急着让它确认订单
@@ -59,7 +59,7 @@ GPT-Live-1负责维持现场对话，遇到需要深入思考或执行的任务�
 
 
 
-![电话客服业务场景3](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-11/gpt-live-1/body-03-c46d01da2980.png)
+![电话客服业务场景3](https://images.echohaoran.top/my-blog/body-03-c46d01da2980.png)
 *预约登记可先试用，正式确认与取消操作应有人接手。*
 
 **消息参考来源**

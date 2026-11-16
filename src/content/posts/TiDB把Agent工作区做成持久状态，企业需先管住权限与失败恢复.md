@@ -7,15 +7,15 @@ series: 企业AI日报
 lang: zh-CN
 draft: false
 description: TiDB Cloud Filesystem将工作区与沙箱解耦；从控制面、验证证据和失败恢复看企业Agent的采用边界。
-image: https://images.echohaoran.top/my-blog/article-covers/2026-09-08/TiDB%E6%8A%8AAgent%E5%B7%A5%E4%BD%9C%E5%8C%BA%E5%81%9A%E6%88%90%E6%8C%81%E4%B9%85%E7%8A%B6%E6%80%81%EF%BC%8C%E4%BC%81%E4%B8%9A%E9%9C%80%E5%85%88%E7%AE%A1%E4%BD%8F%E6%9D%83%E9%99%90%E4%B8%8E%E5%A4%B1%E8%B4%A5%E6%81%A2%E5%A4%8D/d8a9ab77a105506f-cover-wide.png
-image_portrait: https://images.echohaoran.top/my-blog/article-covers/2026-09-08/TiDB%E6%8A%8AAgent%E5%B7%A5%E4%BD%9C%E5%8C%BA%E5%81%9A%E6%88%90%E6%8C%81%E4%B9%85%E7%8A%B6%E6%80%81%EF%BC%8C%E4%BC%81%E4%B8%9A%E9%9C%80%E5%85%88%E7%AE%A1%E4%BD%8F%E6%9D%83%E9%99%90%E4%B8%8E%E5%A4%B1%E8%B4%A5%E6%81%A2%E5%A4%8D/5417c5ef31c44ebb-cover-portrait.png
-image_square: https://images.echohaoran.top/my-blog/article-covers/2026-09-08/TiDB%E6%8A%8AAgent%E5%B7%A5%E4%BD%9C%E5%8C%BA%E5%81%9A%E6%88%90%E6%8C%81%E4%B9%85%E7%8A%B6%E6%80%81%EF%BC%8C%E4%BC%81%E4%B8%9A%E9%9C%80%E5%85%88%E7%AE%A1%E4%BD%8F%E6%9D%83%E9%99%90%E4%B8%8E%E5%A4%B1%E8%B4%A5%E6%81%A2%E5%A4%8D/782052b3c03ebae9-cover-square.png
+image: https://images.echohaoran.top/my-blog/d8a9ab77a105506f-cover-wide.png
+image_portrait: https://images.echohaoran.top/my-blog/5417c5ef31c44ebb-cover-portrait.png
+image_square: https://images.echohaoran.top/my-blog/782052b3c03ebae9-cover-square.png
 tags:
 - Agent
 - 企业AI
 - 可靠性
 source_url: https://www.infoq.cn/article/38uc758e24YV4LUpAs77
-image_wechat: https://images.echohaoran.top/my-blog/article-covers/2026-09-08/TiDB%E6%8A%8AAgent%E5%B7%A5%E4%BD%9C%E5%8C%BA%E5%81%9A%E6%88%90%E6%8C%81%E4%B9%85%E7%8A%B6%E6%80%81%EF%BC%8C%E4%BC%81%E4%B8%9A%E9%9C%80%E5%85%88%E7%AE%A1%E4%BD%8F%E6%9D%83%E9%99%90%E4%B8%8E%E5%A4%B1%E8%B4%A5%E6%81%A2%E5%A4%8D/670cda684c4ee3c8-cover-wechat.png
+image_wechat: https://images.echohaoran.top/my-blog/670cda684c4ee3c8-cover-wechat.png
 ---
 
 
@@ -33,7 +33,7 @@ Filesystem的接口选择来自实际使用习惯。Agent擅长浏览目录、�
 
 唐刘同时判断，模型增强会减少手工规定每一步的编排，任务描述将更多围绕目标展开。这是受访者对发展方向的判断。上下文容量、状态持久化、失败恢复仍要求明确的高层任务边界，声明式目标也需要可验证的完成条件。
 
-![持久工作区让不同执行器接续任务，权限边界独立于模型变化。](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-08/TiDB%E6%8A%8AAgent%E5%B7%A5%E4%BD%9C%E5%8C%BA%E5%81%9A%E6%88%90%E6%8C%81%E4%B9%85%E7%8A%B6%E6%80%81%EF%BC%8C%E4%BC%81%E4%B8%9A%E9%9C%80%E5%85%88%E7%AE%A1%E4%BD%8F%E6%9D%83%E9%99%90%E4%B8%8E%E5%A4%B1%E8%B4%A5%E6%81%A2%E5%A4%8D/ab33fce0084fdf4d-body-01.png)
+![持久工作区让不同执行器接续任务，权限边界独立于模型变化。](https://images.echohaoran.top/my-blog/ab33fce0084fdf4d-body-01.png)
 
 *持久工作区让不同执行器接续任务，权限边界独立于模型变化。*
 
@@ -49,7 +49,7 @@ Filesystem的接口选择来自实际使用习惯。Agent擅长浏览目录、�
 
 对于通用编码，受访者观察到主流模型差异收窄，团队使用Rust重写部分TiDB代码的工作中也包含语言迁移任务。但复杂云服务决策仍涉及不完整信息、风险与多目标取舍，他并不认同模型能力已经到顶。文章还提醒，自动化可能减少年轻工程师亲自调试、值守和恢复的机会；如何保留系统判断力，仍是组织需要面对的问题。
 
-![独立证据与可信检查点共同支撑故障隔离和任务恢复。](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-08/TiDB%E6%8A%8AAgent%E5%B7%A5%E4%BD%9C%E5%8C%BA%E5%81%9A%E6%88%90%E6%8C%81%E4%B9%85%E7%8A%B6%E6%80%81%EF%BC%8C%E4%BC%81%E4%B8%9A%E9%9C%80%E5%85%88%E7%AE%A1%E4%BD%8F%E6%9D%83%E9%99%90%E4%B8%8E%E5%A4%B1%E8%B4%A5%E6%81%A2%E5%A4%8D/a9c06193a68742e0-body-02.png)
+![独立证据与可信检查点共同支撑故障隔离和任务恢复。](https://images.echohaoran.top/my-blog/a9c06193a68742e0-body-02.png)
 
 *独立证据与可信检查点共同支撑故障隔离和任务恢复。*
 
@@ -65,7 +65,7 @@ Filesystem的接口选择来自实际使用习惯。Agent擅长浏览目录、�
 
 平台团队还需明确工作区数据保留、地域和删除规则，核查版本历史是否保留已删除的敏感信息。让工程师定期完成异常复盘和恢复演练，可以补足自动化遮蔽的实践过程。先证明中断后仍能接管、出错后能停下，再逐步扩大任务范围，更便于管理真实生产风险。
 
-![先演练中断恢复与人工接管，再决定生产权限开放范围。](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-08/TiDB%E6%8A%8AAgent%E5%B7%A5%E4%BD%9C%E5%8C%BA%E5%81%9A%E6%88%90%E6%8C%81%E4%B9%85%E7%8A%B6%E6%80%81%EF%BC%8C%E4%BC%81%E4%B8%9A%E9%9C%80%E5%85%88%E7%AE%A1%E4%BD%8F%E6%9D%83%E9%99%90%E4%B8%8E%E5%A4%B1%E8%B4%A5%E6%81%A2%E5%A4%8D/b4d7fd8f2f8b10ef-body-03.png)
+![先演练中断恢复与人工接管，再决定生产权限开放范围。](https://images.echohaoran.top/my-blog/b4d7fd8f2f8b10ef-body-03.png)
 
 *先演练中断恢复与人工接管，再决定生产权限开放范围。*
 

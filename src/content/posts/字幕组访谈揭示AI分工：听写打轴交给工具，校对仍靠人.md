@@ -7,10 +7,10 @@ series: AI办公观察
 lang: zh-CN
 draft: false
 description: 一篇新访谈记录字幕组把听写、打轴和初翻交给AI的实践，也呈现漫画嵌字的限制。营销与培训视频团队可借鉴分工，但个案耗时不能当作普遍收益，自研工具也未公布开放入口和价格。
-image: https://images.echohaoran.top/my-blog/article-covers/2026-09-22/subtitle/cover-wide-6cd4ac2acf29.png
-image_portrait: https://images.echohaoran.top/my-blog/article-covers/2026-09-22/subtitle/cover-portrait-291d9a6ab722.png
-image_square: https://images.echohaoran.top/my-blog/article-covers/2026-09-22/subtitle/cover-square-fea2c4451e08.png
-image_wechat: https://images.echohaoran.top/my-blog/article-covers/2026-09-22/subtitle/cover-wechat-a8b6e2588774.png
+image: https://images.echohaoran.top/my-blog/cover-wide-6cd4ac2acf29.png
+image_portrait: https://images.echohaoran.top/my-blog/cover-portrait-291d9a6ab722.png
+image_square: https://images.echohaoran.top/my-blog/cover-square-fea2c4451e08.png
+image_wechat: https://images.echohaoran.top/my-blog/cover-wechat-a8b6e2588774.png
 tags:
 - AI字幕
 - 字幕组
@@ -39,7 +39,7 @@ Eliza喜欢演员堺雅人，但等不到新综艺的中文字幕，自己的日
 
 阵雨会人工核对时效背景与作品名，检查字幕时间、字体和位置。熟悉的粉丝字幕组请他帮忙时，他无偿提供基础稿，再交给懂日语的人精翻和调轴。<strong>这类做法让人能够先做出草稿，语言与内容复核仍有独立价值。</strong>不会日语的制作者能否识别所有误译，访谈并未给出保证。
 
-![两名字幕编辑对照声音与视频审核自动字幕草稿](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-22/subtitle/body-01-fb8ad4a0b13f.png)
+![两名字幕编辑对照声音与视频审核自动字幕草稿](https://images.echohaoran.top/my-blog/body-01-fb8ad4a0b13f.png)
 *AI先生成字幕草稿，语言校对与时间微调仍由人完成；图为AI生成示意，非受访现场。*
 
 ## 漫画嵌字难在细节，爱好社群也有别的目标
@@ -54,7 +54,7 @@ Eliza喜欢演员堺雅人，但等不到新综艺的中文字幕，自己的日
 
 岸边把这种组织比作大学社团，接受成员陆续离开，也接受后来者从一开始就习惯AI翻译，未必再学习传统打轴和嵌字。Eliza则欢迎未来观众更容易看到准确的中文字幕。报道的主旨落在这些爱好者的动机：流程与组织形式可以变化，共同喜欢一部作品的理由仍然存在。这个受访样本不足以推断整个行业的岗位去留，也不能证明AI翻译没有偏差。
 
-![嵌字人员在绘图板上修补漫画背景并调整空白气泡布局](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-22/subtitle/body-02-02b56a10fb01.png)
+![嵌字人员在绘图板上修补漫画背景并调整空白气泡布局](https://images.echohaoran.top/my-blog/body-02-02b56a10fb01.png)
 *漫画嵌字还涉及背景修补与页面布局；图为AI生成示意，非工具效果对比。*
 
 ## 营销与培训团队先试字幕初稿，再算成片成本
@@ -71,7 +71,7 @@ Eliza喜欢演员堺雅人，但等不到新综艺的中文字幕，自己的日
 
 <u>上传素材前，先确认版权、客户许可和保密要求。</u>未公开课程、带客户身份信息的访谈，不能因为工具方便就直接交给外部服务。发布前由指定人员确认字幕及成片，并保留原稿，出错时能迅速更正。兴趣小组可以把聊天、练语言当作收获；商业视频有明确的交付责任，省下多少工时和谁来把关，应分别说清楚。
 
-![营销培训团队在会议室核对视频演示与产品素材](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-22/subtitle/body-03-0f9a90792ab5.png)
+![营销培训团队在会议室核对视频演示与产品素材](https://images.echohaoran.top/my-blog/body-03-0f9a90792ab5.png)
 *营销与培训视频应按成片核算时间，并安排人工确认；图为AI生成示意。*
 
 **消息参考来源**

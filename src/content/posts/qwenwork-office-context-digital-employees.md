@@ -9,10 +9,10 @@ lang: zh-CN
 draft: false
 description: 阿里千问办公发布企业上下文、数字员工、协作空间等升级，QwenNote A2售价1199元。了解这些变化怎样减少查资料与跨工具搬运，以及小企业试用前应确认的接入、收费和权限。
 source_url: https://www.ithome.com/1/005/744.htm
-image: https://images.echohaoran.top/my-blog/article-covers/2026-09-23/qwenwork/cover-wide-65a0f3e2aefa.png
-image_portrait: https://images.echohaoran.top/my-blog/article-covers/2026-09-23/qwenwork/cover-portrait-901e4c96466a.png
-image_square: https://images.echohaoran.top/my-blog/article-covers/2026-09-23/qwenwork/cover-square-eb6ec5ab0761.png
-image_wechat: https://images.echohaoran.top/my-blog/article-covers/2026-09-23/qwenwork/cover-wechat-6bb2d2537edd.png
+image: https://images.echohaoran.top/my-blog/cover-wide-65a0f3e2aefa.png
+image_portrait: https://images.echohaoran.top/my-blog/cover-portrait-901e4c96466a.png
+image_square: https://images.echohaoran.top/my-blog/cover-square-eb6ec5ab0761.png
+image_wechat: https://images.echohaoran.top/my-blog/cover-wechat-6bb2d2537edd.png
 tags:
 - 千问办公
 - QwenWork
@@ -33,7 +33,7 @@ tags:
 
 新协作功能允许企业建立空间，关联群聊、文档和知识库中的信息，再加入同事和数字员工。员工可以与同事或Agent讨论，Agent之间也可以沟通分工。任务进度与产出留在同一个空间，减少在不同群里找消息、再向别人转述的步骤。
 
-![千问办公企业协作场景示意1](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-23/qwenwork/body-01-b82e78a1d926.png)
+![千问办公企业协作场景示意1](https://images.echohaoran.top/my-blog/body-01-b82e78a1d926.png)
 *把相关资料带入共同的任务空间，减少反复查找与转述；图为AI生成示意，非产品界面。*
 
 ## 结果可以写回业务系统，语音设备单独发售
@@ -44,7 +44,7 @@ tags:
 
 此次安全中心覆盖Agent的数据访问、工具调用和任务执行。任务运行前，企业可以通过隔离的运行环境划定边界；执行过程中，可以审批、拦截高风险操作；发生异常后，可以借助操作记录和恢复机制处理。它与钉钉企业安全体系结合，支持按工作需要给出最少权限、识别敏感信息并记录全过程，以便追溯谁发起任务、使用了哪些数据、做了哪些操作。
 
-![千问办公企业协作场景示意2](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-23/qwenwork/body-02-e11c6a38de7e.png)
+![千问办公企业协作场景示意2](https://images.echohaoran.top/my-blog/body-02-e11c6a38de7e.png)
 *结果写回与语音记录都需要明确边界；图为AI生成示意，非实际设备或界面。*
 
 ## 小团队先试一件常做的事，再决定花多少钱
@@ -57,7 +57,7 @@ tags:
 
 QwenNote A2可以单独考虑。发布内容没有把购买A2列为使用上述办公能力的前提；如果现有工具已经能满足记录需求，可以先不买。需要录音回听的团队则要特别留意只保留文字和纪要的设计，转写中的姓名、金额和承诺应及时核对。会议涉及客户信息时，还要先征得参与者同意，明确文字记录由谁查看和保管。
 
-![千问办公企业协作场景示意3](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-23/qwenwork/body-03-3e036791e323.png)
+![千问办公企业协作场景示意3](https://images.echohaoran.top/my-blog/body-03-3e036791e323.png)
 *先挑一件常做的工作试用，核对结果后再扩大使用；图为AI生成示意。*
 
 **消息参考来源**

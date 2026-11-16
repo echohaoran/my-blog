@@ -7,10 +7,10 @@ series: AI办公观察
 lang: zh-CN
 draft: false
 description: Seedance 2.5新增Draft样片模式，可在即梦先选480P镜头，再生成1080P成片。了解操作入口、细节变化和官方节省数字的条件，判断营销团队是否值得试用。
-image: https://images.echohaoran.top/my-blog/article-covers/2026-09-23/seedance-25-draft/cover-wide-6d053709f513.png
-image_portrait: https://images.echohaoran.top/my-blog/article-covers/2026-09-23/seedance-25-draft/cover-portrait-d705c6e76dab.png
-image_square: https://images.echohaoran.top/my-blog/article-covers/2026-09-23/seedance-25-draft/cover-square-d0c42688bd47.png
-image_wechat: https://images.echohaoran.top/my-blog/article-covers/2026-09-23/seedance-25-draft/cover-wechat-e019921a1016.png
+image: https://images.echohaoran.top/my-blog/cover-wide-6d053709f513.png
+image_portrait: https://images.echohaoran.top/my-blog/cover-portrait-d705c6e76dab.png
+image_square: https://images.echohaoran.top/my-blog/cover-square-d0c42688bd47.png
+image_wechat: https://images.echohaoran.top/my-blog/cover-wechat-e019921a1016.png
 tags:
 - Seedance 2.5
 - AI视频
@@ -30,7 +30,7 @@ tags:
 
 一致性也有边界。局部纹理、复杂花纹、小字，以及密集人群中的人物数量，仍可能发生细微变化。样片确认了大方向，<u>高清成片中的细节仍需重新检查</u>，尤其要留意画面里需要准确呈现的内容。
 
-![营销人员选择商品视频样片的手绘示意](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-23/seedance-25-draft/body-01-a9e3c7282b23.png)
+![营销人员选择商品视频样片的手绘示意](https://images.echohaoran.top/my-blog/body-01-a9e3c7282b23.png)
 *样片用于比较镜头方向，选定后再生成高清成片；图为AI生成示意，非产品界面。*
 
 ## 省多少，要看同一镜头试了几次
@@ -43,7 +43,7 @@ tags:
 
 使用入口已经给出：企业创建视频生成任务时，将draft参数设为true即可开启；没有开发团队的创作者可直接在即梦选择样片模式。报道未列出即梦端的单次价格、会员额度或所有账号的开放条件，实际使用前还需查看账户页面。接口示例中的节省比例，也不能当作即梦端的固定折扣。
 
-![从多张样片中选择一条制作高清成片的手绘示意](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-23/seedance-25-draft/body-02-3e5be51b4872.png)
+![从多张样片中选择一条制作高清成片的手绘示意](https://images.echohaoran.top/my-blog/body-02-3e5be51b4872.png)
 *多轮试片的节省幅度取决于具体任务条件；图为AI生成示意。*
 
 ## 小团队先用一段商品视频试流程
@@ -56,7 +56,7 @@ tags:
 
 如果只是偶尔做一条简单商品展示，现有拍摄和剪辑已经够用，就无需为了新模式增加流程。涉及尚未发布的产品或客户素材，上传前应确认可用范围与授权。先做一段不含敏感资料的试片，查清当前账户的价格和额度，再决定是否扩大使用。
 
-![小店营销人员复核餐饮视频成片的手绘示意](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-23/seedance-25-draft/body-03-8bc425e42bc7.png)
+![小店营销人员复核餐饮视频成片的手绘示意](https://images.echohaoran.top/my-blog/body-03-8bc425e42bc7.png)
 *商品外观与活动信息应在高清终版中重新核对；图为AI生成示意。*
 
 如果团队每周都要为多个商品或活动制作短视频，样片模式还可以用来统一评审节奏：先由创意人员筛选镜头，再由业务人员确认商品表达，最后才把少数方案交给高清生成。这样做能把“创意不合适”和“画面细节不合格”分开处理，减少所有人围绕一条未定稿视频反复修改。流程能否带来实际节省，仍要以本团队的尝试次数、额度消耗和修改时间为准。

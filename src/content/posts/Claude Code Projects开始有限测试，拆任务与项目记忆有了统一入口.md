@@ -8,15 +8,15 @@ lang: zh-CN
 draft: false
 description: Claude Code Projects有限测试如何拆任务、共享项目记忆并在后台工作？说明Pro和Max资格限制、现有额度消耗，以及无IT团队的小企业为何可以先等等。
 source_url: https://claude.com/blog/projects-redesigned
-image: https://images.echohaoran.top/my-blog/article-covers/2026-09-18/claude-projects/cover-wide-c908cf6c6d74.png
-image_portrait: https://images.echohaoran.top/my-blog/article-covers/2026-09-18/claude-projects/cover-portrait-fea37cf8f618.png
-image_square: https://images.echohaoran.top/my-blog/article-covers/2026-09-18/claude-projects/cover-square-7a017f8be73d.png
+image: https://images.echohaoran.top/my-blog/cover-wide-c908cf6c6d74.png
+image_portrait: https://images.echohaoran.top/my-blog/cover-portrait-fea37cf8f618.png
+image_square: https://images.echohaoran.top/my-blog/cover-square-7a017f8be73d.png
 tags:
 - Claude Code
 - Projects
 - 项目记忆
 - AI办公
-image_wechat: https://images.echohaoran.top/my-blog/article-covers/2026-09-18/claude-projects/cover-wechat-b2f1aa73ef31.png
+image_wechat: https://images.echohaoran.top/my-blog/cover-wechat-b2f1aa73ef31.png
 ---
 
 换一段对话，就得把上次定下的要求重新讲一遍；同时处理几件事，又要自己分工、追进度、拼结果。Claude Code Projects的新测试，想替用户接下一部分这样的协调工作。不过，截至北京时间9月18日，<strong>它只向符合条件的部分Pro、Max订阅用户开放</strong>，普通聊天用户还不能普遍使用。
@@ -33,7 +33,7 @@ image_wechat: https://images.echohaoran.top/my-blog/article-covers/2026-09-18/cl
 
 能力范围也包括文档。官方说明，连接代码仓库后，工作线能发起代码变更请求并运行测试；连接文档后，能阅读材料、撰写草稿。因此，把它理解成只能写代码会漏掉一部分能力，但当前测试的准入条件仍围绕Claude Code云会话。
 
-![项目对话安排多条工作线，用户仍可分别检查和调整。](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-18/claude-projects/body-01-2d0eab700fdb.png)
+![项目对话安排多条工作线，用户仍可分别检查和调整。](https://images.echohaoran.top/my-blog/body-01-2d0eab700fdb.png)
 *项目对话安排多条工作线，用户仍可分别检查和调整。*
 
 ## 记住项目变化，后台运行也会消耗额度
@@ -48,7 +48,7 @@ image_wechat: https://images.echohaoran.top/my-blog/article-covers/2026-09-18/cl
 
 费用也要单独看。报道说明，Projects沿用订阅用户现有的Claude用量，没有另列独立产品定价。<strong>每条工作线都按完整会话使用资源，多条同时运行会更快碰到额度上限。</strong>用户可以查看单个项目的用量，并分别选择协调对话和执行工作线的模型、思考投入程度。公告没有承诺固定可运行多少任务，也没有保证无限后台工作。
 
-![共享记忆留下项目决定，云端工作继续消耗订阅额度。](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-18/claude-projects/body-02-a6f315bfff4d.png)
+![共享记忆留下项目决定，云端工作继续消耗订阅额度。](https://images.echohaoran.top/my-blog/body-02-a6f315bfff4d.png)
 *共享记忆留下项目决定，云端工作继续消耗订阅额度。*
 
 ## 小企业先看有没有持续维护的工作
@@ -65,7 +65,7 @@ image_wechat: https://images.echohaoran.top/my-blog/article-covers/2026-09-18/cl
 
 
 
-![小企业先用范围明确的任务试用，把核对与发布留给负责人。](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-18/claude-projects/body-03-7eb17c355a53.png)
+![小企业先用范围明确的任务试用，把核对与发布留给负责人。](https://images.echohaoran.top/my-blog/body-03-7eb17c355a53.png)
 *小企业先用范围明确的任务试用，把核对与发布留给负责人。*
 
 **消息参考来源**

@@ -8,9 +8,9 @@ lang: zh-CN
 draft: false
 author: echowang
 description: Claude.dev发布mods入门教程，演示上下文用量提示、危险命令确认和修改回放。需要Claude Code 2.1.287及以上，插件代码仍须审查。
-image: https://images.echohaoran.top/my-blog/article-covers/2026-10-02/2026-10-02-claude-code-mods/cover-wide-14d25c407241.png
-image_portrait: https://images.echohaoran.top/my-blog/article-covers/2026-10-02/2026-10-02-claude-code-mods/cover-portrait-258d943f24a4.png
-image_square: https://images.echohaoran.top/my-blog/article-covers/2026-10-02/2026-10-02-claude-code-mods/cover-square-6ba8b84004da.png
+image: https://images.echohaoran.top/my-blog/cover-wide-14d25c407241.png
+image_portrait: https://images.echohaoran.top/my-blog/cover-portrait-258d943f24a4.png
+image_square: https://images.echohaoran.top/my-blog/cover-square-6ba8b84004da.png
 source_url: https://claude.dev/blog/getting-started-with-claude-code-mods/
 tags:
 - 人工智能
@@ -30,7 +30,7 @@ mods是随插件分发的JavaScript或TypeScript模块。可以把它理解为�
 
 教程还提醒接口会随版本变化。Claude Code加载mod时会写出当前版本的类型声明，这些文件才是该版本的接口依据。作者用空文件夹起步演示制作过程，读者可请Claude协助编写，也可查看实现，但这不免除审查责任。
 
-![自定义插件把用量与修改过程放到使用者能看到的位置。](https://images.echohaoran.top/my-blog/article-illustrations/2026-10-02/2026-10-02-claude-code-mods/body-1-9f54a3416a94.png)
+![自定义插件把用量与修改过程放到使用者能看到的位置。](https://images.echohaoran.top/my-blog/body-1-9f54a3416a94.png)
 
 *自定义插件把用量与修改过程放到使用者能看到的位置。*
 
@@ -48,7 +48,7 @@ mods是随插件分发的JavaScript或TypeScript模块。可以把它理解为�
 
 分发方式沿用插件市场和安装流程。教程强调，mod是发布者写的代码，在用户机器上的Claude Code里运行，拥有相应访问能力。安装前应先看仓库，只信任可靠来源；把插件分享出去和让它安全运行，是两件都要认真做的事。
 
-![用量提示、操作确认和修改回放分别回答不同的检查问题。](https://images.echohaoran.top/my-blog/article-illustrations/2026-10-02/2026-10-02-claude-code-mods/body-2-8a03d1a7574d.png)
+![用量提示、操作确认和修改回放分别回答不同的检查问题。](https://images.echohaoran.top/my-blog/body-2-8a03d1a7574d.png)
 
 *用量提示、操作确认和修改回放分别回答不同的检查问题。*
 
@@ -66,7 +66,7 @@ mods是随插件分发的JavaScript或TypeScript模块。可以把它理解为�
 
 验收时可以准备一份副本，让插件展示一次修改、一次取消操作，再检查文件是否按预期保留。过程中的提示要让业务同事也看得懂，例如写清将影响哪些文件，避免满屏陌生命令。插件升级后需要重新确认检查功能是否仍有效，版本接口变化可能影响表现。团队把这类检查安排进日常使用，比装完就忘记更有价值；若维护插件的工作超过了实际收益，就收回到工具自带功能。
 
-![先用可观察的检查功能，小范围验证后再考虑更深的定制。](https://images.echohaoran.top/my-blog/article-illustrations/2026-10-02/2026-10-02-claude-code-mods/body-3-f19871d11e36.png)
+![先用可观察的检查功能，小范围验证后再考虑更深的定制。](https://images.echohaoran.top/my-blog/body-3-f19871d11e36.png)
 
 *先用可观察的检查功能，小范围验证后再考虑更深的定制。*
 

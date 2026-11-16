@@ -14,10 +14,10 @@ tags:
 - AI键盘麦
 - AI海报
 - AI办公
-image: https://images.echohaoran.top/my-blog/article-covers/2026-09-17/vibekey/cover-wide-0477ab80555dbb2286ac1d339af7988ae5df7afcc0ea5b4d54ba3a1a6078297e.png
-image_portrait: https://images.echohaoran.top/my-blog/article-covers/2026-09-17/vibekey/cover-portrait-ce8270671d34b93ad873fa6fc40d270550ba536a4338fd5b78c294f94a839b96.png
-image_square: https://images.echohaoran.top/my-blog/article-covers/2026-09-17/vibekey/cover-square-0eb62437c42ee781b0a9c131b175e114de0629dd4f1ab7708b60da0597cfa5ff.png
-image_wechat: https://images.echohaoran.top/my-blog/article-covers/2026-09-17/vibekey/cover-wechat-18da2e190d4d3ac31dfc83d1f975758ab7f5a2e1f7d0c26f950595227311b372.png
+image: https://images.echohaoran.top/my-blog/cover-wide-0477ab80555dbb2286ac1d339af7988ae5df7afcc0ea5b4d54ba3a1a6078297e.png
+image_portrait: https://images.echohaoran.top/my-blog/cover-portrait-ce8270671d34b93ad873fa6fc40d270550ba536a4338fd5b78c294f94a839b96.png
+image_square: https://images.echohaoran.top/my-blog/cover-square-0eb62437c42ee781b0a9c131b175e114de0629dd4f1ab7708b60da0597cfa5ff.png
+image_wechat: https://images.echohaoran.top/my-blog/cover-wechat-18da2e190d4d3ac31dfc83d1f975758ab7f5a2e1f7d0c26f950595227311b372.png
 ---
 
 做一张活动海报，想法往往先到了嘴边，提示词却还没打完。9月16日发布的一篇上手报道展示了Vibe Key AI键盘麦配合腾讯WorkBuddy的用法：按键说出需求，再确认执行，可制作海报和发起部分办公任务。报道给出的硬件售价为269至299元；软件费用、账号条件和所有电脑的兼容情况仍需另行确认。以下整理媒体测试结果，本文没有亲自测试设备。
@@ -34,7 +34,7 @@ Vibe Key AI键盘麦由优篮子Ulanzi与腾讯WorkBuddy联合推出，外形组
 
 这篇体验把语音的好处放在创意还不清楚的阶段：用户可以连着说出背景、画面感觉和修改方向，不必先把每个念头整理成短小精确的提示词。作者认为这有助于保留即时想法。原文关于打字与语音调用不同思维方式的解释属于体验性阐述，不能当作经过验证的脑科学结论。作品仍会反复修改，口述也需要把尺寸、用途和必须保留的元素交代清楚。
 
-![语音内容创作与办公场景1](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-17/vibekey/body-01-b1e4dd6ea48d62c53e63f68d96e6b0d9aaced59b63181330fb8f255b38d09491.png)
+![语音内容创作与办公场景1](https://images.echohaoran.top/my-blog/body-01-b1e4dd6ea48d62c53e63f68d96e6b0d9aaced59b63181330fb8f255b38d09491.png)
 *口述适合连续描述创意，海报仍需要多轮修改；画面为概念示意。*
 
 ## 能联动办公工具，也会碰到快捷键和语音边界
@@ -51,7 +51,7 @@ Vibe Key AI键盘麦由优篮子Ulanzi与腾讯WorkBuddy联合推出，外形组
 
 原文最终把适用人群限定在高频调用大模型、频繁切换任务和持续做内容创作的人。很少用AI或不需要切换任务的用户，增加这件设备的价值有限；开放办公室中即使轻声说话，也可能让使用者觉得不自在。269至299元仅为此次报道的硬件价格口径，不能代替当前成交价或包含软件服务的总费用。
 
-![语音内容创作与办公场景2](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-17/vibekey/body-02-784759da3924ec25bc2825ffd86120b5fa427c0ff5da81cd47b59022d2cf4635.png)
+![语音内容创作与办公场景2](https://images.echohaoran.top/my-blog/body-02-784759da3924ec25bc2825ffd86120b5fa427c0ff5da81cd47b59022d2cf4635.png)
 *语音办公依赖软件已经支持的功能，按键映射也需要检查。*
 
 ## 小团队先试常做的海报，再决定添不添设备
@@ -70,7 +70,7 @@ Vibe Key AI键盘麦由优篮子Ulanzi与腾讯WorkBuddy联合推出，外形组
 
 
 
-![语音内容创作与办公场景3](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-17/vibekey/body-03-aa51258319060a10cf4c8526296d439fcf744b91116a646b965102034e75232f.png)
+![语音内容创作与办公场景3](https://images.echohaoran.top/my-blog/body-03-aa51258319060a10cf4c8526296d439fcf744b91116a646b965102034e75232f.png)
 *活动日期、价格与商品外观，发布前仍应对照实际内容复核。*
 
 **消息参考来源**

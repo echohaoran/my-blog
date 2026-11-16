@@ -7,10 +7,10 @@ author: echowang
 category: AI工具
 tags: [语音合成, 开源模型, 企业应用]
 lang: zh-CN
-image: "https://images.echohaoran.top/pedia-direct/20261020T101858-2c3681ac33/cover-blog.png"
+image: "https://images.echohaoran.top/my-blog/cover-blog-58de615c8e12.png"
 ---
 
-![蚂蚁百灵开源 Ming-3.0-tts](https://images.echohaoran.top/pedia-direct/20261020T101858-2c3681ac33/cover-blog.png)
+![蚂蚁百灵开源 Ming-3.0-tts](https://images.echohaoran.top/my-blog/cover-blog-58de615c8e12.png)
 
 *概念示意：语音制作工作台。*
 
@@ -18,7 +18,7 @@ image: "https://images.echohaoran.top/pedia-direct/20261020T101858-2c3681ac33/co
 
 按[仓库 README](https://github.com/inclusionAI/Ming-3.0-tts)，Ming-3.0-tts 只有两个语音生成模型：0.5b 是稠密结构，tiny 建在 Ling V3 上，总参数 79 亿，每次激活 13 亿。三个系列五款模型的能力，不能一并记到这个仓库名下。名字叫 tiny，参数量是 0.5b 的十几倍。
 
-![Ming-3.0-tts官方模型架构](https://images.echohaoran.top/pedia-direct/20261020T101858-2c3681ac33/official-architecture.png)
+![Ming-3.0-tts官方模型架构](https://images.echohaoran.top/my-blog/official-architecture.png)
 
 *inclusionAI提供的Ming-3.0-tts架构图，MIT许可；Copyright (c) 2025 inclusionAI。*
 
@@ -34,7 +34,7 @@ README 引用 Artificial Analysis 2026 年 10 月的语音榜单：Controlled Vo
 
 两个模型各有 Python API，ming_tts.MingTTS 和 ming_tiny.MingTinyTTS；命令行入口是 infer.py 和 infer_tiny.py，另有 preflight 预检脚本。0.5b 可以用 Docker 镜像起环境，torch 2.6、CUDA 12.4、transformers 4.46.3；README 给出的测试环境是 NVIDIA H800-80GB 和 H20-96G，tiny 推荐 H800，并且要单独建环境，因为依赖版本和 0.5b 不一样。这组是测试环境，不是最低配置。路线图里 vLLM-Omni 加速推理已经打勾，技术报告还没发。本次没有实测推理，显存占用、首包延迟和长文本稳定性都不下结论。
 
-![配音工作流概念示意](https://images.echohaoran.top/pedia-direct/20261020T101858-2c3681ac33/voice-workflow.png)
+![配音工作流概念示意](https://images.echohaoran.top/my-blog/voice-workflow.png)
 
 *概念示意：员工核对配音脚本与声音表达，非产品界面。*
 
@@ -42,7 +42,7 @@ README 引用 Artificial Analysis 2026 年 10 月的语音榜单：Controlled Vo
 
 《民法典》第 1023 条把自然人声音纳入保护，参照肖像权；第 1019 条规定未经同意不得制作、使用、公开他人肖像，声音同理；第 1020 条列了合理使用的例外。《互联网信息服务深度合成管理规定》第 14 条要求，对真人声音做编辑要取得单独同意，第 17 条要求显著标识。2025 年 9 月 1 日起施行的《人工智能生成合成内容标识办法》，把音频纳入显式与隐式标识范围。以上为条文内容，不构成法律意见。
 
-![授权与试听概念示意](https://images.echohaoran.top/pedia-direct/20261020T101858-2c3681ac33/consent-review.png)
+![授权与试听概念示意](https://images.echohaoran.top/my-blog/consent-review.png)
 
 *概念示意：发布前检查声音使用许可，并由人试听成片。*
 

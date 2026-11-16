@@ -7,9 +7,9 @@ author: echowang
 category: 资讯
 tags: [PHP, 安全漏洞, 远程代码执行]
 lang: zh-CN
-image: "https://images.echohaoran.top/pedia-direct/20261022php2shell/cover-blog.png"
+image: "https://images.echohaoran.top/my-blog/cover-blog-668d11c17128.png"
 ---
-![PHP 发布 8.5.12、8.4.27、8.3.36、8.2.35，修两项可致未认证 RCE 的关键漏洞](https://images.echohaoran.top/pedia-direct/20261022php2shell/cover-blog.png)
+![PHP 发布 8.5.12、8.4.27、8.3.36、8.2.35，修两项可致未认证 RCE 的关键漏洞](https://images.echohaoran.top/my-blog/cover-blog-668d11c17128.png)
 
 PHP 在 2026 年 10 月 21 日发布了 8.5.12、8.4.27、8.3.36 和 8.2.35。根据[PHP 官方安全公告](https://www.php.net/archive/2026.php#2026-10-21-5)，这四个版本修复了两项可能导致未经身份验证的远程代码执行（RCE）的关键漏洞。四个发布版本均包含这两项修复，不是每个版本各修一项。
 
@@ -21,7 +21,7 @@ PHP 在 2026 年 10 月 21 日发布了 8.5.12、8.4.27、8.3.36 和 8.2.35。�
 
 这组向量同时列有 AV:N、PR:N、UI:N，也包含 AC:H、AT:P。网络路径、无需权限和无需用户交互，不会取消高攻击复杂度与特定攻击条件等限定；不能把“可能导致未经身份验证的远程代码执行”读成每个默认部署都必然可利用。
 
-![四个版本与两个 CVE 对应关系示意](https://images.echohaoran.top/pedia-direct/20261022php2shell/body-1.png)
+![四个版本与两个 CVE 对应关系示意](https://images.echohaoran.top/my-blog/body-1.png)
 
 图为概念示意，非官方图：四个版本均包含上述两项修复，表达的是同批发布的关系，不是某一个版本只修某一个 CVE。
 

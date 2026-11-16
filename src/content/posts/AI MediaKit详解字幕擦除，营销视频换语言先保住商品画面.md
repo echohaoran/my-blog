@@ -8,10 +8,10 @@ lang: zh-CN
 draft: false
 description: AI MediaKit技术文章详解如何区分后加字幕与商品包装文字，再局部修复视频。营销团队换语言前，需了解接入门槛、费用未知项及人工验片要求。
 source_url: https://www.infoq.cn/article/Vqhz90IcQjPlqNXIbfAk
-image: https://images.echohaoran.top/my-blog/article-covers/2026-09-21/mediakit/cover-mediakit-wide-c19096c761ee.png
-image_portrait: https://images.echohaoran.top/my-blog/article-covers/2026-09-21/mediakit/cover-mediakit-portrait-5f3e7abd15ae.png
-image_square: https://images.echohaoran.top/my-blog/article-covers/2026-09-21/mediakit/cover-mediakit-square-918a301b0fa1.png
-image_wechat: https://images.echohaoran.top/my-blog/article-covers/2026-09-21/mediakit/cover-mediakit-wechat-8696c499ba18.png
+image: https://images.echohaoran.top/my-blog/cover-mediakit-wide-c19096c761ee.png
+image_portrait: https://images.echohaoran.top/my-blog/cover-mediakit-portrait-5f3e7abd15ae.png
+image_square: https://images.echohaoran.top/my-blog/cover-mediakit-square-918a301b0fa1.png
+image_wechat: https://images.echohaoran.top/my-blog/cover-mediakit-wechat-8696c499ba18.png
 tags:
 - AI MediaKit
 - 字幕擦除
@@ -32,7 +32,7 @@ AI MediaKit是火山引擎的音视频工具集，字幕擦除此前已有相关
 
 复杂样式也有单独处理。人物介绍可能很大，带描边和阴影；艺术标题可能移动或遮住大片画面；半透明字则会和背景纹理混在一起。文章介绍了针对艺术字体、动态文字、水印的训练与区域监督，以及借助邻近画面恢复头发、服装和背景的做法。展示材料属于厂商示意和内部评测，<u>不能当作所有素材都能无痕处理的保证</u>。
 
-![视频编辑人员分离文字叠加层并保留商品画面的示意](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-21/mediakit/mediakit-01-892d986a4b5d.png)
+![视频编辑人员分离文字叠加层并保留商品画面的示意](https://images.echohaoran.top/my-blog/mediakit-01-892d986a4b5d.png)
 *清理后加字幕时，商品和场景信息仍应保留；图为AI生成示意，非产品实测。*
 
 ## 修补局部画面，长视频还要前后连贯
@@ -45,7 +45,7 @@ AI MediaKit是火山引擎的音视频工具集，字幕擦除此前已有相关
 
 生产链路覆盖文字检测、语义判断、视频修复与结果校验，支持多卡并行、断点续跑、分阶段缓存、逐视频校验，以及各环节日志。文章还提到GPU、NPU等算力适配，属于服务部署层面的能力。新版支持50多种语种的文字擦除，<u>这个数字说的是擦除范围，不代表一次操作就能完成翻译、配音和新字幕制作</u>。擦干净底片之后，后续本地化工作仍要分别完成。
 
-![连续视频画面中局部修复区域与相邻帧参考的示意](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-21/mediakit/mediakit-02-c6611a4fb6fa.png)
+![连续视频画面中局部修复区域与相邻帧参考的示意](https://images.echohaoran.top/my-blog/mediakit-02-c6611a4fb6fa.png)
 *修复参考相邻画面，并限制局部修改范围；图为AI生成示意，非技术效果对比。*
 
 ## 营销团队先拿一段难素材试一试
@@ -60,7 +60,7 @@ AI MediaKit是火山引擎的音视频工具集，字幕擦除此前已有相关
 
 如果清理后的底片合格，再做翻译、排字幕和配音，最后核对商品卖点与语言是否一致。偶尔改一条视频的团队，未必值得为此接入一套处理流程；有稳定批量需求，才适合把样片合格率、人工复查时间和服务费一起比较。文章没有提供节省工时或成本的独立数据，采购前仍需用自己的素材验证。
 
-![营销团队核对商品实物与视频素材的手绘示意](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-21/mediakit/mediakit-03-dbbdead6bc17.png)
+![营销团队核对商品实物与视频素材的手绘示意](https://images.echohaoran.top/my-blog/mediakit-03-dbbdead6bc17.png)
 *团队应连续播放验片，并对照原片核对商品细节；图为AI生成示意。*
 
 **消息参考来源**

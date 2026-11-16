@@ -7,15 +7,15 @@ series: 企业AI日报
 lang: zh-CN
 draft: false
 description: 阿福将修复验证与问题发现分派分成内外循环，结合独立评测和人工确认推进持续质量治理。
-image: https://images.echohaoran.top/my-blog/article-covers/2026-09-08/%E8%9A%82%E8%9A%81%E9%98%BF%E7%A6%8F%E7%94%A8%E5%8F%8CLoop%E5%A4%84%E7%90%86%E7%BA%BF%E4%B8%8ABadcase%EF%BC%8C%E6%8C%81%E7%BB%AD%E4%BF%AE%E5%A4%8D%E4%BB%8D%E4%BF%9D%E7%95%99%E4%BA%BA%E5%B7%A5%E4%B8%8A%E7%BA%BF%E5%85%B3%E5%8F%A3/d958dafc7bb4fafa-cover-wide.png
-image_portrait: https://images.echohaoran.top/my-blog/article-covers/2026-09-08/%E8%9A%82%E8%9A%81%E9%98%BF%E7%A6%8F%E7%94%A8%E5%8F%8CLoop%E5%A4%84%E7%90%86%E7%BA%BF%E4%B8%8ABadcase%EF%BC%8C%E6%8C%81%E7%BB%AD%E4%BF%AE%E5%A4%8D%E4%BB%8D%E4%BF%9D%E7%95%99%E4%BA%BA%E5%B7%A5%E4%B8%8A%E7%BA%BF%E5%85%B3%E5%8F%A3/8fcc2cf818c36a25-cover-portrait.png
-image_square: https://images.echohaoran.top/my-blog/article-covers/2026-09-08/%E8%9A%82%E8%9A%81%E9%98%BF%E7%A6%8F%E7%94%A8%E5%8F%8CLoop%E5%A4%84%E7%90%86%E7%BA%BF%E4%B8%8ABadcase%EF%BC%8C%E6%8C%81%E7%BB%AD%E4%BF%AE%E5%A4%8D%E4%BB%8D%E4%BF%9D%E7%95%99%E4%BA%BA%E5%B7%A5%E4%B8%8A%E7%BA%BF%E5%85%B3%E5%8F%A3/acfdaacc7b773da4-cover-square.png
+image: https://images.echohaoran.top/my-blog/d958dafc7bb4fafa-cover-wide.png
+image_portrait: https://images.echohaoran.top/my-blog/8fcc2cf818c36a25-cover-portrait.png
+image_square: https://images.echohaoran.top/my-blog/acfdaacc7b773da4-cover-square.png
 tags:
 - Agent
 - 企业AI
 - 可靠性
 source_url: https://www.infoq.cn/article/5Xy6jTfq7Si98XvXAJCp
-image_wechat: https://images.echohaoran.top/my-blog/article-covers/2026-09-08/%E8%9A%82%E8%9A%81%E9%98%BF%E7%A6%8F%E7%94%A8%E5%8F%8CLoop%E5%A4%84%E7%90%86%E7%BA%BF%E4%B8%8ABadcase%EF%BC%8C%E6%8C%81%E7%BB%AD%E4%BF%AE%E5%A4%8D%E4%BB%8D%E4%BF%9D%E7%95%99%E4%BA%BA%E5%B7%A5%E4%B8%8A%E7%BA%BF%E5%85%B3%E5%8F%A3/e916bef52f47cde8-cover-wechat.png
+image_wechat: https://images.echohaoran.top/my-blog/e916bef52f47cde8-cover-wechat.png
 ---
 
 
@@ -31,7 +31,7 @@ image_wechat: https://images.echohaoran.top/my-blog/article-covers/2026-09-08/%E
 
 <strong>修复效果由评测约束判断。</strong>团队将开发数据和验证数据隔离，每轮修改后重新与当前基线比较，避免Agent只围绕可见评测分数优化。材料列出一次真实任务：Agent连续迭代16轮，改动最终经人工复核后上线。这个案例说明多轮执行已被用于真实任务，16轮并不代表固定修复预算，也无法证明所有问题都能自动处理。
 
-![单次修复通过工具执行和隔离评测持续获得反馈。](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-08/%E8%9A%82%E8%9A%81%E9%98%BF%E7%A6%8F%E7%94%A8%E5%8F%8CLoop%E5%A4%84%E7%90%86%E7%BA%BF%E4%B8%8ABadcase%EF%BC%8C%E6%8C%81%E7%BB%AD%E4%BF%AE%E5%A4%8D%E4%BB%8D%E4%BF%9D%E7%95%99%E4%BA%BA%E5%B7%A5%E4%B8%8A%E7%BA%BF%E5%85%B3%E5%8F%A3/d5b87f682cac00fd-body-01.png)
+![单次修复通过工具执行和隔离评测持续获得反馈。](https://images.echohaoran.top/my-blog/d5b87f682cac00fd-body-01.png)
 
 *单次修复通过工具执行和隔离评测持续获得反馈。*
 
@@ -47,7 +47,7 @@ image_wechat: https://images.echohaoran.top/my-blog/article-covers/2026-09-08/%E
 
 提纲建议从自动化评测着手，先使边界清晰、结果可验证的小型Harness稳定运行，再用定时任务驱动Loop持续处理问题。持续执行、独立验证和失败后明确流向，是其中相互配合的条件。系统能自动接单，还需要证明它可以正确关闭任务、解释失败并交还责任人。
 
-![外循环分派问题，内循环修复验证，失败证据返回人工确认。](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-08/%E8%9A%82%E8%9A%81%E9%98%BF%E7%A6%8F%E7%94%A8%E5%8F%8CLoop%E5%A4%84%E7%90%86%E7%BA%BF%E4%B8%8ABadcase%EF%BC%8C%E6%8C%81%E7%BB%AD%E4%BF%AE%E5%A4%8D%E4%BB%8D%E4%BF%9D%E7%95%99%E4%BA%BA%E5%B7%A5%E4%B8%8A%E7%BA%BF%E5%85%B3%E5%8F%A3/3a6179ee3fd88bf1-body-02.png)
+![外循环分派问题，内循环修复验证，失败证据返回人工确认。](https://images.echohaoran.top/my-blog/3a6179ee3fd88bf1-body-02.png)
 
 *外循环分派问题，内循环修复验证，失败证据返回人工确认。*
 
@@ -61,7 +61,7 @@ image_wechat: https://images.echohaoran.top/my-blog/article-covers/2026-09-08/%E
 
 <u>最终上线、医疗建议、法律承诺和对外正式发送均需人工确认。</u>试点账户采用最小权限，敏感数据脱敏，保存变更与审批日志，准备可执行的回滚或补偿方案。先跑通一个可验证的小闭环，再扩大问题类别和自主范围，能让业务部门看清每一步的效果与责任。
 
-![企业从明确验收标准的小问题开始，保留最终上线审批。](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-08/%E8%9A%82%E8%9A%81%E9%98%BF%E7%A6%8F%E7%94%A8%E5%8F%8CLoop%E5%A4%84%E7%90%86%E7%BA%BF%E4%B8%8ABadcase%EF%BC%8C%E6%8C%81%E7%BB%AD%E4%BF%AE%E5%A4%8D%E4%BB%8D%E4%BF%9D%E7%95%99%E4%BA%BA%E5%B7%A5%E4%B8%8A%E7%BA%BF%E5%85%B3%E5%8F%A3/bd92b07289ac35e5-body-03.png)
+![企业从明确验收标准的小问题开始，保留最终上线审批。](https://images.echohaoran.top/my-blog/bd92b07289ac35e5-body-03.png)
 
 *企业从明确验收标准的小问题开始，保留最终上线审批。*
 

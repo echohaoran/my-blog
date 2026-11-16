@@ -13,10 +13,10 @@ tags:
 - 小企业
 - 办公AI
 - 工作流
-image: https://images.echohaoran.top/my-blog/article-covers/2026-09-16/claude/cover-claude-wide-09962f1bd25a.png
-image_portrait: https://images.echohaoran.top/my-blog/article-covers/2026-09-16/claude/cover-claude-portrait-c299f5cc8582.png
-image_square: https://images.echohaoran.top/my-blog/article-covers/2026-09-16/claude/cover-claude-square-c1b431f787ce.png
-image_wechat: https://images.echohaoran.top/my-blog/article-covers/2026-09-16/claude/cover-claude-wechat-2b775cd8a08a.png
+image: https://images.echohaoran.top/my-blog/cover-claude-wide-09962f1bd25a.png
+image_portrait: https://images.echohaoran.top/my-blog/cover-claude-portrait-c299f5cc8582.png
+image_square: https://images.echohaoran.top/my-blog/cover-claude-square-c1b431f787ce.png
+image_wechat: https://images.echohaoran.top/my-blog/cover-claude-wechat-2b775cd8a08a.png
 ---
 
 每到周一，销售表、欠款记录和客户跟进名单又要重新拼一遍。Anthropic在9月15日公布的Claude for Small Business更新，把这类小企业杂事做成了更多现成任务：<strong>现有工作流共43个，另新增27项软件集成</strong>，可以协助写周报、处理咨询、准备报价、安排营销内容和整理月结资料。产品面向付费Claude用户，但有地区与软件接入条件，并非所有读者都能直接开通。
@@ -31,7 +31,7 @@ image_wechat: https://images.echohaoran.top/my-blog/article-covers/2026-09-16/cl
 
 小企业插件适用于每个付费Claude计划，厂商推荐多人企业使用Team计划。公告没有给出准确订阅价格，也没有承诺接入的软件本身免费。当前官方Claude.ai支持地区名单不含中国大陆，国内读者不能默认可以直接购买使用。
 
-![Claude小企业办公场景1](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-16/claude/claude-workflow-01-e47e9a40ce38.png)
+![Claude小企业办公场景1](https://images.echohaoran.top/my-blog/claude-workflow-01-e47e9a40ce38.png)
 *把散落的软件记录汇成周报，前提是资料齐全且获得授权。*
 
 ## 从周一报表到月底对账，五类任务已有模板
@@ -52,7 +52,7 @@ image_wechat: https://images.echohaoran.top/my-blog/article-covers/2026-09-16/cl
 
 培训也在扩展：Tenex参与的免费半天工作坊将在美国10个城市举办；150多家认证培训组织将开展750多场社区工作坊；14个合作伙伴从9月底到11月提供免费在线课，讲解连接器、数据流向并现场练习。厂商还开始在伙伴网络标记小企业咨询和实施服务商，与Goldman Sachs 10,000 Small Businesses开发AI学习内容，参与IncuVersity和Echoing Green的创业支持项目。其中IncuVersity帮助2万名早期创业者是未来数年的目标，并非完成量。
 
-![Claude小企业办公场景2](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-16/claude/claude-workflow-02-0d17025a4d0f.png)
+![Claude小企业办公场景2](https://images.echohaoran.top/my-blog/claude-workflow-02-0d17025a4d0f.png)
 *报价、营销和月结都有模板，案例中的效果仍需自行验证。*
 
 ## 小团队先省下整理时间，报价和付款仍要自己把关
@@ -74,7 +74,7 @@ image_wechat: https://images.echohaoran.top/my-blog/article-covers/2026-09-16/cl
 
 
 
-![Claude小企业办公场景3](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-16/claude/claude-workflow-03-48aaaed20aa6.png)
+![Claude小企业办公场景3](https://images.echohaoran.top/my-blog/claude-workflow-03-48aaaed20aa6.png)
 *AI先整理草稿，负责人核实金额、客户和执行范围。*
 
 **消息参考来源**

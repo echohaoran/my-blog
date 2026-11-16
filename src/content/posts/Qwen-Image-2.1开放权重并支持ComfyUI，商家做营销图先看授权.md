@@ -8,10 +8,10 @@ lang: zh-CN
 draft: false
 description: Qwen-Image-2.1开放权重并获ComfyUI支持，可生成透明素材、参考多图和局部编辑。商家制作营销图前，需确认商用许可、运行门槛和商品还原质量。
 source_url: https://qwen.ai/blog?id=qwen-image-2.1
-image: https://images.echohaoran.top/my-blog/article-covers/2026-09-21/qwen/cover-qwen-wide-99447853a6c5.png
-image_portrait: https://images.echohaoran.top/my-blog/article-covers/2026-09-21/qwen/cover-qwen-portrait-cc8af499ef7f.png
-image_square: https://images.echohaoran.top/my-blog/article-covers/2026-09-21/qwen/cover-qwen-square-1ddc44499d9a.png
-image_wechat: https://images.echohaoran.top/my-blog/article-covers/2026-09-21/qwen/cover-qwen-wechat-fe0d80f4a49d.png
+image: https://images.echohaoran.top/my-blog/cover-qwen-wide-99447853a6c5.png
+image_portrait: https://images.echohaoran.top/my-blog/cover-qwen-portrait-cc8af499ef7f.png
+image_square: https://images.echohaoran.top/my-blog/cover-qwen-square-1ddc44499d9a.png
+image_wechat: https://images.echohaoran.top/my-blog/cover-qwen-wechat-fe0d80f4a49d.png
 tags:
 - Qwen-Image-2.1
 - ComfyUI
@@ -34,7 +34,7 @@ tags:
 
 这些能力可以连续使用，逐次改动场景局部；公告还展示了将连续编辑结果组成简单动画的例子。它并不等同于已经交付一套自动制作广告视频的服务。多图合成、透明素材和局部修改的效果，目前这里引用的都是官方展示，本文没有做独立实测。
 
-![商家将商品透明图层放进不同海报背景的手绘示意](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-21/qwen/qwen-01-7ee68ff4be78.png)
+![商家将商品透明图层放进不同海报背景的手绘示意](https://images.echohaoran.top/my-blog/qwen-01-7ee68ff4be78.png)
 *透明主体便于在不同版面继续排版，图为AI生成示意，非模型实测结果。*
 
 ## ComfyUI提供工作流入口，运行和许可仍有门槛
@@ -51,7 +51,7 @@ Qwen-Image-2.1的视觉生成部分有70亿参数、32层单流DiT结构。参�
 
 尤其需要分清开放下载和商用授权。模型卡指向Qwen Research License Agreement，许可证日期为9月20日，明确限定非商业研究或评估，商业使用须另行申请许可。官方公告使用“开源”表述，商家实际决策应以具体许可条款为准。目前核验材料没有列出商业授权报价，也没有给出面向小商家的免部署套餐。
 
-![设计师与店主整理商品参考素材的手绘示意](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-21/qwen/qwen-02-38c1e673c76f.png)
+![设计师与店主整理商品参考素材的手绘示意](https://images.echohaoran.top/my-blog/qwen-02-38c1e673c76f.png)
 *ComfyUI工作流仍需要运行环境和配置，图为AI生成示意，非产品界面。*
 
 ## 商家先确认授权，再判断能省下哪一步
@@ -66,7 +66,7 @@ Qwen-Image-2.1的视觉生成部分有70亿参数、32层单流DiT结构。参�
 
 <strong>比较合适的起点，是拿一项重复出现的素材任务评估，记录合格图和返修所需时间。</strong>对偶尔做一张通知海报的小店，现有模板加人工排版可能已经够用；对长期批量做商品场景图的团队，透明素材与多图编辑更值得持续关注。是否采用，应等授权、运行条件和自己的样图质量都有答案后再定。活动日期、价格、折扣和商品承诺仍由店主逐字确认，别把文字渲染的进步当成校对已经完成。
 
-![店主与设计师核对商品和营销草图的手绘示意](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-21/qwen/qwen-03-8a559ff90b69.png)
+![店主与设计师核对商品和营销草图的手绘示意](https://images.echohaoran.top/my-blog/qwen-03-8a559ff90b69.png)
 *商品图用于经营前，应先确认授权并对照实物复核，图为AI生成示意。*
 
 **消息参考来源**

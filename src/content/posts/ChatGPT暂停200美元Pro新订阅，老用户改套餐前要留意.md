@@ -12,10 +12,10 @@ tags:
 - ChatGPT
 - OpenAI
 - Pro订阅
-image: https://images.echohaoran.top/my-blog/article-covers/2026-09-12/pro-pause/cover-wide-0bb73edc6ad7.png
-image_portrait: https://images.echohaoran.top/my-blog/article-covers/2026-09-12/pro-pause/cover-portrait-2377e75b01c3.png
-image_square: https://images.echohaoran.top/my-blog/article-covers/2026-09-12/pro-pause/cover-square-c5492df31120.png
-image_wechat: https://images.echohaoran.top/my-blog/article-covers/2026-09-12/pro-pause/cover-wechat-69dc90f73c7f.png
+image: https://images.echohaoran.top/my-blog/cover-wide-0bb73edc6ad7.png
+image_portrait: https://images.echohaoran.top/my-blog/cover-portrait-2377e75b01c3.png
+image_square: https://images.echohaoran.top/my-blog/cover-square-c5492df31120.png
+image_wechat: https://images.echohaoran.top/my-blog/cover-wechat-69dc90f73c7f.png
 ---
 
 准备给ChatGPT升级到每月200美元Pro套餐的用户，需要再等等。OpenAI已暂停这一档套餐的新订阅和升级，现有订阅继续保留，每月100美元Pro仍可购买。<strong>已经在用200美元套餐的人，取消或降级生效后，暂时无法买回来。</strong>
@@ -30,7 +30,7 @@ OpenAI帮助文档把生效日期写为2026年9月10日，涉及每月200美元�
 
 200美元Pro的新促销兑换同样暂停，已经兑换且仍有效的订阅不受影响。官方还提醒，领取会导致原订阅结束或切换套餐的优惠后，暂停期间无法切回200美元档；使用额度类优惠有各自的资格和兑换规则。
 
-![ChatGPT订阅与办公场景1](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-12/pro-pause/body-01-ed462d21e212.png)
+![ChatGPT订阅与办公场景1](https://images.echohaoran.top/my-blog/body-01-ed462d21e212.png)
 *套餐变更以账单周期为界，取消生效后暂时无法重新购买200美元档。*
 
 ## OpenAI称Astra需求挤压容量，恢复日期未定
@@ -43,7 +43,7 @@ OpenAI技术人员Thibault Sottiaux解释，Astra需求增长给系统带来很�
 
 Chopra还建议，重要业务应问清合同保障的处理量、需求高峰时如何处理任务，以及切换其他模型需要多久。他把此次事件放在近年新品推出后反复限流的背景下看待，并预计只要模型能力增长快于数据中心建设，类似约束还会出现。报道中的这类预测不等于公司的恢复时间表。
 
-![ChatGPT订阅与办公场景2](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-12/pro-pause/body-02-395417f766a4.png)
+![ChatGPT订阅与办公场景2](https://images.echohaoran.top/my-blog/body-02-395417f766a4.png)
 *公司正在增加容量，重新开放新订阅的时间仍未确定。*
 
 ## 小企业先核对续费，再决定要不要换套餐
@@ -60,7 +60,7 @@ Chopra还建议，重要业务应问清合同保障的处理量、需求高峰�
 
 
 
-![ChatGPT订阅与办公场景3](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-12/pro-pause/body-03-b2b13f6b4238.png)
+![ChatGPT订阅与办公场景3](https://images.echohaoran.top/my-blog/body-03-b2b13f6b4238.png)
 *保存工作草稿并安排人工接手，有助于减少工具等待对交付的影响。*
 
 **消息参考来源**

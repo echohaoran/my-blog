@@ -16,10 +16,10 @@ tags:
 - ChatGPT
 - AI摘要
 - 事实核查
-image: https://images.echohaoran.top/my-blog/article-covers/2026-09-12/summary-risk/cover-wide-f3cc0bbae263.png
-image_portrait: https://images.echohaoran.top/my-blog/article-covers/2026-09-12/summary-risk/cover-portrait-7401a0c22cb0.png
-image_square: https://images.echohaoran.top/my-blog/article-covers/2026-09-12/summary-risk/cover-square-83d4b1900d1c.png
-image_wechat: https://images.echohaoran.top/my-blog/article-covers/2026-09-12/summary-risk/cover-wechat-1f0a6eac3837.png
+image: https://images.echohaoran.top/my-blog/cover-wide-f3cc0bbae263.png
+image_portrait: https://images.echohaoran.top/my-blog/cover-portrait-7401a0c22cb0.png
+image_square: https://images.echohaoran.top/my-blog/cover-square-83d4b1900d1c.png
+image_wechat: https://images.echohaoran.top/my-blog/cover-wechat-1f0a6eac3837.png
 ---
 
 把长材料交给ChatGPT做摘要，结果里却多出了根本不存在的证人。美国新墨西哥州一名律师因提交含虚构证言的上诉文书，被州最高法院罚款5000美元，并认定藐视法庭。9月11日的报道披露了这起事件，<strong>处罚发生在当地时间9月9日，案件上诉仍未结束。</strong>
@@ -34,7 +34,7 @@ image_wechat: https://images.echohaoran.top/my-blog/article-covers/2026-09-12/su
 
 法官香农·培根（Shannon Bacon）当庭质疑他为何没有意识到风险，并提到律师依赖AI虚构内容的事件已经反复见诸报道。已核验报道没有披露所用模型版本、完整提示词或对话记录，因此无法据此还原是哪一步产生了错误。
 
-![AI摘要核查编辑插画1](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-12/summary-risk/body-01-f18d031c0f65.png)
+![AI摘要核查编辑插画1](https://images.echohaoran.top/my-blog/body-01-f18d031c0f65.png)
 *摘要出现的新人物与新细节，必须回到原始材料核对。*
 
 ## 律师受到处罚，原案仍在等待上诉结果
@@ -47,7 +47,7 @@ image_wechat: https://images.echohaoran.top/my-blog/article-covers/2026-09-12/su
 
 报道将此案放在美国法院处理AI文书错误的背景下：已有数十名律师因提交虚构判例引用或错误法律引述而受罚。此次问题涉及刑事上诉中的证人证言，错误触及了案件事实材料。现有信息支持对这次文书失实的警惕，不能用来推算ChatGPT日常摘要的整体出错率。
 
-![AI摘要核查编辑插画2](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-12/summary-risk/body-02-4c9f3e0a0553.png)
+![AI摘要核查编辑插画2](https://images.echohaoran.top/my-blog/body-02-4c9f3e0a0553.png)
 *律师受罚与当事人的上诉结果，需要分别确认。*
 
 ## 办公摘要可以先用，关键句仍要回到原文
@@ -62,7 +62,7 @@ image_wechat: https://images.echohaoran.top/my-blog/article-covers/2026-09-12/su
 
 
 
-![AI摘要核查编辑插画3](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-12/summary-risk/body-03-d5732cdd1629.png)
+![AI摘要核查编辑插画3](https://images.echohaoran.top/my-blog/body-03-d5732cdd1629.png)
 *办公摘要保留原文对照，正式发送前由负责人复核。*
 
 **消息参考来源**

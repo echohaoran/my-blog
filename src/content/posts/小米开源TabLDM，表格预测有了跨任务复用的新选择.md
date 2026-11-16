@@ -11,10 +11,10 @@ category: 企业AI
 series: 企业AI日报
 lang: zh-CN
 description: 小米开源TabLDM，以统一模型处理不同表格任务。梳理技术机制、基准口径与工业验证，说明制造企业如何比较误差、成本及上线边界。
-image: https://images.echohaoran.top/my-blog/article-covers/2026-09-06/%E5%B0%8F%E7%B1%B3%E5%BC%80%E6%BA%90TabLDM%EF%BC%8C%E8%A1%A8%E6%A0%BC%E9%A2%84%E6%B5%8B%E6%9C%89%E4%BA%86%E8%B7%A8%E4%BB%BB%E5%8A%A1%E5%A4%8D%E7%94%A8%E7%9A%84%E6%96%B0%E9%80%89%E6%8B%A9/61c2dd88d8b13171-cover-wide.png
-image_portrait: https://images.echohaoran.top/my-blog/article-covers/2026-09-06/%E5%B0%8F%E7%B1%B3%E5%BC%80%E6%BA%90TabLDM%EF%BC%8C%E8%A1%A8%E6%A0%BC%E9%A2%84%E6%B5%8B%E6%9C%89%E4%BA%86%E8%B7%A8%E4%BB%BB%E5%8A%A1%E5%A4%8D%E7%94%A8%E7%9A%84%E6%96%B0%E9%80%89%E6%8B%A9/7d7f6bacee8b54d8-cover-portrait.png
-image_square: https://images.echohaoran.top/my-blog/article-covers/2026-09-06/%E5%B0%8F%E7%B1%B3%E5%BC%80%E6%BA%90TabLDM%EF%BC%8C%E8%A1%A8%E6%A0%BC%E9%A2%84%E6%B5%8B%E6%9C%89%E4%BA%86%E8%B7%A8%E4%BB%BB%E5%8A%A1%E5%A4%8D%E7%94%A8%E7%9A%84%E6%96%B0%E9%80%89%E6%8B%A9/6e67468ab3d8e8bb-cover-square.png
-image_wechat: https://images.echohaoran.top/my-blog/article-covers/2026-09-06/%E5%B0%8F%E7%B1%B3%E5%BC%80%E6%BA%90TabLDM%EF%BC%8C%E8%A1%A8%E6%A0%BC%E9%A2%84%E6%B5%8B%E6%9C%89%E4%BA%86%E8%B7%A8%E4%BB%BB%E5%8A%A1%E5%A4%8D%E7%94%A8%E7%9A%84%E6%96%B0%E9%80%89%E6%8B%A9/5a07281c13fecb6c-cover-wechat.png
+image: https://images.echohaoran.top/my-blog/61c2dd88d8b13171-cover-wide.png
+image_portrait: https://images.echohaoran.top/my-blog/7d7f6bacee8b54d8-cover-portrait.png
+image_square: https://images.echohaoran.top/my-blog/6e67468ab3d8e8bb-cover-square.png
+image_wechat: https://images.echohaoran.top/my-blog/5a07281c13fecb6c-cover-wechat.png
 tags:
 - 小米
 - TabLDM
@@ -44,7 +44,7 @@ TabArena 回归测试还给出了效率对照：模型取得第二高 Elo 评分
 
 模型提供兼容 scikit-learn 的接口，支持通过 pip 安装。此次公开材料包括代码、模型权重和技术报告。企业已有的表格机器学习流程因而具备接入试验的条件；公开基准与工业案例所展示的效果，尚需在各自业务数据上验证。
 
-![跨任务复用减少重复建模，实际预测效果仍取决于数据与推理资源。](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-06/%E5%B0%8F%E7%B1%B3%E5%BC%80%E6%BA%90TabLDM%EF%BC%8C%E8%A1%A8%E6%A0%BC%E9%A2%84%E6%B5%8B%E6%9C%89%E4%BA%86%E8%B7%A8%E4%BB%BB%E5%8A%A1%E5%A4%8D%E7%94%A8%E7%9A%84%E6%96%B0%E9%80%89%E6%8B%A9/fa3ca38a12bb1a44-body-01.png)
+![跨任务复用减少重复建模，实际预测效果仍取决于数据与推理资源。](https://images.echohaoran.top/my-blog/fa3ca38a12bb1a44-body-01.png)
 
 *跨任务复用减少重复建模，实际预测效果仍取决于数据与推理资源。*
 
@@ -60,7 +60,7 @@ TabArena 回归测试还给出了效率对照：模型取得第二高 Elo 评分
 
 开源版本还需核查许可条款、依赖安全与部署资源。验收时固定模型版本和数据快照，保留失败样本；后续更换版本，应重跑同一批业务测试。能否持续维护这套流程，同样影响减少调参工作所带来的实际收益。
 
-![工厂试点应保留同口径对照，并由人员确认预测结果的生产用途。](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-06/%E5%B0%8F%E7%B1%B3%E5%BC%80%E6%BA%90TabLDM%EF%BC%8C%E8%A1%A8%E6%A0%BC%E9%A2%84%E6%B5%8B%E6%9C%89%E4%BA%86%E8%B7%A8%E4%BB%BB%E5%8A%A1%E5%A4%8D%E7%94%A8%E7%9A%84%E6%96%B0%E9%80%89%E6%8B%A9/cee038120f813d62-body-02.png)
+![工厂试点应保留同口径对照，并由人员确认预测结果的生产用途。](https://images.echohaoran.top/my-blog/cee038120f813d62-body-02.png)
 
 *工厂试点应保留同口径对照，并由人员确认预测结果的生产用途。*
 

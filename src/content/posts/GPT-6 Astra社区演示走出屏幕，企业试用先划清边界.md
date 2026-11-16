@@ -15,10 +15,10 @@ tags:
 - 电脑操作
 - 机械臂
 - 企业AI
-image: https://images.echohaoran.top/my-blog/article-covers/2026-09-07/GPT-6%20Astra%E7%A4%BE%E5%8C%BA%E6%BC%94%E7%A4%BA%E8%B5%B0%E5%87%BA%E5%B1%8F%E5%B9%95%EF%BC%8C%E4%BC%81%E4%B8%9A%E8%AF%95%E7%94%A8%E5%85%88%E5%88%92%E6%B8%85%E8%BE%B9%E7%95%8C/abc44830fac376fe-cover-wide.png
-image_portrait: https://images.echohaoran.top/my-blog/article-covers/2026-09-07/GPT-6%20Astra%E7%A4%BE%E5%8C%BA%E6%BC%94%E7%A4%BA%E8%B5%B0%E5%87%BA%E5%B1%8F%E5%B9%95%EF%BC%8C%E4%BC%81%E4%B8%9A%E8%AF%95%E7%94%A8%E5%85%88%E5%88%92%E6%B8%85%E8%BE%B9%E7%95%8C/7ac7eb8eb3d59422-cover-portrait.png
-image_square: https://images.echohaoran.top/my-blog/article-covers/2026-09-07/GPT-6%20Astra%E7%A4%BE%E5%8C%BA%E6%BC%94%E7%A4%BA%E8%B5%B0%E5%87%BA%E5%B1%8F%E5%B9%95%EF%BC%8C%E4%BC%81%E4%B8%9A%E8%AF%95%E7%94%A8%E5%85%88%E5%88%92%E6%B8%85%E8%BE%B9%E7%95%8C/9e8af7bcacc8447c-cover-square.png
-image_wechat: https://images.echohaoran.top/my-blog/article-covers/2026-09-07/GPT-6%20Astra%E7%A4%BE%E5%8C%BA%E6%BC%94%E7%A4%BA%E8%B5%B0%E5%87%BA%E5%B1%8F%E5%B9%95%EF%BC%8C%E4%BC%81%E4%B8%9A%E8%AF%95%E7%94%A8%E5%85%88%E5%88%92%E6%B8%85%E8%BE%B9%E7%95%8C/045a5225112a121e-cover-wechat.png
+image: https://images.echohaoran.top/my-blog/abc44830fac376fe-cover-wide.png
+image_portrait: https://images.echohaoran.top/my-blog/7ac7eb8eb3d59422-cover-portrait.png
+image_square: https://images.echohaoran.top/my-blog/9e8af7bcacc8447c-cover-square.png
+image_wechat: https://images.echohaoran.top/my-blog/045a5225112a121e-cover-wechat.png
 ---
 
 
@@ -42,7 +42,7 @@ GPT-6 Astra的社区作品已经延伸到三维工程文件和机械臂动作。
 
 OpenAI员工Victor E. Nunez另做了在线钢琴演示。按报道描述，Astra自行搜索并打开虚拟钢琴网站，用鼠标点击承担“右手”，用键盘承担“左手”和快速段落，配合节奏、音符时值演奏《River Flows in You》。它随后自行录屏和剪辑；找网站、载入乐器、演奏的中间过程据称无需人工干预。该案例说明多工具协调有了具体作品，尚不足以保证任意软件、任意任务都能重复实现同样效果。
 
-![代码和软件操作可以留下可编辑成果，部件数量仍需与结构质量分开验收。](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-07/GPT-6%20Astra%E7%A4%BE%E5%8C%BA%E6%BC%94%E7%A4%BA%E8%B5%B0%E5%87%BA%E5%B1%8F%E5%B9%95%EF%BC%8C%E4%BC%81%E4%B8%9A%E8%AF%95%E7%94%A8%E5%85%88%E5%88%92%E6%B8%85%E8%BE%B9%E7%95%8C/f5e12e390cd103fe-body-01.png)
+![代码和软件操作可以留下可编辑成果，部件数量仍需与结构质量分开验收。](https://images.echohaoran.top/my-blog/f5e12e390cd103fe-body-01.png)
 
 *代码和软件操作可以留下可编辑成果，部件数量仍需与结构质量分开验收。*
 
@@ -56,7 +56,7 @@ Chooi后来补充了zero-shot条件：没有针对该任务提供示范，也没
 
 报道还记录了对能力来源的疑问：究竟是预训练突破，还是后训练变化？盘点并未给出答案。结尾同样保留了谨慎态度：Astra仍有大量不稳定、粗糙甚至无法使用之处，复杂操作开始出现整体交给AI的可能，但学习仍然必要，需要重新思考学习的重点。理解专业对象、识别错误和处理例外，仍有实际价值。
 
-![机械臂演示依赖模型与控制工具协作，小样本结果限于特定测试环境。](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-07/GPT-6%20Astra%E7%A4%BE%E5%8C%BA%E6%BC%94%E7%A4%BA%E8%B5%B0%E5%87%BA%E5%B1%8F%E5%B9%95%EF%BC%8C%E4%BC%81%E4%B8%9A%E8%AF%95%E7%94%A8%E5%85%88%E5%88%92%E6%B8%85%E8%BE%B9%E7%95%8C/e84068b8262e6973-body-02.png)
+![机械臂演示依赖模型与控制工具协作，小样本结果限于特定测试环境。](https://images.echohaoran.top/my-blog/e84068b8262e6973-body-02.png)
 
 *机械臂演示依赖模型与控制工具协作，小样本结果限于特定测试环境。*
 
@@ -72,7 +72,7 @@ Chooi后来补充了zero-shot条件：没有针对该任务提供示范，也没
 
 这也改变了培训安排。员工仍需学软件中的专业概念、文件结构和质量规则，练习检查智能体的中间成果、定位错误并恢复任务。企业可以减少重复点击训练，把时间转给验收与异常处置；是否值得采购，最后看合格交付量、全流程成本和失败后能否恢复，不能依赖精选演示视频。
 
-![企业试点应保留人工验收、权限隔离和独立停机措施。](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-07/GPT-6%20Astra%E7%A4%BE%E5%8C%BA%E6%BC%94%E7%A4%BA%E8%B5%B0%E5%87%BA%E5%B1%8F%E5%B9%95%EF%BC%8C%E4%BC%81%E4%B8%9A%E8%AF%95%E7%94%A8%E5%85%88%E5%88%92%E6%B8%85%E8%BE%B9%E7%95%8C/d1c4ab2c9f453bfc-body-03.png)
+![企业试点应保留人工验收、权限隔离和独立停机措施。](https://images.echohaoran.top/my-blog/d1c4ab2c9f453bfc-body-03.png)
 
 *企业试点应保留人工验收、权限隔离和独立停机措施。*
 

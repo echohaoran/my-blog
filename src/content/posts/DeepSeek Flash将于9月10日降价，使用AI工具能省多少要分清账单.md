@@ -29,10 +29,10 @@ sources:
   title: DeepSeek计划9月10日前后正式发布V4.1 Flash模型
   url: https://www.nbd.com.cn/articles/2026-09-09/4576904.html
   published: '2026-09-09 16:22:41'
-image: https://images.echohaoran.top/my-blog/article-covers/2026-09-10/deepseek-flash/98629f88d66d0081-cover-wide.png
-image_portrait: https://images.echohaoran.top/my-blog/article-covers/2026-09-10/deepseek-flash/1fc0acfee2f50495-cover-portrait.png
-image_square: https://images.echohaoran.top/my-blog/article-covers/2026-09-10/deepseek-flash/a3a0f67ffaddce2c-cover-square.png
-image_wechat: https://images.echohaoran.top/my-blog/article-covers/2026-09-10/deepseek-flash/6a03de63e00810d8-cover-wechat.png
+image: https://images.echohaoran.top/my-blog/98629f88d66d0081-cover-wide.png
+image_portrait: https://images.echohaoran.top/my-blog/1fc0acfee2f50495-cover-portrait.png
+image_square: https://images.echohaoran.top/my-blog/a3a0f67ffaddce2c-cover-square.png
+image_wechat: https://images.echohaoran.top/my-blog/6a03de63e00810d8-cover-wechat.png
 ---
 
 
@@ -54,7 +54,7 @@ DeepSeek Flash系列计划从北京时间2026年9月10日12时起下调API价格
 
 性能方面，DeepSeek称，内部和外部多方测试显示，V4.1 Flash在性能、费用、速度和总用时等指标上超过V4 Pro。这属于官方对测试结果的表述，本文没有进行独立实测。相关报道还提到，中间版本采用新结构、原生支持多模态，即处理多种形式的信息；正式产品能处理哪些内容、各入口何时开放，仍须以实际发布说明为准。
 
-![输入和输出分别计费，缓存优惠只覆盖符合条件的输入内容；图为场景示意。](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-10/deepseek-flash/d3aac70ab07d16d3-body-01.png)
+![输入和输出分别计费，缓存优惠只覆盖符合条件的输入内容；图为场景示意。](https://images.echohaoran.top/my-blog/d3aac70ab07d16d3-body-01.png)
 
 *输入和输出分别计费，缓存优惠只覆盖符合条件的输入内容；图为场景示意。*
 
@@ -68,7 +68,7 @@ DeepSeek Flash系列计划从北京时间2026年9月10日12时起下调API价格
 
 没有技术团队的公司，无须因为单价变化专门搭建一套系统。先问现有工具是否会采用新模型、自己的付款方式会不会变，通常就够了。处理客户资料时仍需注意授权，报价、承诺和合同内容在发出前要有人复核。若平时只是偶尔整理几段文字，迁移工具、重新学习的时间也应计入成本。
 
-![更换处理模型后，先核对常用任务的回复，再决定是否继续自动发送。](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-10/deepseek-flash/7208122794e8333e-body-02.png)
+![更换处理模型后，先核对常用任务的回复，再决定是否继续自动发送。](https://images.echohaoran.top/my-blog/7208122794e8333e-body-02.png)
 
 *更换处理模型后，先核对常用任务的回复，再决定是否继续自动发送。*
 

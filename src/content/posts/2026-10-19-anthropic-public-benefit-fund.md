@@ -6,7 +6,7 @@ category: "AI资讯"
 tags: ["Anthropic", "企业AI", "公益基金"]
 lang: "zh-CN"
 draft: false
-image: "https://images.echohaoran.top/my-blog/article-covers/2026-10-19/anthropic-public-benefit-fund/cover-blog.png"
+image: "https://images.echohaoran.top/my-blog/cover-blog-6c643d1a4287.png"
 ---
 
 <section style="font-size:16px;line-height:1.85">
@@ -21,7 +21,7 @@ Anthropic宣布设立Anthropic Public Benefit Fund，计划将公司5%的股份�
 
 基金采用由Anthropic全资拥有的有限责任公司形式。按公司解释，这种结构便于在不同资助形式之间调整，可能包括向传统非营利组织大额捐赠，或直接向特定人群分配支持。公告举的是可能方向，并未列出已经启动的具体项目、受益人名单或申请日期。
 
-![公益基金概念示意1](https://images.echohaoran.top/my-blog/article-illustrations/2026-10-19/anthropic-public-benefit-fund/body-1.png)
+![公益基金概念示意1](https://images.echohaoran.top/my-blog/body-1-65aa54a5f9fb.png)
 *概念示意：股份承诺仍需股东批准，不能当作已到账现金。*
 
 
@@ -37,7 +37,7 @@ TechCrunch的独立报道核对了5%股份和可追加2%的安排，并追问由
 
 <!-- analysis-start -->
 
-![公益基金概念示意2](https://images.echohaoran.top/my-blog/article-illustrations/2026-10-19/anthropic-public-benefit-fund/body-2.png)
+![公益基金概念示意2](https://images.echohaoran.top/my-blog/body-2.png)
 *概念示意：工作影响是可能用途，具体分配与申请规则尚待公布。*
 
 
@@ -51,7 +51,7 @@ TechCrunch的独立报道核对了5%股份和可追加2%的安排，并追问由
 
 后续可观察的具体进展包括股东是否批准、基金治理规则是否公开，以及资助项目是否出现明确的对象、申请条件和执行结果。若项目将来覆盖本企业或员工，再按公开规则评估。今天更稳妥的动作，是保留这条信息，同时把培训、复核与岗位沟通放在企业能够负责的范围内。
 
-![公益基金概念示意3](https://images.echohaoran.top/my-blog/article-illustrations/2026-10-19/anthropic-public-benefit-fund/body-3.png)
+![公益基金概念示意3](https://images.echohaoran.top/my-blog/body-3.png)
 *概念示意：企业培训、复核和岗位沟通仍需自行落实。*
 
 <section style="font-size:10px;line-height:1;color:#999999"><p style="font-size:10px;line-height:1;color:#999999">消息参考来源</p><p style="font-size:10px;line-height:1;color:#999999">Anthropic｜Investing in the public benefit<br/><a style="font-size:10px;line-height:1;color:#999999;overflow-wrap:anywhere" href="https://www.anthropic.com/news/public-benefit-fund">https://www.anthropic.com/news/public-benefit-fund</a></p><p style="font-size:10px;line-height:1;color:#999999">TechCrunch｜Anthropic says it’s committing 5% of its shares to a public benefit fund<br/><a style="font-size:10px;line-height:1;color:#999999;overflow-wrap:anywhere" href="https://techcrunch.com/2026/10/18/anthropic-says-its-committing-5-of-its-shares-to-a-public-benefit-fund/">https://techcrunch.com/2026/10/18/anthropic-says-its-committing-5-of-its-shares-to-a-public-benefit-fund/</a></p></section>

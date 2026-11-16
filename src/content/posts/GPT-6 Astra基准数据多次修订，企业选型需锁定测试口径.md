@@ -14,10 +14,10 @@ tags:
 - GPT-6 Astra
 - 模型评测
 - 企业采购
-image: https://images.echohaoran.top/my-blog/article-covers/2026-09-07/GPT-6%20Astra%E5%9F%BA%E5%87%86%E6%95%B0%E6%8D%AE%E5%A4%9A%E6%AC%A1%E4%BF%AE%E8%AE%A2%EF%BC%8C%E4%BC%81%E4%B8%9A%E9%80%89%E5%9E%8B%E9%9C%80%E9%94%81%E5%AE%9A%E6%B5%8B%E8%AF%95%E5%8F%A3%E5%BE%84/2f028b8db999dc07967a71dbd5f947b48664192045caae3f6d5785cbcd6d83e5-cover-wide.png
-image_portrait: https://images.echohaoran.top/my-blog/article-covers/2026-09-07/GPT-6%20Astra%E5%9F%BA%E5%87%86%E6%95%B0%E6%8D%AE%E5%A4%9A%E6%AC%A1%E4%BF%AE%E8%AE%A2%EF%BC%8C%E4%BC%81%E4%B8%9A%E9%80%89%E5%9E%8B%E9%9C%80%E9%94%81%E5%AE%9A%E6%B5%8B%E8%AF%95%E5%8F%A3%E5%BE%84/3b485c9393d442315e11abcd8e78fc07dd1246422c8e0b9ae216ee97a5167794-cover-portrait.png
-image_square: https://images.echohaoran.top/my-blog/article-covers/2026-09-07/GPT-6%20Astra%E5%9F%BA%E5%87%86%E6%95%B0%E6%8D%AE%E5%A4%9A%E6%AC%A1%E4%BF%AE%E8%AE%A2%EF%BC%8C%E4%BC%81%E4%B8%9A%E9%80%89%E5%9E%8B%E9%9C%80%E9%94%81%E5%AE%9A%E6%B5%8B%E8%AF%95%E5%8F%A3%E5%BE%84/f3c6d28a9350aee4f3ba8475a5fc872dd440570b5f7f9656ddfe62baddbf2e9a-cover-square.png
-image_wechat: https://images.echohaoran.top/my-blog/article-covers/2026-09-07/GPT-6%20Astra%E5%9F%BA%E5%87%86%E6%95%B0%E6%8D%AE%E5%A4%9A%E6%AC%A1%E4%BF%AE%E8%AE%A2%EF%BC%8C%E4%BC%81%E4%B8%9A%E9%80%89%E5%9E%8B%E9%9C%80%E9%94%81%E5%AE%9A%E6%B5%8B%E8%AF%95%E5%8F%A3%E5%BE%84/40bc63cfbaba3d2bc62a45e52ecd7b9b5087acf99e1f3eb8db87867414331e1b-cover-wechat.png
+image: https://images.echohaoran.top/my-blog/2f028b8db999dc07967a71dbd5f947b48664192045caae3f6d5785cbcd6d83e5-cover-wide.png
+image_portrait: https://images.echohaoran.top/my-blog/3b485c9393d442315e11abcd8e78fc07dd1246422c8e0b9ae216ee97a5167794-cover-portrait.png
+image_square: https://images.echohaoran.top/my-blog/f3c6d28a9350aee4f3ba8475a5fc872dd440570b5f7f9656ddfe62baddbf2e9a-cover-square.png
+image_wechat: https://images.echohaoran.top/my-blog/40bc63cfbaba3d2bc62a45e52ecd7b9b5087acf99e1f3eb8db87867414331e1b-cover-wechat.png
 ---
 
 
@@ -40,7 +40,7 @@ GPT-5.6 Sol 在内部网络安全测试 ExploitBench 的成绩从5.5%上调至11
 
 还有改动发生在公开发布前。提供给媒体、受发布禁令约束的草稿将 Astra 的 ARC-AGI-3 成绩列为98.6%，公开博客则为99.99%。OpenAI 解释，正式发布前会持续验证，草稿和最终版出现差异属于正常情况。公司同时引用 Arc Prize Foundation 的独立评估：为 Astra 配备更强、可调用更多工具的测试框架，成绩可达99.9%；采用标准工具框架时为63%。按报道，即使在标准框架下，它仍明显领先当时其他公开模型。这里的99.99%、99.9%和63%分别对应不同材料或条件，不宜混写为同一项结果。
 
-![同一模型的多版测量记录，应能追溯每次指标修订的条件。](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-07/GPT-6%20Astra%E5%9F%BA%E5%87%86%E6%95%B0%E6%8D%AE%E5%A4%9A%E6%AC%A1%E4%BF%AE%E8%AE%A2%EF%BC%8C%E4%BC%81%E4%B8%9A%E9%80%89%E5%9E%8B%E9%9C%80%E9%94%81%E5%AE%9A%E6%B5%8B%E8%AF%95%E5%8F%A3%E5%BE%84/f9cf4d12a9aafc453909f723254b952105ae6e0f3f65665d51c12d1c71bd7bf4-body-01.png)
+![同一模型的多版测量记录，应能追溯每次指标修订的条件。](https://images.echohaoran.top/my-blog/f9cf4d12a9aafc453909f723254b952105ae6e0f3f65665d51c12d1c71bd7bf4-body-01.png)
 
 *同一模型的多版测量记录，应能追溯每次指标修订的条件。*
 
@@ -60,7 +60,7 @@ Snorkel AI 负责基准与评估研究的工程师 Vincent Sunn Chen 给出较�
 
 基准既衡量技术进展，也被厂商用于争取客户、招聘工程师和研究人员。模型更新节奏很快，解释成绩却需要相当多技术背景。报道认为，反复变化的数据及透明度争议，会增加客户和投资者判断模型适用任务的难度，也可能削弱 OpenAI 对最强模型的市场叙事。报道把这种压力与公司可能在2027年 IPO 联系起来；上市时间仍属于可能的计划。
 
-![算力与工具框架改变成绩，方法披露决定外部能否复核。](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-07/GPT-6%20Astra%E5%9F%BA%E5%87%86%E6%95%B0%E6%8D%AE%E5%A4%9A%E6%AC%A1%E4%BF%AE%E8%AE%A2%EF%BC%8C%E4%BC%81%E4%B8%9A%E9%80%89%E5%9E%8B%E9%9C%80%E9%94%81%E5%AE%9A%E6%B5%8B%E8%AF%95%E5%8F%A3%E5%BE%84/de956ee4d190e336eeb81c93db272c685b4d61cc8a8fb3b0839273b0cb59ce90-body-02.png)
+![算力与工具框架改变成绩，方法披露决定外部能否复核。](https://images.echohaoran.top/my-blog/de956ee4d190e336eeb81c93db272c685b4d61cc8a8fb3b0839273b0cb59ce90-body-02.png)
 
 *算力与工具框架改变成绩，方法披露决定外部能否复核。*
 
@@ -82,7 +82,7 @@ Snorkel AI 负责基准与评估研究的工程师 Vincent Sunn Chen 给出较�
 
 投资者尽调也可要求管理层解释评测修订流程：谁负责汇总，谁批准改分，旧版记录保存在哪里，脚注能否对应实际产品。缺少这些材料时，应将供应商信息披露能力单独列为风险，继续做限定范围试点。仅凭修改过数字就作出舞弊判断，或者仅凭厂商解释就取消验收，都超出了目前证据能支持的范围。
 
-![企业验收保留真实任务、资源预算和人工确认记录。](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-07/GPT-6%20Astra%E5%9F%BA%E5%87%86%E6%95%B0%E6%8D%AE%E5%A4%9A%E6%AC%A1%E4%BF%AE%E8%AE%A2%EF%BC%8C%E4%BC%81%E4%B8%9A%E9%80%89%E5%9E%8B%E9%9C%80%E9%94%81%E5%AE%9A%E6%B5%8B%E8%AF%95%E5%8F%A3%E5%BE%84/c7142e6b76d663e903b155b976ff434c230433d5d32fb478bdb928ccab42f297-body-03.png)
+![企业验收保留真实任务、资源预算和人工确认记录。](https://images.echohaoran.top/my-blog/c7142e6b76d663e903b155b976ff434c230433d5d32fb478bdb928ccab42f297-body-03.png)
 
 *企业验收保留真实任务、资源预算和人工确认记录。*
 

@@ -9,10 +9,10 @@ draft: false
 source_url: "https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/"
 description: "Siri AI英文测试版开始推出，可结合邮件和屏幕内容完成部分操作；中国暂不可用。了解设备、语言、每日额度与小公司试用边界。"
 tags: ["苹果", "Siri AI", "Apple Intelligence", "办公助手"]
-image: "https://images.echohaoran.top/my-blog/article-covers/2026-09-15/apple-siri-ai/cover-wide-658282903a5e.png"
-image_portrait: "https://images.echohaoran.top/my-blog/article-covers/2026-09-15/apple-siri-ai/cover-portrait-610e969ca0ee.png"
-image_square: "https://images.echohaoran.top/my-blog/article-covers/2026-09-15/apple-siri-ai/cover-square-636e2a39f617.png"
-image_wechat: "https://images.echohaoran.top/my-blog/article-covers/2026-09-15/apple-siri-ai/cover-wechat-a9b5ef138727.png"
+image: "https://images.echohaoran.top/my-blog/cover-wide-658282903a5e.png"
+image_portrait: "https://images.echohaoran.top/my-blog/cover-portrait-610e969ca0ee.png"
+image_square: "https://images.echohaoran.top/my-blog/cover-square-636e2a39f617.png"
+image_wechat: "https://images.echohaoran.top/my-blog/cover-wechat-a9b5ef138727.png"
 ---
 
 苹果于2026年9月14日宣布推出新一代Apple Intelligence，重做后的语音助手Siri AI开始提供英文测试版。它能结合邮件、信息和屏幕内容回答问题，也能接着完成部分应用操作。<strong>中国用户目前仍无法使用Siri AI及此次其他新功能。</strong>对想让手机帮忙找资料、写邮件的上班族，先看地区、语言和设备条件，再考虑升级。
@@ -35,7 +35,7 @@ image_wechat: "https://images.echohaoran.top/my-blog/article-covers/2026-09-15/a
 
 家庭应用还加入通知归并、视频片段描述及跨摄像头搜索，需兼容家庭中枢、启用相关功能的iPhone和合适的iCloud+订阅。公告另外预告今年稍后的音频与健康功能，并未将整套功能都列为当日可用。
 
-![Siri AI办公概念插图1](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-15/apple-siri-ai/body-01-317484d6e8ef.png)
+![Siri AI办公概念插图1](https://images.echohaoran.top/my-blog/body-01-317484d6e8ef.png)
 *跨应用查找和执行属于公告描述的能力，实际结果仍需核对。*
 
 ## 英文先测试，地区、设备和每天用量都有条件
@@ -52,7 +52,7 @@ Siri AI随iOS 27、iPadOS 27、macOS 27、watchOS 27和visionOS 27推出英文�
 
 今年稍后，Series 12和Ultra 4还将获得音频智能功能，包括声音提醒、回看刚才15秒话语的Live Rewind、对话要点Siri Recap及更快的Shazam识曲。Live Rewind和Siri Recap计划2026年末提供英文测试版，需要iPhone 16及后续机型配合，排除16e，初期不在欧盟提供，并有用量限制。苹果称音频在隔离硬件中处理后立即删除，不生成或保存录音；回看会发出提示音，摘要不识别说话人，也不提供完整逐字稿。用户可分别选择启用，文字和摘要经端到端加密同步。健康应用的个性化信息与建议同样计划今年稍后提供，部分功能另有设备和年龄要求。
 
-![Siri AI办公概念插图2](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-15/apple-siri-ai/body-02-f3c8a8c216da.png)
+![Siri AI办公概念插图2](https://images.echohaoran.top/my-blog/body-02-f3c8a8c216da.png)
 *英文测试版还受地区、设备和每日使用额度限制。*
 
 ## 小公司先看能否使用，再试找资料和写初稿
@@ -77,7 +77,7 @@ Siri AI随iOS 27、iPadOS 27、macOS 27、watchOS 27和visionOS 27推出英文�
 
 
 
-![Siri AI办公概念插图3](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-15/apple-siri-ai/body-03-318f75b63853.png)
+![Siri AI办公概念插图3](https://images.echohaoran.top/my-blog/body-03-318f75b63853.png)
 *小团队可先试低风险资料整理，对外发送由经办人复核。*
 
 **消息参考来源**

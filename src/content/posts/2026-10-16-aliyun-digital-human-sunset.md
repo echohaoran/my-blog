@@ -8,7 +8,7 @@ lang: zh-CN
 draft: false
 author: echowang
 description: 阿里云虚拟数字人将分三步退市。核清新购、续订和全面停服日期，提前联系退款并准备业务迁移。
-image: https://images.echohaoran.top/my-blog/article-covers/2026-10-16/2026-10-16-aliyun-digital-human-sunset/cover-wide-8bd64c5f2148.png
+image: https://images.echohaoran.top/my-blog/cover-wide-8bd64c5f2148.png
 source_urls:
   - https://www.aliyun.com/notice/118726
   - https://www.aliyun.com/rss/notice/zh.xml
@@ -40,7 +40,7 @@ tags:
 
 这意味着，停止新购、停止续订及更新、全面停服是三个不同阶段。官方为已购客户保留了使用至服务到期的安排，同时公布了全面停服日，不能据此理解为每张订单都能用到最后一天。
 
-![阿里云官网虚拟数字人产品展示，原图演示标记保留；公开可访问不代表已获再分发许可，原图许可未明确。](https://images.echohaoran.top/my-blog/article-illustrations/2026-10-16/2026-10-16-aliyun-digital-human-sunset/body-1-22e28b48660a.jpg)
+![阿里云官网虚拟数字人产品展示，原图演示标记保留；公开可访问不代表已获再分发许可，原图许可未明确。](https://images.echohaoran.top/my-blog/body-1-22e28b48660a.jpg)
 
 *阿里云官网虚拟数字人产品展示，原图演示标记保留；公开可访问不代表已获再分发许可，原图许可未明确。*
 
@@ -52,7 +52,7 @@ tags:
 
 有问题的客户，公告给出的联系办法是工单或服务热线。有退款需求时，也要提前联系安排操作。第一财经和IT之家的报道均转述了上述退市节点，与本轮取得的官方公告全文一致。
 
-![AI示意：持续业务需求需要提前安排替换与衔接。](https://images.echohaoran.top/my-blog/article-illustrations/2026-10-16/2026-10-16-aliyun-digital-human-sunset/body-2-4db9ccc2edec.png)
+![AI示意：持续业务需求需要提前安排替换与衔接。](https://images.echohaoran.top/my-blog/body-2-4db9ccc2edec.png)
 
 *AI示意：持续业务需求需要提前安排替换与衔接。*
 
@@ -68,7 +68,7 @@ tags:
 
 对没有使用这款产品的普通读者，这次通知无需转化为紧急换工具的理由。在用客户则值得现在把订单、退款联系和迁移准备提上日程，具体办理时间按自己的到期日和业务安排往前排。
 
-![AI示意：付款与使用负责人一起核对订单及在行业务。](https://images.echohaoran.top/my-blog/article-illustrations/2026-10-16/2026-10-16-aliyun-digital-human-sunset/body-3-fa2c2b351c20.png)
+![AI示意：付款与使用负责人一起核对订单及在行业务。](https://images.echohaoran.top/my-blog/body-3-fa2c2b351c20.png)
 
 *AI示意：付款与使用负责人一起核对订单及在行业务。*
 

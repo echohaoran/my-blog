@@ -8,9 +8,9 @@ lang: zh-CN
 draft: false
 author: echowang
 description: NVIDIA介绍GPT-6 Astra Ultrafast的推理加速：最高8倍指文字生成速度，符合条件的用户可用，实际办公收益仍取决于工具等待、复核和费用。
-image: https://images.echohaoran.top/my-blog/article-covers/2026-10-02/2026-10-02-astra-ultrafast/cover-wide-cb158e5a3c8f.png
-image_portrait: https://images.echohaoran.top/my-blog/article-covers/2026-10-02/2026-10-02-astra-ultrafast/cover-portrait-d76643ec4f70.png
-image_square: https://images.echohaoran.top/my-blog/article-covers/2026-10-02/2026-10-02-astra-ultrafast/cover-square-9065bb03f5df.png
+image: https://images.echohaoran.top/my-blog/cover-wide-cb158e5a3c8f.png
+image_portrait: https://images.echohaoran.top/my-blog/cover-portrait-d76643ec4f70.png
+image_square: https://images.echohaoran.top/my-blog/cover-square-9065bb03f5df.png
 source_url: https://blogs.nvidia.com/blog/gpus-openai-gpt-6-astra-ultrafast/
 tags:
 - 人工智能
@@ -28,7 +28,7 @@ tags:
 
 文章也没有提供覆盖所有办公任务的测试表。最高值有其比较对象和运行条件，读者不能据此认定每次长文总结、每份报价整理都能达到同样速度。具体价格、地区和资格要求，本文未独立核实。
 
-![模型生成更快，能缩短工作流中反复等待回答的时间。](https://images.echohaoran.top/my-blog/article-illustrations/2026-10-02/2026-10-02-astra-ultrafast/body-1-a35ac45f6c09.png)
+![模型生成更快，能缩短工作流中反复等待回答的时间。](https://images.echohaoran.top/my-blog/body-1-a35ac45f6c09.png)
 
 *模型生成更快，能缩短工作流中反复等待回答的时间。*
 
@@ -44,7 +44,7 @@ OpenAI算力技术负责人Uday Ruddarraju也表示，公司使用内部模型�
 
 这些基础设施变化发生在服务提供方。企业通过现成产品使用模型时，通常无需自己采购同款GPU。公告末尾指向Ultrafast使用指南，建议开发者查阅访问、收费和实现细节；本文只确认公告所述开放状态，不把尚未核实的费用写成优惠。
 
-![硬件与推理软件共同优化，服务提供方持续调整计算资源。](https://images.echohaoran.top/my-blog/article-illustrations/2026-10-02/2026-10-02-astra-ultrafast/body-2-e2baf86a11ab.png)
+![硬件与推理软件共同优化，服务提供方持续调整计算资源。](https://images.echohaoran.top/my-blog/body-2-e2baf86a11ab.png)
 
 *硬件与推理软件共同优化，服务提供方持续调整计算资源。*
 
@@ -60,7 +60,7 @@ OpenAI算力技术负责人Uday Ruddarraju也表示，公司使用内部模型�
 
 还可以把任务拆开计时：先看模型写草稿等了多久，再看查资料和人工修改用了多久。如果后一部分占得多，先把资料准备齐、把要求说清楚，可能更划算。测试材料尽量保持相同，记录是否选了相同的工作模式，避免把不同任务的结果混在一起比较。连续几次拿到可用稿的时间确实缩短，再考虑把重复性较高的任务迁过去；最终判断以实际账单和成品为准。
 
-![比较完整任务的耗时和可用性，再决定是否切换更快模式。](https://images.echohaoran.top/my-blog/article-illustrations/2026-10-02/2026-10-02-astra-ultrafast/body-3-ac3ea5376b5c.png)
+![比较完整任务的耗时和可用性，再决定是否切换更快模式。](https://images.echohaoran.top/my-blog/body-3-ac3ea5376b5c.png)
 
 *比较完整任务的耗时和可用性，再决定是否切换更快模式。*
 

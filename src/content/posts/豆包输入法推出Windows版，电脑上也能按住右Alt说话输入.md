@@ -16,10 +16,10 @@ source_url: https://www.ithome.com/0/999/934.htm
 source_title: 豆包输入法推出 Windows 版，现已覆盖 PC、Mac、iOS、Android 和鸿蒙五大平台
 source_media: IT之家
 source_published: '2026-09-08T22:09:09+08:00'
-image: https://images.echohaoran.top/my-blog/article-covers/2026-09-09/doubao-windows/9f4080cbae648f44-cover-wide.png
-image_portrait: https://images.echohaoran.top/my-blog/article-covers/2026-09-09/doubao-windows/000d2c353092b0cb-cover-portrait.png
-image_square: https://images.echohaoran.top/my-blog/article-covers/2026-09-09/doubao-windows/8c29dfa919243ce1-cover-square.png
-image_wechat: https://images.echohaoran.top/my-blog/article-covers/2026-09-09/doubao-windows/411024b380bbd1d2-cover-wechat.png
+image: https://images.echohaoran.top/my-blog/9f4080cbae648f44-cover-wide.png
+image_portrait: https://images.echohaoran.top/my-blog/000d2c353092b0cb-cover-portrait.png
+image_square: https://images.echohaoran.top/my-blog/8c29dfa919243ce1-cover-square.png
+image_wechat: https://images.echohaoran.top/my-blog/411024b380bbd1d2-cover-wechat.png
 ---
 
 
@@ -31,7 +31,7 @@ image_wechat: https://images.echohaoran.top/my-blog/article-covers/2026-09-09/do
 
 输入法还提供上下文智能联想与纠错，报道将其效果描述为识别结果越用越精准。上述能力来自产品报道，本文没有实测；具体识别表现、不同网络条件下的体验，仍需在自己的电脑上确认。
 
-![语音输入场景示意，非产品界面；具体识别体验仍需自行确认。](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-09/doubao-windows/ad80c45136367ec5-body-01.png)
+![语音输入场景示意，非产品界面；具体识别体验仍需自行确认。](https://images.echohaoran.top/my-blog/ad80c45136367ec5-body-01.png)
 
 *语音输入场景示意，非产品界面；具体识别体验仍需自行确认。*
 
@@ -41,7 +41,7 @@ image_wechat: https://images.echohaoran.top/my-blog/article-covers/2026-09-09/do
 
 <u>人名、金额和英文缩写要再看一遍</u>，发给客户前尤其如此。还没弄清数据处理方式前，别拿客户资料和未公开合同做测试。
 
-![发出工作消息前，人工核对仍是必要的一步。](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-09/doubao-windows/cdd71abee9c27558-body-02.png)
+![发出工作消息前，人工核对仍是必要的一步。](https://images.echohaoran.top/my-blog/cdd71abee9c27558-body-02.png)
 
 *发出工作消息前，人工核对仍是必要的一步。*
 

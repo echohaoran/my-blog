@@ -7,16 +7,16 @@ series: AI日报
 lang: zh-CN
 draft: false
 description: ChatGPT Work的Data agent可连接公司数据、回答业务问题并生成交互图表。本文说明安装入口、权限要求及无IT团队应确认的成本，地区和费用细则仍待核实。
-image: https://images.echohaoran.top/my-blog/article-covers/2026-09-11/data-agent/cover-wide.png
-image_portrait: https://images.echohaoran.top/my-blog/article-covers/2026-09-11/data-agent/cover-portrait.png
-image_square: https://images.echohaoran.top/my-blog/article-covers/2026-09-11/data-agent/cover-square.png
+image: https://images.echohaoran.top/my-blog/cover-wide-b61e5e15c39d.png
+image_portrait: https://images.echohaoran.top/my-blog/cover-portrait-65c8b659059c.png
+image_square: https://images.echohaoran.top/my-blog/cover-square-1e3eda7986dc.png
 tags:
 - ChatGPT Work
 - Data agent
 - 数据分析
 - AI办公
 source_url: https://openai.com/index/put-data-to-work/
-image_wechat: https://images.echohaoran.top/my-blog/article-covers/2026-09-11/data-agent/cover-wechat.png
+image_wechat: https://images.echohaoran.top/my-blog/cover-wechat-053a55159e06.png
 ---
 
 ## 问销售和支出，先接上公司认可的数据
@@ -29,7 +29,7 @@ Data agent支持连接经批准的数据源，包括Amazon Redshift、Datadog、
 
 管理员负责决定哪些连接开放、哪些角色可以使用。查询沿用所连接账户已有的权限，限制可以细到某张表、某些记录或某些字段。员工在对话中继续追问、调整分析时，也可以检查每项发现背后的证据。
 
-![公司批准的数据连接和账户权限共同界定分析范围。](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-11/data-agent/body-01.png)
+![公司批准的数据连接和账户权限共同界定分析范围。](https://images.echohaoran.top/my-blog/body-01.png)
 
 *公司批准的数据连接和账户权限共同界定分析范围。*
 
@@ -45,7 +45,7 @@ OpenAI称，其内部几乎整个产品团队，以及超过三分之二负责�
 
 产品入口位于ChatGPT Work的Plugins目录，名称为Data。管理员可以在Workspace settings > Plugins中开放或安装插件，并配置Databricks、Snowflake等相关数据源插件及可用人员。用户找到Data后选择Install plugin，完成所需账户连接，再与@Data开始对话。<strong>公告给出了安装路径，但没有说明所有个人套餐是否可用。</strong>具体费用、地区和自己账户的开放情况，仍需另行确认。
 
-![团队可以继续修改图表，执行后续操作仍需批准。](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-11/data-agent/body-02.png)
+![团队可以继续修改图表，执行后续操作仍需批准。](https://images.echohaoran.top/my-blog/body-02.png)
 
 *团队可以继续修改图表，执行后续操作仍需批准。*
 
@@ -63,7 +63,7 @@ OpenAI称，其内部几乎整个产品团队，以及超过三分之二负责�
 
 
 
-![先核对熟悉的报表，再判断连接和维护是否值得。](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-11/data-agent/body-03.png)
+![先核对熟悉的报表，再判断连接和维护是否值得。](https://images.echohaoran.top/my-blog/body-03.png)
 
 *先核对熟悉的报表，再判断连接和维护是否值得。*
 

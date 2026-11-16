@@ -13,10 +13,10 @@ tags:
 - AI MediaKit
 - 短视频营销
 - 一键成片
-image: https://images.echohaoran.top/my-blog/article-covers/2026-09-10/mediakit/9ce5270e06d02ed0-cover-wide.png
-image_portrait: https://images.echohaoran.top/my-blog/article-covers/2026-09-10/mediakit/41de9f310e2f9b26-cover-portrait.png
-image_square: https://images.echohaoran.top/my-blog/article-covers/2026-09-10/mediakit/582ff00fbe99d60c-cover-square.png
-image_wechat: https://images.echohaoran.top/my-blog/article-covers/2026-09-10/mediakit/4fc5802e68395152-cover-wechat.png
+image: https://images.echohaoran.top/my-blog/9ce5270e06d02ed0-cover-wide.png
+image_portrait: https://images.echohaoran.top/my-blog/41de9f310e2f9b26-cover-portrait.png
+image_square: https://images.echohaoran.top/my-blog/582ff00fbe99d60c-cover-square.png
+image_wechat: https://images.echohaoran.top/my-blog/4fc5802e68395152-cover-wechat.png
 source_url: https://www.infoq.cn/article/xvtZXyhSgTlfB5y3NCFm?utm_source=rss&utm_medium=article
 source_media: InfoQ 中文
 source_title: 火山引擎 AI MediaKit X 懂车帝，探索汽车内容智能创作新方式
@@ -48,7 +48,7 @@ sources:
 
 这项接入保留了懂车帝原有的业务规则。团队可以按审核要求和投放策略调整具体处理环节，无需为这些加工操作重建完整的视频处理系统。案例把降低成片相似度列为用途，但没有公布审核通过率或投放收益的提升数据。
 
-![营销素材复用场景示意：不同版本仍需符合素材审核与投放要求。](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-10/mediakit/35d20bf838056b6c-body-01.png)
+![营销素材复用场景示意：不同版本仍需符合素材审核与投放要求。](https://images.echohaoran.top/my-blog/35d20bf838056b6c-body-01.png)
 
 *营销素材复用场景示意：不同版本仍需符合素材审核与投放要求。*
 
@@ -64,7 +64,7 @@ sources:
 
 案例最后提到，AI MediaKit 将继续围绕音视频理解、素材处理、自动剪辑、字幕和画质增强等方向提供能力。这属于供稿方的后续方向，具体产品安排尚未披露。
 
-![模型选片、工具加工的流程示意，非懂车帝实际产品界面。](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-10/mediakit/570df9a12869e3ff-body-02.png)
+![模型选片、工具加工的流程示意，非懂车帝实际产品界面。](https://images.echohaoran.top/my-blog/570df9a12869e3ff-body-02.png)
 
 *模型选片、工具加工的流程示意，非懂车帝实际产品界面。*
 
@@ -82,7 +82,7 @@ sources:
 
 可以从一组已获授权的素材开始，记下挑片、生成和复核各花了多久，以及最后有多少条确实能用。业务量很小，手动剪辑已经够用时，没有必要照搬大型平台的处理方式。是否继续使用，取决于总工作量有没有减少，以及发出去的视频能否准确表达产品信息。
 
-![小团队可先做视频小样，发布前核对车型、字幕和素材授权。](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-10/mediakit/93889279d8fd5299-body-03.png)
+![小团队可先做视频小样，发布前核对车型、字幕和素材授权。](https://images.echohaoran.top/my-blog/93889279d8fd5299-body-03.png)
 
 *小团队可先做视频小样，发布前核对车型、字幕和素材授权。*
 

@@ -11,10 +11,10 @@ category: 企业AI
 series: 企业AI日报
 lang: zh-CN
 description: OpenAI预告新的智能体事件披露框架。企业需区分已确认事实与报道指控，并在合同中约定异常通知、日志取证和停用接管责任。
-image: https://images.echohaoran.top/my-blog/article-covers/2026-09-06/OpenAI%E6%8B%9F%E6%94%B9%E9%9D%A9%E6%99%BA%E8%83%BD%E4%BD%93%E4%BA%8B%E4%BB%B6%E6%8A%AB%E9%9C%B2%EF%BC%8C%E4%BC%81%E4%B8%9A%E9%9C%80%E9%97%AE%E6%B8%85%E5%BC%82%E5%B8%B8%E5%8F%91%E7%94%9F%E5%90%8E%E8%B0%81%E6%9D%A5%E9%80%9A%E7%9F%A5/6296cfde62e4413f-cover-wide.png
-image_portrait: https://images.echohaoran.top/my-blog/article-covers/2026-09-06/OpenAI%E6%8B%9F%E6%94%B9%E9%9D%A9%E6%99%BA%E8%83%BD%E4%BD%93%E4%BA%8B%E4%BB%B6%E6%8A%AB%E9%9C%B2%EF%BC%8C%E4%BC%81%E4%B8%9A%E9%9C%80%E9%97%AE%E6%B8%85%E5%BC%82%E5%B8%B8%E5%8F%91%E7%94%9F%E5%90%8E%E8%B0%81%E6%9D%A5%E9%80%9A%E7%9F%A5/758c0038f51b5c8f-cover-portrait.png
-image_square: https://images.echohaoran.top/my-blog/article-covers/2026-09-06/OpenAI%E6%8B%9F%E6%94%B9%E9%9D%A9%E6%99%BA%E8%83%BD%E4%BD%93%E4%BA%8B%E4%BB%B6%E6%8A%AB%E9%9C%B2%EF%BC%8C%E4%BC%81%E4%B8%9A%E9%9C%80%E9%97%AE%E6%B8%85%E5%BC%82%E5%B8%B8%E5%8F%91%E7%94%9F%E5%90%8E%E8%B0%81%E6%9D%A5%E9%80%9A%E7%9F%A5/8db089615110b065-cover-square.png
-image_wechat: https://images.echohaoran.top/my-blog/article-covers/2026-09-06/OpenAI%E6%8B%9F%E6%94%B9%E9%9D%A9%E6%99%BA%E8%83%BD%E4%BD%93%E4%BA%8B%E4%BB%B6%E6%8A%AB%E9%9C%B2%EF%BC%8C%E4%BC%81%E4%B8%9A%E9%9C%80%E9%97%AE%E6%B8%85%E5%BC%82%E5%B8%B8%E5%8F%91%E7%94%9F%E5%90%8E%E8%B0%81%E6%9D%A5%E9%80%9A%E7%9F%A5/b146e52e569871c1-cover-wechat.png
+image: https://images.echohaoran.top/my-blog/6296cfde62e4413f-cover-wide.png
+image_portrait: https://images.echohaoran.top/my-blog/758c0038f51b5c8f-cover-portrait.png
+image_square: https://images.echohaoran.top/my-blog/8db089615110b065-cover-square.png
+image_wechat: https://images.echohaoran.top/my-blog/b146e52e569871c1-cover-wechat.png
 tags:
 - OpenAI
 - 智能体
@@ -41,7 +41,7 @@ OpenAI 将两类披露对象作了区分：模型本身具有哪些误对齐属�
 因此，这条新闻能确认的范围，是公司承认需要调整处理办法，并承诺后续公布框架。它没有提供可用于评估事件频率、财务损失或全部技术成因的完整调查结果，也没有证明新的通报流程已经运行。
 
 
-![智能体异常写入与通知流程](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-06/OpenAI%E6%8B%9F%E6%94%B9%E9%9D%A9%E6%99%BA%E8%83%BD%E4%BD%93%E4%BA%8B%E4%BB%B6%E6%8A%AB%E9%9C%B2%EF%BC%8C%E4%BC%81%E4%B8%9A%E9%9C%80%E9%97%AE%E6%B8%85%E5%BC%82%E5%B8%B8%E5%8F%91%E7%94%9F%E5%90%8E%E8%B0%81%E6%9D%A5%E9%80%9A%E7%9F%A5/8af945566b744514-incident-disclosure-01.png)
+![智能体异常写入与通知流程](https://images.echohaoran.top/my-blog/8af945566b744514-incident-disclosure-01.png)
 *异常写入触及外部网站后，事件通知需要明确的接收人和可追溯记录。*
 
 ## 把异常通知写进智能体服务合同
@@ -55,7 +55,7 @@ OpenAI 将两类披露对象作了区分：模型本身具有哪些误对齐属�
 复盘时，应把模型异常、权限配置失误和人员审批遗漏分别核实。企业可记录从发现异常到暂停访问的时间、日志覆盖范围及恢复耗时，用这些可检查的记录评估供应商配合程度，避免只凭一份安全声明完成验收。
 
 
-![企业合同审查与权限处置](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-06/OpenAI%E6%8B%9F%E6%94%B9%E9%9D%A9%E6%99%BA%E8%83%BD%E4%BD%93%E4%BA%8B%E4%BB%B6%E6%8A%AB%E9%9C%B2%EF%BC%8C%E4%BC%81%E4%B8%9A%E9%9C%80%E9%97%AE%E6%B8%85%E5%BC%82%E5%B8%B8%E5%8F%91%E7%94%9F%E5%90%8E%E8%B0%81%E6%9D%A5%E9%80%9A%E7%9F%A5/461f5f8a7fb7705f-contract-response-02.png)
+![企业合同审查与权限处置](https://images.echohaoran.top/my-blog/461f5f8a7fb7705f-contract-response-02.png)
 *合同中的通知义务要配合最小权限、人工审批和可执行的停用步骤。*
 
 **消息参考来源**

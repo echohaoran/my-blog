@@ -10,7 +10,7 @@ description: Fireworks称Ember-1在部分评测与客户编码任务中减少推
 image: https://images.echohaoran.top/my-blog/article-covers/2026-09-28/Ember-1/cover-wide-a87d1943d9cfef0e346fe430fbbafaf69dafd6276d288d12b46865b14b1e9958.png
 image_portrait: https://images.echohaoran.top/my-blog/article-covers/2026-09-28/Ember-1/cover-portrait-0a8bf2acb46f419b1966843fcbe1a67fa136b248c1fd59c0bb220951864eee19.png
 image_square: https://images.echohaoran.top/my-blog/article-covers/2026-09-28/Ember-1/cover-square-f9b271c13978824d2205edbcddaa797189ddfc0abc0675c1288f10c5b81b8d7d.png
-wechat_cover: https://images.echohaoran.top/my-blog/article-covers/2026-09-28/Ember-1/cover-wechat-1410x600-6ea33f8d1110.png
+wechat_cover: https://images.echohaoran.top/my-blog/cover-wechat-1410x600-6ea33f8d1110.png
 tags: [大模型, AI成本, 推理模型, Fireworks]
 source_url: https://aihot.news/items/zkdby2t1m0py60rlf2cyevbl5
 ---
@@ -27,7 +27,7 @@ Fireworks 还披露了两家客户的生产编码任务测试。公布的一组�
 
 多轮智能体会把前几轮的对话和推理内容带入后续调用。每一轮越长，后续调用可能反复处理的上下文越多。模型一次生成少一些 token，确实可能降低总用量；若任务失败后反复重试，或者调用次数变多，节省也可能被抵消。<u>评估时要把整项任务作为单位，不能只看单轮 token 或单次调用价格。</u>
 
-![企业团队评估AI编码服务的调用成本和质量](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-28/Ember-1/illustration-02-ef4e84f02876.png)
+![企业团队评估AI编码服务的调用成本和质量](https://images.echohaoran.top/my-blog/illustration-02-ef4e84f02876.png)
 *评估应比较完整任务的费用与质量，而不是孤立的单次调用。*
 
 Fireworks 表示 Ember-1 的输入、缓存输入和输出单价与 Kimi K3 相同，减少费用依赖用量下降。其公布的任务例子按输出 token 价格折算，单项输出费用约从 0.74 美元降至 0.45 美元。这是基于公开价格对该组数据的计算，不代表每家企业都能获得同样的降幅，也没有覆盖所有周边调用和运营成本。

@@ -7,9 +7,9 @@ series: "企业AI日报"
 lang: "zh-CN"
 draft: false
 description: "Agent 进入生产后，持久化、验证、人工接管和回滚决定它能否完成长流程，而不是单次模型调用。"
-image: "https://images.echohaoran.top/my-blog/article-covers/2026-09-04/agent-reliability-wide.png"
-image_portrait: "https://images.echohaoran.top/my-blog/article-covers/2026-09-04/agent-reliability-portrait.png"
-image_square: "https://images.echohaoran.top/my-blog/article-covers/2026-09-04/agent-reliability-square.png"
+image: "https://images.echohaoran.top/my-blog/agent-reliability-wide.png"
+image_portrait: "https://images.echohaoran.top/my-blog/agent-reliability-portrait.png"
+image_square: "https://images.echohaoran.top/my-blog/agent-reliability-square.png"
 tags: ["智能体", "工作流", "可靠性", "审计", "企业AI"]
 ---
 
@@ -21,7 +21,7 @@ tags: ["智能体", "工作流", "可靠性", "审计", "企业AI"]
 
 持久化工作流把每次模型或工具调用记录为一个可恢复步骤。恢复时，系统可以确认前一步的输入、输出和执行状态，再决定继续、重试或转人工。对采购和供应链团队，这意味着 Agent 能在供应商接口短暂失败后重试查询，而不重复创建订单。<u>持久化只解决“任务在哪儿停住”，不证明模型的判断正确。</u>业务规则和人工复核仍是另一层控制。
 
-![审计资料准备任务在中断后恢复](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-04/agent-reliability-01.png)
+![审计资料准备任务在中断后恢复](https://images.echohaoran.top/my-blog/agent-reliability-01.png)
 *将调用拆成可恢复步骤，长任务才不会因一次中断全部重跑。*
 
 ## 可验证执行让责任链留在系统里
@@ -30,7 +30,7 @@ tags: ["智能体", "工作流", "可靠性", "审计", "企业AI"]
 
 金融和专业服务尤其需要这条轨迹。投研助理可以让 Agent 汇总公开资料、起草研究框架；客户经理可以让它归类客户材料。可一旦进入投资建议、客户承诺或正式文件，系统必须能关联审批人、版本和发送动作。<strong>可验证执行的重点不是替模型背书，而是把模型放进现有责任链。</strong>
 
-![带有审批签名和执行日志的 Agent 工作台](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-04/agent-reliability-02.png)
+![带有审批签名和执行日志的 Agent 工作台](https://images.echohaoran.top/my-blog/agent-reliability-02.png)
 *可信执行记录将任务输入、模型调用、审批人与结果版本连在一起。*
 
 ## 生产化要把人工接管写进流程
@@ -39,7 +39,7 @@ tags: ["智能体", "工作流", "可靠性", "审计", "企业AI"]
 
 例如，连锁零售的门店补货 Agent 可以整理销量、天气与库存数据，提出补货建议；遇到异常促销价格或供应商交期变化时，任务应停在区域运营人员的待办列表，而不是自行修改采购量。医疗服务的排班和初筛同样如此，模型可以分类与提醒，不能形成诊疗建议或替代临床判断。<u>涉及资金、交易、授信、医疗建议、法律承诺和敏感数据写入时，人工确认、最小权限、日志和回滚必须是强制步骤。</u>
 
-![运营人员在异常节点接管 Agent 任务](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-04/agent-reliability-03.png)
+![运营人员在异常节点接管 Agent 任务](https://images.echohaoran.top/my-blog/agent-reliability-03.png)
 *异常任务应进入带上下文的人工队列，而不是无提示地失败或重复执行。*
 
 ## 用恢复能力衡量，而不是只看自动化率
@@ -48,5 +48,5 @@ tags: ["智能体", "工作流", "可靠性", "审计", "企业AI"]
 
 试点可以从边界清楚的场景开始：合同资料归档、客服工单分流、供应商信息校验、合规材料缺口提示。把每个动作写成可追踪、可重试、可撤销的步骤，再逐步扩大工具访问范围。<strong>可靠性不是上线后的补丁，而是决定 Agent 能否进入核心流程的产品能力。</strong>
 
-![企业仪表盘跟踪 Agent 恢复、接管与回滚指标](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-04/agent-reliability-04.png)
+![企业仪表盘跟踪 Agent 恢复、接管与回滚指标](https://images.echohaoran.top/my-blog/agent-reliability-04.png)
 *恢复时长和人工接管率，比单次演示成功更能说明 Agent 是否适合生产环境。*

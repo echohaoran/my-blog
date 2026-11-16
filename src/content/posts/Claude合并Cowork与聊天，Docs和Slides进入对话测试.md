@@ -14,10 +14,10 @@ tags:
 - 文档
 - 幻灯片
 source_url: https://claude.com/blog/cowork-is-now-claude
-image: https://images.echohaoran.top/my-blog/article-covers/2026-09-17/claude-unified/cover-claude-wide-eef5672d4cac.png
-image_portrait: https://images.echohaoran.top/my-blog/article-covers/2026-09-17/claude-unified/cover-claude-portrait-fada94fab63c.png
-image_square: https://images.echohaoran.top/my-blog/article-covers/2026-09-17/claude-unified/cover-claude-square-2a279f5807b0.png
-image_wechat: https://images.echohaoran.top/my-blog/article-covers/2026-09-17/claude-unified/cover-claude-wechat-57a7d9d6fa71.png
+image: https://images.echohaoran.top/my-blog/cover-claude-wide-eef5672d4cac.png
+image_portrait: https://images.echohaoran.top/my-blog/cover-claude-portrait-fada94fab63c.png
+image_square: https://images.echohaoran.top/my-blog/cover-claude-square-2a279f5807b0.png
+image_wechat: https://images.echohaoran.top/my-blog/cover-claude-wechat-57a7d9d6fa71.png
 ---
 
 写完周报，再把内容搬进PPT，常常还要解释一遍背景。Claude这次把这几件事放进了同一段对话：Cowork开始与聊天合并，Docs和Slides加入文档与幻灯片制作，Design也能在聊天中使用。<strong>合并会逐步推送，三项创作功能仍处于测试阶段</strong>，当前不能把公告理解为每个账号都已可用。
@@ -32,7 +32,7 @@ Anthropic在9月16日发布公告，说明Claude Cowork与聊天开始合并。�
 
 这次统一体验将先在未来几周覆盖Pro和Max计划的新老用户，涉及网页版、桌面版及移动应用，无需额外打开设置。<u>Team和Free计划仅被列为随后跟进</u>，公告没有给出确切日期；Enterprise组织发生变更前，管理员至少提前30天收到通知。这些安排说的是聊天与Cowork合并，不能顺带理解为免费账号已获得全部创作功能。
 
-![Claude对话办公场景1](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-17/claude-unified/claude-unified-01-baf11a534e9f.png)
+![Claude对话办公场景1](https://images.echohaoran.top/my-blog/claude-unified-01-baf11a534e9f.png)
 *聊天与任务入口逐步合并，原有项目和工作资料继续保留。*
 
 ## Docs和Slides把报告接成演示稿，付费用户仍在测试期
@@ -47,7 +47,7 @@ Claude Docs和Claude Slides在同日推出。前者让用户与Claude共同撰�
 
 执行过程也保留选择。Claude默认在采取行动前询问；用户可主动开启持续工作、只在需要仔细查看时再询问的模式。<u>减少询问需要用户选择，默认行为仍是先问</u>。公告未列出这次更新的独立价格表、地区开放清单或逐账号推送时间，实际试用前还需核对账户与可用范围。
 
-![Claude对话办公场景2](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-17/claude-unified/claude-unified-02-c800766213a4.png)
+![Claude对话办公场景2](https://images.echohaoran.top/my-blog/claude-unified-02-c800766213a4.png)
 *文档与幻灯片接在同一段对话里，创作功能仍处于测试阶段。*
 
 ## 小团队先试内部周报，把核对和发送留给负责人
@@ -65,7 +65,7 @@ Claude Docs和Claude Slides在同日推出。前者让用户与Claude共同撰�
 
 
 
-![Claude对话办公场景3](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-17/claude-unified/claude-unified-03-18610dd2c7c2.png)
+![Claude对话办公场景3](https://images.echohaoran.top/my-blog/claude-unified-03-18610dd2c7c2.png)
 *先用内部周报试用，核实原始记录后再分享成果。*
 
 **消息参考来源**

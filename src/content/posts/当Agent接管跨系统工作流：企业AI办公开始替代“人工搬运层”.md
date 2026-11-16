@@ -7,9 +7,9 @@ series: "AI与企业"
 lang: "zh"
 draft: false
 description: "AI 办公的成本价值不在写得更快，而在于减少专业人员在系统之间搬资料、补信息和追流程的时间。"
-image: "https://images.echohaoran.top/my-blog/article-covers/2026-09-03/cover-agent-workflow-wide.png"
-image_portrait: "https://images.echohaoran.top/my-blog/article-covers/2026-09-03/cover-agent-workflow-portrait.png"
-image_square: "https://images.echohaoran.top/my-blog/article-covers/2026-09-03/cover-agent-workflow-square.png"
+image: "https://images.echohaoran.top/my-blog/cover-agent-workflow-wide.png"
+image_portrait: "https://images.echohaoran.top/my-blog/cover-agent-workflow-portrait.png"
+image_square: "https://images.echohaoran.top/my-blog/cover-agent-workflow-square.png"
 tags: [Agent, AI办公, 企业软件, 流程自动化, 权限治理]
 ---
 
@@ -21,7 +21,7 @@ tags: [Agent, AI办公, 企业软件, 流程自动化, 权限治理]
 
 真正值得盯住的是另一件事：企业里有大量工作，只是把信息从 A 系统搬到 B 系统，再由 B 系统搬给 C 系统。客户经理会后整理录音、翻历史记录、补 CRM、发待办；投研助理把访谈纪要、公告、表格和内部观点拼成材料；法务助理在合同库、邮件和业务系统里找版本；采购专员反复向业务部门确认同一个字段。每个动作都不难，合在一起却很贵，因为做这些事的人往往不是最低成本的人。
 
-![企业AI办公的隐性人工搬运成本](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-03/agent-workflow-02.png)
+![企业AI办公的隐性人工搬运成本](https://images.echohaoran.top/my-blog/agent-workflow-02.png)
 
 *资料、邮件和业务系统之间反复交接，正是企业里最隐蔽的人力损耗。*
 
@@ -33,7 +33,7 @@ Agent 平台开始碰的就是这层工作。它不只是生成一段话，而�
 
 投行、咨询、券商研究也一样。初级人员最容易被压缩的工作，是资料搜集、会议纪要、格式转换、表格更新、项目节点追踪和材料初稿。<strong>压缩不等于岗位消失</strong>。交易结构、行业判断、事实核验和利益冲突处理，仍然需要人背书。以后项目组更少需要“会找资料的人”，更需要“能发现资料里有问题的人”。
 
-![Agent将多系统资料收拢为可审核的任务流](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-03/agent-workflow-04.png)
+![Agent将多系统资料收拢为可审核的任务流](https://images.echohaoran.top/my-blog/agent-workflow-04.png)
 
 *机器先完成收集、整理和分流，业务人员仍保留判断、复核与最终签发。*
 
@@ -43,7 +43,7 @@ Agent 平台开始碰的就是这层工作。它不只是生成一段话，而�
 
 这类企业不必全员部署。先挑一条业务频率高、结果好量化、又不会直接碰资金和重大决策的流程就够了。客户会后跟进、合同审阅准备、销售拜访入库、采购需求流转，都可以。把原来的耗时、人工交接次数、返工率和异常情况先记下来，跑一段时间再看效果。让专业人员少花一小时找材料、多花一小时服务客户，通常比给全员配一个通用聊天机器人更容易算清回报。
 
-![多业务系统接入同一条受控Agent工作流](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-03/agent-workflow-06.png)
+![多业务系统接入同一条受控Agent工作流](https://images.echohaoran.top/my-blog/agent-workflow-06.png)
 
 *高价值场景不取决于模型多会聊天，而取决于高频业务系统能否被安全地连接起来。*
 
@@ -57,6 +57,6 @@ Agent 平台开始碰的就是这层工作。它不只是生成一段话，而�
 
 AI 办公真正能省的钱，未必出在“写得更快”。它先省掉的是专业人员被迫在系统之间搬资料的时间。对人力成本高、流程长、客户要求又高的公司，<strong>这一层一旦被打穿，影响会比多一个聊天窗口大得多</strong>。
 
-![权限门槛与人工接管决定Agent能否进入生产环境](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-03/agent-workflow-08.png)
+![权限门槛与人工接管决定Agent能否进入生产环境](https://images.echohaoran.top/my-blog/agent-workflow-08.png)
 
 *低风险任务可以自动流转，涉及写入、资金和正式承诺的动作必须留下人工确认与审计边界。*

@@ -6,13 +6,13 @@ author: echowang
 category: AI产品
 tags: [DeepSeek, 企业应用, AI搜索]
 lang: zh-CN
-image: "https://images.echohaoran.top/my-blog/article-covers/2026-10-18/2026-10-18-deepseek-flash-search/cover-blog.png"
+image: "https://images.echohaoran.top/my-blog/cover-blog-7407507b689e.png"
 source_run_id: 20261018T122942948532+0800-a4a01afa4cbf
 ---
 
 <div class="pedia-article" style="font-size:16px;line-height:1.85;letter-spacing:0.5px">
 
-![DeepSeek更新让资料检索多了新选择](https://images.echohaoran.top/my-blog/article-covers/2026-10-18/2026-10-18-deepseek-flash-search/cover-blog.png)
+![DeepSeek更新让资料检索多了新选择](https://images.echohaoran.top/my-blog/cover-blog-7407507b689e.png)
 
 ## 官网和App已更新，复杂任务表现仍要自己验
 
@@ -26,7 +26,7 @@ source_run_id: 20261018T122942948532+0800-a4a01afa4cbf
 
 THE DECODER指出，厂商自测中的编程和智能体表现进步明显，但独立基准尚未公布。读者也应把“能完成演示”与“稳定处理自己的业务”分开：公开测试分数没有覆盖每一家公司的资料、修改要求和验收标准。
 
-![DeepSeek官方演示的故宫三维建模画面](https://images.echohaoran.top/my-blog/article-illustrations/2026-10-18/2026-10-18-deepseek-flash-search/official-product.png)
+![DeepSeek官方演示的故宫三维建模画面](https://images.echohaoran.top/my-blog/official-product.png)
 *DeepSeek V4.1-Flash-1017官方项目演示画面，来源为DeepSeek发布页；演示不代表独立实测。*
 
 ## 搜索与抓取开放，收费范围要看清
@@ -37,7 +37,7 @@ THE DECODER指出，厂商自测中的编程和智能体表现进步明显，但
 
 免费期也有条件。通过DeepSeek Harness、Claude Code或Codex使用DeepSeek API时，其中服务端工具发起的搜索与抓取目前免费，北京时间11月1日零点开始按次收费。文档同时提醒，网页抓取受目标网站可用性和访问政策限制；网页无法读取时，模型仍可能拿不到所需正文。
 
-![资料检索与网页读取的工作场景](https://images.echohaoran.top/my-blog/article-illustrations/2026-10-18/2026-10-18-deepseek-flash-search/search-workflow.png)
+![资料检索与网页读取的工作场景](https://images.echohaoran.top/my-blog/search-workflow.png)
 *概念示意：先找到资料，再读取原页，仍需核对出处与日期。*
 
 ## 没有技术团队，先试一项低风险工作
@@ -50,7 +50,7 @@ THE DECODER指出，厂商自测中的编程和智能体表现进步明显，但
 
 如果任务需要反复返工，节省的生成时间可能会被审核吃掉。先保留人工确认和原有做法，在一项小工作上记录修改次数与实际花费，再决定是否扩大使用。新版值得尝试的依据，应当是它能否交出可用结果，以及你的团队是否承担得起检查这些结果的时间。
 
-![企业员工核对AI生成的活动页面](https://images.echohaoran.top/my-blog/article-illustrations/2026-10-18/2026-10-18-deepseek-flash-search/human-review.png)
+![企业员工核对AI生成的活动页面](https://images.echohaoran.top/my-blog/human-review.png)
 *概念示意：用公开材料试做小任务，负责人检查后再对外使用。*
 
 <div class="pedia-sources" style="font-size:10px;line-height:1;color:#999999;overflow-wrap:anywhere">

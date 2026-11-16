@@ -16,10 +16,10 @@ source_url: https://www.ithome.com/0/999/751.htm
 source_title: 小米 MiMo 桌面客户端开放邀测：支持生成完整预览界面、自主控制浏览器
 source_name: IT之家
 source_published: '2026-09-08T15:36:43+08:00'
-image: https://images.echohaoran.top/my-blog/article-covers/2026-09-09/%E5%B0%8F%E7%B1%B3MiMo%E6%A1%8C%E9%9D%A2%E7%89%88%E5%BC%80%E6%94%BE%E9%82%80%E6%B5%8B%EF%BC%8C%E6%96%87%E4%BB%B6%E6%95%B4%E7%90%86%E4%B8%8E%E7%BD%91%E9%A1%B5%E6%93%8D%E4%BD%9C%E8%83%BD%E4%BA%A4%E7%BB%99AI%E5%A4%9A%E5%B0%91/e1384b640a068d37-cover-wide.png
-image_portrait: https://images.echohaoran.top/my-blog/article-covers/2026-09-09/%E5%B0%8F%E7%B1%B3MiMo%E6%A1%8C%E9%9D%A2%E7%89%88%E5%BC%80%E6%94%BE%E9%82%80%E6%B5%8B%EF%BC%8C%E6%96%87%E4%BB%B6%E6%95%B4%E7%90%86%E4%B8%8E%E7%BD%91%E9%A1%B5%E6%93%8D%E4%BD%9C%E8%83%BD%E4%BA%A4%E7%BB%99AI%E5%A4%9A%E5%B0%91/2b92545d635195e7-cover-portrait.png
-image_square: https://images.echohaoran.top/my-blog/article-covers/2026-09-09/%E5%B0%8F%E7%B1%B3MiMo%E6%A1%8C%E9%9D%A2%E7%89%88%E5%BC%80%E6%94%BE%E9%82%80%E6%B5%8B%EF%BC%8C%E6%96%87%E4%BB%B6%E6%95%B4%E7%90%86%E4%B8%8E%E7%BD%91%E9%A1%B5%E6%93%8D%E4%BD%9C%E8%83%BD%E4%BA%A4%E7%BB%99AI%E5%A4%9A%E5%B0%91/fb116eff7ffe5543-cover-square.png
-image_wechat: https://images.echohaoran.top/my-blog/article-covers/2026-09-09/%E5%B0%8F%E7%B1%B3MiMo%E6%A1%8C%E9%9D%A2%E7%89%88%E5%BC%80%E6%94%BE%E9%82%80%E6%B5%8B%EF%BC%8C%E6%96%87%E4%BB%B6%E6%95%B4%E7%90%86%E4%B8%8E%E7%BD%91%E9%A1%B5%E6%93%8D%E4%BD%9C%E8%83%BD%E4%BA%A4%E7%BB%99AI%E5%A4%9A%E5%B0%91/e5faafa4502cd9e5-cover-wechat.png
+image: https://images.echohaoran.top/my-blog/e1384b640a068d37-cover-wide.png
+image_portrait: https://images.echohaoran.top/my-blog/2b92545d635195e7-cover-portrait.png
+image_square: https://images.echohaoran.top/my-blog/fb116eff7ffe5543-cover-square.png
+image_wechat: https://images.echohaoran.top/my-blog/e5faafa4502cd9e5-cover-wechat.png
 ---
 
 
@@ -33,7 +33,7 @@ image_wechat: https://images.echohaoran.top/my-blog/article-covers/2026-09-09/%E
 
 原报道没有列出免费期的具体天数、用量上限，也没有给出之后的收费方案。打算申请的人仍需核对邀测页面的实际安排，不宜据此认定长期使用成本为零。
 
-![先用不含敏感信息的材料，核对读取与编辑是否满足工作需要。](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-09/%E5%B0%8F%E7%B1%B3MiMo%E6%A1%8C%E9%9D%A2%E7%89%88%E5%BC%80%E6%94%BE%E9%82%80%E6%B5%8B%EF%BC%8C%E6%96%87%E4%BB%B6%E6%95%B4%E7%90%86%E4%B8%8E%E7%BD%91%E9%A1%B5%E6%93%8D%E4%BD%9C%E8%83%BD%E4%BA%A4%E7%BB%99AI%E5%A4%9A%E5%B0%91/63056a2173e5b7d3-body-01.png)
+![先用不含敏感信息的材料，核对读取与编辑是否满足工作需要。](https://images.echohaoran.top/my-blog/63056a2173e5b7d3-body-01.png)
 
 *先用不含敏感信息的材料，核对读取与编辑是否满足工作需要。*
 
@@ -49,7 +49,7 @@ MiMo Desktop 提供的预览界面包含组件结构、交互逻辑、状态变�
 
 生成网页类成果时，它还可以在同一工作流程中，用浏览器检查关键交互、自动验证成果。这说明公布的流程延伸到了结果检查，但原报道没有给出检查覆盖范围和成功率，不能据此判断所有网页操作都可靠。
 
-![可交互预览让用户能边看边改，具体效果仍需在邀测中验证。](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-09/%E5%B0%8F%E7%B1%B3MiMo%E6%A1%8C%E9%9D%A2%E7%89%88%E5%BC%80%E6%94%BE%E9%82%80%E6%B5%8B%EF%BC%8C%E6%96%87%E4%BB%B6%E6%95%B4%E7%90%86%E4%B8%8E%E7%BD%91%E9%A1%B5%E6%93%8D%E4%BD%9C%E8%83%BD%E4%BA%A4%E7%BB%99AI%E5%A4%9A%E5%B0%91/d54a9a277259198d-body-02.png)
+![可交互预览让用户能边看边改，具体效果仍需在邀测中验证。](https://images.echohaoran.top/my-blog/d54a9a277259198d-body-02.png)
 
 *可交互预览让用户能边看边改，具体效果仍需在邀测中验证。*
 
@@ -63,7 +63,7 @@ MiMo Desktop 提供的预览界面包含组件结构、交互逻辑、状态变�
 
 浏览器代操作尤其要小心。登录状态下填错收件人、提交错误数量，或把内部报价带进外部表单，都可能产生实际损失。<u>首次试用应避开付款、下单和正式发送。</u>尽量使用权限较少的测试账号，不上传客户联系方式、合同底价等敏感材料；提交前由人核对页面、对象和内容。保留原文件及操作记录，发现结果不对先停止，已提交的内容再按网站流程撤回或更正。这里说的是使用建议，原报道并未证明产品会自动提供这些保护。
 
-![浏览器能代为操作，涉及提交或发送的内容仍应由人确认。](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-09/%E5%B0%8F%E7%B1%B3MiMo%E6%A1%8C%E9%9D%A2%E7%89%88%E5%BC%80%E6%94%BE%E9%82%80%E6%B5%8B%EF%BC%8C%E6%96%87%E4%BB%B6%E6%95%B4%E7%90%86%E4%B8%8E%E7%BD%91%E9%A1%B5%E6%93%8D%E4%BD%9C%E8%83%BD%E4%BA%A4%E7%BB%99AI%E5%A4%9A%E5%B0%91/6655f0fa17726845-body-03.png)
+![浏览器能代为操作，涉及提交或发送的内容仍应由人确认。](https://images.echohaoran.top/my-blog/6655f0fa17726845-body-03.png)
 
 *浏览器能代为操作，涉及提交或发送的内容仍应由人确认。*
 

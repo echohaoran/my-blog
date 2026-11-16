@@ -8,10 +8,10 @@ lang: zh-CN
 draft: false
 description: WorkBuddy 5.5.6新增带登录、数据保存和AI调用的网页应用生成能力。梳理国内个人版四档会员、每个应用的月度云资源点，以及小团队试用前需确认的费用和权限。
 source_url: https://www.ithome.com/1/004/283.htm
-image: https://images.echohaoran.top/my-blog/article-covers/2026-09-19/workbuddy/cover-workbuddy-wide-ba6b69710b90.png
-image_portrait: https://images.echohaoran.top/my-blog/article-covers/2026-09-19/workbuddy/cover-workbuddy-portrait-40e4d0d69ee5.png
-image_square: https://images.echohaoran.top/my-blog/article-covers/2026-09-19/workbuddy/cover-workbuddy-square-fc00b3d9194e.png
-image_wechat: https://images.echohaoran.top/my-blog/article-covers/2026-09-19/workbuddy/cover-workbuddy-wechat-389450846924.png
+image: https://images.echohaoran.top/my-blog/cover-workbuddy-wide-ba6b69710b90.png
+image_portrait: https://images.echohaoran.top/my-blog/cover-workbuddy-portrait-40e4d0d69ee5.png
+image_square: https://images.echohaoran.top/my-blog/cover-workbuddy-square-fc00b3d9194e.png
+image_wechat: https://images.echohaoran.top/my-blog/cover-workbuddy-wechat-389450846924.png
 tags:
 - 腾讯
 - WorkBuddy
@@ -32,7 +32,7 @@ AI调用省去了自行申请和管理API Key的步骤。API Key是连接模型�
 
 原始演示截图输入的是咖啡店点单系统需求，包括顾客登录、在线点单、保存订单、老板查看订单和营业数据。这张图展示的是需求输入，不能据此认定收款、订单处理已通过实际经营验证。截图只显示“默认权限”入口，未展示具体授权范围。
 
-![办公人员制作带数据服务网页应用的手绘示意](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-19/workbuddy/workbuddy-01-69d01cfdc520.png)
+![办公人员制作带数据服务网页应用的手绘示意](https://images.echohaoran.top/my-blog/workbuddy-01-69d01cfdc520.png)
 *网页应用可连接登录与云端资料服务，示意图不代表真实界面。*
 
 ## 四档会员的额度，按每个应用分别看
@@ -51,7 +51,7 @@ AI调用省去了自行申请和管理API Key的步骤。API Key是连接模型�
 
 价格也要连同条件一起看。配图选中的是“连续包月7折”：体验版限时免费，标准版70元/月、高级版140元/月、旗舰版700元/月，对应划线价格为99、199、999元/月。页面另有月付、连续包年5.6折选项，但没有展示切换后的完整价格。各档均注明部分功能限免生效中，报道没有明确限免结束时间、赠送积分有效期及续费细则，实际购买需再确认。
 
-![分别配置应用资源额度的手绘示意](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-19/workbuddy/workbuddy-02-366514bb244a.png)
+![分别配置应用资源额度的手绘示意](https://images.echohaoran.top/my-blog/workbuddy-02-366514bb244a.png)
 *应用数量与每个应用每月资源点分别设限，不能混成共享总额。*
 
 ## 小团队先试一件小事，再决定要不要付费
@@ -68,7 +68,7 @@ AI调用省去了自行申请和管理API Key的步骤。API Key是连接模型�
 
 试用结束后也应留下一份检查记录：哪些功能已经验证，哪些仍只是生成出来的页面，谁负责后续查看额度。让接手的同事能看懂，比一次做出很多应用更实用。
 
-![同事检查网页账号权限的手绘示意](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-19/workbuddy/workbuddy-03-603069d44fea.png)
+![同事检查网页账号权限的手绘示意](https://images.echohaoran.top/my-blog/workbuddy-03-603069d44fea.png)
 *先用测试账号检查资料可见范围，再考虑向更多人开放。*
 
 **消息参考来源**

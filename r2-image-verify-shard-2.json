@@ -1,0 +1,5759 @@
+{
+  "shard_index": 2,
+  "shard_count": 4,
+  "selection": "sorted unique flat copy/upload targets; index % 4 == 2",
+  "base_url": "https://images.echohaoran.top/",
+  "started_at": "2026-11-16T19:45:05+0800",
+  "completed_at": "2026-11-16T19:45:05+0800",
+  "target_count": 1146,
+  "selected_count": 286,
+  "success": 278,
+  "failure": 8,
+  "untested": 860,
+  "settings": {
+    "method": "GET",
+    "connect_timeout_seconds": 5,
+    "total_timeout_seconds": 15,
+    "retries": 1,
+    "concurrency": 8,
+    "user_agent": "Mozilla/5.0 (compatible; image-migration-verifier/1.0)"
+  },
+  "results": [
+    {
+      "target": "my-blog/01-ai-template-vs-human.png",
+      "url": "https://images.echohaoran.top/my-blog/01-ai-template-vs-human.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 935453,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/illustrations-20260613/01-ai-template-vs-human.png",
+          "content_type": "image/png",
+          "size": 935453
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/01-左手投资右手举报.png",
+      "url": "https://images.echohaoran.top/my-blog/01-%E5%B7%A6%E6%89%8B%E6%8A%95%E8%B5%84%E5%8F%B3%E6%89%8B%E4%B8%BE%E6%8A%A5.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 924431,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/illustrations-20260614/01-左手投资右手举报.png",
+          "content_type": "image/png",
+          "size": 924431
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/02-ai-review-copy-paste.png",
+      "url": "https://images.echohaoran.top/my-blog/02-ai-review-copy-paste.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 988723,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/illustrations-20260613/02-ai-review-copy-paste.png",
+          "content_type": "image/png",
+          "size": 988723
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/02-动画不是装饰是语言的语法.png",
+      "url": "https://images.echohaoran.top/my-blog/02-%E5%8A%A8%E7%94%BB%E4%B8%8D%E6%98%AF%E8%A3%85%E9%A5%B0%E6%98%AF%E8%AF%AD%E8%A8%80%E7%9A%84%E8%AF%AD%E6%B3%95.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 960536,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/illustrations-20260614/02-动画不是装饰是语言的语法.png",
+          "content_type": "image/png",
+          "size": 960536
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/03-deepseek-watershed.png",
+      "url": "https://images.echohaoran.top/my-blog/03-deepseek-watershed.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 455322,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/illustrations-20260716/03-deepseek-watershed.png",
+          "content_type": "image/png",
+          "size": 455322
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/03-监管之锤落下.png",
+      "url": "https://images.echohaoran.top/my-blog/03-%E7%9B%91%E7%AE%A1%E4%B9%8B%E9%94%A4%E8%90%BD%E4%B8%8B.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 887557,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/illustrations-20260614/03-监管之锤落下.png",
+          "content_type": "image/png",
+          "size": 887557
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/04-大厂与创业公司的危险关系.png",
+      "url": "https://images.echohaoran.top/my-blog/04-%E5%A4%A7%E5%8E%82%E4%B8%8E%E5%88%9B%E4%B8%9A%E5%85%AC%E5%8F%B8%E7%9A%84%E5%8D%B1%E9%99%A9%E5%85%B3%E7%B3%BB.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 905503,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/illustrations-20260614/04-大厂与创业公司的危险关系.png",
+          "content_type": "image/png",
+          "size": 905503
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/04-谨慎的乐观.png",
+      "url": "https://images.echohaoran.top/my-blog/04-%E8%B0%A8%E6%85%8E%E7%9A%84%E4%B9%90%E8%A7%82.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 927295,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/illustrations-20260614/04-谨慎的乐观.png",
+          "content_type": "image/png",
+          "size": 927295
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/06-stepai-brain-phone.png",
+      "url": "https://images.echohaoran.top/my-blog/06-stepai-brain-phone.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 666665,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/illustrations-20260716/06-stepai-brain-phone.png",
+          "content_type": "image/png",
+          "size": 666665
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/10-modelbest-engine.png",
+      "url": "https://images.echohaoran.top/my-blog/10-modelbest-engine.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 855618,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/illustrations-20260716/10-modelbest-engine.png",
+          "content_type": "image/png",
+          "size": 855618
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/14-meta-wave.png",
+      "url": "https://images.echohaoran.top/my-blog/14-meta-wave.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 926076,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/illustrations-20260716/14-meta-wave.png",
+          "content_type": "image/png",
+          "size": 926076
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/2b92545d635195e7-cover-portrait.png",
+      "url": "https://images.echohaoran.top/my-blog/2b92545d635195e7-cover-portrait.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 2002169,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-covers/2026-09-09/小米MiMo桌面版开放邀测，文件整理与网页操作能交给AI多少/2b92545d635195e7-cover-portrait.png",
+          "content_type": "image/png",
+          "size": 2002169
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/3a238bd7303dd31e-cover-headline-wechat.png",
+      "url": "https://images.echohaoran.top/my-blog/3a238bd7303dd31e-cover-headline-wechat.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1153368,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-covers/2026-09-08/千问办公上新多人工作台，收信息和盯进度可以放进一个网页/3a238bd7303dd31e-cover-headline-wechat.png",
+          "content_type": "image/png",
+          "size": 1153368
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/40bc63cfbaba3d2bc62a45e52ecd7b9b5087acf99e1f3eb8db87867414331e1b-cover-wechat.png",
+      "url": "https://images.echohaoran.top/my-blog/40bc63cfbaba3d2bc62a45e52ecd7b9b5087acf99e1f3eb8db87867414331e1b-cover-wechat.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1009335,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-covers/2026-09-07/GPT-6 Astra基准数据多次修订，企业选型需锁定测试口径/40bc63cfbaba3d2bc62a45e52ecd7b9b5087acf99e1f3eb8db87867414331e1b-cover-wechat.png",
+          "content_type": "image/png",
+          "size": 1009335
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/43a29e52149cff37-cover-square.png",
+      "url": "https://images.echohaoran.top/my-blog/43a29e52149cff37-cover-square.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 2155995,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-covers/2026-09-08/微信被曝内测AI代沟通，约事前可能先让小微对接/43a29e52149cff37-cover-square.png",
+          "content_type": "image/png",
+          "size": 2155995
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/5417c5ef31c44ebb-cover-portrait.png",
+      "url": "https://images.echohaoran.top/my-blog/5417c5ef31c44ebb-cover-portrait.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 2048260,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-covers/2026-09-08/TiDB把Agent工作区做成持久状态，企业需先管住权限与失败恢复/5417c5ef31c44ebb-cover-portrait.png",
+          "content_type": "image/png",
+          "size": 2048260
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/5bbaea8236b5c277-cover-headline-portrait.png",
+      "url": "https://images.echohaoran.top/my-blog/5bbaea8236b5c277-cover-headline-portrait.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1917812,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-covers/2026-09-08/千问办公上新多人工作台，收信息和盯进度可以放进一个网页/5bbaea8236b5c277-cover-headline-portrait.png",
+          "content_type": "image/png",
+          "size": 1917812
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/6296cfde62e4413f-cover-wide.png",
+      "url": "https://images.echohaoran.top/my-blog/6296cfde62e4413f-cover-wide.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1824823,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-covers/2026-09-06/OpenAI拟改革智能体事件披露，企业需问清异常发生后谁来通知/6296cfde62e4413f-cover-wide.png",
+          "content_type": "image/png",
+          "size": 1824823
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/670cda684c4ee3c8-cover-wechat.png",
+      "url": "https://images.echohaoran.top/my-blog/670cda684c4ee3c8-cover-wechat.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 957128,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-covers/2026-09-08/TiDB把Agent工作区做成持久状态，企业需先管住权限与失败恢复/670cda684c4ee3c8-cover-wechat.png",
+          "content_type": "image/png",
+          "size": 957128
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/7208122794e8333e-body-02.png",
+      "url": "https://images.echohaoran.top/my-blog/7208122794e8333e-body-02.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 2104616,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-illustrations/2026-09-10/deepseek-flash/7208122794e8333e-body-02.png",
+          "content_type": "image/png",
+          "size": 2104616
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/758c0038f51b5c8f-cover-portrait.png",
+      "url": "https://images.echohaoran.top/my-blog/758c0038f51b5c8f-cover-portrait.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1844746,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-covers/2026-09-06/OpenAI拟改革智能体事件披露，企业需问清异常发生后谁来通知/758c0038f51b5c8f-cover-portrait.png",
+          "content_type": "image/png",
+          "size": 1844746
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/7d7f6bacee8b54d8-cover-portrait.png",
+      "url": "https://images.echohaoran.top/my-blog/7d7f6bacee8b54d8-cover-portrait.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 2015451,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-covers/2026-09-06/小米开源TabLDM，表格预测有了跨任务复用的新选择/7d7f6bacee8b54d8-cover-portrait.png",
+          "content_type": "image/png",
+          "size": 2015451
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/8db089615110b065-cover-square.png",
+      "url": "https://images.echohaoran.top/my-blog/8db089615110b065-cover-square.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 2023773,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-covers/2026-09-06/OpenAI拟改革智能体事件披露，企业需问清异常发生后谁来通知/8db089615110b065-cover-square.png",
+          "content_type": "image/png",
+          "size": 2023773
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/98629f88d66d0081-cover-wide.png",
+      "url": "https://images.echohaoran.top/my-blog/98629f88d66d0081-cover-wide.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1923573,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-covers/2026-09-10/deepseek-flash/98629f88d66d0081-cover-wide.png",
+          "content_type": "image/png",
+          "size": 1923573
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/9fe746e4b8c21133-body-02.png",
+      "url": "https://images.echohaoran.top/my-blog/9fe746e4b8c21133-body-02.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1979126,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-illustrations/2026-09-08/微信被曝内测AI代沟通，约事前可能先让小微对接/9fe746e4b8c21133-body-02.png",
+          "content_type": "image/png",
+          "size": 1979126
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/ab33fce0084fdf4d-body-01.png",
+      "url": "https://images.echohaoran.top/my-blog/ab33fce0084fdf4d-body-01.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 2086399,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-illustrations/2026-09-08/TiDB把Agent工作区做成持久状态，企业需先管住权限与失败恢复/ab33fce0084fdf4d-body-01.png",
+          "content_type": "image/png",
+          "size": 2086399
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/agent-reliability-01.png",
+      "url": "https://images.echohaoran.top/my-blog/agent-reliability-01.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 2617839,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-illustrations/2026-09-04/agent-reliability-01.png",
+          "content_type": "image/png",
+          "size": 2617839
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/agent-reliability-portrait.png",
+      "url": "https://images.echohaoran.top/my-blog/agent-reliability-portrait.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1426801,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-covers/2026-09-04/agent-reliability-portrait.png",
+          "content_type": "image/png",
+          "size": 1426801
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/agent-workflow-01.png",
+      "url": "https://images.echohaoran.top/my-blog/agent-workflow-01.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 2310688,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-illustrations/2026-09-03/agent-workflow-01.png",
+          "content_type": "image/png",
+          "size": 2310688
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/agent-workflow-05.png",
+      "url": "https://images.echohaoran.top/my-blog/agent-workflow-05.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 2646978,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-illustrations/2026-09-03/agent-workflow-05.png",
+          "content_type": "image/png",
+          "size": 2646978
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/agent-workflow-09.png",
+      "url": "https://images.echohaoran.top/my-blog/agent-workflow-09.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 2727142,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-illustrations/2026-09-03/agent-workflow-09.png",
+          "content_type": "image/png",
+          "size": 2727142
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/ai-art-copyright-brainrot-cover-20260823-1c0b329206ff.png",
+      "url": "https://images.echohaoran.top/my-blog/ai-art-copyright-brainrot-cover-20260823-1c0b329206ff.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 3190342,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/assets/ai-news-20260823/ai-art-copyright-brainrot-cover-20260823.png",
+          "content_type": "image/png",
+          "size": 3190342
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/ai-art-copyright-brainrot-section-3-20260823-c652a6411ed6.png",
+      "url": "https://images.echohaoran.top/my-blog/ai-art-copyright-brainrot-section-3-20260823-c652a6411ed6.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 2373706,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/assets/ai-news-20260823/ai-art-copyright-brainrot-section-3-20260823.png",
+          "content_type": "image/png",
+          "size": 2373706
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/ai-cyber-defense-section-1.jpg",
+      "url": "https://images.echohaoran.top/my-blog/ai-cyber-defense-section-1.jpg",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/jpeg",
+      "bytes": 559240,
+      "expected_content_types": [
+        "image/jpeg"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/ai-news-20260831/ai-cyber-defense-section-1.jpg",
+          "content_type": "image/jpeg",
+          "size": 559240
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/ai-positive-sentiment-pew_illus_09.png",
+      "url": "https://images.echohaoran.top/my-blog/ai-positive-sentiment-pew_illus_09.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1820345,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/illustrations-20260618/ai-positive-sentiment-pew_illus_09.png",
+          "content_type": "image/png",
+          "size": 1820345
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/ai-recursive-improvement-section-1-20260825-d81ef6c85f17.png",
+      "url": "https://images.echohaoran.top/my-blog/ai-recursive-improvement-section-1-20260825-d81ef6c85f17.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 2222018,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/assets/ai-news-20260825/ai-recursive-improvement-section-1-20260825.png",
+          "content_type": "image/png",
+          "size": 2222018
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/alipay-d16316d655eb-2.png",
+      "url": "https://images.echohaoran.top/my-blog/alipay-d16316d655eb-2.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 106278,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "upload",
+          "source": "public/images/support/alipay.png",
+          "content_type": "image/png",
+          "size": 106278
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/alzheimers_illus_04.png",
+      "url": "https://images.echohaoran.top/my-blog/alzheimers_illus_04.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 982808,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/illustrations-20260616/alzheimers_illus_04.png",
+          "content_type": "image/png",
+          "size": 982808
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/apple-alibaba-cover-20260826-dbe0b3e3f99d.png",
+      "url": "https://images.echohaoran.top/my-blog/apple-alibaba-cover-20260826-dbe0b3e3f99d.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1676654,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/assets/ai-news-20260826/apple-alibaba-cover-20260826.png",
+          "content_type": "image/png",
+          "size": 1676654
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/apple-alibaba-section-1-20260826-369820010f63.png",
+      "url": "https://images.echohaoran.top/my-blog/apple-alibaba-section-1-20260826-369820010f63.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1830494,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/assets/ai-news-20260826/apple-alibaba-section-1-20260826.png",
+          "content_type": "image/png",
+          "size": 1830494
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/apple-alibaba-section-3-20260826-ca3348d112d2.png",
+      "url": "https://images.echohaoran.top/my-blog/apple-alibaba-section-3-20260826-ca3348d112d2.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1784530,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/assets/ai-news-20260826/apple-alibaba-section-3-20260826.png",
+          "content_type": "image/png",
+          "size": 1784530
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/art1_sec0.png",
+      "url": "https://images.echohaoran.top/my-blog/art1_sec0.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 958053,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/illustrations-20260615/art1_sec0.png",
+          "content_type": "image/png",
+          "size": 958053
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/art2_sec0.png",
+      "url": "https://images.echohaoran.top/my-blog/art2_sec0.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 910345,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/illustrations-20260615/art2_sec0.png",
+          "content_type": "image/png",
+          "size": 910345
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/art3_sec1.png",
+      "url": "https://images.echohaoran.top/my-blog/art3_sec1.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 914643,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/illustrations-20260615/art3_sec1.png",
+          "content_type": "image/png",
+          "size": 914643
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/art4_sec2.png",
+      "url": "https://images.echohaoran.top/my-blog/art4_sec2.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 925178,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/illustrations-20260615/art4_sec2.png",
+          "content_type": "image/png",
+          "size": 925178
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/art5_sec2.png",
+      "url": "https://images.echohaoran.top/my-blog/art5_sec2.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 926629,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/illustrations-20260615/art5_sec2.png",
+          "content_type": "image/png",
+          "size": 926629
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/article1_local-models_illus_03.png",
+      "url": "https://images.echohaoran.top/my-blog/article1_local-models_illus_03.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 966379,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/illustrations-20260617/article1_local-models_illus_03.png",
+          "content_type": "image/png",
+          "size": 966379
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/article2_spacex-cursor_illus_04.png",
+      "url": "https://images.echohaoran.top/my-blog/article2_spacex-cursor_illus_04.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 903442,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/illustrations-20260617/article2_spacex-cursor_illus_04.png",
+          "content_type": "image/png",
+          "size": 903442
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/article4_calvin-hobbes_illus_01.png",
+      "url": "https://images.echohaoran.top/my-blog/article4_calvin-hobbes_illus_01.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 954124,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/illustrations-20260617/article4_calvin-hobbes_illus_01.png",
+          "content_type": "image/png",
+          "size": 954124
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/article5_ghost-jobs_illus_02.png",
+      "url": "https://images.echohaoran.top/my-blog/article5_ghost-jobs_illus_02.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 926522,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/illustrations-20260617/article5_ghost-jobs_illus_02.png",
+          "content_type": "image/png",
+          "size": 926522
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/b4d7fd8f2f8b10ef-body-03.png",
+      "url": "https://images.echohaoran.top/my-blog/b4d7fd8f2f8b10ef-body-03.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1999061,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-illustrations/2026-09-08/TiDB把Agent工作区做成持久状态，企业需先管住权限与失败恢复/b4d7fd8f2f8b10ef-body-03.png",
+          "content_type": "image/png",
+          "size": 1999061
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/bd92b07289ac35e5-body-03.png",
+      "url": "https://images.echohaoran.top/my-blog/bd92b07289ac35e5-body-03.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1712781,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-illustrations/2026-09-08/蚂蚁阿福用双Loop处理线上Badcase，持续修复仍保留人工上线关口/bd92b07289ac35e5-body-03.png",
+          "content_type": "image/png",
+          "size": 1712781
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/body-01-2247db3489ac.png",
+      "url": "https://images.echohaoran.top/my-blog/body-01-2247db3489ac.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1808585,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-illustrations/2026-10-03/baseten-agentic-inference-engine-optimization/body-01-2247db3489ac.png",
+          "content_type": "image/png",
+          "size": 1808585
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/body-01-317484d6e8ef.png",
+      "url": "https://images.echohaoran.top/my-blog/body-01-317484d6e8ef.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1948234,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-illustrations/2026-09-15/apple-siri-ai/body-01-317484d6e8ef.png",
+          "content_type": "image/png",
+          "size": 1948234
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/body-01-6c597db8aad1384b.png",
+      "url": "https://images.echohaoran.top/my-blog/body-01-6c597db8aad1384b.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 2584125,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-illustrations/2026-10-06/liquid-ai-d1-vision-decision-model/body-01-6c597db8aad1384b.png",
+          "content_type": "image/png",
+          "size": 2584125
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/body-01-97858e8c876d76ae.png",
+      "url": "https://images.echohaoran.top/my-blog/body-01-97858e8c876d76ae.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 2209296,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-illustrations/2026-10-06/liquid-ai-d1-vision-decision-model/body-01-97858e8c876d76ae.png",
+          "content_type": "image/png",
+          "size": 2209296
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/body-01-b1e4dd6ea48d62c53e63f68d96e6b0d9aaced59b63181330fb8f255b38d09491.png",
+      "url": "https://images.echohaoran.top/my-blog/body-01-b1e4dd6ea48d62c53e63f68d96e6b0d9aaced59b63181330fb8f255b38d09491.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 2339780,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-illustrations/2026-09-17/vibekey/body-01-b1e4dd6ea48d62c53e63f68d96e6b0d9aaced59b63181330fb8f255b38d09491.png",
+          "content_type": "image/png",
+          "size": 2339780
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/body-01-d4cc93c7f0ff.png",
+      "url": "https://images.echohaoran.top/my-blog/body-01-d4cc93c7f0ff.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1846207,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-illustrations/2026-10-03/gpt-6-family-model-guide-cost-long-tasks/body-01-d4cc93c7f0ff.png",
+          "content_type": "image/png",
+          "size": 1846207
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/body-01-f30aba681f61.png",
+      "url": "https://images.echohaoran.top/my-blog/body-01-f30aba681f61.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1726128,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-illustrations/2026-09-13/qianwen-kylin/body-01-f30aba681f61.png",
+          "content_type": "image/png",
+          "size": 1726128
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/body-02-02b56a10fb01.png",
+      "url": "https://images.echohaoran.top/my-blog/body-02-02b56a10fb01.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1939142,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-illustrations/2026-09-22/subtitle/body-02-02b56a10fb01.png",
+          "content_type": "image/png",
+          "size": 1939142
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/body-02-1afc816041c895c0.png",
+      "url": "https://images.echohaoran.top/my-blog/body-02-1afc816041c895c0.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 2603402,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-illustrations/2026-10-06/openai-textgrain-eu-text-provenance/body-02-1afc816041c895c0.png",
+          "content_type": "image/png",
+          "size": 2603402
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/body-02-395417f766a4.png",
+      "url": "https://images.echohaoran.top/my-blog/body-02-395417f766a4.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 2218871,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-illustrations/2026-09-12/pro-pause/body-02-395417f766a4.png",
+          "content_type": "image/png",
+          "size": 2218871
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/body-02-53a885f6b7affa685b95f2346b32f73a619847deadfec80154f55fd7709970ec.png",
+      "url": "https://images.echohaoran.top/my-blog/body-02-53a885f6b7affa685b95f2346b32f73a619847deadfec80154f55fd7709970ec.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1756550,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-illustrations/2026-09-16/feishu/body-02-53a885f6b7affa685b95f2346b32f73a619847deadfec80154f55fd7709970ec.png",
+          "content_type": "image/png",
+          "size": 1756550
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/body-02-92ca62c7ad31.png",
+      "url": "https://images.echohaoran.top/my-blog/body-02-92ca62c7ad31.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1623256,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-illustrations/2026-10-03/gpt-6-family-model-guide-cost-long-tasks/body-02-92ca62c7ad31.png",
+          "content_type": "image/png",
+          "size": 1623256
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/body-02-b24854c25f25368a.png",
+      "url": "https://images.echohaoran.top/my-blog/body-02-b24854c25f25368a.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 2301241,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-illustrations/2026-10-06/liquid-ai-d1-vision-decision-model/body-02-b24854c25f25368a.png",
+          "content_type": "image/png",
+          "size": 2301241
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/body-02-e077201cb4a8d827.png",
+      "url": "https://images.echohaoran.top/my-blog/body-02-e077201cb4a8d827.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1483300,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-illustrations/2026-10-06/liquid-ai-d1-vision-decision-model/body-02-e077201cb4a8d827.png",
+          "content_type": "image/png",
+          "size": 1483300
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/body-02-f3c8a8c216da.png",
+      "url": "https://images.echohaoran.top/my-blog/body-02-f3c8a8c216da.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 2117102,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-illustrations/2026-09-15/apple-siri-ai/body-02-f3c8a8c216da.png",
+          "content_type": "image/png",
+          "size": 2117102
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/body-03-318f75b63853.png",
+      "url": "https://images.echohaoran.top/my-blog/body-03-318f75b63853.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 2061956,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-illustrations/2026-09-15/apple-siri-ai/body-03-318f75b63853.png",
+          "content_type": "image/png",
+          "size": 2061956
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/body-03-7eb17c355a53.png",
+      "url": "https://images.echohaoran.top/my-blog/body-03-7eb17c355a53.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1890334,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-illustrations/2026-09-18/claude-projects/body-03-7eb17c355a53.png",
+          "content_type": "image/png",
+          "size": 1890334
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/body-03-8bc425e42bc7.png",
+      "url": "https://images.echohaoran.top/my-blog/body-03-8bc425e42bc7.png",
+      "status": "failure",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 458278,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-illustrations/2026-09-23/seedance-25-draft/body-03-8bc425e42bc7.png",
+          "content_type": "image/png",
+          "size": 458278
+        }
+      ],
+      "errors": [
+        "image_signature_mismatch"
+      ]
+    },
+    {
+      "target": "my-blog/body-03-a25926f57f9a.png",
+      "url": "https://images.echohaoran.top/my-blog/body-03-a25926f57f9a.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1968621,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-illustrations/2026-10-03/gpt-6-family-model-guide-cost-long-tasks/body-03-a25926f57f9a.png",
+          "content_type": "image/png",
+          "size": 1968621
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/body-03-approved-78e67b765ad3.png",
+      "url": "https://images.echohaoran.top/my-blog/body-03-approved-78e67b765ad3.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 2105222,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-illustrations/2026-09-15/doubao/body-03-approved-78e67b765ad3.png",
+          "content_type": "image/png",
+          "size": 2105222
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/body-03-d5732cdd1629.png",
+      "url": "https://images.echohaoran.top/my-blog/body-03-d5732cdd1629.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1770070,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-illustrations/2026-09-12/summary-risk/body-03-d5732cdd1629.png",
+          "content_type": "image/png",
+          "size": 1770070
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/body-03.png",
+      "url": "https://images.echohaoran.top/my-blog/body-03.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1901173,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-illustrations/2026-09-11/data-agent/body-03.png",
+          "content_type": "image/png",
+          "size": 1901173
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/body-1-65aa54a5f9fb.png",
+      "url": "https://images.echohaoran.top/my-blog/body-1-65aa54a5f9fb.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 2176903,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-illustrations/2026-10-19/anthropic-public-benefit-fund/body-1.png",
+          "content_type": "image/png",
+          "size": 2176903
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/body-1.png",
+      "url": "https://images.echohaoran.top/my-blog/body-1.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 395746,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "pedia-direct/20261022php2shell/body-1.png",
+          "content_type": "image/png",
+          "size": 395746
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/body-2.png",
+      "url": "https://images.echohaoran.top/my-blog/body-2.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 2320825,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-illustrations/2026-10-19/anthropic-public-benefit-fund/body-2.png",
+          "content_type": "image/png",
+          "size": 2320825
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/body-3.png",
+      "url": "https://images.echohaoran.top/my-blog/body-3.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 2356712,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-illustrations/2026-10-19/anthropic-public-benefit-fund/body-3.png",
+          "content_type": "image/png",
+          "size": 2356712
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/body-human-review-a973ebb7ea1958d8.png",
+      "url": "https://images.echohaoran.top/my-blog/body-human-review-a973ebb7ea1958d8.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 2202634,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-illustrations/2026-10-07/Claude%20Code%E4%BA%91%E7%AB%AF%E4%BC%9A%E8%AF%9D%E8%AE%A9%E5%A4%9A%E4%B8%AA%E5%BC%80%E5%8F%91%E4%BB%BB%E5%8A%A1%E5%B9%B6%E8%A1%8C%E8%BF%90%E8%A1%8C/body-human-review-a973ebb7ea1958d8.png",
+          "content_type": "image/png",
+          "size": 2202634
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/c33ea32898a9c4d1-body-02.png",
+      "url": "https://images.echohaoran.top/my-blog/c33ea32898a9c4d1-body-02.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1756613,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-illustrations/2026-09-08/千问办公上新多人工作台，收信息和盯进度可以放进一个网页/c33ea32898a9c4d1-body-02.png",
+          "content_type": "image/png",
+          "size": 1756613
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/china-ai-chip-cover.jpg",
+      "url": "https://images.echohaoran.top/my-blog/china-ai-chip-cover.jpg",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/jpeg",
+      "bytes": 289997,
+      "expected_content_types": [
+        "image/jpeg"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/ai-news-20260901/china-ai-chip-cover.jpg",
+          "content_type": "image/jpeg",
+          "size": 289997
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/china-ai-chip-section-3.jpg",
+      "url": "https://images.echohaoran.top/my-blog/china-ai-chip-section-3.jpg",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/jpeg",
+      "bytes": 217270,
+      "expected_content_types": [
+        "image/jpeg"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/ai-news-20260901/china-ai-chip-section-3.jpg",
+          "content_type": "image/jpeg",
+          "size": 217270
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/china-ai-infrastructure-apac-section-1-20260823-de63bc2ad6e4.png",
+      "url": "https://images.echohaoran.top/my-blog/china-ai-infrastructure-apac-section-1-20260823-de63bc2ad6e4.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 2574241,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/assets/ai-news-20260823/china-ai-infrastructure-apac-section-1-20260823.png",
+          "content_type": "image/png",
+          "size": 2574241
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/china-bci-clinical-cover-20260825-ca4e9b2bb63e.png",
+      "url": "https://images.echohaoran.top/my-blog/china-bci-clinical-cover-20260825-ca4e9b2bb63e.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1815797,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/assets/ai-news-20260825/china-bci-clinical-cover-20260825.png",
+          "content_type": "image/png",
+          "size": 1815797
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/china-bci-clinical-section-3-20260825-c9f2ea1852bf.png",
+      "url": "https://images.echohaoran.top/my-blog/china-bci-clinical-section-3-20260825-c9f2ea1852bf.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1852991,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/assets/ai-news-20260825/china-bci-clinical-section-3-20260825.png",
+          "content_type": "image/png",
+          "size": 1852991
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/chinese-ai-africa-business-section-1-20260824-a59ec1eb80e6.png",
+      "url": "https://images.echohaoran.top/my-blog/chinese-ai-africa-business-section-1-20260824-a59ec1eb80e6.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1962413,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/assets/ai-news-20260824/chinese-ai-africa-business-section-1-20260824.png",
+          "content_type": "image/png",
+          "size": 1962413
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/chip_sec0.png",
+      "url": "https://images.echohaoran.top/my-blog/chip_sec0.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 622894,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/xh_illust_20260711_chip_sec0.png/chip_sec0.png",
+          "content_type": "image/png",
+          "size": 622894
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/claude-solves-string-theory-overnight_cover_landscape.png",
+      "url": "https://images.echohaoran.top/my-blog/claude-solves-string-theory-overnight_cover_landscape.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 981267,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/assets/20260715-illustrations/claude-solves-string-theory-overnight_cover_landscape.png",
+          "content_type": "image/png",
+          "size": 981267
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/claude-solves-string-theory-overnight_illus_03.png",
+      "url": "https://images.echohaoran.top/my-blog/claude-solves-string-theory-overnight_illus_03.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 530477,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/assets/20260715-illustrations/claude-solves-string-theory-overnight_illus_03.png",
+          "content_type": "image/png",
+          "size": 530477
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/claude-unified-03-18610dd2c7c2.png",
+      "url": "https://images.echohaoran.top/my-blog/claude-unified-03-18610dd2c7c2.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1700534,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-illustrations/2026-09-17/claude-unified/claude-unified-03-18610dd2c7c2.png",
+          "content_type": "image/png",
+          "size": 1700534
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/claude-workflow-03-48aaaed20aa6.png",
+      "url": "https://images.echohaoran.top/my-blog/claude-workflow-03-48aaaed20aa6.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 2011476,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-illustrations/2026-09-16/claude/claude-workflow-03-48aaaed20aa6.png",
+          "content_type": "image/png",
+          "size": 2011476
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/colibri_sec3.png",
+      "url": "https://images.echohaoran.top/my-blog/colibri_sec3.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 791535,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/xh_illust_20260711_colibri_sec3.png/colibri_sec3.png",
+          "content_type": "image/png",
+          "size": 791535
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/computer-agent-permissions-04.png",
+      "url": "https://images.echohaoran.top/my-blog/computer-agent-permissions-04.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 2921990,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-illustrations/2026-09-04/computer-agent-permissions-04.png",
+          "content_type": "image/png",
+          "size": 2921990
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/computer-agent-permissions-wide.png",
+      "url": "https://images.echohaoran.top/my-blog/computer-agent-permissions-wide.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1758166,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-covers/2026-09-04/computer-agent-permissions-wide.png",
+          "content_type": "image/png",
+          "size": 1758166
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/consent-review.png",
+      "url": "https://images.echohaoran.top/my-blog/consent-review.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 2844119,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "pedia-direct/20261020T101858-2c3681ac33/consent-review.png",
+          "content_type": "image/png",
+          "size": 2844119
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover-agent-workflow-square.png",
+      "url": "https://images.echohaoran.top/my-blog/cover-agent-workflow-square.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1870550,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-covers/2026-09-03/cover-agent-workflow-square.png",
+          "content_type": "image/png",
+          "size": 1870550
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover-ant-office-wechat-00eaddb7e5b7.png",
+      "url": "https://images.echohaoran.top/my-blog/cover-ant-office-wechat-00eaddb7e5b7.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1106778,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-covers/2026-09-18/ant-office/cover-ant-office-wechat-00eaddb7e5b7.png",
+          "content_type": "image/png",
+          "size": 1106778
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover-blog-6c643d1a4287.png",
+      "url": "https://images.echohaoran.top/my-blog/cover-blog-6c643d1a4287.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 2443221,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-covers/2026-10-19/anthropic-public-benefit-fund/cover-blog.png",
+          "content_type": "image/png",
+          "size": 2443221
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover-blog-fb7b7cad6189.png",
+      "url": "https://images.echohaoran.top/my-blog/cover-blog-fb7b7cad6189.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 2168490,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/_unassigned/pedia-selftest/20261022-ming/cover-blog.png",
+          "content_type": "image/png",
+          "size": 2168490
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover-claude-square-2a279f5807b0.png",
+      "url": "https://images.echohaoran.top/my-blog/cover-claude-square-2a279f5807b0.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1451763,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-covers/2026-09-17/claude-unified/cover-claude-square-2a279f5807b0.png",
+          "content_type": "image/png",
+          "size": 1451763
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover-claude-wide-09962f1bd25a.png",
+      "url": "https://images.echohaoran.top/my-blog/cover-claude-wide-09962f1bd25a.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1794273,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-covers/2026-09-16/claude/cover-claude-wide-09962f1bd25a.png",
+          "content_type": "image/png",
+          "size": 1794273
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover-cloud-wechat-a926651dba680b51.png",
+      "url": "https://images.echohaoran.top/my-blog/cover-cloud-wechat-a926651dba680b51.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1198490,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-covers/2026-10-07/Claude%20Code%E4%BA%91%E7%AB%AF%E4%BC%9A%E8%AF%9D%E8%AE%A9%E5%A4%9A%E4%B8%AA%E5%BC%80%E5%8F%91%E4%BB%BB%E5%8A%A1%E5%B9%B6%E8%A1%8C%E8%BF%90%E8%A1%8C/cover-cloud-wechat-a926651dba680b51.png",
+          "content_type": "image/png",
+          "size": 1198490
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover-database-wide.png",
+      "url": "https://images.echohaoran.top/my-blog/cover-database-wide.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 3247776,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-covers/2026-09-03/cover-database-wide.png",
+          "content_type": "image/png",
+          "size": 3247776
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover-googlebook-wechat-e306cd8a4a60.png",
+      "url": "https://images.echohaoran.top/my-blog/cover-googlebook-wechat-e306cd8a4a60.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 915319,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-covers/2026-09-22/googlebook/cover-googlebook-wechat-e306cd8a4a60.png",
+          "content_type": "image/png",
+          "size": 915319
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover-mediakit-wechat-8696c499ba18.png",
+      "url": "https://images.echohaoran.top/my-blog/cover-mediakit-wechat-8696c499ba18.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1096961,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-covers/2026-09-21/mediakit/cover-mediakit-wechat-8696c499ba18.png",
+          "content_type": "image/png",
+          "size": 1096961
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover-portrait-0a8bf2acb46f.png",
+      "url": "https://images.echohaoran.top/my-blog/cover-portrait-0a8bf2acb46f.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1941360,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-covers/2026-09-28/Ember-1/cover-portrait-0a8bf2acb46f.png",
+          "content_type": "image/png",
+          "size": 1941360
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover-portrait-291d9a6ab722.png",
+      "url": "https://images.echohaoran.top/my-blog/cover-portrait-291d9a6ab722.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1854660,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-covers/2026-09-22/subtitle/cover-portrait-291d9a6ab722.png",
+          "content_type": "image/png",
+          "size": 1854660
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover-portrait-4f803df32bf8-7b045b593698.png",
+      "url": "https://images.echohaoran.top/my-blog/cover-portrait-4f803df32bf8-7b045b593698.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1257546,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/_unassigned/article-covers/2026-09-23/seedance-25-draft/cover-portrait-4f803df32bf8.png",
+          "content_type": "image/png",
+          "size": 1257546
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover-portrait-534c6ae842c0.png",
+      "url": "https://images.echohaoran.top/my-blog/cover-portrait-534c6ae842c0.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 62680,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "article-covers/2026-09-23/seedance-25-draft/cover-portrait-534c6ae842c0.png",
+          "content_type": "image/png",
+          "size": 62680
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover-portrait-7401a0c22cb0.png",
+      "url": "https://images.echohaoran.top/my-blog/cover-portrait-7401a0c22cb0.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1789077,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-covers/2026-09-12/summary-risk/cover-portrait-7401a0c22cb0.png",
+          "content_type": "image/png",
+          "size": 1789077
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover-portrait-901e4c96466a.png",
+      "url": "https://images.echohaoran.top/my-blog/cover-portrait-901e4c96466a.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 2401753,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-covers/2026-09-23/qwenwork/cover-portrait-901e4c96466a.png",
+          "content_type": "image/png",
+          "size": 2401753
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover-portrait-b0ef6897c824.png",
+      "url": "https://images.echohaoran.top/my-blog/cover-portrait-b0ef6897c824.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 71747,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "article-covers/2026-09-23/qwenwork/cover-portrait-b0ef6897c824.png",
+          "content_type": "image/png",
+          "size": 71747
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover-portrait-beda9b6a22ea.png",
+      "url": "https://images.echohaoran.top/my-blog/cover-portrait-beda9b6a22ea.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1178623,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "article-covers/2026-09-23/qwenwork/cover-portrait-beda9b6a22ea.png",
+          "content_type": "image/png",
+          "size": 1178623
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover-portrait-ce8270671d34b93ad873fa6fc40d270550ba536a4338fd5b78c294f94a839b96.png",
+      "url": "https://images.echohaoran.top/my-blog/cover-portrait-ce8270671d34b93ad873fa6fc40d270550ba536a4338fd5b78c294f94a839b96.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 2155808,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-covers/2026-09-17/vibekey/cover-portrait-ce8270671d34b93ad873fa6fc40d270550ba536a4338fd5b78c294f94a839b96.png",
+          "content_type": "image/png",
+          "size": 2155808
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover-portrait-e95cb53d3e9e.png",
+      "url": "https://images.echohaoran.top/my-blog/cover-portrait-e95cb53d3e9e.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1586411,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-covers/2026-10-03/gpt-6-family-model-guide-cost-long-tasks/cover-portrait-e95cb53d3e9e.png",
+          "content_type": "image/png",
+          "size": 1586411
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover-portrait-revised-dd2723315faeddad.png",
+      "url": "https://images.echohaoran.top/my-blog/cover-portrait-revised-dd2723315faeddad.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1103283,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-covers/2026-10-06/liquid-ai-d1-vision-decision-model/cover-portrait-revised-dd2723315faeddad.png",
+          "content_type": "image/png",
+          "size": 1103283
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover-qwen-store-portrait-cd8702e0d6b9.png",
+      "url": "https://images.echohaoran.top/my-blog/cover-qwen-store-portrait-cd8702e0d6b9.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 2063211,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-covers/2026-09-19/qwen-store/cover-qwen-store-portrait-cd8702e0d6b9.png",
+          "content_type": "image/png",
+          "size": 2063211
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover-qwen-wechat-fe0d80f4a49d.png",
+      "url": "https://images.echohaoran.top/my-blog/cover-qwen-wechat-fe0d80f4a49d.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1036321,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-covers/2026-09-21/qwen/cover-qwen-wechat-fe0d80f4a49d.png",
+          "content_type": "image/png",
+          "size": 1036321
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover-square-09abeb34732f.png",
+      "url": "https://images.echohaoran.top/my-blog/cover-square-09abeb34732f.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1184550,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-covers/2026-10-06/openai-textgrain-eu-text-provenance/cover-square.png",
+          "content_type": "image/png",
+          "size": 1184550
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover-square-1f67a1b09449.png",
+      "url": "https://images.echohaoran.top/my-blog/cover-square-1f67a1b09449.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1212637,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-covers/2026-09-13/qianwen-kylin/cover-square-1f67a1b09449.png",
+          "content_type": "image/png",
+          "size": 1212637
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover-square-5eb1dcc8b89a-f4e989b44106.png",
+      "url": "https://images.echohaoran.top/my-blog/cover-square-5eb1dcc8b89a-f4e989b44106.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 77310,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/_unassigned/article-covers/2026-09-23/qwenwork/cover-square-5eb1dcc8b89a.png",
+          "content_type": "image/png",
+          "size": 77310
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover-square-696521b6ac10.png",
+      "url": "https://images.echohaoran.top/my-blog/cover-square-696521b6ac10.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1792472,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-covers/2026-09-28/Kotlin-ADK/cover-square-696521b6ac10.png",
+          "content_type": "image/png",
+          "size": 1792472
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover-square-7656277de2aa762e3e050c29949768a2ea1451b73d2e956144941adcaafd7c9a.png",
+      "url": "https://images.echohaoran.top/my-blog/cover-square-7656277de2aa762e3e050c29949768a2ea1451b73d2e956144941adcaafd7c9a.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1756996,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-covers/2026-09-16/feishu/cover-square-7656277de2aa762e3e050c29949768a2ea1451b73d2e956144941adcaafd7c9a.png",
+          "content_type": "image/png",
+          "size": 1756996
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover-square-88c446c2ee7e.png",
+      "url": "https://images.echohaoran.top/my-blog/cover-square-88c446c2ee7e.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1770931,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-covers/2026-09-05/鸿蒙AI Coding落地，先把验证链路交给智能体/cover-square.png",
+          "content_type": "image/png",
+          "size": 1770931
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover-square-9841bdcb5705.png",
+      "url": "https://images.echohaoran.top/my-blog/cover-square-9841bdcb5705.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 402675,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-covers/2026-09-28/Ember-1/cover-square-9841bdcb5705.png",
+          "content_type": "image/png",
+          "size": 402675
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover-square-ad494c4ec85c-4e53354ed735.png",
+      "url": "https://images.echohaoran.top/my-blog/cover-square-ad494c4ec85c-4e53354ed735.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 65981,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/_unassigned/article-covers/2026-09-23/seedance-25-draft/cover-square-ad494c4ec85c.png",
+          "content_type": "image/png",
+          "size": 65981
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover-square-c5492df31120.png",
+      "url": "https://images.echohaoran.top/my-blog/cover-square-c5492df31120.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1452073,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-covers/2026-09-12/pro-pause/cover-square-c5492df31120.png",
+          "content_type": "image/png",
+          "size": 1452073
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover-square-df8ca02d37dd.png",
+      "url": "https://images.echohaoran.top/my-blog/cover-square-df8ca02d37dd.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1080831,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-covers/2026-09-23/qwenwork/cover-square-df8ca02d37dd.png",
+          "content_type": "image/png",
+          "size": 1080831
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover-square-fea2c4451e08.png",
+      "url": "https://images.echohaoran.top/my-blog/cover-square-fea2c4451e08.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1450564,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-covers/2026-09-22/subtitle/cover-square-fea2c4451e08.png",
+          "content_type": "image/png",
+          "size": 1450564
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover-wechat-1410x600-9e3493f281a3.png",
+      "url": "https://images.echohaoran.top/my-blog/cover-wechat-1410x600-9e3493f281a3.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 773758,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-covers/2026-09-28/Kotlin-ADK/cover-wechat-1410x600-9e3493f281a3.png",
+          "content_type": "image/png",
+          "size": 773758
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover-wechat-1f0a6eac3837.png",
+      "url": "https://images.echohaoran.top/my-blog/cover-wechat-1f0a6eac3837.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1094638,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-covers/2026-09-12/summary-risk/cover-wechat-1f0a6eac3837.png",
+          "content_type": "image/png",
+          "size": 1094638
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover-wechat-3c75562b740c.png",
+      "url": "https://images.echohaoran.top/my-blog/cover-wechat-3c75562b740c.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1310963,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-covers/2026-10-02/2026-10-02-astra-ultrafast/cover-wechat-3c75562b740c.png",
+          "content_type": "image/png",
+          "size": 1310963
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover-wechat-4dcf81a3d993.png",
+      "url": "https://images.echohaoran.top/my-blog/cover-wechat-4dcf81a3d993.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1086423,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-covers/2026-10-03/baseten-agentic-inference-engine-optimization/cover-wechat-4dcf81a3d993.png",
+          "content_type": "image/png",
+          "size": 1086423
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover-wechat-6bb2d2537edd.png",
+      "url": "https://images.echohaoran.top/my-blog/cover-wechat-6bb2d2537edd.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1342221,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-covers/2026-09-23/qwenwork/cover-wechat-6bb2d2537edd.png",
+          "content_type": "image/png",
+          "size": 1342221
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover-wechat-8409b0717a97.png",
+      "url": "https://images.echohaoran.top/my-blog/cover-wechat-8409b0717a97.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 777628,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-covers/2026-09-23/qwenwork/cover-wechat-8409b0717a97.png",
+          "content_type": "image/png",
+          "size": 777628
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover-wechat-a8b6e2588774.png",
+      "url": "https://images.echohaoran.top/my-blog/cover-wechat-a8b6e2588774.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1077890,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-covers/2026-09-22/subtitle/cover-wechat-a8b6e2588774.png",
+          "content_type": "image/png",
+          "size": 1077890
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover-wechat-b6bb6dd8df76.png",
+      "url": "https://images.echohaoran.top/my-blog/cover-wechat-b6bb6dd8df76.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1437103,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-covers/2026-10-18/2026-10-18-deepseek-flash-search/cover-wechat.png",
+          "content_type": "image/png",
+          "size": 1437103
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover-wechat-c8108a9b68d1.png",
+      "url": "https://images.echohaoran.top/my-blog/cover-wechat-c8108a9b68d1.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 518622,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-covers/2026-10-06/openai-textgrain-eu-text-provenance/cover-wechat.png",
+          "content_type": "image/png",
+          "size": 518622
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover-wechat-dc7c29a3785f701b8032e0e1e5f15ea83267cfd7b72a6decc7c702bc74682b3c.png",
+      "url": "https://images.echohaoran.top/my-blog/cover-wechat-dc7c29a3785f701b8032e0e1e5f15ea83267cfd7b72a6decc7c702bc74682b3c.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1037291,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-covers/2026-09-16/feishu/cover-wechat-dc7c29a3785f701b8032e0e1e5f15ea83267cfd7b72a6decc7c702bc74682b3c.png",
+          "content_type": "image/png",
+          "size": 1037291
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover-wechat.png",
+      "url": "https://images.echohaoran.top/my-blog/cover-wechat.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1407956,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "pedia-direct/20261020T101858-2c3681ac33/cover-wechat.png",
+          "content_type": "image/png",
+          "size": 1407956
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover-wide-1047642f16ae.png",
+      "url": "https://images.echohaoran.top/my-blog/cover-wide-1047642f16ae.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1036801,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-covers/2026-10-06/openai-textgrain-eu-text-provenance/cover-wide.png",
+          "content_type": "image/png",
+          "size": 1036801
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover-wide-18c638d451b9-e01e66a104f3.png",
+      "url": "https://images.echohaoran.top/my-blog/cover-wide-18c638d451b9-e01e66a104f3.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1174530,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/_unassigned/article-covers/2026-09-23/seedance-25-draft/cover-wide-18c638d451b9.png",
+          "content_type": "image/png",
+          "size": 1174530
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover-wide-27b040194d6e0bd9af15a5fbc983768c3dbd43f31638bd363da6e389afa1f06c.png",
+      "url": "https://images.echohaoran.top/my-blog/cover-wide-27b040194d6e0bd9af15a5fbc983768c3dbd43f31638bd363da6e389afa1f06c.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1725199,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-covers/2026-09-16/feishu/cover-wide-27b040194d6e0bd9af15a5fbc983768c3dbd43f31638bd363da6e389afa1f06c.png",
+          "content_type": "image/png",
+          "size": 1725199
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover-wide-41816dc1b8e4.png",
+      "url": "https://images.echohaoran.top/my-blog/cover-wide-41816dc1b8e4.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1296511,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-covers/2026-09-13/qianwen-kylin/cover-wide-41816dc1b8e4.png",
+          "content_type": "image/png",
+          "size": 1296511
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover-wide-6d053709f513.png",
+      "url": "https://images.echohaoran.top/my-blog/cover-wide-6d053709f513.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 2193203,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-covers/2026-09-23/seedance-25-draft/cover-wide-6d053709f513.png",
+          "content_type": "image/png",
+          "size": 2193203
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover-wide-7f0ee2e3ebea.png",
+      "url": "https://images.echohaoran.top/my-blog/cover-wide-7f0ee2e3ebea.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1486388,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-covers/2026-10-05/deepseek-harness-mods-compatibility/cover-wide-7f0ee2e3ebea.png",
+          "content_type": "image/png",
+          "size": 1486388
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover-wide-90c8cb3c70ed-b317362c71e6.png",
+      "url": "https://images.echohaoran.top/my-blog/cover-wide-90c8cb3c70ed-b317362c71e6.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 73403,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/_unassigned/article-covers/2026-09-23/qwenwork/cover-wide-90c8cb3c70ed.png",
+          "content_type": "image/png",
+          "size": 73403
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover-wide-a262a9187084.png",
+      "url": "https://images.echohaoran.top/my-blog/cover-wide-a262a9187084.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1423872,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-covers/2026-09-13/ugreen-nas/cover-wide-a262a9187084.png",
+          "content_type": "image/png",
+          "size": 1423872
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover-wide-b61e5e15c39d.png",
+      "url": "https://images.echohaoran.top/my-blog/cover-wide-b61e5e15c39d.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1842012,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-covers/2026-09-11/data-agent/cover-wide.png",
+          "content_type": "image/png",
+          "size": 1842012
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover-wide-cd3e1fad541c.png",
+      "url": "https://images.echohaoran.top/my-blog/cover-wide-cd3e1fad541c.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1184742,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-covers/2026-10-06/liquid-ai-d1-vision-decision-model/cover-wide.png",
+          "content_type": "image/png",
+          "size": 1184742
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover-wide-f3cc0bbae263.png",
+      "url": "https://images.echohaoran.top/my-blog/cover-wide-f3cc0bbae263.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1983884,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-covers/2026-09-12/summary-risk/cover-wide-f3cc0bbae263.png",
+          "content_type": "image/png",
+          "size": 1983884
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover-workbuddy-square-fc00b3d9194e.png",
+      "url": "https://images.echohaoran.top/my-blog/cover-workbuddy-square-fc00b3d9194e.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1559247,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-covers/2026-09-19/workbuddy/cover-workbuddy-square-fc00b3d9194e.png",
+          "content_type": "image/png",
+          "size": 1559247
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover-workspace-square-37205a3c3ef7c680.png",
+      "url": "https://images.echohaoran.top/my-blog/cover-workspace-square-37205a3c3ef7c680.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1759543,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-covers/2026-10-07/Claude%20for%20Google%20Workspace%E8%BF%9B%E5%85%A5%E5%85%AC%E5%BC%80%E6%B5%8B%E8%AF%95%EF%BC%8C%E5%8F%AF%E5%9C%A8Docs%E3%80%81Sheets%E5%92%8CSlides%E9%87%8C%E7%9B%B4%E6%8E%A5%E7%BC%96%E8%BE%91/cover-workspace-square-37205a3c3ef7c680.png",
+          "content_type": "image/png",
+          "size": 1759543
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover_1-4ac9a2da44bc.png",
+      "url": "https://images.echohaoran.top/my-blog/cover_1-4ac9a2da44bc.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 615299,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/wechat-covers-20260621/cover_1.png",
+          "content_type": "image/png",
+          "size": 615299
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover_1-9c508a0de3b6.png",
+      "url": "https://images.echohaoran.top/my-blog/cover_1-9c508a0de3b6.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 317847,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/wechat-covers-20260615/cover_1.png",
+          "content_type": "image/png",
+          "size": 317847
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover_1-f040aa189458.png",
+      "url": "https://images.echohaoran.top/my-blog/cover_1-f040aa189458.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 4068620,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/wechat-covers-20260730/cover_1.png",
+          "content_type": "image/png",
+          "size": 4068620
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover_2-1632db18468d.png",
+      "url": "https://images.echohaoran.top/my-blog/cover_2-1632db18468d.png",
+      "status": "failure",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 941930,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/wechat-covers-20260717/cover_2.png",
+          "content_type": "image/png",
+          "size": 941930
+        }
+      ],
+      "errors": [
+        "image_signature_mismatch"
+      ]
+    },
+    {
+      "target": "my-blog/cover_2-6c3f03fed547.png",
+      "url": "https://images.echohaoran.top/my-blog/cover_2-6c3f03fed547.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 659917,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/wechat-covers-20260619/cover_2.png",
+          "content_type": "image/png",
+          "size": 659917
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover_2-77acb815b02c.png",
+      "url": "https://images.echohaoran.top/my-blog/cover_2-77acb815b02c.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 3525199,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/wechat-covers-20260730/cover_2.png",
+          "content_type": "image/png",
+          "size": 3525199
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover_2.png",
+      "url": "https://images.echohaoran.top/my-blog/cover_2.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 795616,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/cover_20260711_2.png/cover_2.png",
+          "content_type": "image/png",
+          "size": 795616
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover_20260715_4.png",
+      "url": "https://images.echohaoran.top/my-blog/cover_20260715_4.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1028642,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/my-blog/cover_20260715_4.png",
+          "content_type": "image/png",
+          "size": 1028642
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover_20260816_2-d331d9ec20af.png",
+      "url": "https://images.echohaoran.top/my-blog/cover_20260816_2-d331d9ec20af.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1175970,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/assets/20260816-ai-news/cover_20260816_2.png",
+          "content_type": "image/png",
+          "size": 1175970
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover_20260817_2-b9d0519b4e6e.png",
+      "url": "https://images.echohaoran.top/my-blog/cover_20260817_2-b9d0519b4e6e.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1037754,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/assets/ai-news-20260817/cover_20260817_2.png",
+          "content_type": "image/png",
+          "size": 1037754
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover_20260818_1_portrait-3674974c96e4.png",
+      "url": "https://images.echohaoran.top/my-blog/cover_20260818_1_portrait-3674974c96e4.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 5247821,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/src/assets/images/cover_20260818_1_portrait.png",
+          "content_type": "image/png",
+          "size": 5247821
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover_20260818_2_portrait-524a80a3906b.png",
+      "url": "https://images.echohaoran.top/my-blog/cover_20260818_2_portrait-524a80a3906b.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 4628492,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/assets/ai-news-20260818/cover_20260818_2_portrait.png",
+          "content_type": "image/png",
+          "size": 4628492
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover_20260819_2-52a7cdc5dcce.png",
+      "url": "https://images.echohaoran.top/my-blog/cover_20260819_2-52a7cdc5dcce.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1503649,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/assets/ai-news-20260819/cover_20260819_2.png",
+          "content_type": "image/png",
+          "size": 1503649
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover_20260820_2-726e727659a0.png",
+      "url": "https://images.echohaoran.top/my-blog/cover_20260820_2-726e727659a0.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1473083,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/assets/ai-news-20260820/cover_20260820_2.png",
+          "content_type": "image/png",
+          "size": 1473083
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover_3-50c8a883413f.png",
+      "url": "https://images.echohaoran.top/my-blog/cover_3-50c8a883413f.png",
+      "status": "failure",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1007265,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/wechat-covers-20260717/cover_3.png",
+          "content_type": "image/png",
+          "size": 1007265
+        }
+      ],
+      "errors": [
+        "image_signature_mismatch"
+      ]
+    },
+    {
+      "target": "my-blog/cover_3-909eb0d6e92d.png",
+      "url": "https://images.echohaoran.top/my-blog/cover_3-909eb0d6e92d.png",
+      "status": "failure",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 898185,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/wechat-covers-20260716/cover_3.png",
+          "content_type": "image/png",
+          "size": 898185
+        }
+      ],
+      "errors": [
+        "image_signature_mismatch"
+      ]
+    },
+    {
+      "target": "my-blog/cover_3-e66084e3dc58.png",
+      "url": "https://images.echohaoran.top/my-blog/cover_3-e66084e3dc58.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 2761263,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/wechat-covers-20260730/cover_3.png",
+          "content_type": "image/png",
+          "size": 2761263
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover_4-3d3746debf02.png",
+      "url": "https://images.echohaoran.top/my-blog/cover_4-3d3746debf02.png",
+      "status": "failure",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 757385,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/wechat-covers-20260716/cover_4.png",
+          "content_type": "image/png",
+          "size": 757385
+        }
+      ],
+      "errors": [
+        "image_signature_mismatch"
+      ]
+    },
+    {
+      "target": "my-blog/cover_4-60054f77cefd.png",
+      "url": "https://images.echohaoran.top/my-blog/cover_4-60054f77cefd.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 607357,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/wechat-covers-20260614/cover_4.png",
+          "content_type": "image/png",
+          "size": 607357
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover_4-a8f3affcd857.png",
+      "url": "https://images.echohaoran.top/my-blog/cover_4-a8f3affcd857.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 260430,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/wechat-covers-20260616/cover_4.png",
+          "content_type": "image/png",
+          "size": 260430
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover_5-13af1556e650.png",
+      "url": "https://images.echohaoran.top/my-blog/cover_5-13af1556e650.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 5796414,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/wechat-covers-20260728/cover_5.png",
+          "content_type": "image/png",
+          "size": 5796414
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover_5-6c0258b15b23.png",
+      "url": "https://images.echohaoran.top/my-blog/cover_5-6c0258b15b23.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 531998,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/wechat-covers-20260619/cover_5.png",
+          "content_type": "image/png",
+          "size": 531998
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover_5-de489a71e577.png",
+      "url": "https://images.echohaoran.top/my-blog/cover_5-de489a71e577.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 392309,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/wechat-covers-20260621/cover_5.png",
+          "content_type": "image/png",
+          "size": 392309
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/cover_5.png",
+      "url": "https://images.echohaoran.top/my-blog/cover_5.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 598028,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/cover_20260711_5.png/cover_5.png",
+          "content_type": "image/png",
+          "size": 598028
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/crankgpt_illus_04.png",
+      "url": "https://images.echohaoran.top/my-blog/crankgpt_illus_04.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 916221,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/illustrations-20260616/crankgpt_illus_04.png",
+          "content_type": "image/png",
+          "size": 916221
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/crispr-02.png",
+      "url": "https://images.echohaoran.top/my-blog/crispr-02.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 928873,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/illustrations-20260613/crispr-02.png",
+          "content_type": "image/png",
+          "size": 928873
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/d54a9a277259198d-body-02.png",
+      "url": "https://images.echohaoran.top/my-blog/d54a9a277259198d-body-02.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1801448,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-illustrations/2026-09-09/小米MiMo桌面版开放邀测，文件整理与网页操作能交给AI多少/d54a9a277259198d-body-02.png",
+          "content_type": "image/png",
+          "size": 1801448
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/database-01.png",
+      "url": "https://images.echohaoran.top/my-blog/database-01.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 2456569,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-illustrations/2026-09-03/database-01.png",
+          "content_type": "image/png",
+          "size": 2456569
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/database-05.png",
+      "url": "https://images.echohaoran.top/my-blog/database-05.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 2337141,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-illustrations/2026-09-03/database-05.png",
+          "content_type": "image/png",
+          "size": 2337141
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/database-09.png",
+      "url": "https://images.echohaoran.top/my-blog/database-09.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 2481914,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-illustrations/2026-09-03/database-09.png",
+          "content_type": "image/png",
+          "size": 2481914
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/de956ee4d190e336eeb81c93db272c685b4d61cc8a8fb3b0839273b0cb59ce90-body-02.png",
+      "url": "https://images.echohaoran.top/my-blog/de956ee4d190e336eeb81c93db272c685b4d61cc8a8fb3b0839273b0cb59ce90-body-02.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1765645,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-illustrations/2026-09-07/GPT-6 Astra基准数据多次修订，企业选型需锁定测试口径/de956ee4d190e336eeb81c93db272c685b4d61cc8a8fb3b0839273b0cb59ce90-body-02.png",
+          "content_type": "image/png",
+          "size": 1765645
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/domestic-cover.png",
+      "url": "https://images.echohaoran.top/my-blog/domestic-cover.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 3667730,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/assets/ai-news-20260828-retry/domestic-cover.png",
+          "content_type": "image/png",
+          "size": 3667730
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/domestic-portrait.png",
+      "url": "https://images.echohaoran.top/my-blog/domestic-portrait.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 4097022,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/assets/ai-news-20260828-retry/domestic-portrait.png",
+          "content_type": "image/png",
+          "size": 4097022
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/domestic-section1.png",
+      "url": "https://images.echohaoran.top/my-blog/domestic-section1.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 4322519,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/assets/ai-news-20260828-retry/domestic-section1.png",
+          "content_type": "image/png",
+          "size": 4322519
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/domestic-section2.png",
+      "url": "https://images.echohaoran.top/my-blog/domestic-section2.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 4535920,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/assets/ai-news-20260828-retry/domestic-section2.png",
+          "content_type": "image/png",
+          "size": 4535920
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/domestic-section3.png",
+      "url": "https://images.echohaoran.top/my-blog/domestic-section3.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 4993925,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/assets/ai-news-20260828-retry/domestic-section3.png",
+          "content_type": "image/png",
+          "size": 4993925
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/domestic-section4.png",
+      "url": "https://images.echohaoran.top/my-blog/domestic-section4.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 4448144,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/assets/ai-news-20260828-retry/domestic-section4.png",
+          "content_type": "image/png",
+          "size": 4448144
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/e916bef52f47cde8-cover-wechat.png",
+      "url": "https://images.echohaoran.top/my-blog/e916bef52f47cde8-cover-wechat.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1040277,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-covers/2026-09-08/蚂蚁阿福用双Loop处理线上Badcase，持续修复仍保留人工上线关口/e916bef52f47cde8-cover-wechat.png",
+          "content_type": "image/png",
+          "size": 1040277
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/f9cf4d12a9aafc453909f723254b952105ae6e0f3f65665d51c12d1c71bd7bf4-body-01.png",
+      "url": "https://images.echohaoran.top/my-blog/f9cf4d12a9aafc453909f723254b952105ae6e0f3f65665d51c12d1c71bd7bf4-body-01.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1858925,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-illustrations/2026-09-07/GPT-6 Astra基准数据多次修订，企业选型需锁定测试口径/f9cf4d12a9aafc453909f723254b952105ae6e0f3f65665d51c12d1c71bd7bf4-body-01.png",
+          "content_type": "image/png",
+          "size": 1858925
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/file-20260902132058966.png",
+      "url": "https://images.echohaoran.top/my-blog/file-20260902132058966.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 260947,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/desens/file-20260902132058966.png",
+          "content_type": "image/png",
+          "size": 260947
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/file-20260902132157653.png",
+      "url": "https://images.echohaoran.top/my-blog/file-20260902132157653.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 460822,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/desens/file-20260902132157653.png",
+          "content_type": "image/png",
+          "size": 460822
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/file-20260902133707493.png",
+      "url": "https://images.echohaoran.top/my-blog/file-20260902133707493.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 404096,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/desens/file-20260902133707493.png",
+          "content_type": "image/png",
+          "size": 404096
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/file-20260902134150282.png",
+      "url": "https://images.echohaoran.top/my-blog/file-20260902134150282.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 446671,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/desens/file-20260902134150282.png",
+          "content_type": "image/png",
+          "size": 446671
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/github-rising-008d3ff50d99.png",
+      "url": "https://images.echohaoran.top/my-blog/github-rising-008d3ff50d99.png",
+      "status": "failure",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 253976,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/assets/github-ai-20260901/github-rising.png",
+          "content_type": "image/png",
+          "size": 253976
+        }
+      ],
+      "errors": [
+        "image_signature_mismatch"
+      ]
+    },
+    {
+      "target": "my-blog/github-rising-2ae51b7a38d6.png",
+      "url": "https://images.echohaoran.top/my-blog/github-rising-2ae51b7a38d6.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1426786,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/github-ai-20260825/github-rising.png",
+          "content_type": "image/png",
+          "size": 1426786
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/github-rising-aae67d4c882e.png",
+      "url": "https://images.echohaoran.top/my-blog/github-rising-aae67d4c882e.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 469033,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/github-ai-20260829/github-rising.png",
+          "content_type": "image/png",
+          "size": 469033
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/github-rising-d1b015f94d5f.png",
+      "url": "https://images.echohaoran.top/my-blog/github-rising-d1b015f94d5f.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1761537,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/2026-08-28-GITHUB热度上升/github-rising.png",
+          "content_type": "image/png",
+          "size": 1761537
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/github-rising-f0882fa7f700.png",
+      "url": "https://images.echohaoran.top/my-blog/github-rising-f0882fa7f700.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 469033,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/assets/github-ai-20260829/github-rising.png",
+          "content_type": "image/png",
+          "size": 469033
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/github-today-hot-0652aeccb5a8.png",
+      "url": "https://images.echohaoran.top/my-blog/github-today-hot-0652aeccb5a8.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1394311,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/github-ai-20260826/github-today-hot.png",
+          "content_type": "image/png",
+          "size": 1394311
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/github-today-hot-1f35f362a571.png",
+      "url": "https://images.echohaoran.top/my-blog/github-today-hot-1f35f362a571.png",
+      "status": "failure",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 65284,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/assets/github-ai-20260831/github-today-hot.png",
+          "content_type": "image/png",
+          "size": 65284
+        }
+      ],
+      "errors": [
+        "image_signature_mismatch"
+      ]
+    },
+    {
+      "target": "my-blog/github-today-hot-401623fc9026.jpg",
+      "url": "https://images.echohaoran.top/my-blog/github-today-hot-401623fc9026.jpg",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/jpeg",
+      "bytes": 203765,
+      "expected_content_types": [
+        "image/jpeg"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/github-ai-20260901/github-today-hot.jpg",
+          "content_type": "image/jpeg",
+          "size": 203765
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/github-today-hot-ad9ddf8f1000.png",
+      "url": "https://images.echohaoran.top/my-blog/github-today-hot-ad9ddf8f1000.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 3797071,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/assets/github-ai-20260827/github-today-hot.png",
+          "content_type": "image/png",
+          "size": 3797071
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/github-today-hot-d7e063e2b53d.png",
+      "url": "https://images.echohaoran.top/my-blog/github-today-hot-d7e063e2b53d.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/jpeg",
+      "bytes": 65284,
+      "expected_content_types": [
+        "image/jpeg"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/github-ai-20260831/github-today-hot.png",
+          "content_type": "image/jpeg",
+          "size": 65284
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/glm53-flash-cover-2b350daa64ae.jpg",
+      "url": "https://images.echohaoran.top/my-blog/glm53-flash-cover-2b350daa64ae.jpg",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/jpeg",
+      "bytes": 575560,
+      "expected_content_types": [
+        "image/jpeg"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/ai-news-20260831/glm53-flash-cover.jpg",
+          "content_type": "image/jpeg",
+          "size": 575560
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/glm53-flash-portrait-251e42302823.jpg",
+      "url": "https://images.echohaoran.top/my-blog/glm53-flash-portrait-251e42302823.jpg",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/jpeg",
+      "bytes": 216340,
+      "expected_content_types": [
+        "image/jpeg"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/assets/ai-news-20260827/glm53-flash-portrait.jpg",
+          "content_type": "image/jpeg",
+          "size": 216340
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/glm53-flash-section-1-b74bd8d934ca.jpg",
+      "url": "https://images.echohaoran.top/my-blog/glm53-flash-section-1-b74bd8d934ca.jpg",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/jpeg",
+      "bytes": 164545,
+      "expected_content_types": [
+        "image/jpeg"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/assets/ai-news-20260827/glm53-flash-section-1.jpg",
+          "content_type": "image/jpeg",
+          "size": 164545
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/glm53-flash-section-2-8a0efcd3ea93.jpg",
+      "url": "https://images.echohaoran.top/my-blog/glm53-flash-section-2-8a0efcd3ea93.jpg",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/jpeg",
+      "bytes": 104979,
+      "expected_content_types": [
+        "image/jpeg"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/assets/ai-news-20260827/glm53-flash-section-2.jpg",
+          "content_type": "image/jpeg",
+          "size": 104979
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/glm53-flash-section-3-1f3645a619f9.jpg",
+      "url": "https://images.echohaoran.top/my-blog/glm53-flash-section-3-1f3645a619f9.jpg",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/jpeg",
+      "bytes": 185474,
+      "expected_content_types": [
+        "image/jpeg"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/assets/ai-news-20260827/glm53-flash-section-3.jpg",
+          "content_type": "image/jpeg",
+          "size": 185474
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/glm53-flash-section-4-32d7f9b51aff.jpg",
+      "url": "https://images.echohaoran.top/my-blog/glm53-flash-section-4-32d7f9b51aff.jpg",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/jpeg",
+      "bytes": 315112,
+      "expected_content_types": [
+        "image/jpeg"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/ai-news-20260831/glm53-flash-section-4.jpg",
+          "content_type": "image/jpeg",
+          "size": 315112
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/googlebook-01-412f0e5f9e64.png",
+      "url": "https://images.echohaoran.top/my-blog/googlebook-01-412f0e5f9e64.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1677396,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-illustrations/2026-09-22/googlebook/googlebook-01-412f0e5f9e64.png",
+          "content_type": "image/png",
+          "size": 1677396
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/grok-code-theft-27800-ratio_cover_portrait.png",
+      "url": "https://images.echohaoran.top/my-blog/grok-code-theft-27800-ratio_cover_portrait.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1020463,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/assets/20260715-illustrations/grok-code-theft-27800-ratio_cover_portrait.png",
+          "content_type": "image/png",
+          "size": 1020463
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/human-review.png",
+      "url": "https://images.echohaoran.top/my-blog/human-review.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 2549844,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-illustrations/2026-10-18/2026-10-18-deepseek-flash-search/human-review.png",
+          "content_type": "image/png",
+          "size": 2549844
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/illus_20260816_1_4-162fc1184861.png",
+      "url": "https://images.echohaoran.top/my-blog/illus_20260816_1_4-162fc1184861.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 814992,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/assets/20260816-ai-news/illus_20260816_1_4.png",
+          "content_type": "image/png",
+          "size": 814992
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/illus_20260816_2_4-95ff46821c09.png",
+      "url": "https://images.echohaoran.top/my-blog/illus_20260816_2_4-95ff46821c09.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1071655,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/assets/20260816-ai-news/illus_20260816_2_4.png",
+          "content_type": "image/png",
+          "size": 1071655
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/illus_20260817_1_4-48422375f454.png",
+      "url": "https://images.echohaoran.top/my-blog/illus_20260817_1_4-48422375f454.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 961955,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/assets/ai-news-20260817/illus_20260817_1_4.png",
+          "content_type": "image/png",
+          "size": 961955
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/illus_20260817_2_4-f23d031c2fad.png",
+      "url": "https://images.echohaoran.top/my-blog/illus_20260817_2_4-f23d031c2fad.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1238419,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/assets/ai-news-20260817/illus_20260817_2_4.png",
+          "content_type": "image/png",
+          "size": 1238419
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/illus_20260818_1_2-7e206ed7014e.png",
+      "url": "https://images.echohaoran.top/my-blog/illus_20260818_1_2-7e206ed7014e.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 521493,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/assets/ai-news-20260818/illus_20260818_1_2.png",
+          "content_type": "image/png",
+          "size": 521493
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/illus_20260818_1_4-f2ac0c2227a2.png",
+      "url": "https://images.echohaoran.top/my-blog/illus_20260818_1_4-f2ac0c2227a2.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1520895,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/assets/ai-news-20260818/illus_20260818_1_4.png",
+          "content_type": "image/png",
+          "size": 1520895
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/illus_20260818_2_2-96fec716ed09.png",
+      "url": "https://images.echohaoran.top/my-blog/illus_20260818_2_2-96fec716ed09.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 4682541,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/src/assets/images/illus_20260818_2_2.png",
+          "content_type": "image/png",
+          "size": 4682541
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/illus_20260818_2_4-17f9c4323051.png",
+      "url": "https://images.echohaoran.top/my-blog/illus_20260818_2_4-17f9c4323051.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 6635931,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/src/assets/images/illus_20260818_2_4.png",
+          "content_type": "image/png",
+          "size": 6635931
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/illus_20260819_1_2-601b74886d65.png",
+      "url": "https://images.echohaoran.top/my-blog/illus_20260819_1_2-601b74886d65.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1344857,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/assets/ai-news-20260819/illus_20260819_1_2.png",
+          "content_type": "image/png",
+          "size": 1344857
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/illus_20260819_2_2-80943eabcf71.png",
+      "url": "https://images.echohaoran.top/my-blog/illus_20260819_2_2-80943eabcf71.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1434436,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/assets/ai-news-20260819/illus_20260819_2_2.png",
+          "content_type": "image/png",
+          "size": 1434436
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/illus_20260820_1_2-c1c88af7b720.png",
+      "url": "https://images.echohaoran.top/my-blog/illus_20260820_1_2-c1c88af7b720.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1579599,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/assets/ai-news-20260820/illus_20260820_1_2.png",
+          "content_type": "image/png",
+          "size": 1579599
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/illus_20260820_2_2-6404191e4440.png",
+      "url": "https://images.echohaoran.top/my-blog/illus_20260820_2_2-6404191e4440.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1997589,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/assets/ai-news-20260820/illus_20260820_2_2.png",
+          "content_type": "image/png",
+          "size": 1997589
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/illustration-01-61b517274fec.png",
+      "url": "https://images.echohaoran.top/my-blog/illustration-01-61b517274fec.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 2492663,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-illustrations/2026-09-28/Kotlin-ADK/illustration-01-61b517274fec.png",
+          "content_type": "image/png",
+          "size": 2492663
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/illustration-01.png",
+      "url": "https://images.echohaoran.top/my-blog/illustration-01.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1469601,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-illustrations/2026-09-05/%E6%95%B0%E6%8D%AE%E5%BA%93%E8%BF%90%E7%BB%B4%E6%99%BA%E8%83%BD%E4%BD%93%E4%B8%8A%E7%BA%BF%EF%BC%8C%E7%94%9F%E4%BA%A7%E6%8E%88%E6%9D%83%E4%BB%8D%E9%9C%80%E4%BA%BA%E5%B7%A5%E6%8A%8A%E5%85%B3/illustration-01.png",
+          "content_type": "image/png",
+          "size": 1469601
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/illustration-02-c7bc83653537.png",
+      "url": "https://images.echohaoran.top/my-blog/illustration-02-c7bc83653537.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1842170,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-illustrations/2026-09-05/%E9%B8%BF%E8%92%99AI%20Coding%E8%90%BD%E5%9C%B0%EF%BC%8C%E5%85%88%E6%8A%8A%E9%AA%8C%E8%AF%81%E9%93%BE%E8%B7%AF%E4%BA%A4%E7%BB%99%E6%99%BA%E8%83%BD%E4%BD%93/illustration-02.png",
+          "content_type": "image/png",
+          "size": 1842170
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/illustration-03-da789d8b0449.png",
+      "url": "https://images.echohaoran.top/my-blog/illustration-03-da789d8b0449.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1603033,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-illustrations/2026-09-05/数据库运维智能体上线，生产授权仍需人工把关/illustration-03.png",
+          "content_type": "image/png",
+          "size": 1603033
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/international-cover-3fba1a96f8d7.jpg",
+      "url": "https://images.echohaoran.top/my-blog/international-cover-3fba1a96f8d7.jpg",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/jpeg",
+      "bytes": 1500232,
+      "expected_content_types": [
+        "image/jpeg"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/assets/ai-news-20260828/international-cover.jpg",
+          "content_type": "image/jpeg",
+          "size": 1500232
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/international-portrait-e1ebc5119fb8.jpg",
+      "url": "https://images.echohaoran.top/my-blog/international-portrait-e1ebc5119fb8.jpg",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/jpeg",
+      "bytes": 1158689,
+      "expected_content_types": [
+        "image/jpeg"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/assets/ai-news-20260828/international-portrait.jpg",
+          "content_type": "image/jpeg",
+          "size": 1158689
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/international-section1-fde3ca964cd5.png",
+      "url": "https://images.echohaoran.top/my-blog/international-section1-fde3ca964cd5.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 5613228,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/assets/ai-news-20260828/international-section1.png",
+          "content_type": "image/png",
+          "size": 5613228
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/international-section2-ca36f8af8c4a.jpg",
+      "url": "https://images.echohaoran.top/my-blog/international-section2-ca36f8af8c4a.jpg",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/jpeg",
+      "bytes": 905118,
+      "expected_content_types": [
+        "image/jpeg"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/assets/ai-news-20260828/international-section2.jpg",
+          "content_type": "image/jpeg",
+          "size": 905118
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/international-section3-e10078f37901.png",
+      "url": "https://images.echohaoran.top/my-blog/international-section3-e10078f37901.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 4964767,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/assets/ai-news-20260828/international-section3.png",
+          "content_type": "image/png",
+          "size": 4964767
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/international-section4-eff4aa27955e.png",
+      "url": "https://images.echohaoran.top/my-blog/international-section4-eff4aa27955e.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 2979504,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/assets/ai-news-20260828/international-section4.png",
+          "content_type": "image/png",
+          "size": 2979504
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/iroh_illus_02.png",
+      "url": "https://images.echohaoran.top/my-blog/iroh_illus_02.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 984961,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/illustrations-20260616/iroh_illus_02.png",
+          "content_type": "image/png",
+          "size": 984961
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/karma_ref-6ef85a72f1da.jpg",
+      "url": "https://images.echohaoran.top/my-blog/karma_ref-6ef85a72f1da.jpg",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/jpeg",
+      "bytes": 157288,
+      "expected_content_types": [
+        "image/jpeg"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/_unassigned/tmp/karma_ref.jpg",
+          "content_type": "image/jpeg",
+          "size": 157288
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/kimi27_sec0.png",
+      "url": "https://images.echohaoran.top/my-blog/kimi27_sec0.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 744290,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/xh_illust_20260711_kimi27_sec0.png/kimi27_sec0.png",
+          "content_type": "image/png",
+          "size": 744290
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/linkedin_illus_02.png",
+      "url": "https://images.echohaoran.top/my-blog/linkedin_illus_02.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 929891,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/illustrations-20260616/linkedin_illus_02.png",
+          "content_type": "image/png",
+          "size": 929891
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/logo纯文字-d367472e3a25.png",
+      "url": "https://images.echohaoran.top/my-blog/logo%E7%BA%AF%E6%96%87%E5%AD%97-d367472e3a25.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1431418,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/_unassigned/ChaosBuilder/logo纯文字.png",
+          "content_type": "image/png",
+          "size": 1431418
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/lore-epic-version-control_illus_01.png",
+      "url": "https://images.echohaoran.top/my-blog/lore-epic-version-control_illus_01.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1768227,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/illustrations-20260618/lore-epic-version-control_illus_01.png",
+          "content_type": "image/png",
+          "size": 1768227
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/mediakit-03-dbbdead6bc17.png",
+      "url": "https://images.echohaoran.top/my-blog/mediakit-03-dbbdead6bc17.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1786902,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-illustrations/2026-09-21/mediakit/mediakit-03-dbbdead6bc17.png",
+          "content_type": "image/png",
+          "size": 1786902
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/nvidia-avo-agent-harness-cover-20260824-e68e2e3d3856.png",
+      "url": "https://images.echohaoran.top/my-blog/nvidia-avo-agent-harness-cover-20260824-e68e2e3d3856.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 2018043,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/assets/ai-news-20260824/nvidia-avo-agent-harness-cover-20260824.png",
+          "content_type": "image/png",
+          "size": 2018043
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/nvidia-avo-agent-harness-section-3-20260824-0c3b9b496dc3.png",
+      "url": "https://images.echohaoran.top/my-blog/nvidia-avo-agent-harness-section-3-20260824-0c3b9b496dc3.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 2234834,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/assets/ai-news-20260824/nvidia-avo-agent-harness-section-3-20260824.png",
+          "content_type": "image/png",
+          "size": 2234834
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/nvidia-poolside-section-1.jpg",
+      "url": "https://images.echohaoran.top/my-blog/nvidia-poolside-section-1.jpg",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/jpeg",
+      "bytes": 561377,
+      "expected_content_types": [
+        "image/jpeg"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/ai-news-20260831/nvidia-poolside-section-1.jpg",
+          "content_type": "image/jpeg",
+          "size": 561377
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/official-architecture-55b0cb08c4e8.png",
+      "url": "https://images.echohaoran.top/my-blog/official-architecture-55b0cb08c4e8.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 396005,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/_unassigned/pedia-selftest/20261022-ming/official-architecture.png",
+          "content_type": "image/png",
+          "size": 396005
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/official-product.png",
+      "url": "https://images.echohaoran.top/my-blog/official-product.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 130981,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-illustrations/2026-10-18/2026-10-18-deepseek-flash-search/official-product.png",
+          "content_type": "image/png",
+          "size": 130981
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/palantir-public-data-section-1-20260822-e469a75cd213.png",
+      "url": "https://images.echohaoran.top/my-blog/palantir-public-data-section-1-20260822-e469a75cd213.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 44386,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/assets/ai-news-20260822-rerun/palantir-public-data-section-1-20260822.png",
+          "content_type": "image/png",
+          "size": 44386
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/portrait-149f685f7686b294.png",
+      "url": "https://images.echohaoran.top/my-blog/portrait-149f685f7686b294.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1253743,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-covers/2026-10-08/google-synthid-detector-public-2026-10-08/portrait-149f685f7686b294.png",
+          "content_type": "image/png",
+          "size": 1253743
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/portrait-87bdfc3f0b20c801.png",
+      "url": "https://images.echohaoran.top/my-blog/portrait-87bdfc3f0b20c801.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1130949,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-covers/2026-10-08/google-synthid-detector-public-2026-10-08/portrait-87bdfc3f0b20c801.png",
+          "content_type": "image/png",
+          "size": 1130949
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/portrait-clean-bg-464657ed9f92.png",
+      "url": "https://images.echohaoran.top/my-blog/portrait-clean-bg-464657ed9f92.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1711444,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-covers/2026-09-28/Ember-1/portrait-clean-bg-464657ed9f92.png",
+          "content_type": "image/png",
+          "size": 1711444
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/qwen-01-7ee68ff4be78.png",
+      "url": "https://images.echohaoran.top/my-blog/qwen-01-7ee68ff4be78.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 2102437,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-illustrations/2026-09-21/qwen/qwen-01-7ee68ff4be78.png",
+          "content_type": "image/png",
+          "size": 2102437
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/qwen-store-02-0e7805e812a4.png",
+      "url": "https://images.echohaoran.top/my-blog/qwen-store-02-0e7805e812a4.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 2263640,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-illustrations/2026-09-19/qwen-store/qwen-store-02-0e7805e812a4.png",
+          "content_type": "image/png",
+          "size": 2263640
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/robot-realworld-section-1-20260822-2181680f55f7.png",
+      "url": "https://images.echohaoran.top/my-blog/robot-realworld-section-1-20260822-2181680f55f7.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 39911,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/assets/ai-news-20260822-rerun/robot-realworld-section-1-20260822.png",
+          "content_type": "image/png",
+          "size": 39911
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/search-workflow.png",
+      "url": "https://images.echohaoran.top/my-blog/search-workflow.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 2708236,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-illustrations/2026-10-18/2026-10-18-deepseek-flash-search/search-workflow.png",
+          "content_type": "image/png",
+          "size": 2708236
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/softpower_sec3.png",
+      "url": "https://images.echohaoran.top/my-blog/softpower_sec3.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 528321,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/xh_illust_20260711_softpower_sec3.png/softpower_sec3.png",
+          "content_type": "image/png",
+          "size": 528321
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/square-0315dcc422837b7c.png",
+      "url": "https://images.echohaoran.top/my-blog/square-0315dcc422837b7c.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1448804,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-covers/2026-10-06/liquid-ai-d1-vision-decision-model/square-0315dcc422837b7c.png",
+          "content_type": "image/png",
+          "size": 1448804
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/square-11abee6d614e5ff4.png",
+      "url": "https://images.echohaoran.top/my-blog/square-11abee6d614e5ff4.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1382656,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-covers/2026-10-08/gpt-6-chatgpt-intelligent-ui-2026-10-08/square-11abee6d614e5ff4.png",
+          "content_type": "image/png",
+          "size": 1382656
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/square-dd19231ea4f0ff27.png",
+      "url": "https://images.echohaoran.top/my-blog/square-dd19231ea4f0ff27.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1461839,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-covers/2026-10-08/google-synthid-detector-public-2026-10-08/square-dd19231ea4f0ff27.png",
+          "content_type": "image/png",
+          "size": 1461839
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/stripe-openrouter-cover-e65faad9e20b.jpg",
+      "url": "https://images.echohaoran.top/my-blog/stripe-openrouter-cover-e65faad9e20b.jpg",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/jpeg",
+      "bytes": 360963,
+      "expected_content_types": [
+        "image/jpeg"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/ai-news-20260901/stripe-openrouter-cover.jpg",
+          "content_type": "image/jpeg",
+          "size": 360963
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/stripe-openrouter-portrait-7dfd729a4782.jpg",
+      "url": "https://images.echohaoran.top/my-blog/stripe-openrouter-portrait-7dfd729a4782.jpg",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/jpeg",
+      "bytes": 316705,
+      "expected_content_types": [
+        "image/jpeg"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/ai-news-20260901/stripe-openrouter-portrait.jpg",
+          "content_type": "image/jpeg",
+          "size": 316705
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/stripe-openrouter-section-1-00ff97ed7173.jpg",
+      "url": "https://images.echohaoran.top/my-blog/stripe-openrouter-section-1-00ff97ed7173.jpg",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/jpeg",
+      "bytes": 143222,
+      "expected_content_types": [
+        "image/jpeg"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/assets/ai-news-20260827/stripe-openrouter-section-1.jpg",
+          "content_type": "image/jpeg",
+          "size": 143222
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/stripe-openrouter-section-1.png",
+      "url": "https://images.echohaoran.top/my-blog/stripe-openrouter-section-1.png",
+      "status": "failure",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 180375,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/assets/ai-news-20260827/stripe-openrouter-section-1.png",
+          "content_type": "image/png",
+          "size": 180375
+        }
+      ],
+      "errors": [
+        "image_signature_mismatch"
+      ]
+    },
+    {
+      "target": "my-blog/stripe-openrouter-section-2.jpg",
+      "url": "https://images.echohaoran.top/my-blog/stripe-openrouter-section-2.jpg",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/jpeg",
+      "bytes": 257869,
+      "expected_content_types": [
+        "image/jpeg"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/ai-news-20260827/stripe-openrouter-section-2.jpg",
+          "content_type": "image/jpeg",
+          "size": 257869
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/stripe-openrouter-section-3-be0908c1dfcc.jpg",
+      "url": "https://images.echohaoran.top/my-blog/stripe-openrouter-section-3-be0908c1dfcc.jpg",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/jpeg",
+      "bytes": 123186,
+      "expected_content_types": [
+        "image/jpeg"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/ai-news-20260901/stripe-openrouter-section-3.jpg",
+          "content_type": "image/jpeg",
+          "size": 123186
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/stripe-openrouter-section-4-4500902c67a0.jpg",
+      "url": "https://images.echohaoran.top/my-blog/stripe-openrouter-section-4-4500902c67a0.jpg",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/jpeg",
+      "bytes": 573726,
+      "expected_content_types": [
+        "image/jpeg"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/ai-news-20260831/stripe-openrouter-section-4.jpg",
+          "content_type": "image/jpeg",
+          "size": 573726
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/tinywind_illus_01.png",
+      "url": "https://images.echohaoran.top/my-blog/tinywind_illus_01.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 994484,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/illustrations-20260616/tinywind_illus_01.png",
+          "content_type": "image/png",
+          "size": 994484
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/tpl_1-cd0799759634.jpg",
+      "url": "https://images.echohaoran.top/my-blog/tpl_1-cd0799759634.jpg",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/jpeg",
+      "bytes": 148442,
+      "expected_content_types": [
+        "image/jpeg"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/_unassigned/tmp/tpl_1.jpg",
+          "content_type": "image/jpeg",
+          "size": 148442
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/tpl_3-4926bf94f639.jpg",
+      "url": "https://images.echohaoran.top/my-blog/tpl_3-4926bf94f639.jpg",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/jpeg",
+      "bytes": 134019,
+      "expected_content_types": [
+        "image/jpeg"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/_unassigned/tmp/tpl_3.jpg",
+          "content_type": "image/jpeg",
+          "size": 134019
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/tpl_5-23699ae0b25b.jpg",
+      "url": "https://images.echohaoran.top/my-blog/tpl_5-23699ae0b25b.jpg",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/jpeg",
+      "bytes": 151379,
+      "expected_content_types": [
+        "image/jpeg"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/_unassigned/tmp/tpl_5.jpg",
+          "content_type": "image/jpeg",
+          "size": 151379
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/vat_sec2.png",
+      "url": "https://images.echohaoran.top/my-blog/vat_sec2.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 871209,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/xh_illust_20260711_vat_sec2.png/vat_sec2.png",
+          "content_type": "image/png",
+          "size": 871209
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/voice-workflow.png",
+      "url": "https://images.echohaoran.top/my-blog/voice-workflow.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 2549389,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "pedia-direct/20261020T101858-2c3681ac33/voice-workflow.png",
+          "content_type": "image/png",
+          "size": 2549389
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/wasi-02.png",
+      "url": "https://images.echohaoran.top/my-blog/wasi-02.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 960234,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/illustrations-20260613/wasi-02.png",
+          "content_type": "image/png",
+          "size": 960234
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/waymo-chip-cover-portrait-20260826-c6448e80e19a.png",
+      "url": "https://images.echohaoran.top/my-blog/waymo-chip-cover-portrait-20260826-c6448e80e19a.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 2022845,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/assets/ai-news-20260826/waymo-chip-cover-portrait-20260826.png",
+          "content_type": "image/png",
+          "size": 2022845
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/waymo-chip-section-2-20260826-812d0a0fd968.png",
+      "url": "https://images.echohaoran.top/my-blog/waymo-chip-section-2-20260826-812d0a0fd968.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 2259776,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/assets/ai-news-20260826/waymo-chip-section-2-20260826.png",
+          "content_type": "image/png",
+          "size": 2259776
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/waymo-chip-section-4-20260826-50dc6ebd5092.png",
+      "url": "https://images.echohaoran.top/my-blog/waymo-chip-section-4-20260826-50dc6ebd5092.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 2272455,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/assets/ai-news-20260826/waymo-chip-section-4-20260826.png",
+          "content_type": "image/png",
+          "size": 2272455
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/wechat-5469302443bba207-44b5553bdfb5.png",
+      "url": "https://images.echohaoran.top/my-blog/wechat-5469302443bba207-44b5553bdfb5.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1046619,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-illustrations/2026-10-08/google-synthid-detector-public-2026-10-08/wechat-5469302443bba207.png",
+          "content_type": "image/png",
+          "size": 1046619
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/wechat-cover-9130a5d443d0201f.png",
+      "url": "https://images.echohaoran.top/my-blog/wechat-cover-9130a5d443d0201f.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1158713,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-illustrations/2026-10-08/gpt-6-chatgpt-intelligent-ui-2026-10-08/wechat-cover-9130a5d443d0201f.png",
+          "content_type": "image/png",
+          "size": 1158713
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/wechat-f96d34db94f5c6e9.png",
+      "url": "https://images.echohaoran.top/my-blog/wechat-f96d34db94f5c6e9.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 984683,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-covers/2026-10-08/gpt-6-chatgpt-intelligent-ui-2026-10-08/wechat-f96d34db94f5c6e9.png",
+          "content_type": "image/png",
+          "size": 984683
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/wide-10d414ef8607bcb3.png",
+      "url": "https://images.echohaoran.top/my-blog/wide-10d414ef8607bcb3.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1797652,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-covers/2026-10-06/openai-textgrain-eu-text-provenance/wide-10d414ef8607bcb3.png",
+          "content_type": "image/png",
+          "size": 1797652
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/wide-79172d517f6145a7.png",
+      "url": "https://images.echohaoran.top/my-blog/wide-79172d517f6145a7.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1786161,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-covers/2026-10-08/google-synthid-detector-public-2026-10-08/wide-79172d517f6145a7.png",
+          "content_type": "image/png",
+          "size": 1786161
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/workbuddy-01-69d01cfdc520.png",
+      "url": "https://images.echohaoran.top/my-blog/workbuddy-01-69d01cfdc520.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1956998,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/article-illustrations/2026-09-19/workbuddy/workbuddy-01-69d01cfdc520.png",
+          "content_type": "image/png",
+          "size": 1956998
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/your-images-back-5-dollars_illus_05.png",
+      "url": "https://images.echohaoran.top/my-blog/your-images-back-5-dollars_illus_05.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 1794204,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/illustrations-20260618/your-images-back-5-dollars_illus_05.png",
+          "content_type": "image/png",
+          "size": 1794204
+        }
+      ],
+      "errors": []
+    },
+    {
+      "target": "my-blog/多图生图样张-31381a0c590d.png",
+      "url": "https://images.echohaoran.top/my-blog/%E5%A4%9A%E5%9B%BE%E7%94%9F%E5%9B%BE%E6%A0%B7%E5%BC%A0-31381a0c590d.png",
+      "status": "success",
+      "http_status": "200",
+      "content_type": "image/png",
+      "bytes": 2248450,
+      "expected_content_types": [
+        "image/png"
+      ],
+      "origins": [
+        {
+          "kind": "copy",
+          "source": "my-blog/_unassigned/ChaosBuilder/多图生图样张.png",
+          "content_type": "image/png",
+          "size": 2248450
+        }
+      ],
+      "errors": []
+    }
+  ]
+}

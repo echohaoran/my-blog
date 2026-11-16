@@ -7,10 +7,10 @@ series: AI办公观察
 lang: zh-CN
 draft: false
 description: Googlebook于9月21日开放海外预订，899美元起。了解Rambler口述整理、Gemini光标功能、10月上市地区与AI Pro赠送后的续费条件，再判断是否值得换电脑。
-image: https://images.echohaoran.top/my-blog/article-covers/2026-09-22/googlebook/cover-googlebook-wide-f6862b81c3bc.png
-image_portrait: https://images.echohaoran.top/my-blog/article-covers/2026-09-22/googlebook/cover-googlebook-portrait-13035fdd550d.png
-image_square: https://images.echohaoran.top/my-blog/article-covers/2026-09-22/googlebook/cover-googlebook-square-b27ffac2c5c8.png
-image_wechat: https://images.echohaoran.top/my-blog/article-covers/2026-09-22/googlebook/cover-googlebook-wechat-e306cd8a4a60.png
+image: https://images.echohaoran.top/my-blog/cover-googlebook-wide-f6862b81c3bc.png
+image_portrait: https://images.echohaoran.top/my-blog/cover-googlebook-portrait-13035fdd550d.png
+image_square: https://images.echohaoran.top/my-blog/cover-googlebook-square-b27ffac2c5c8.png
+image_wechat: https://images.echohaoran.top/my-blog/cover-googlebook-wechat-e306cd8a4a60.png
 tags:
 - Googlebook
 - Gemini
@@ -33,7 +33,7 @@ Magic Cursor则让光标成为调用Gemini的入口。Google展示的例子包�
 
 电脑还提供通过自然语言生成小组件的能力，以及Gemini Live和Gemini Spark。官网列出按内容查找文件、结合屏幕内容给出建议等功能。报道同时提醒，Gemini Live和Gemini Spark并不要求购买这类新硬件；这些能力是否值得换电脑，要与现有设备能做的事一起比较。
 
-![办公人员将口述内容整理为文档的概念插画](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-22/googlebook/googlebook-01-412f0e5f9e64.png)
+![办公人员将口述内容整理为文档的概念插画](https://images.echohaoran.top/my-blog/googlebook-01-412f0e5f9e64.png)
 *口述整理仍需检查原意和具体信息；图为AI生成示意，非实际产品界面。*
 
 ## 899美元是买电脑，附送会员另有条件
@@ -50,7 +50,7 @@ Googlebook支持从Google Play安装Android应用。官方FAQ称可通过Microso
 
 报道把教育市场视为这条产品线的重要背景：Google曾称，学校中约有5000万台Chromebook供师生使用。报道认为，把这批用户逐渐带向Gemini可能是Google的长期意图，也对光标、听写等新增功能是否足以让人专门换机持保留态度。这是媒体的分析，并非已确认的迁移计划或购机效果。
 
-![笔记本购买与会员期限分开核对的概念插画](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-22/googlebook/googlebook-02-b7c21fcb54ed.png)
+![笔记本购买与会员期限分开核对的概念插画](https://images.echohaoran.top/my-blog/googlebook-02-b7c21fcb54ed.png)
 *整机购买与AI会员续费应分别计算；图为AI生成示意。*
 
 ## 已有电脑能完成的事，先不用为AI换机
@@ -67,7 +67,7 @@ Googlebook支持从Google Play安装Android应用。官方FAQ称可通过Microso
 
 学校批量更新还需单独考虑教师培训和现有教学应用；学校设备数量是市场背景，不能换算成新电脑订单或学生使用AI的效果。
 
-![新旧闭合电脑、打印机和空白文件的购机兼容性概念插画](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-22/googlebook/googlebook-03-c1da0ea64dbb.png)
+![新旧闭合电脑、打印机和空白文件的购机兼容性概念插画](https://images.echohaoran.top/my-blog/googlebook-03-c1da0ea64dbb.png)
 *换机前用常用文件和设备检查兼容性；图为AI生成示意，非亲测结果。*
 
 **消息参考来源**

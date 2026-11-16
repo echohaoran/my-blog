@@ -7,10 +7,10 @@ series: AI应用观察
 lang: zh-CN
 draft: false
 description: 谷歌发布Kotlin版ADK 1.0，支持Android与JVM应用构建可恢复的AI智能体，并可组合端侧和云端模型。了解它适合哪些团队、需要多少开发投入，以及敏感操作的确认边界。
-image: https://images.echohaoran.top/my-blog/article-covers/2026-09-28/Kotlin-ADK/cover-wide-79a22757e6c5.png
-image_portrait: https://images.echohaoran.top/my-blog/article-covers/2026-09-28/Kotlin-ADK/cover-portrait-2c66eef12055.png
-image_square: https://images.echohaoran.top/my-blog/article-covers/2026-09-28/Kotlin-ADK/cover-square-696521b6ac10.png
-wechat_cover: https://images.echohaoran.top/my-blog/article-covers/2026-09-28/Kotlin-ADK/cover-wechat-1410x600-9e3493f281a3.png
+image: https://images.echohaoran.top/my-blog/cover-wide-79a22757e6c5.png
+image_portrait: https://images.echohaoran.top/my-blog/cover-portrait-2c66eef12055.png
+image_square: https://images.echohaoran.top/my-blog/cover-square-696521b6ac10.png
+wechat_cover: https://images.echohaoran.top/my-blog/cover-wechat-1410x600-9e3493f281a3.png
 tags: [Google ADK, Kotlin, Android, 端侧AI, 智能体]
 source_url: https://www.infoq.cn/article/sQV4EomjPP0J3hM3lyF9
 ---
@@ -25,7 +25,7 @@ Android 应用还可使用 Room 保存会话、用 AppSearch 建立可查找的�
 
 ## 手机上的AI能做什么
 
-![移动工程师在Android设备上测试AI智能体工作流](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-28/Kotlin-ADK/illustration-01-61b517274fec.png)
+![移动工程师在Android设备上测试AI智能体工作流](https://images.echohaoran.top/my-blog/illustration-01-61b517274fec.png)
 *端侧与云端模型可按任务需求协同，但设备和权限边界仍需评估。*
 
 对做 Android 应用的企业来说，Kotlin 版框架减少了在现有应用里引入智能体逻辑时的语言切换。比如服务人员在外巡检时，应用可以在设备上整理用户已授权的现场记录，网络恢复后再把需要复杂模型处理的内容交给云端。<u>这是基于框架能力的应用设计示例，不代表谷歌已经提供了现成巡检产品。</u>
@@ -36,7 +36,7 @@ Android 应用还可使用 Room 保存会话、用 AppSearch 建立可查找的�
 
 ## 采用前先看团队与设备条件
 
-![移动开发团队在多种设备上检查智能体运行条件](https://images.echohaoran.top/my-blog/article-illustrations/2026-09-28/Kotlin-ADK/illustration-02-1d8cd1e8345e.png)
+![移动开发团队在多种设备上检查智能体运行条件](https://images.echohaoran.top/my-blog/illustration-02-1d8cd1e8345e.png)
 *先用目标设备验证速度、内存和网络适配，再决定是否扩大试点。*
 
 这项发布主要面向已有 Android 或 Kotlin 工程团队。团队需要接入模型服务、整理应用数据权限，并测试不同设备上的速度、内存与网络表现。对于没有应用开发能力的小企业，暂时不能仅凭该框架直接获得端侧 AI 功能；它更可能由软件供应商集成到既有产品中。
