@@ -60,6 +60,7 @@ const readingTime = Math.max(1, Math.ceil(wordCount / 300));
 	title={pageTitle}
 	description={metaDescription}
 	setOGTypeArticle
+	banner={entry.data.image}
 	category={entry.data.category}
 	published={entry.data.published}
 	updated={entry.data.updated}
@@ -135,6 +136,12 @@ const readingTime = Math.max(1, Math.ceil(wordCount / 300));
 					</div>
 				)}
 			</header>
+
+			{entry.slug === "用Remotion把Grok角色做成AI早报动画的完整实践" && entry.data.image && (
+				<figure class="mb-8 overflow-hidden rounded-xl">
+					<img src={entry.data.image} alt={`${entry.data.title}封面`} class="w-full aspect-video object-cover" />
+				</figure>
+			)}
 
 			<!-- Post Content -->
 				<div class="relative flex justify-end mb-3">

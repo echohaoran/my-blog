@@ -1,8 +1,8 @@
 ---
 title: 用Remotion把Grok角色做成AI早报动画的完整实践
 published: 2026-11-16
-description: ''
-image: ''
+description: "用 Remotion 将 Grok 风格角色做成 AI 早报动画：确定性时钟、内容与角色分层、参考版式复刻和渲染验证的完整实践。"
+image: https://images.echohaoran.top/my-blog/remotion-grok-briefing-cover-20261116.jpg
 tags:
   - "Remotion"
   - "视频自动化"
@@ -15,6 +15,9 @@ lang: "zh"
 最近在折腾一条自动化视频管线：让一个仿 Grok 的 blob 小人播报每日 AI 早报。整个流程走下来踩的坑比写的代码还多，值得记录一下。技术栈是 Remotion 4.0 + chrome-headless-shell，渲染跑在一台 4 核 8G 的容器主机上。
 
 ## 核心思路：让动画可复现
+
+![确定性动画管线：master-timeline.json 派生 botTrack，再分别驱动内容层与角色层，最终由 Remotion 渲染。](https://images.echohaoran.top/my-blog/remotion-grok-briefing-pipeline-20261116.svg)
+
 
 视频渲染最大的敌人是不确定性。同一个 timeline 渲两次结果不一样，就没法逐帧调试。所以整个架构围绕「确定性」展开：
 
@@ -46,6 +49,11 @@ lang: "zh"
 
 ## 版式：别自己发明，去抄参考
 
+下面是项目实际成片的一帧：浅色底、左侧标题与要点、右下角角色和底部字幕。它来自项目中的 `ai-briefing.mp4`，用于展示真实输出版式。
+
+![项目 ai-briefing.mp4 的真实画面帧：新闻标题与要点左对齐，Grok 风格黑色角色位于右下角，底部显示字幕。](https://images.echohaoran.top/my-blog/remotion-grok-briefing-real-frame-20261116.png)
+
+
 第一版样片做成了「白卡片海报」风格，被毙了。原因是和参考视频完全不像。
 
 正确姿势是用 Vision OCR（Swift + `VNRecognizeTextRequest`，带 boundingBox）把参考视频每一帧的版式结构重建出来。结论挺意外：参考根本不是卡片海报，而是**文字直接排底 + 左对齐 bullet 要点列表**——标题在 y14%，要点从 y26% 到 y75% 每行一条带 • 前缀的事实，来源标注在右下 y73-78%，角色缩到右下角标级让位，字幕在 y89%。
@@ -71,6 +79,11 @@ lang: "zh"
 - OCR 结构对照参考视频
 
 ## 产物
+
+三个 composition 的职责与组合关系如下。图中是按本文描述绘制的技术示意图，不是源码或软件截图。
+
+![Composition 分层示意：AIBriefing 组合 ContentOnly 内容层与 BotOnly 透明角色层，便于各自独立调整后合成。技术示意图。](https://images.echohaoran.top/my-blog/remotion-grok-briefing-layers-20261116.svg)
+
 
 最终产出三个 composition：
 
