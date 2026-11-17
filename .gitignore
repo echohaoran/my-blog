@@ -1,1 +1,4 @@
 .alma-snapshots
+.env
+.env.*
+!.env.example
