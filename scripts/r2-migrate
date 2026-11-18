@@ -1,0 +1,26 @@
+#!/bin/sh
+# r2-migrate — 单命令入口，转发到 r2-migration/r2migrate.py
+# 用法示例:
+#   scripts/r2-migrate scan        # 只读: 扫描文章引用 → refs.json（离线）
+#   scripts/r2-migrate inventory   # 只读: 全桶分页枚举 → inventory.json
+#   scripts/r2-migrate manifest    # 只读: 生成迁移清单 copy-plan.json / manifest.json
+#   scripts/r2-migrate copy        # 默认 dry-run；加 --apply 才真正 CopyObject
+#   scripts/r2-migrate verify      # size/etag/content-type/公开URL/内容hash 校验
+#   scripts/r2-migrate update-refs # 门控: verify 全绿才允许；--apply 才写文章
+#   scripts/r2-migrate check-deploy
+#   scripts/r2-migrate mark-deployed --confirm deploy-switched
+#   scripts/r2-migrate delete      # 默认 dry-run；强门控 + 短语确认，见 docs/r2-migration.md
+#   scripts/r2-migrate gates|report
+# 凭据只从 .env / 环境变量读取，绝不打印；所有状态文件在 r2-migration/ 下。
+REPO="$(cd "$(dirname "$0")/.." && pwd)"
+PY="$REPO/r2-migration/venv/bin/python"
+[ -x "$PY" ] || PY=python3
+if [ "$1" = "plan" ]; then
+  # 只读三连: 不写远端、不改文章；凭据仅用于 list+head
+  set -e
+  "$PY" "$REPO/r2-migration/r2migrate.py" scan
+  "$PY" "$REPO/r2-migration/r2migrate.py" inventory
+  "$PY" "$REPO/r2-migration/r2migrate.py" manifest
+  exit 0
+fi
+exec "$PY" "$REPO/r2-migration/r2migrate.py" "$@"

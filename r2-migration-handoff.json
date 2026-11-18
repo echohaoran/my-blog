@@ -1,0 +1,42 @@
+{
+  "bucket": "bucket",
+  "publicBaseUrl": "https://images.echohaoran.top",
+  "configuration": {
+    "file": ".env",
+    "mode": "0600",
+    "credentialsReady": true,
+    "scope": "object read/write, bucket only",
+    "keys": ["R2_ACCESS_KEY_ID", "R2_SECRET_ACCESS_KEY", "R2_ENDPOINT", "R2_BUCKET", "R2_BUCKET_NAME"],
+    "warning": "Existing R2_PUBLIC_URL is a placeholder and was preserved. Pass the verified publicBaseUrl explicitly; do not use placeholder."
+  },
+  "initialInventory": {
+    "objects": 2579,
+    "bytes": 3779484354,
+    "prefixes": {
+      "ChaosBuilder": {"count": 5, "bytes": 13507364},
+      "article-covers": {"count": 16, "bytes": 8851346},
+      "assets": {"count": 2, "bytes": 647023},
+      "github-ai-20260828": {"count": 2, "bytes": 4096175},
+      "my-blog": {"count": 2535, "bytes": 3729912366},
+      "pedia-direct": {"count": 7, "bytes": 11265067},
+      "pedia-selftest": {"count": 5, "bytes": 10126493},
+      "tmp": {"count": 7, "bytes": 1078520}
+    }
+  },
+  "deploymentEvidence": {
+    "sourceRepo": "echohaoran/my-blog",
+    "branch": "main",
+    "sourceHead": "fb0a8af",
+    "productionUrl": "https://blog.echohaoran.top",
+    "latestSourceHeadCloudflarePagesCheck": "success",
+    "secondaryConsumer": "echohaoran/Terminal-Blog",
+    "trigger": ".github/workflows/notify-terminal-blog.yml dispatches rebuild on posts changes",
+    "note": "Check BOTH production consumers before deletion. Do not modify the secondary service."
+  },
+  "safety": {
+    "remoteWritesSoFar": "none (credential creation only)",
+    "remoteDeletesSoFar": 0,
+    "doNotRunOldScript": "scripts/audit-r2-images.py: reads wrong parent .env and removes unresolved references",
+    "preserveExistingWorktreeChanges": [".gitignore", "package-lock.json", "public/search-index.json", "src/data/taxonomies.ts", "src/components/Header.astro", "src/pages/blog/[...page].astro"]
+  }
+}

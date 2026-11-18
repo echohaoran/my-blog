@@ -93,11 +93,11 @@ export class PageLifecycle {
 					url.hostname !== window.location.hostname &&
 					!siteYaml.trusted_domains.some((d) => url.hostname.includes(d))
 						? `https://www.google.com/s2/favicons?domain=${url.hostname}&sz=32`
-						: "/images/14.svg";
+						: siteYaml.favicon;
 				icon.onerror = () => icon.remove();
 				link.insertBefore(icon, link.firstChild);
 			} catch (_e) {
-				icon.src = "/images/14.svg";
+				icon.src = siteYaml.favicon;
 				link.insertBefore(icon, link.firstChild);
 			}
 			(link as HTMLElement).dataset.processed = "true";

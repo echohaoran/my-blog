@@ -240,7 +240,7 @@ ___
 		IndexError: list index out of range
 		```
 - 常用操作
-![Pasted image 20250601130719](/images/posts/Python笔记/Pasted image 20250601130719.png)
+Pasted image 20250601130719
 ___
 ## 关系运算符
 - `==`等于

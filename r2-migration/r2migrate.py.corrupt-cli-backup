@@ -1,0 +1,56 @@
+
+
+# ---------------------------------------------------------------- state / CLI
+
+def load_gates(ctx: Ctx) -> dict:
+    if not ctx.gates_f.exists():
+        return {"deploy_switched": False, "copy_verified": False}
+    try:
+        return _load_json(ctx.gates_f)
+    except (OSError, json.JSONDecodeError):
+        return {"deploy_switched": False, "copy_verified": False}
+
+
+def save_gates(ctx: Ctx, gates: dict) -> None:
+    ctx.gates_f.write_text(json.dumps(gates, ensure_ascii=False, indent=2))
+
+
+def print_summary(data: dict) -> None:
+    print(json.dumps(data, ensure_ascii=False, indent=2))
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(description="安全迁移 my-blog R2 对象")
+    sub = parser.add_subparsers(dest="command", required=True)
+    for name in ("scan", "inventory", "manifest", "copy", "verify"):
+        p = sub.add_parser(name)
+        if name == "scan":
+            p.add_argument("--cutoff", default=DEFAULT_CUTOFF.isoformat())
+            p.add_argument("--audit-history", action="store_true")
+        if name == "copy":
+            p.add_argument("--apply", action="store_true")
+        if name == "verify":
+            p.add_argument("--shallow", action="store_true")
+    args = parser.parse_args(argv)
+    ctx = Ctx()
+    if args.command == "scan":
+        result = scan(ctx, date.fromisoformat(args.cutoff), args.audit_history)
+        print_summary({"counts": result["counts"], "cutoff": result["cutoff"]})
+    elif args.command == "inventory":
+        result = inventory(ctx)
+        print_summary({k: result[k] for k in ("bucket", "count", "fingerprint", "source_fingerprint")})
+    elif args.command == "manifest":
+        result = manifest(ctx)
+        print_summary({"plan_fingerprint": result["plan_fingerprint"], "counts": result["counts"]})
+    elif args.command == "copy":
+        result = copy_cmd(ctx, apply=args.apply)
+        print_summary(result)
+    elif args.command == "verify":
+        result = verify_cmd(ctx, deep=not args.shallow)
+        print_summary(result)
+        return 0 if result["summary"]["all_ok"] else 2
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

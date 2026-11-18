@@ -41,10 +41,6 @@ const totalPages = Math.ceil(page.total / PAGE_SIZE);
 			</header>
 
 			<div class="blog-tools">
-				<div class="search-wrap">
-					<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
-					<input id="search-input" type="search" placeholder="搜索标题、描述、分类或标签…" class="site-input" />
-				</div>
 				<div class="blog-filters" id="cat-filters" aria-label="按分类筛选">
 					<button data-cat="" class="site-chip cat-chip is-active" aria-pressed="true">全部</button>
 					{allCats.map((cat) => <button data-cat={cat} class="site-chip cat-chip" aria-pressed="false">{cat}</button>)}
@@ -82,7 +78,6 @@ const totalPages = Math.ceil(page.total / PAGE_SIZE);
 			var allPosts = [];
 			try { allPosts = JSON.parse(document.getElementById('posts-data').textContent || '[]'); } catch(e) {}
 			var activeCat = '';
-			var debounce;
 			function esc(value) { return String(value || '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
 			function cardHTML(p) {
 				var tags = (p.tags || []).slice(0,3).map(function(t){ return '<span>#'+esc(t)+'</span>'; }).join('');
@@ -91,16 +86,13 @@ const totalPages = Math.ceil(page.total / PAGE_SIZE);
 			function render() {
 				var grid = document.getElementById('post-grid');
 				if (!grid) return;
-				var query = (document.getElementById('search-input')?.value || '').trim().toLowerCase();
 				var filtered = allPosts.filter(function(p) {
-					var matchesCat = !activeCat || p.category === activeCat;
-					var haystack = [p.title,p.description,p.category,(p.tags||[]).join(' ')].join(' ').toLowerCase();
-					return matchesCat && (!query || haystack.includes(query));
+					return !activeCat || p.category === activeCat;
 				});
 				grid.innerHTML = filtered.map(cardHTML).join('');
 				document.getElementById('post-count').textContent = String(filtered.length);
 				document.getElementById('empty-state').hidden = filtered.length > 0;
-				document.getElementById('pagination').style.display = (query || activeCat) ? 'none' : '';
+				document.getElementById('pagination').style.display = activeCat ? 'none' : '';
 			}
 			function syncChips() {
 				document.querySelectorAll('#cat-filters .cat-chip').forEach(function(chip) {
@@ -112,9 +104,8 @@ const totalPages = Math.ceil(page.total / PAGE_SIZE);
 			document.addEventListener('click', function(e) {
 				var chip = e.target.closest('#cat-filters .cat-chip');
 				if (chip) { activeCat = activeCat === (chip.dataset.cat || '') ? '' : (chip.dataset.cat || ''); syncChips(); render(); }
-				if (e.target.closest('#reset-filters')) { activeCat = ''; document.getElementById('search-input').value = ''; syncChips(); render(); }
+				if (e.target.closest('#reset-filters')) { activeCat = ''; syncChips(); render(); }
 			});
-			document.addEventListener('input', function(e) { if (e.target.id === 'search-input') { clearTimeout(debounce); debounce = setTimeout(render, 140); } });
 			document.getElementById('page-jump')?.addEventListener('submit', function(e) {
 				e.preventDefault();
 				var n = parseInt(document.getElementById('page-number').value || '0', 10);
@@ -130,10 +121,7 @@ const totalPages = Math.ceil(page.total / PAGE_SIZE);
 	.blog-header { display: flex; align-items: end; justify-content: space-between; gap: 24px; }
 	.header-index { flex-shrink: 0; padding-bottom: 5px; color: var(--text-muted); font: 400 11px var(--font-mono); letter-spacing: .1em; }
 	.blog-tools { margin-bottom: 34px; }
-	.search-wrap { position: relative; max-width: 620px; }
-	.search-wrap svg { position: absolute; left: 15px; top: 14px; z-index: 1; width: 18px; height: 18px; color: var(--text-muted); }
-	.search-wrap .site-input { padding-left: 44px; }
-	.blog-filters { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+	.blog-filters { display: flex; flex-wrap: wrap; gap: 8px; }
 	.blog-filters button { cursor: pointer; }
 	.post-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
 	.site-empty p { margin: 0 0 18px; }

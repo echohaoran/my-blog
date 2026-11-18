@@ -1,5 +1,13 @@
 [
   {
+    "slug": "用Remotion把Grok角色做成AI早报动画的完整实践",
+    "title": "用Remotion把Grok角色做成AI早报动画的完整实践",
+    "category": "前端工程",
+    "published": "2026-11-16",
+    "excerpt": "最近在折腾一条自动化视频管线：让一个仿 Grok 的 blob 小人播报每日 AI 早报。整个流程走下来踩的坑比写的代码还多，值得记录一下。技术栈是 Remotion 4.0 + chromeheadlessshell，渲染跑在一台 4 核 8G 的容器主机上。 核心思路：让动画可复现 视频渲染最大的敌人是不确定性。同一个 timeline 渲两次结果不一样，就没法逐帧调试。所以整个架构围绕「确定",
+    "url": "/posts/用Remotion把Grok角色做成AI早报动画的完整实践/"
+  },
+  {
     "slug": "php-8-5-12-rce-fix",
     "title": "PHP 发布 8.5.12、8.4.27、8.3.36、8.2.35，修两项可致未认证 RCE 的关键漏洞",
     "category": "资讯",

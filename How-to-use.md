@@ -1,7 +1,7 @@
 # Lonetrail
 
 <p align="center">
-  <img src="public/og.webp" alt="Lonetrail" width="100%">
+  <img src="https://images.echohaoran.top/my-blog/og-e3d508ecdc0e-2.webp" alt="Lonetrail" width="100%">
 </p>
 
 ![Astro](https://img.shields.io/badge/Astro-6.3-FF5D01?style=for-the-badge&logo=astro&logoColor=white)

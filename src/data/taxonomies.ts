@@ -242,6 +242,10 @@ export const tags: TaxonomyItem[] = [
     "count": 1
   },
   {
+    "name": "Remotion",
+    "count": 1
+  },
+  {
     "name": "Siri AI",
     "count": 1
   },
@@ -390,6 +394,10 @@ export const tags: TaxonomyItem[] = [
     "count": 1
   },
   {
+    "name": "视频自动化",
+    "count": 1
+  },
+  {
     "name": "端侧AI",
     "count": 1
   },
@@ -423,6 +431,10 @@ export const tags: TaxonomyItem[] = [
   },
   {
     "name": "质量工程",
+    "count": 1
+  },
+  {
+    "name": "踩坑实录",
     "count": 1
   },
   {
@@ -586,6 +598,10 @@ export const categories: TaxonomyItem[] = [
   },
   {
     "name": "AI资讯",
+    "count": 1
+  },
+  {
+    "name": "前端工程",
     "count": 1
   },
   {
