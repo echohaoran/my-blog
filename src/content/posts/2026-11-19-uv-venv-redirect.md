@@ -19,7 +19,7 @@ tags:
 - 本地实测
 ---
 
-2026 年 11 月 17 日，`astral-sh/uv` 发布 [0.13.9](https://github.com/astral-sh/uv/releases/tag/0.13.9)。发布说明的「Preview features」一节写着：支持用于项目环境的 PEP 832 `.venv` 重定向文件（#21822）。本篇记录 2026 年 11 月 19 日在本机的一次命令行实测：下载并校验官方二进制、在 projects 外面建一个虚拟环境、把项目里的 `.venv` 换成一行指向它的文本，然后看 uv 的各条命令实际解析到哪里。这项能力仍是 preview，发布说明和命令输出都提示行为可能变化；本文只陈述这次本机看到的结果。
+2026 年 11 月 17 日，`astral-sh/uv` 发布 [0.13.9](https://github.com/astral-sh/uv/releases/tag/0.13.9)。发布说明的「Preview features」一节写着：支持用于项目环境的 PEP 832 `.venv` 重定向文件（#21822）。本篇记录 2026 年 11 月 19 日在本机的一次命令行实测：下载并校验官方二进制、在项目目录外面建一个虚拟环境、把项目里的 `.venv` 换成一行指向它的文本，然后看 uv 的各条命令实际解析到哪里。这项能力仍是 preview，发布说明和命令输出都提示行为可能变化；本文只陈述这次本机看到的结果。
 
 ![项目目录、.venv 重定向文件与外部虚拟环境的关系示意图，非软件界面截图](https://images.echohaoran.top/my-blog/illus-uv-venv-redirect-20261119-01.png)
 
@@ -48,12 +48,14 @@ flowchart TD
 
 ## 下载与版本核对
 
-从 [GitHub Release](https://github.com/astral-sh/uv/releases/tag/0.13.9) 下载 `uv-x86_64-unknown-linux-gnu.tar.gz`，用发布页同名的 `.sha256` 文件校验后解压，全程只写本次工作目录：
+从 [GitHub Release](https://github.com/astral-sh/uv/releases/tag/0.13.9) 下载 `uv-x86_64-unknown-linux-gnu.tar.gz`，用发布页提供的校验文件核对哈希后解压，全程只写本次工作目录：
 
 ```bash
-curl -fsSLo uv-0.13.9.tar.gz https://github.com/astral-sh/uv/releases/download/0.13.9/uv-x86_64-unknown-linux-gnu.tar.gz
+cd tools
+curl -fsSLO https://github.com/astral-sh/uv/releases/download/0.13.9/uv-x86_64-unknown-linux-gnu.tar.gz
 curl -fsSLo uv-0.13.9.sha256 https://github.com/astral-sh/uv/releases/download/0.13.9/uv-x86_64-unknown-linux-gnu.tar.gz.sha256
-sha256sum -c uv-0.13.9.sha256
+sha256sum -c <(sed 's|  .*|  uv-x86_64-unknown-linux-gnu.tar.gz|' uv-0.13.9.sha256)
+tar xzf uv-x86_64-unknown-linux-gnu.tar.gz
 ./uv-x86_64-unknown-linux-gnu/uv --version
 ```
 
@@ -69,7 +71,7 @@ uv 0.13.9 (x86_64-unknown-linux-gnu)
 把 uv 的解压目录加进 `PATH`，初始化一个空项目，再用 `uv venv` 在项目外面建一个普通虚拟环境。`uv venv --help` 里没有写重定向文件的选项，所以重定向文件是本次手动写的：先删掉 `uv init` 建出来的 `.venv` 目录，再写入一行相对路径。
 
 ```bash
-cd work/demo
+cd work && mkdir -p demo && cd demo
 uv init hello --python /usr/bin/python3
 cd hello
 uv venv ../envs/external --python /usr/bin/python3
