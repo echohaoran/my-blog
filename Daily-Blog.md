@@ -4,7 +4,7 @@
 
 - 博客链接：https://blog.echohaoran.top/posts/2026-11-23-openai-perplexity-safety-cap/
 - 完成日期：2026 年 11 月 23 日（Asia/Shanghai）
-- Git 提交：待推送后回填。
+- 文章提交：`2e5a5fcc7d8f2bbf7477f2a9a9e671fc97d5ccb0`（已推送到 GitHub `main`）
 
 - 横版封面：https://images.echohaoran.top/my-blog/cover-wide-openai-perplexity-safety-cap-20261123.png
 - 竖版封面：https://images.echohaoran.top/my-blog/cover-portrait-openai-perplexity-safety-cap-20261123.png
