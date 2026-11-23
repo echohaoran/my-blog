@@ -26,7 +26,7 @@ site:
 
 # ---------- 个人信息（侧边栏） ----------
 profile:
-  avatar: "/images/avatars/sticker_03-transparent.png"
+  avatar: "https://images.echohaoran.top/my-blog/sticker_03-transparent.png"
           # 侧边栏头像图片，透明背景 PNG
   name: "Echo HaoRan"
           # 侧边栏显示的名字
