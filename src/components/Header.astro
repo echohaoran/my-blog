@@ -38,16 +38,18 @@ const currentPath = Astro.url.pathname.replace(/\/$/, "") || "/";
           const qrId = contact.image ? `contact-qr-${index}` : undefined;
           return (
             <div class="contact-item">
-              <a class="contact-link" href={contact.url} target={external ? "_blank" : undefined} rel={external ? "noopener noreferrer" : undefined} aria-label={contact.name} aria-describedby={qrId} title={contact.image ? undefined : contact.name}>
-                {contact.icon === "xiaohongshu" ? <span class="contact-redbook" aria-hidden="true">书</span> : <Icon name={contact.icon} aria-hidden="true" />}
+              <a class="contact-link" href={contact.url} target={external ? "_blank" : undefined} rel={external ? "noopener noreferrer" : undefined} aria-label={contact.name} aria-describedby={qrId}>
+                <img class="contact-icon" src={contact.iconUrl} alt="" width="22" height="22" referrerpolicy="no-referrer" />
                 <span class="contact-name" aria-hidden="true">{contact.name}</span>
               </a>
-              {contact.image && (
-                <div class="contact-popover" id={qrId} role="tooltip">
+              {contact.image ? (
+                <div class="contact-popover contact-popover-qr" id={qrId} role="tooltip">
                   <strong>{contact.name}</strong>
                   <img src={contact.image} alt={`${contact.name}二维码`} width="200" height="200" loading="lazy" />
                   <span>扫码查看，或点击图标打开</span>
                 </div>
+              ) : (
+                <span class="contact-popover contact-popover-name" aria-hidden="true">{contact.name}</span>
               )}
             </div>
           );
@@ -99,14 +101,28 @@ const currentPath = Astro.url.pathname.replace(/\/$/, "") || "/";
   .contact-item { position: relative; }
   .contact-link { display: grid; place-items: center; width: 40px; height: 44px; color: var(--text-secondary); border-radius: 9999px; text-decoration: none; }
   .contact-link:hover, .contact-link:focus-visible, .contact-toggle:hover, .contact-toggle[aria-expanded="true"] { color: var(--accent); background: var(--surface-hover); }
-  .contact-link :global(svg), .contact-toggle :global(svg) { width: 19px; height: 19px; }
+  .contact-toggle :global(svg) { width: 19px; height: 19px; }
+  .contact-icon {
+    width: 22px;
+    height: 22px;
+    flex: none;
+    object-fit: contain;
+    filter: brightness(0);
+    opacity: .65;
+  }
+  :global(.dark) .contact-icon { filter: brightness(0) invert(1); }
+  .contact-link:hover .contact-icon, .contact-link:focus-visible .contact-icon { opacity: .95; }
   .contact-name { display: none; }
-  .contact-redbook { display: grid; place-items: center; width: 19px; height: 19px; border: 1.5px solid currentColor; border-radius: 5px; font-size: 12px; font-weight: 700; line-height: 1; }
-  .contact-popover { position: absolute; top: 100%; right: -4px; z-index: 60; display: none; width: 224px; padding: 12px; border: 1px solid var(--border-color); border-radius: 12px; background: var(--card-bg); box-shadow: 0 8px 24px rgba(0, 0, 0, .14); text-align: center; }
-  .contact-item:hover .contact-popover, .contact-item:focus-within .contact-popover { display: block; }
-  .contact-popover strong { display: block; margin-bottom: 8px; color: var(--text-primary); font-size: 14px; }
-  .contact-popover img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: contain; border-radius: 4px; }
-  .contact-popover span { display: block; margin-top: 8px; color: var(--text-secondary); font-size: 12px; line-height: 1.5; white-space: normal; }
+  .contact-popover { position: absolute; top: 100%; z-index: 60; display: none; border: 1px solid var(--border-color); background: var(--card-bg); box-shadow: 0 8px 24px rgba(0, 0, 0, .14); color: var(--text-primary); text-align: center; }
+  .contact-item:hover .contact-popover-qr, .contact-item:focus-within .contact-popover-qr { display: block; }
+  @media (min-width: 768px) {
+    .contact-item:hover .contact-popover-name, .contact-link:focus-visible + .contact-popover-name { display: block; }
+  }
+  .contact-popover-name { left: 50%; translate: -50% 0; padding: 4px 10px; border-radius: var(--button-radius); font-size: 12px; font-weight: 600; white-space: nowrap; }
+  .contact-popover-qr { right: -4px; width: 224px; padding: 12px; border-radius: 12px; }
+  .contact-popover-qr strong { display: block; margin-bottom: 8px; font-size: 14px; }
+  .contact-popover-qr img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: contain; border-radius: 4px; }
+  .contact-popover-qr span { display: block; margin-top: 8px; color: var(--text-secondary); font-size: 12px; line-height: 1.5; white-space: normal; }
   .header-nav a { display: flex; align-items: center; min-height: 44px; padding-inline: 12px; border-radius: 9999px; color: var(--text-secondary); font-size: 14px; font-weight: 500; text-decoration: none; white-space: nowrap; }
   .header-nav a:hover, .header-nav a[aria-current="page"] { color: var(--accent); background: var(--surface-hover); }
   .header-nav a:focus-visible { outline-offset: -3px; }
@@ -120,6 +136,7 @@ const currentPath = Astro.url.pathname.replace(/\/$/, "") || "/";
       transition: background-color 160ms ease, color 160ms ease, scale 160ms ease;
     }
     .header-nav a:active, .contact-link:active, .contact-toggle:active, .header-theme:active { scale: .96; }
+    .contact-icon { transition: opacity 160ms ease; }
     .header-theme svg { transition: opacity 180ms ease, rotate 200ms ease; }
     .theme-moon { rotate: 18deg; }
     :global(.dark) .theme-sun { rotate: -18deg; }
@@ -150,8 +167,7 @@ const currentPath = Astro.url.pathname.replace(/\/$/, "") || "/";
     .contact-toggle[aria-expanded="true"] + .header-contacts { display: grid; }
     .contact-item { position: static; }
     .contact-link { display: flex; gap: 8px; width: 100%; padding-inline: 8px; }
-    .contact-link :global(svg), .contact-redbook { flex: none; }
     .contact-name { display: block; font-size: 12px; }
-    .contact-popover { right: 0; }
+    .contact-popover-qr { right: 0; }
   }
 </style>
