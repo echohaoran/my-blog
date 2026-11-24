@@ -27,3 +27,17 @@
 - 正文插图 01：https://images.echohaoran.top/my-blog/illus-nvidia-reinstates-jensen-huang-ceo-20261124-01.png
 - 正文插图 02：https://images.echohaoran.top/my-blog/illus-nvidia-reinstates-jensen-huang-ceo-20261124-02.png
 - 正文插图 03：https://images.echohaoran.top/my-blog/illus-nvidia-reinstates-jensen-huang-ceo-20261124-03.png
+
+## 2026 年 11 月 24 日｜智谱发布 GLM-5.4：28 层循环跑两遍，750B 参数叫板 2–3T 模型
+
+- 博客链接：https://blog.echohaoran.top/posts/2026-11-24-zhipu-glm-5-4-loop-transformer/
+- 完成日期：2026 年 11 月 24 日（Asia/Shanghai）
+- 文章提交：`f646390c8a006b8239f9c8d1283f293e019ccbf9`（已推送到 GitHub `main`）
+
+- 横版封面：https://images.echohaoran.top/my-blog/cover-wide-glm-5-4-loop-transformer-20261124.png
+- 竖版封面：https://images.echohaoran.top/my-blog/cover-portrait-glm-5-4-loop-transformer-20261124.png
+- 方形封面：https://images.echohaoran.top/my-blog/cover-square-glm-5-4-loop-transformer-20261124.png
+- 微信封面：https://images.echohaoran.top/my-blog/cover-wechat-glm-5-4-loop-transformer-20261124.png
+- 正文插图 01：https://images.echohaoran.top/my-blog/illus-glm-5-4-loop-transformer-20261124-01.png
+- 正文插图 02：https://images.echohaoran.top/my-blog/illus-glm-5-4-loop-transformer-20261124-02.png
+- 正文插图 03：https://images.echohaoran.top/my-blog/illus-glm-5-4-loop-transformer-20261124-03.png
