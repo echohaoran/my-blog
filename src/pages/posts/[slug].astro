@@ -7,7 +7,7 @@ import { profileConfig, siteConfig, siteYaml } from "../../config";
 import I18nKey from "../../i18n/i18nKey";
 import { i18n } from "../../i18n/translation";
 import Layout from "../../layouts/Layout.astro";
-import { getSortedPosts } from "../../utils/content-utils";
+import { getPostCover, getSortedPosts } from "../../utils/content-utils";
 
 export async function getStaticPaths() {
 	const posts = await getSortedPosts(false);
@@ -46,6 +46,8 @@ const prevPost =
 const nextPost = currentIndex > 0 ? posts[currentIndex - 1] : null;
 
 const pageTitle = `${entry.data.title} - ${siteConfig.title}`;
+const cover = getPostCover(entry.data.image);
+const hasCustomCover = Boolean(entry.data.image?.trim());
 const metaDescription = entry.data.description
 	? entry.data.description.length > 160
 		? `${entry.data.description.substring(0, 157)}...`
@@ -60,7 +62,7 @@ const readingTime = Math.max(1, Math.ceil(wordCount / 300));
 	title={pageTitle}
 	description={metaDescription}
 	setOGTypeArticle
-	banner={entry.data.image}
+	banner={cover}
 	category={entry.data.category}
 	published={entry.data.published}
 	updated={entry.data.updated}
@@ -109,7 +111,7 @@ const readingTime = Math.max(1, Math.ceil(wordCount / 300));
 					<h1 class="site-title">
 						{entry.data.title}
 					</h1>
-					<button class="title-copy-btn flex-shrink-0 mt-2 p-1.5 rounded-lg text-neutral-400 hover:text-neutral-600 dark:hover:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-800 transition-colors cursor-pointer" aria-label="复制标题">
+					<button class="title-copy-btn flex-shrink-0 mt-2 p-1.5 text-neutral-400 hover:text-neutral-600 dark:hover:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-800 transition-colors cursor-pointer" aria-label="复制标题">
 						<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
 							<rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
 							<path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
@@ -137,16 +139,16 @@ const readingTime = Math.max(1, Math.ceil(wordCount / 300));
 				)}
 			</header>
 
-			{entry.slug === "用Remotion把Grok角色做成AI早报动画的完整实践" && entry.data.image && (
+			{(!hasCustomCover || entry.slug === "用Remotion把Grok角色做成AI早报动画的完整实践") && (
 				<figure class="mb-8 overflow-hidden rounded-xl">
-					<img src={entry.data.image} alt={`${entry.data.title}封面`} class="w-full aspect-video object-cover" />
+					<img src={cover} alt={hasCustomCover ? `${entry.data.title}封面` : ""} class="w-full aspect-video object-cover" />
 				</figure>
 			)}
 
 			<!-- Post Content -->
 				<div class="relative flex justify-end mb-3">
 					<Outline />
-					<button class="content-copy-btn inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-medium text-neutral-400 hover:text-neutral-600 dark:hover:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-800 transition-colors cursor-pointer" aria-label="复制全文">
+					<button class="content-copy-btn inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-medium text-neutral-400 hover:text-neutral-600 dark:hover:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-800 transition-colors cursor-pointer" aria-label="复制全文">
 						<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
 							<rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
 							<path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>

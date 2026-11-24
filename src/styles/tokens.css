@@ -215,10 +215,10 @@ body { background-color: var(--page-bg); }
 .site-description { max-width: 660px; margin: 14px 0 0; color: var(--text-secondary); font-size: 14px; line-height: 1.85; }
 .site-section-title { margin: 0; color: var(--text-primary); font-size: 24px; font-weight: 700; letter-spacing: -.035em; }
 .site-card { border: 1px solid var(--border-color); border-radius: 10px; background: var(--card-bg); }
-.site-chip { display: inline-flex; align-items: center; gap: 6px; padding: 7px 12px; border: 1px solid var(--border-color); border-radius: 6px; background: transparent; color: var(--text-secondary); font-size: 12px; transition: color .2s, border-color .2s, background .2s; }
+.site-chip { display: inline-flex; align-items: center; gap: 6px; padding: 7px 12px; border: 1px solid var(--border-color); background: transparent; color: var(--text-secondary); font-size: 12px; transition: color .2s, border-color .2s, background .2s; }
 .site-chip:hover { color: var(--accent); border-color: var(--accent); background: var(--accent-soft); }
 .site-chip[aria-pressed="true"], .site-chip.is-active { color: var(--accent); border-color: var(--accent); background: var(--accent-soft); }
-.site-button { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 42px; padding: 0 18px; border: 1px solid var(--border-color); border-radius: 7px; color: var(--text-primary); background: var(--card-bg); font-size: 13px; font-weight: 600; transition: transform .2s, border-color .2s, color .2s; }
+.site-button { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 42px; padding: 0 18px; border: 1px solid var(--border-color); color: var(--text-primary); background: var(--card-bg); font-size: 13px; font-weight: 600; transition: transform .2s, border-color .2s, color .2s; }
 .site-button:hover { color: var(--accent); border-color: var(--accent); transform: translateY(-1px); }
 .site-button-primary { color: var(--page-bg); border-color: var(--text-primary); background: var(--text-primary); }
 .site-button-primary:hover { color: var(--accent); border-color: var(--text-primary); }
@@ -233,8 +233,8 @@ body { background-color: var(--page-bg); }
 .site-post-row .row-arrow { padding-top: 4px; color: var(--text-muted); transition: color .2s, transform .2s; }
 .site-post-row:hover h2, .site-post-row:hover h3 { color: var(--accent); }
 .site-post-row:hover .row-arrow { color: var(--accent); transform: translate(2px, -2px); }
-.site-post-card { overflow: hidden; border: 1px solid var(--border-color); border-radius: 10px; background: var(--card-bg); transition: border-color .2s, transform .2s; }
-.site-post-card:hover { border-color: color-mix(in srgb, var(--accent) 55%, var(--border-color)); transform: translateY(-2px); }
+.site-post-card { overflow: hidden; border: 1px solid var(--border-color); }
+.site-post-card > a { height: 100%; }
 .site-post-card > a { display: block; padding: 22px 24px; color: inherit; text-decoration: none; }
 .site-post-card .card-meta { display: flex; gap: 10px; color: var(--text-muted); font: 400 11px var(--font-mono); }
 .site-post-card .card-meta span:last-child { color: var(--accent); }
@@ -254,14 +254,6 @@ body > header nav a:hover { color: var(--accent); }
 #global-left-rail a:hover, #post-left-rail a:hover, #series-left-rail button:hover { color: var(--accent); }
 
 /* Echo Hover System — unified motion feedback */
-.site-chip,
-.site-button,
-.site-post-card,
-.site-post-row,
-.topic-card,
-.site-input,
-.footer-links a { will-change: transform; }
-
 .site-chip { transition: color .22s ease, border-color .22s ease, background .22s ease, transform .22s ease; }
 .site-chip:hover { transform: translateY(-1px); }
 .site-chip:active { transform: translateY(0); }
@@ -277,33 +269,9 @@ body > header nav a:hover { color: var(--accent); }
 .site-button:active { transform: translateY(0) scale(.99); }
 .site-button-primary:hover { color: var(--accent); }
 
-.site-post-card { position: relative; transition: transform .26s cubic-bezier(.2,.7,.2,1), border-color .26s ease, box-shadow .26s ease; }
-.site-post-card::before {
-  content: ""; position: absolute; inset: 0; z-index: 0; pointer-events: none; opacity: 0;
-  background: radial-gradient(180px 120px at var(--hover-x, 50%) var(--hover-y, 50%), color-mix(in srgb, var(--accent) 9%, transparent), transparent 72%);
-  transition: opacity .26s ease;
-}
-.site-post-card::after {
-  content: ""; position: absolute; left: 0; bottom: 0; height: 2px; width: 0; z-index: 1;
-  background: linear-gradient(90deg, transparent, var(--accent), transparent);
-  transition: width .38s cubic-bezier(.2,.7,.2,1);
-}
-.site-post-card > a { position: relative; z-index: 2; }
-.site-post-card:hover { transform: translateY(-4px); border-color: color-mix(in srgb, var(--accent) 62%, var(--border-color)); box-shadow: 0 18px 34px -22px color-mix(in srgb, var(--accent) 78%, transparent); }
-.site-post-card:hover::before { opacity: 1; }
-.site-post-card:hover::after { width: 100%; }
-
-.site-post-row { position: relative; transition: padding-left .24s cubic-bezier(.2,.7,.2,1), background .24s ease, border-color .24s ease; }
-.site-post-row::before {
-  content: ""; position: absolute; left: 0; top: 50%; height: 0; width: 2px; border-radius: 2px;
-  background: var(--accent); transform: translateY(-50%); transition: height .24s ease;
-}
-.site-post-row:hover { padding-left: 14px; background: color-mix(in srgb, var(--accent-soft) 38%, transparent); }
-.site-post-row:hover::before { height: 58%; }
+.site-post-row { transition: background .2s ease; }
+.site-post-row:hover { background: color-mix(in srgb, var(--accent-soft) 38%, transparent); }
 .site-post-row:hover time { color: var(--accent); }
-
-.site-card { position: relative; overflow: hidden; transition: transform .26s cubic-bezier(.2,.7,.2,1), border-color .26s ease, box-shadow .26s ease; }
-.site-card:hover { transform: translateY(-3px); border-color: color-mix(in srgb, var(--accent) 55%, var(--border-color)); box-shadow: 0 16px 30px -22px color-mix(in srgb, var(--accent) 75%, transparent); }
 
 .site-chip:hover .chip-count { transform: translateX(2px); }
 .site-input:hover { border-color: color-mix(in srgb, var(--accent) 35%, var(--border-color)); }

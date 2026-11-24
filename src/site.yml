@@ -48,8 +48,6 @@ nav:
   - 博客: "/blog/"
   - 专题: "/seri/"
   - 归档: "/archive/"
-  - 关于我: "/about/"
-  - 终端: "https://echohaoran.top"
 
 # ---------- 功能开关 ----------
 features:

@@ -3,6 +3,7 @@ import type { CollectionEntry } from "astro:content";
 import type { GetStaticPaths, Page } from "astro";
 import { siteConfig } from "../../config";
 import { PAGE_SIZE } from "../../constants/constants";
+import IndexHeading from "../../components/layout/IndexHeading.astro";
 import Layout from "../../layouts/Layout.astro";
 import { getSortedPosts } from "../../utils/content-utils";
 
@@ -29,47 +30,40 @@ const totalPages = Math.ceil(page.total / PAGE_SIZE);
 ---
 
 <Layout title={`博客 - ${siteConfig.title}`} description={siteConfig.subtitle}>
-	<div class="site-page">
-		<div class="site-shell-wide">
-			<header class="site-page-header blog-header">
-				<div>
-					<p class="site-eyebrow">THE COMPLETE ARCHIVE</p>
-					<h1 class="site-title">所有文章</h1>
-					<p class="site-description">教程、实践与灵感，都按时间整理在这里。当前共 <span id="post-count">{page.total}</span> 篇。</p>
-				</div>
-				<span class="header-index">INDEX / {String(page.currentPage).padStart(2, "0")}</span>
-			</header>
+	<IndexHeading slot="index-heading" title="所有文章">
+		共 <span id="post-count">{page.total}</span> 篇文章
+	</IndexHeading>
 
-			<div class="blog-tools">
-				<div class="search-wrap">
-					<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
-					<input id="search-input" type="search" placeholder="搜索标题、描述、分类或标签…" class="site-input" />
-				</div>
-				<div class="blog-filters" id="cat-filters" aria-label="按分类筛选">
-					<button data-cat="" class="site-chip cat-chip is-active" aria-pressed="true">全部</button>
-					{allCats.map((cat) => <button data-cat={cat} class="site-chip cat-chip" aria-pressed="false">{cat}</button>)}
-				</div>
+	<div class="blog-content">
+		<div class="blog-tools">
+			<div class="search-wrap">
+				<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+				<input id="search-input" type="search" placeholder="搜索标题、描述、分类或标签…" class="site-input" />
 			</div>
-
-			<div id="post-grid" class="post-grid" aria-live="polite"></div>
-			<div id="empty-state" class="site-empty" hidden>
-				<p>没有找到匹配的文章</p>
-				<button id="reset-filters" class="site-button">重置筛选</button>
+			<div class="blog-filters" id="cat-filters" aria-label="按分类筛选">
+				<button data-cat="" class="site-chip cat-chip is-active" aria-pressed="true">全部</button>
+				{allCats.map((cat) => <button data-cat={cat} class="site-chip cat-chip" aria-pressed="false">{cat}</button>)}
 			</div>
-
-			<nav id="pagination" class="blog-pagination" aria-label="分页">
-				<div>{page.url.prev && <a href={page.url.prev} data-scroll="keep" class="site-button">← 上一页</a>}</div>
-				<div class="page-status">
-					<span>{String(page.currentPage).padStart(2, "0")} / {String(totalPages).padStart(2, "0")}</span>
-					<form id="page-jump"><label for="page-number" class="sr-only">跳转页码</label><input id="page-number" type="number" min="1" max={totalPages} placeholder="页码" class="site-input" /><button type="submit" class="site-button">跳转</button></form>
-				</div>
-				<div class="next-page">{page.url.next && <a href={page.url.next} data-scroll="keep" class="site-button">下一页 →</a>}</div>
-			</nav>
 		</div>
+
+		<div id="post-grid" class="post-grid" aria-live="polite"></div>
+		<div id="empty-state" class="site-empty" hidden>
+			<p>没有找到匹配的文章</p>
+			<button id="reset-filters" class="site-button">重置筛选</button>
+		</div>
+
+		<nav id="pagination" class="blog-pagination" aria-label="分页">
+			<div>{page.url.prev && <a href={page.url.prev} data-scroll="keep" class="site-button">← 上一页</a>}</div>
+			<div class="page-status">
+				<span>{String(page.currentPage).padStart(2, "0")} / {String(totalPages).padStart(2, "0")}</span>
+				<form id="page-jump"><label for="page-number" class="sr-only">跳转页码</label><input id="page-number" type="number" min="1" max={totalPages} placeholder="页码" class="site-input" /><button type="submit" class="site-button">跳转</button></form>
+			</div>
+			<div class="next-page">{page.url.next && <a href={page.url.next} data-scroll="keep" class="site-button">下一页 →</a>}</div>
+		</nav>
 	</div>
 
 	<div id="posts-data" style="display:none">{JSON.stringify(fullPostsData)}</div>
-	<script is:inline define:vars={{ totalPages }}>
+	<script is:inline define:vars={{ totalPages, pageStart: page.start, pageSize: PAGE_SIZE }}>
 		(function() {
 			var savedScroll = parseInt(sessionStorage.getItem('blog-scroll') || '0', 10);
 			if (savedScroll > 0) {
@@ -97,10 +91,12 @@ const totalPages = Math.ceil(page.total / PAGE_SIZE);
 					var haystack = [p.title,p.description,p.category,(p.tags||[]).join(' ')].join(' ').toLowerCase();
 					return matchesCat && (!query || haystack.includes(query));
 				});
-				grid.innerHTML = filtered.map(cardHTML).join('');
+				var filtering = Boolean(query || activeCat);
+				var visiblePosts = filtering ? filtered : filtered.slice(pageStart, pageStart + pageSize);
+				grid.innerHTML = visiblePosts.map(cardHTML).join('');
 				document.getElementById('post-count').textContent = String(filtered.length);
-				document.getElementById('empty-state').hidden = filtered.length > 0;
-				document.getElementById('pagination').style.display = (query || activeCat) ? 'none' : '';
+				document.getElementById('empty-state').hidden = visiblePosts.length > 0;
+				document.getElementById('pagination').style.display = filtering ? 'none' : '';
 			}
 			function syncChips() {
 				document.querySelectorAll('#cat-filters .cat-chip').forEach(function(chip) {
@@ -127,8 +123,6 @@ const totalPages = Math.ceil(page.total / PAGE_SIZE);
 </Layout>
 
 <style>
-	.blog-header { display: flex; align-items: end; justify-content: space-between; gap: 24px; }
-	.header-index { flex-shrink: 0; padding-bottom: 5px; color: var(--text-muted); font: 400 11px var(--font-mono); letter-spacing: .1em; }
 	.blog-tools { margin-bottom: 34px; }
 	.search-wrap { position: relative; max-width: 620px; }
 	.search-wrap svg { position: absolute; left: 15px; top: 14px; z-index: 1; width: 18px; height: 18px; color: var(--text-muted); }
@@ -144,5 +138,5 @@ const totalPages = Math.ceil(page.total / PAGE_SIZE);
 	.page-status .site-input { width: 64px; min-height: 36px; padding: 0 8px; text-align: center; }
 	.page-status .site-button { min-height: 36px; padding: 0 12px; }
 	@media (max-width: 800px) { .post-grid { grid-template-columns: 1fr; } .page-status form { display: none; } }
-	@media (max-width: 640px) { .header-index { display: none; } .blog-pagination { gap: 10px; } .page-status { justify-content: center; } }
+	@media (max-width: 640px) { .blog-pagination { gap: 10px; } .page-status { justify-content: center; } }
 </style>

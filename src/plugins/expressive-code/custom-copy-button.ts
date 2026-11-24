@@ -17,7 +17,7 @@ export function pluginCustomCopyButton(): ExpressiveCodePlugin {
                 height: 1.4rem;
                 min-width: 50px;
                 box-sizing: border-box;
-                border-radius: 0;
+                border-radius: var(--button-radius, 9999px);
             }
             .rhine-copy-btn:hover {
                 background: #F07522;
@@ -42,7 +42,7 @@ export function pluginCustomCopyButton(): ExpressiveCodePlugin {
 					{
 						class: "rhine-copy-btn copy-btn",
 						"aria-label": "Copy",
-						style: "position: absolute; bottom: 0.75rem; right: 0.75rem; z-index: 30; border-radius: 0.35rem;", 
+						style: "position: absolute; bottom: 0.75rem; right: 0.75rem; z-index: 30;",
 					},
 					[h("span", { class: "rhine-copy-text" }, "COPY")],
 				);

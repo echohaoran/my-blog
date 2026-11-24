@@ -59,7 +59,7 @@ const pageTitle = `${title} - ${subtitle || i18n(I18nKey.series)}`;
 					</div>
 					<nav aria-label={`${title} 文章列表`} class="space-y-1">
 						{renderedPosts.map(({ post }, index) => (
-							<button type="button" data-series-index={index} class={`series-post-button group flex w-full gap-3 overflow-hidden py-2 text-left transition-colors hover:text-cyan-600 dark:hover:text-cyan-400 ${index === 0 ? "text-cyan-600 dark:text-cyan-400" : ""}`}>
+							<button type="button" data-series-index={index} data-post-preview-slug={post.slug} class={`series-post-button group flex w-full gap-3 overflow-hidden py-2 text-left transition-colors hover:text-cyan-600 dark:hover:text-cyan-400 ${index === 0 ? "text-cyan-600 dark:text-cyan-400" : ""}`}>
 								<span class="w-6 shrink-0 pt-0.5 font-mono text-xs tabular-nums text-neutral-300 dark:text-neutral-600">{String(index + 1).padStart(2, "0")}</span>
 								<span class="min-w-0"><span class="block text-sm leading-6 text-neutral-600 group-hover:text-neutral-900 dark:text-neutral-400 dark:group-hover:text-white">{post.data.title}</span><time class="mt-1 block text-xs text-neutral-400 dark:text-neutral-600">{post.data.published.toLocaleDateString("zh-CN")}</time></span>
 							</button>

@@ -1,6 +1,7 @@
 ---
 import { getCollection } from "astro:content";
 import { siteConfig } from "../../config";
+import IndexHeading from "../../components/layout/IndexHeading.astro";
 import Layout from "../../layouts/Layout.astro";
 import { getSortedPosts } from "../../utils/content-utils";
 const allPosts = await getSortedPosts();
@@ -10,8 +11,11 @@ const nonEmptySeries = allSeries.filter(seri => seriesPosts(seri).length > 0);
 const panels = [{ title: "最新发布", posts: allPosts.slice(0, 10) }, { title: "可能感兴趣", posts: [...allPosts].sort(() => Math.random() - .5).slice(0, 10) }];
 ---
 <Layout title={`专题 - ${siteConfig.title}`} description="按专题浏览教程、工具与技术文章">
+  <IndexHeading slot="index-heading" title="专题">
+    按专题浏览教程、工具与技术文章
+  </IndexHeading>
   <div class="topics-page">
-    <div class="topics-layout">
+    <div class="site-shell topics-layout">
       <aside class="topics-nav" aria-label="专题导航">
         <div class="topics-nav-content">
           <div class="topics-nav-heading">浏览专题 <span>{nonEmptySeries.length}</span></div>
@@ -22,13 +26,12 @@ const panels = [{ title: "最新发布", posts: allPosts.slice(0, 10) }, { title
           <button class="topics-scroll-more" hidden aria-label="向下滚动专题列表"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 4v16m-6-6 6 6 6-6" /></svg></button>
         </div>
       </aside>
-      <main class="topics-main">
-        <header class="topics-heading"><p class="site-eyebrow">CURATED COLLECTIONS</p><h1>专题</h1><p>不按时间，而按问题组织内容。选择一个方向，系统地读下去。</p></header>
+      <div class="topics-main">
         <div id="default-panels" class="topics-panels">
-          {panels.map(panel => <section class="topics-panel"><h2>{panel.title}<span>10 篇</span></h2><div class="topics-posts">{panel.posts.map((post,index) => <a class="topic-post" href={`/posts/${post.slug}/`}><span class="topic-number">{String(index+1).padStart(2,"0")}</span><span><strong>{post.data.title}</strong><time>{post.data.published.toLocaleDateString("zh-CN")}</time></span><span class="topic-arrow">↗</span></a>)}</div></section>)}
+          {panels.map(panel => <section class="topics-panel site-card"><h2>{panel.title}<span>{panel.posts.length} 篇</span></h2><div class="topics-posts">{panel.posts.map((post,index) => <a class="topic-post" href={`/posts/${post.slug}/`}><span class="topic-number">{String(index+1).padStart(2,"0")}</span><span><strong>{post.data.title}</strong><time>{post.data.published.toLocaleDateString("zh-CN")}</time></span><span class="topic-arrow">↗</span></a>)}</div></section>)}
         </div>
-        {nonEmptySeries.map(seri => <section data-topic-content={seri.id} class="topics-panel" hidden><h2>{seri.data.title}<span>{seriesPosts(seri).length} 篇</span></h2>{seri.data.description && <p class="topic-description">{seri.data.description}</p>}<div class="topics-posts">{seriesPosts(seri).map((post,index) => <a class="topic-post" href={`/posts/${post.slug}/`}><span class="topic-number">{String(index+1).padStart(2,"0")}</span><span><strong>{post.data.title}</strong><time>{post.data.published.toLocaleDateString("zh-CN")}</time></span><span class="topic-arrow">↗</span></a>)}</div></section>)}
-      </main>
+        {nonEmptySeries.map(seri => <section data-topic-content={seri.id} class="topics-panel site-card" hidden><h2>{seri.data.title}<span>{seriesPosts(seri).length} 篇</span></h2>{seri.data.description && <p class="topic-description">{seri.data.description}</p>}<div class="topics-posts">{seriesPosts(seri).map((post,index) => <a class="topic-post" href={`/posts/${post.slug}/`}><span class="topic-number">{String(index+1).padStart(2,"0")}</span><span><strong>{post.data.title}</strong><time>{post.data.published.toLocaleDateString("zh-CN")}</time></span><span class="topic-arrow">↗</span></a>)}</div></section>)}
+      </div>
     </div>
   </div>
   <script>
@@ -63,12 +66,11 @@ const panels = [{ title: "最新发布", posts: allPosts.slice(0, 10) }, { title
   </script>
 </Layout>
 <style>
-.topics-page { padding: 132px 0 88px; }
-.topics-layout { display:grid; grid-template-columns:220px minmax(0,1fr); gap:48px; width:min(var(--site-width), calc(100% - (var(--site-gutter) * 2))); margin:auto; align-items:start; }
-.topics-nav { position:sticky; top:72px; display:flex; align-items:center; height:calc(100dvh - 72px); width:220px; margin-top:-60px; padding:0; z-index:30; }
+.topics-layout { display:grid; grid-template-columns:220px minmax(0,1fr); gap:var(--site-gap); align-items:start; }
+.topics-nav { position:sticky; top:72px; display:flex; align-items:center; height:calc(100dvh - 72px); width:220px; margin-top:-32px; padding:0; z-index:30; }
 .topics-nav-content { position:relative; width:100%; }
 .topics-main { min-width:0; }
-.topics-scroll-more { position:absolute; top:100%; left:50%; transform:translateX(-50%); display:flex; align-items:center; justify-content:center; width:36px; height:32px; color:var(--accent); border-radius:6px; opacity:.7; }
+.topics-scroll-more { position:absolute; top:100%; left:50%; transform:translateX(-50%); display:flex; align-items:center; justify-content:center; width:36px; height:32px; color:var(--accent); opacity:.7; }
 .topics-scroll-more:hover { background:var(--accent-soft); }
 .topics-nav-scroll.glass-scrollbar, .topics-nav-scroll.glass-scrollbar.is-scrolling { scrollbar-width:none; padding-right:8px; }
 .topics-nav-scroll.glass-scrollbar::-webkit-scrollbar, .topics-nav-scroll.glass-scrollbar.is-scrolling::-webkit-scrollbar { width:0; height:0; }
@@ -79,11 +81,8 @@ const panels = [{ title: "最新发布", posts: allPosts.slice(0, 10) }, { title
 .topic-choice { display:flex; justify-content:space-between; gap:12px; width:100%; padding:12px 10px; border-left:2px solid transparent; text-align:left; font-size:13px; line-height:1.5; color:var(--text-secondary); transition:color .2s,background .2s,border-color .2s; }
 .topic-choice span:last-child { flex-shrink:0; font:400 10px var(--font-mono); opacity:.65; }
 .topic-choice:hover,.topic-choice[aria-pressed=true] { border-left-color:var(--accent); background:var(--accent-soft); color:var(--accent); }
-.topics-heading { margin:0 0 36px; padding-bottom:28px; border-bottom:1px solid var(--border-color); }
-.topics-heading h1 { color:var(--text-primary); font-size:clamp(34px,4vw,48px); font-weight:750; line-height:1.2; letter-spacing:-.05em; }
-.topics-heading p:last-child { margin-top:12px; font-size:14px; line-height:1.8; color:var(--text-secondary); }
 .topics-panels { display:grid; gap:24px; }
-.topics-panel { border:1px solid var(--border-color); border-radius:10px; background:var(--card-bg); padding:26px; }
+.topics-panel { padding:24px; }
 .topics-panel h2 { display:flex; justify-content:space-between; align-items:center; gap:16px; color:var(--text-primary); font-size:19px; font-weight:650; letter-spacing:-.02em; margin-bottom:18px; }
 .topics-panel h2 span { font:400 10px var(--font-mono); color:var(--text-muted); flex-shrink:0; }
 .topics-posts { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:0 24px; }
@@ -92,12 +91,11 @@ const panels = [{ title: "最新发布", posts: allPosts.slice(0, 10) }, { title
 .topic-post strong { display:block; font-weight:550; font-size:13px; line-height:1.65; overflow-wrap:anywhere; transition:color .2s; }
 .topic-post time { display:block; margin-top:5px; font:400 10px var(--font-mono); color:var(--text-muted); }
 .topic-arrow { color:var(--text-muted); font-size:12px; opacity:0; transition:opacity .2s,color .2s; }
-.topic-post:hover strong,.topic-post:hover .topic-arrow { color:var(--accent); }
-.topic-post:hover .topic-arrow { opacity:1; }
+.topic-post:is(:hover, :focus-visible) strong, .topic-post:is(:hover, :focus-visible) .topic-arrow { color:var(--accent); }
+.topic-post:is(:hover, :focus-visible) .topic-arrow { opacity:1; }
 .topic-description { color:var(--text-secondary); font-size:13px; line-height:1.8; margin-bottom:20px; }
 [hidden] { display:none!important; }
-@media(max-width:900px) {
-.topics-page { padding: 156px 0 64px; }
+@media(max-width:1024px) {
 .topics-layout { grid-template-columns:minmax(0,1fr); gap:34px; }
 .topics-nav { position:relative; top:auto; width:100%; height:auto; margin-top:0; }
 .topics-nav-scroll { max-height:220px; }

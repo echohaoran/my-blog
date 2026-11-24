@@ -1,7 +1,12 @@
 import { type CollectionEntry, getCollection } from "astro:content";
 import I18nKey from "../i18n/i18nKey";
 import { i18n } from "../i18n/translation";
-import { getCategoryUrl } from "./url-utils.ts";
+import { DEFAULT_POST_COVER } from "../constants/constants";
+import { getCategoryUrl, makeUrl } from "./url-utils.ts";
+
+export function getPostCover(image: string | undefined): string {
+	return image?.trim() || makeUrl(DEFAULT_POST_COVER);
+}
 
 async function getRawSortedPosts(filterArchived = false) {
 	const allBlogPosts = await getCollection("posts", ({ data }) => {

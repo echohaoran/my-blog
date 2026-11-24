@@ -1,4 +1,5 @@
 export const PAGE_SIZE = 20;
+export const DEFAULT_POST_COVER = "/images/default-post-cover-v1.jpg";
 export const LIGHT_MODE = "light",
 	DARK_MODE = "dark",
 	AUTO_MODE = "auto";
