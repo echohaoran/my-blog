@@ -55,3 +55,17 @@
 - 正文插图 01：https://images.echohaoran.top/my-blog/illus-claude-ship-20261125-01.png
 - 正文插图 02：https://images.echohaoran.top/my-blog/illus-claude-ship-20261125-02.png
 - 正文插图 03：https://images.echohaoran.top/my-blog/illus-claude-ship-20261125-03.png
+
+## 2026 年 11 月 26 日｜生成式 AI 没有造成全面失业，但 22–25 岁岗位的门变窄了：Stanford 论文六个事实
+
+- 博客链接：https://blog.echohaoran.top/posts/2026-11-26-ai-employment-gap-young-workers/
+- 完成日期：2026 年 11 月 26 日（Asia/Shanghai）
+- 文章提交：`23393a2335483612573bd230ce18202a3a0b98ee`（已推送到 GitHub `main`）
+
+- 横版封面：https://images.echohaoran.top/my-blog/cover-wide-ai-employment-gap-20261126.png
+- 竖版封面：https://images.echohaoran.top/my-blog/cover-portrait-ai-employment-gap-20261126.png
+- 方形封面：https://images.echohaoran.top/my-blog/cover-square-ai-employment-gap-20261126.png
+- 微信封面：https://images.echohaoran.top/my-blog/cover-wechat-ai-employment-gap-20261126.png
+- 正文插图 01：https://images.echohaoran.top/my-blog/illus-ai-employment-gap-20261126-01.png
+- 正文插图 02：https://images.echohaoran.top/my-blog/illus-ai-employment-gap-20261126-02.png
+- 正文插图 03：https://images.echohaoran.top/my-blog/illus-ai-employment-gap-20261126-03.png
