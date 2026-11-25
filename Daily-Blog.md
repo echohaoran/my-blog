@@ -41,3 +41,17 @@
 - 正文插图 01：https://images.echohaoran.top/my-blog/illus-glm-5-4-loop-transformer-20261124-01.png
 - 正文插图 02：https://images.echohaoran.top/my-blog/illus-glm-5-4-loop-transformer-20261124-02.png
 - 正文插图 03：https://images.echohaoran.top/my-blog/illus-glm-5-4-loop-transformer-20261124-03.png
+
+## 2026 年 11 月 25 日｜Anthropic 发布 Claude Ship 测试版：AI 审查、修复并批准 PR，/ship 一条命令走完合并前全程
+
+- 博客链接：https://blog.echohaoran.top/posts/2026-11-25-claude-ship-pr-review-approve/
+- 完成日期：2026 年 11 月 25 日（Asia/Shanghai）
+- 文章提交：`473defdc843051f1fb427d002f0968cf3103981e`（已推送到 GitHub `main`）
+
+- 横版封面：https://images.echohaoran.top/my-blog/cover-wide-claude-ship-20261125.png
+- 竖版封面：https://images.echohaoran.top/my-blog/cover-portrait-claude-ship-20261125.png
+- 方形封面：https://images.echohaoran.top/my-blog/cover-square-claude-ship-20261125.png
+- 微信封面：https://images.echohaoran.top/my-blog/cover-wechat-claude-ship-20261125.png
+- 正文插图 01：https://images.echohaoran.top/my-blog/illus-claude-ship-20261125-01.png
+- 正文插图 02：https://images.echohaoran.top/my-blog/illus-claude-ship-20261125-02.png
+- 正文插图 03：https://images.echohaoran.top/my-blog/illus-claude-ship-20261125-03.png
