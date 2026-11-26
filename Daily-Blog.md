@@ -97,3 +97,17 @@
 - 正文插图 01：https://images.echohaoran.top/my-blog/illus-riemann-lean-20261126-01.png
 - 正文插图 02：https://images.echohaoran.top/my-blog/illus-riemann-lean-20261126-02.png
 - 正文插图 03：https://images.echohaoran.top/my-blog/illus-riemann-lean-20261126-03.png
+
+## 2026 年 11 月 27 日｜FCC 批准 SpaceX 部署至多 100 万颗 AI 卫星：批的是备用测控频谱，但 2040 年前要发完
+
+- 博客链接：https://blog.echohaoran.top/posts/2026-11-27-fcc-starmind-million-satellites/
+- 完成日期：2026 年 11 月 27 日（Asia/Shanghai）
+- 文章提交：`705090a8a274db1859f3562f74563c2f716eb048`（已推送到 GitHub `main`）
+
+- 横版封面：https://images.echohaoran.top/my-blog/cover-wide-starmind-million-20261127.png
+- 竖版封面：https://images.echohaoran.top/my-blog/cover-portrait-starmind-million-20261127.png
+- 方形封面：https://images.echohaoran.top/my-blog/cover-square-starmind-million-20261127.png
+- 微信封面：https://images.echohaoran.top/my-blog/cover-wechat-starmind-million-20261127.png
+- 正文插图 01：https://images.echohaoran.top/my-blog/illus-starmind-million-20261127-01.png
+- 正文插图 02：https://images.echohaoran.top/my-blog/illus-starmind-million-20261127-02.png
+- 正文插图 03：https://images.echohaoran.top/my-blog/illus-starmind-million-20261127-03.png
