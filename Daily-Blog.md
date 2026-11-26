@@ -83,3 +83,17 @@
 - 正文插图 01：https://images.echohaoran.top/my-blog/illus-gpt6-protein-design-20261126-01.png
 - 正文插图 02：https://images.echohaoran.top/my-blog/illus-gpt6-protein-design-20261126-02.png
 - 正文插图 03：https://images.echohaoran.top/my-blog/illus-gpt6-protein-design-20261126-03.png
+
+## 2026 年 11 月 26 日｜黎曼猜想的 Lean 证明被社区认证：1700 万行代码、5 个定理、122 小时交叉验证，但没有数学家通读
+
+- 博客链接：https://blog.echohaoran.top/posts/2026-11-26-riemann-hypothesis-lean-verified/
+- 完成日期：2026 年 11 月 26 日（Asia/Shanghai）
+- 文章提交：`5068d7a2314d7d7a19223abf60d031bf5483ac79`（已推送到 GitHub `main`）
+
+- 横版封面：https://images.echohaoran.top/my-blog/cover-wide-riemann-lean-20261126.png
+- 竖版封面：https://images.echohaoran.top/my-blog/cover-portrait-riemann-lean-20261126.png
+- 方形封面：https://images.echohaoran.top/my-blog/cover-square-riemann-lean-20261126.png
+- 微信封面：https://images.echohaoran.top/my-blog/cover-wechat-riemann-lean-20261126.png
+- 正文插图 01：https://images.echohaoran.top/my-blog/illus-riemann-lean-20261126-01.png
+- 正文插图 02：https://images.echohaoran.top/my-blog/illus-riemann-lean-20261126-02.png
+- 正文插图 03：https://images.echohaoran.top/my-blog/illus-riemann-lean-20261126-03.png
