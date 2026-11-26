@@ -69,3 +69,17 @@
 - 正文插图 01：https://images.echohaoran.top/my-blog/illus-ai-employment-gap-20261126-01.png
 - 正文插图 02：https://images.echohaoran.top/my-blog/illus-ai-employment-gap-20261126-02.png
 - 正文插图 03：https://images.echohaoran.top/my-blog/illus-ai-employment-gap-20261126-03.png
+
+## 2026 年 11 月 26 日｜GPT-6 不靠专用生物模型也能设计蛋白质：322 个设计有 35 个在湿实验里结合成功，但端到端还差一步
+
+- 博客链接：https://blog.echohaoran.top/posts/2026-11-26-gpt6-protein-design/
+- 完成日期：2026 年 11 月 26 日（Asia/Shanghai）
+- 文章提交：`437347d5f846e91a138363fa09872fdb490b73e1`（已推送到 GitHub `main`）
+
+- 横版封面：https://images.echohaoran.top/my-blog/cover-wide-gpt6-protein-design-20261126.png
+- 竖版封面：https://images.echohaoran.top/my-blog/cover-portrait-gpt6-protein-design-20261126.png
+- 方形封面：https://images.echohaoran.top/my-blog/cover-square-gpt6-protein-design-20261126.png
+- 微信封面：https://images.echohaoran.top/my-blog/cover-wechat-gpt6-protein-design-20261126.png
+- 正文插图 01：https://images.echohaoran.top/my-blog/illus-gpt6-protein-design-20261126-01.png
+- 正文插图 02：https://images.echohaoran.top/my-blog/illus-gpt6-protein-design-20261126-02.png
+- 正文插图 03：https://images.echohaoran.top/my-blog/illus-gpt6-protein-design-20261126-03.png
