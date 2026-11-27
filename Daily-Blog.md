@@ -111,3 +111,15 @@
 - 正文插图 01：https://images.echohaoran.top/my-blog/illus-starmind-million-20261127-01.png
 - 正文插图 02：https://images.echohaoran.top/my-blog/illus-starmind-million-20261127-02.png
 - 正文插图 03：https://images.echohaoran.top/my-blog/illus-starmind-million-20261127-03.png
+
+## 2026 年 11 月 27 日｜127.0.0.1:80
+
+- 博客链接：https://blog.echohaoran.top/posts/2026-11-27-127-0-0-1-80-loopback-explained/
+- 完成日期：2026 年 11 月 27 日 11:59（Asia/Shanghai，手动发布）
+- 文章提交：`f70c9e42ce1531c48a54e2e42053cd7144fa3f16`（已推送到 GitHub `main`）
+
+- 横版封面：https://images.echohaoran.top/my-blog/cover-wide-127-0-0-1-80-20261127.png
+- 竖版封面：https://images.echohaoran.top/my-blog/cover-portrait-127-0-0-1-80-20261127.png
+- 方形封面：https://images.echohaoran.top/my-blog/cover-square-127-0-0-1-80-20261127.png
+- 微信封面：https://images.echohaoran.top/my-blog/cover-wechat-127-0-0-1-80-20261127.png
+- 本机实测截图：https://images.echohaoran.top/my-blog/illus-127-0-0-1-80-20261127-04.png
