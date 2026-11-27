@@ -12,6 +12,7 @@ import { ClientRouter } from "astro:transitions";
 import { navBarConfig, profileConfig, siteConfig, siteYaml } from "@/config";
 import Header from "../components/Header.astro";
 import Footer from "../components/layout/Footer.astro";
+import PostPreview from "../components/layout/PostPreview.astro";
 import { defaultFavicons } from "../constants/icon";
 import { LinkPresets } from "../constants/link-presets";
 import { type Favicon, LinkPreset, type NavBarLink } from "../types/config";
@@ -57,6 +58,7 @@ let links: NavBarLink[] = navBarConfig.links.map(
 	},
 );
 const isHomePage = isHomePath(Astro.url.pathname);
+const hasIndexHeading = Astro.slots.has("index-heading");
 const pageTitle = getPageTitle(title);
 const metaDescription = getMetaDescription(description);
 const siteLang = (lang || siteConfig.lang).replace("_", "-");
@@ -217,7 +219,8 @@ const giscusConfig = {
 <body class="antialiased min-h-screen flex flex-col transition-colors duration-300">
 			<Header links={links} siteTitle={siteConfig.title} avatar={profileConfig.avatar ?? ""} />
 
-			<main>
+			<main class:list={[hasIndexHeading && "site-page site-index"]}>
+				{hasIndexHeading && <div class="site-shell"><slot name="index-heading" /></div>}
 				{showGlobalLeftSidebar ? (
 					<div class="reading-grid">
 						<aside id="global-left-rail" class="reading-rail">
@@ -245,15 +248,55 @@ const giscusConfig = {
 				});
 			</script>
 
-				<Footer />
+					<Footer />
+				<PostPreview />
+				<button id="back-to-top" class="back-to-top floating-glass" type="button" hidden inert>
+					<span aria-hidden="true">↑</span> 回到顶部
+				</button>
 
-			<!-- Copy Toast -->
-			<div id="copy-toast" class="fixed bottom-6 right-6 z-[9999] bg-neutral-900 dark:bg-white text-white dark:text-neutral-900 px-4 py-2.5 rounded-xl shadow-lg select-none" style="opacity: 0; transform: translateY(8px); transition: opacity 0.3s ease, transform 0.3s ease; pointer-events: none;">
+				<!-- Copy Toast -->
+			<div id="copy-toast" class="fixed right-6 z-[9999] bg-neutral-900 dark:bg-white text-white dark:text-neutral-900 px-4 py-2.5 rounded-xl shadow-lg select-none" style="opacity: 0; transform: translateY(8px); transition: opacity 0.3s ease, transform 0.3s ease; pointer-events: none;">
 				<div class="toast-title text-sm font-semibold">Copied</div>
-				<div class="toast-sub text-xs opacity-70">Copied to clipboard</div>
-			</div>
+					<div class="toast-sub text-xs opacity-70">Copied to clipboard</div>
+				</div>
 
-	<script is:inline>
+		<script>
+			function syncScrollControls() {
+				const header = document.querySelector<HTMLElement>(".site-header");
+				const button = document.getElementById("back-to-top");
+				if (!header || !button) return;
+
+				if (window.scrollY > 0) {
+					button.hidden = false;
+					button.inert = false;
+					if (header.hidden) return;
+					if (header.contains(document.activeElement)) button.focus({ preventScroll: true });
+					header.querySelector("#header-contact-toggle[aria-expanded='true']")?.setAttribute("aria-expanded", "false");
+					header.inert = true;
+					header.hidden = true;
+				} else {
+					header.hidden = false;
+					header.inert = false;
+					if (document.activeElement === button) {
+						header.querySelector<HTMLElement>(".header-brand")?.focus({ preventScroll: true });
+					}
+					button.inert = true;
+					button.hidden = true;
+				}
+			}
+
+			window.addEventListener("scroll", syncScrollControls, { passive: true });
+			window.addEventListener("pageshow", syncScrollControls);
+			document.addEventListener("astro:page-load", syncScrollControls);
+			document.addEventListener("click", (event) => {
+				if (!(event.target instanceof Element) || !event.target.closest("#back-to-top")) return;
+				const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+				window.scrollTo({ top: 0, behavior: reducedMotion ? "instant" : "smooth" });
+			});
+			syncScrollControls();
+		</script>
+
+		<script is:inline>
 					// ===== Copy button for code blocks =====
 					document.addEventListener('click', function(e) {
 						var btn = e.target.closest('.copy-btn');
@@ -416,7 +459,6 @@ const giscusConfig = {
 					loadGiscus();
 				</script>
 		)}
-
 		<!-- Mermaid diagrams loader: the remark plugin turns ```mermaid fences
 		     into <pre class="mermaid-src">, this renders them into SVG in the browser.
 		     Loads the library from CDN only on pages that actually have diagrams. -->
