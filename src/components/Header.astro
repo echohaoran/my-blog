@@ -39,7 +39,7 @@ const currentPath = Astro.url.pathname.replace(/\/$/, "") || "/";
           return (
             <div class="contact-item">
               <a class="contact-link" href={contact.url} target={external ? "_blank" : undefined} rel={external ? "noopener noreferrer" : undefined} aria-label={contact.name} aria-describedby={qrId} title={contact.image ? undefined : contact.name}>
-                {contact.icon === "xiaohongshu" ? <span class="contact-redbook" aria-hidden="true">书</span> : <Icon name={contact.icon} aria-hidden="true" />}
+                <img class="contact-favicon" src={contact.favicon} alt="" width="19" height="19" loading="lazy" />
                 <span class="contact-name" aria-hidden="true">{contact.name}</span>
               </a>
               {contact.image && (
@@ -101,7 +101,7 @@ const currentPath = Astro.url.pathname.replace(/\/$/, "") || "/";
   .contact-link:hover, .contact-link:focus-visible, .contact-toggle:hover, .contact-toggle[aria-expanded="true"] { color: var(--accent); background: var(--surface-hover); }
   .contact-link :global(svg), .contact-toggle :global(svg) { width: 19px; height: 19px; }
   .contact-name { display: none; }
-  .contact-redbook { display: grid; place-items: center; width: 19px; height: 19px; border: 1.5px solid currentColor; border-radius: 5px; font-size: 12px; font-weight: 700; line-height: 1; }
+  .contact-favicon { width: 19px; height: 19px; border-radius: 4px; flex: none; }
   .contact-popover { position: absolute; top: 100%; right: -4px; z-index: 60; display: none; width: 224px; padding: 12px; border: 1px solid var(--border-color); border-radius: 12px; background: var(--card-bg); box-shadow: 0 8px 24px rgba(0, 0, 0, .14); text-align: center; }
   .contact-item:hover .contact-popover, .contact-item:focus-within .contact-popover { display: block; }
   .contact-popover strong { display: block; margin-bottom: 8px; color: var(--text-primary); font-size: 14px; }
@@ -150,7 +150,7 @@ const currentPath = Astro.url.pathname.replace(/\/$/, "") || "/";
     .contact-toggle[aria-expanded="true"] + .header-contacts { display: grid; }
     .contact-item { position: static; }
     .contact-link { display: flex; gap: 8px; width: 100%; padding-inline: 8px; }
-    .contact-link :global(svg), .contact-redbook { flex: none; }
+    .contact-link :global(svg) { flex: none; }
     .contact-name { display: block; font-size: 12px; }
     .contact-popover { right: 0; }
   }
