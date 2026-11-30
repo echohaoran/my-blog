@@ -123,3 +123,14 @@
 - 方形封面：https://images.echohaoran.top/my-blog/cover-square-127-0-0-1-80-20261127.png
 - 微信封面：https://images.echohaoran.top/my-blog/cover-wechat-127-0-0-1-80-20261127.png
 - 本机实测截图：https://images.echohaoran.top/my-blog/illus-127-0-0-1-80-20261127-04.png
+
+## 2026 年 11 月 30 日｜文件打不开，先看名字最后几位
+
+- 博客链接：https://blog.echohaoran.top/posts/2026-11-30-file-extension/
+- 完成日期：2026 年 11 月 30 日 15:35（Asia/Shanghai，手动发布）
+- 文章提交：`ba420cd5b3931b7fc2af7f2741339cf61d736d63`（已推送到 GitHub `main`）
+
+- 横版封面：https://images.echohaoran.top/my-blog/cover-wide-file-extension-20261130.png
+- 竖版封面：https://images.echohaoran.top/my-blog/cover-portrait-file-extension-20261130.png
+- 方形封面：https://images.echohaoran.top/my-blog/cover-square-file-extension-20261130.png
+- 微信封面：https://images.echohaoran.top/my-blog/cover-wechat-file-extension-20261130.png
