@@ -147,7 +147,6 @@ const readingTime = Math.max(1, Math.ceil(wordCount / 300));
 
 			<!-- Post Content -->
 				<div class="relative flex justify-end mb-3">
-					<Outline />
 					<button class="content-copy-btn inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-medium text-neutral-400 hover:text-neutral-600 dark:hover:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-800 transition-colors cursor-pointer" aria-label="复制全文">
 						<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
 							<rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
@@ -190,6 +189,7 @@ const readingTime = Math.max(1, Math.ceil(wordCount / 300));
 				<Comments />
 			</section>
 			</div>
+			<Outline />
 		</div>
 	</article>
 </Layout>

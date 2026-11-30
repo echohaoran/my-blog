@@ -307,3 +307,75 @@ body > header nav a,
   .site-post-row time { grid-column: 1 / -1; padding-top: 0; }
   .site-post-card > a { padding: 20px; }
 }
+
+/* ---- 文章目录（右侧独立一列，永不覆盖正文） ---- */
+.post-outline { display: none; }
+
+@media (min-width: 1360px) {
+  /* 带目录的文章页单独加宽，给左栏、正文、目录三列留足空间 */
+  .reading-grid:has(.post-outline) {
+    width: min(1300px, calc(100% - (var(--site-gutter) * 2)));
+    grid-template-columns: var(--site-rail) minmax(0, 1fr) 200px;
+  }
+  .post-outline {
+    display: block;
+    position: sticky;
+    top: 104px;
+    align-self: start;
+    max-height: calc(100dvh - 168px);
+    padding: 2px 0 2px 18px;
+    border-left: 1px solid var(--border-color);
+  }
+}
+
+.post-outline-eyebrow {
+  margin: 0 0 14px;
+  color: var(--accent);
+  font: 600 10px/1.4 var(--font-mono);
+  letter-spacing: .18em;
+  text-transform: uppercase;
+}
+
+.post-outline-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  max-height: calc(100dvh - 210px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+}
+
+.post-outline-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 5px 4px 5px 0;
+  color: var(--text-secondary);
+  font-size: 12.5px;
+  line-height: 1.55;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: color .2s ease, background-color .2s ease;
+}
+
+.post-outline-item:hover { color: var(--text-primary); background-color: color-mix(in srgb, var(--text-primary) 5%, transparent); }
+.post-outline-item:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.post-outline-tick {
+  flex: 0 0 auto;
+  width: 10px;
+  height: 2px;
+  margin-top: 8px;
+  border-radius: 999px;
+  background-color: currentColor;
+  opacity: .35;
+  transition: width .25s ease, opacity .25s ease, background-color .25s ease;
+}
+
+.post-outline-label { min-width: 0; overflow-wrap: break-word; }
+
+.post-outline-item--sub { padding-left: 14px; font-size: 12px; }
+.post-outline-item.is-passed .post-outline-tick { opacity: .55; width: 12px; }
+.post-outline-item.is-current { color: var(--text-primary); font-weight: 600; }
+.post-outline-item.is-current .post-outline-tick { width: 20px; opacity: 1; background-color: var(--accent); }
