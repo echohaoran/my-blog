@@ -1,4 +1,5 @@
 import { profileConfig, siteConfig } from "@/config";
+import { blogDescription } from "./meta";
 
 interface JsonLdProps {
 	siteUrl: string;
@@ -67,7 +68,7 @@ export function generateJsonLd({
 				"@id": `${siteUrl}#website`,
 				url: siteUrl,
 				name: siteConfig.title,
-				description: siteConfig.subtitle,
+				description: blogDescription,
 				publisher: { "@id": `${siteUrl}/#person` },
 			},
 			{

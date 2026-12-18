@@ -47,7 +47,7 @@ const metaDescription = entry.data.description
 	? entry.data.description.length > 160
 		? `${entry.data.description.substring(0, 157)}...`
 		: entry.data.description
-	: siteConfig.subtitle;
+	: undefined;
 
 const wordCount =
 	(entry.body || "").replace(/<[^>]+>/g, " ").match(/\p{Script=Han}|[a-zA-Z0-9]+/gu)?.length || 0;

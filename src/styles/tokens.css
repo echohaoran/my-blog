@@ -306,11 +306,6 @@ summary {
 	bottom: 80px;
 	border-radius: 0;
 }
-#post-preview {
-	border-radius: 0;
-	border: 1px solid var(--border-color);
-	background: var(--card-bg);
-}
 @media (max-width: 960px) {
 	.reading-grid {
 		grid-template-columns: minmax(0, 1fr);

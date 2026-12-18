@@ -12,7 +12,6 @@ import { ClientRouter } from "astro:transitions";
 import { navBarConfig, profileConfig, siteConfig, siteYaml } from "@/config";
 import Header from "../components/Header.astro";
 import Footer from "../components/layout/Footer.astro";
-import PostPreview from "../components/layout/PostPreview.astro";
 import { LinkPresets } from "../constants/link-presets";
 import { LinkPreset, type NavBarLink } from "../types/config";
 import { isHomePath, makeUrl } from "../utils/url-utils";
@@ -199,7 +198,6 @@ jsonLd["@graph"].push({
 			<PostHog />
 		</main>
 		<Footer />
-		<PostPreview />
 		<button id="back-to-top" class="back-to-top" aria-label="回到顶部" type="button" hidden inert>
 			<span aria-hidden="true">↑</span>
 		</button>

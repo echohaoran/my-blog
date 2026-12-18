@@ -1,6 +1,7 @@
 ---
 import type { GetStaticPaths, Page } from "astro";
-import { profileConfig, siteConfig } from "../config";
+import { profileConfig } from "../config";
+import { blogDescription } from "../seo/meta";
 import { PAGE_SIZE } from "../constants/constants";
 import Feature from "../components/home/Feature.astro";
 import Layout from "../layouts/Layout.astro";
@@ -38,7 +39,7 @@ const formatDate = (date: Date) =>
 	});
 ---
 
-<Layout title={title} description={`${profileConfig.name} 的个人技术博客 — ${siteConfig.subtitle}`}>
+<Layout title={title} description={`${profileConfig.name} 的个人技术博客 — ${blogDescription}`}>
 	{page.currentPage === 1 && <Feature />}
 	<section id="latest-posts" class="site-page site-shell" aria-labelledby="latest-title">
 		<header class="site-page-header latest-heading">

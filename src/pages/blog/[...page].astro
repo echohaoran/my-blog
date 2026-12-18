@@ -24,7 +24,7 @@ const posts = (await getSortedPosts()).map(({ data, slug }) => ({
 const categories = (await getCategoryList()).map((c) => c.name);
 ---
 
-<Layout title={`博客 - ${siteConfig.title}`} description={siteConfig.subtitle}>
+<Layout title={`博客 - ${siteConfig.title}`}>
 	<IndexHeading slot="index-heading" title="所有文章" label="Article index">
 		共 <span id="post-count" aria-live="polite">{page.total}</span> 篇文章
 	</IndexHeading>

@@ -5,6 +5,7 @@ import { Feed } from "feed";
 import MarkdownIt from "markdown-it";
 import sanitizeHtml from "sanitize-html";
 import { siteConfig, siteYaml } from "@/config";
+import { blogDescription } from "@/seo/meta";
 
 const parser = new MarkdownIt({
 	html: true,
@@ -16,7 +17,7 @@ export async function GET(context: APIContext): Promise<Response> {
 	const site = context.site?.toString() || "https://your-site.com/";
 	const feed = new Feed({
 		title: siteConfig.title,
-		description: siteConfig.subtitle,
+		description: blogDescription,
 		id: site,
 		link: site,
 		language: siteConfig.lang,

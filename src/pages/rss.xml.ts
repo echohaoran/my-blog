@@ -5,6 +5,7 @@ import type { APIContext } from "astro";
 import MarkdownIt from "markdown-it";
 import sanitizeHtml from "sanitize-html";
 import { siteConfig, siteYaml } from "@/config";
+import { blogDescription } from "@/seo/meta";
 
 const parser = new MarkdownIt();
 function stripInvalidXmlChars(str: string): string {
@@ -18,7 +19,7 @@ export async function GET(context: APIContext): Promise<Response> {
 	const site = context.site?.toString() || "https://your-site.com/";
 	return rss({
 		title: siteConfig.title,
-		description: siteConfig.subtitle || "No description",
+		description: blogDescription,
 		site: site,
 		stylesheet: "/rss-style.xsl",
 		items: blog.map((post) => {
