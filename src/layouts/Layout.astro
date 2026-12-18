@@ -6,18 +6,16 @@ import "../styles/tokens.css";
 import "../styles/markdown.css";
 import "../styles/transition.css";
 import "../styles/expressive-code.css";
-import "../styles/binance-reference.css";
-import { Font } from "astro:assets";
+
+import "@fontsource-variable/fira-code";
 import { ClientRouter } from "astro:transitions";
 import { navBarConfig, profileConfig, siteConfig, siteYaml } from "@/config";
 import Header from "../components/Header.astro";
 import Footer from "../components/layout/Footer.astro";
 import PostPreview from "../components/layout/PostPreview.astro";
-import { defaultFavicons } from "../constants/icon";
 import { LinkPresets } from "../constants/link-presets";
-import { type Favicon, LinkPreset, type NavBarLink } from "../types/config";
+import { LinkPreset, type NavBarLink } from "../types/config";
 import { isHomePath, makeUrl } from "../utils/url-utils";
-import { getSortedPosts } from "../utils/content-utils";
 
 interface Props {
 	title?: string;
@@ -49,14 +47,12 @@ let {
 	wordCount,
 	bannerAspectRatio,
 } = Astro.props;
-let links: NavBarLink[] = navBarConfig.links.map(
-	(item: NavBarLink | LinkPreset): NavBarLink => {
-		if (typeof item === "number") {
-			return LinkPresets[item];
-		}
-		return item;
-	},
-);
+let links: NavBarLink[] = navBarConfig.links.map((item: NavBarLink | LinkPreset): NavBarLink => {
+	if (typeof item === "number") {
+		return LinkPresets[item];
+	}
+	return item;
+});
 const isHomePage = isHomePath(Astro.url.pathname);
 const hasIndexHeading = Astro.slots.has("index-heading");
 const pageTitle = getPageTitle(title);
@@ -66,10 +62,6 @@ const trailingSlashNormalizer = /\/?$/;
 const postsBasePath = makeUrl("/posts/").replace(trailingSlashNormalizer, "/");
 const currentPath = Astro.url.pathname.replace(trailingSlashNormalizer, "/");
 const isPostPage = currentPath.startsWith(postsBasePath);
-const isSeriesPage = currentPath.startsWith(makeUrl("/seri/").replace(trailingSlashNormalizer, "/"));
-const showGlobalSidebars = !isHomePage && !currentPath.startsWith(makeUrl("/about").replace(trailingSlashNormalizer, "/"));
-const showGlobalLeftSidebar = showGlobalSidebars && !isPostPage && !isSeriesPage;
-const sidebarPosts = showGlobalLeftSidebar ? (await getSortedPosts()).sort(() => Math.random() - 0.5).slice(0, 10) : [];
 let canonicalURL = new URL(Astro.url.pathname, Astro.site).toString();
 if (!canonicalURL.endsWith("/")) {
 	const lastPart = canonicalURL.split("/").pop();
@@ -77,16 +69,11 @@ if (!canonicalURL.endsWith("/")) {
 		canonicalURL += "/";
 	}
 }
-const favicons: Favicon[] =
-	siteConfig.favicon.length > 0 ? siteConfig.favicon : defaultFavicons;
 let ogImage = new URL(banner || siteYaml.site.og_image, Astro.site).toString();
 const ogType = setOGTypeArticle ? "article" : "website";
 const siteName = siteConfig.title;
 const jsonLd = generateJsonLd({
-	siteUrl: (Astro.site?.toString() || "https://your-site.com").replace(
-		/\/$/,
-		"",
-	),
+	siteUrl: (Astro.site?.toString() || "https://your-site.com").replace(/\/$/, ""),
 	canonicalURL,
 	title,
 	metaDescription,
@@ -146,42 +133,33 @@ jsonLd["@graph"].push({
 	"@id": `${canonicalURL}#breadcrumb`,
 	itemListElement: breadcrumbItems,
 });
-const enableComments =
-	siteYaml.features.comments &&
-	siteYaml.giscus.repo_id &&
-	siteYaml.giscus.category_id;
-const giscusConfig = {
-	repo: siteYaml.giscus.repo,
-	repoId: siteYaml.giscus.repo_id,
-	category: siteYaml.giscus.category,
-	categoryId: siteYaml.giscus.category_id,
-	mapping: siteYaml.giscus.mapping,
-	theme: siteYaml.giscus.theme,
-	lang: siteYaml.giscus.lang || "zh-CN",
-};
 ---
 
-<!DOCTYPE html>
+<!doctype html>
 <html lang={siteLang}>
 	<head>
 		<!-- Inline theme script to prevent flash -->
 		<script is:inline>
-			(function() {
+			(function () {
 				try {
-					var savedTheme = localStorage.getItem('theme') || 'system';
+					var savedTheme = localStorage.getItem("theme") || "system";
 					var resolvedTheme = savedTheme;
-					if (savedTheme === 'system') {
-						resolvedTheme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+					if (savedTheme === "system") {
+						resolvedTheme = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
 					}
-					if (resolvedTheme === 'dark') {
-						document.documentElement.classList.add('dark');
+					if (resolvedTheme === "dark") {
+						document.documentElement.classList.add("dark");
 					}
-					document.documentElement.setAttribute('data-color-scheme', savedTheme === 'system' ? resolvedTheme : savedTheme);
-} catch (e) {}
-				})();
-			</script>
+					document.documentElement.setAttribute(
+						"data-color-scheme",
+						savedTheme === "system" ? resolvedTheme : savedTheme,
+					);
+				} catch (e) {}
+			})();
+		</script>
 		<title>{pageTitle}</title>
-		<Font cssVariable="--font-mono-var" />
+		<link rel="preload" href="/fonts/PlusJakartaSans.woff2" as="font" type="font/woff2" crossorigin />
+
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
 		<meta name="description" content={metaDescription} />
@@ -200,89 +178,58 @@ const giscusConfig = {
 		{isPostPage && published && <meta property="article:published_time" content={published.toISOString()} />}
 		{isPostPage && updated && <meta property="article:modified_time" content={updated.toISOString()} />}
 		{isPostPage && category && <meta property="article:section" content={category} />}
-		{isPostPage && tags && tags.map(tag => <meta property="article:tag" content={tag} />)}
+		{isPostPage && tags && tags.map((tag) => <meta property="article:tag" content={tag} />)}
 		<meta property="twitter:card" content="summary_large_image" />
 		<meta property="twitter:url" content={canonicalURL} />
 		<meta property="twitter:title" content={pageTitle} />
 		<meta property="twitter:description" content={metaDescription} />
 		<meta property="twitter:image" content={ogImage} />
-		<script type="application/ld+json" set:html={JSON.stringify(jsonLd)}></script>
-		{favicons.map(favicon => (
-			<link rel="icon"
-				  href={favicon.src.startsWith('/') ? makeUrl(favicon.src) : favicon.src}
-				  sizes={favicon.sizes}
-				  media={favicon.theme && `(prefers-color-scheme: ${favicon.theme})`}
-			/>
-		))}
+		<script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+		<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
+		<link rel="icon" href="/images/echo-cat.svg" type="image/svg+xml" sizes="any" />
+		<link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180" />
 		<ClientRouter />
 	</head>
-<body class="antialiased min-h-screen flex flex-col transition-colors duration-300">
-			<Header links={links} siteTitle={siteConfig.title} avatar={profileConfig.avatar ?? ""} />
+	<body class="antialiased min-h-screen flex flex-col transition-colors duration-300">
+		<Header links={links} siteTitle={siteConfig.title} />
 
-			<main class:list={[hasIndexHeading && "site-page site-index"]}>
-				{hasIndexHeading && <div class="site-shell"><slot name="index-heading" /></div>}
-				{showGlobalLeftSidebar ? (
-					<div class="reading-grid">
-						<aside id="global-left-rail" class="reading-rail">
-							<div class="reading-rail-content glass-scrollbar" data-scrollbar-region>
-								<p class="mb-5 text-xs uppercase tracking-[0.2em] text-neutral-400 dark:text-neutral-500">推荐文章</p>
-								<nav aria-label="推荐文章" class="space-y-1">
-									{sidebarPosts.map((post, index) => (
-										<a href={`/posts/${post.slug}/`} class="group flex w-full gap-3 overflow-hidden py-2 text-left transition-colors hover:text-cyan-600 dark:hover:text-cyan-400">
-											<span class="w-6 shrink-0 pt-0.5 font-mono text-xs tabular-nums text-neutral-300 dark:text-neutral-600">{String(index + 1).padStart(2, "0")}</span>
-											<span class="min-w-0"><span class="block truncate text-sm leading-6 text-neutral-600 group-hover:text-neutral-900 dark:text-neutral-400 dark:group-hover:text-white">{post.data.title}</span><time class="mt-1 block text-xs text-neutral-400 dark:text-neutral-600">{post.data.published.toLocaleDateString("zh-CN")}</time></span>
-										</a>
-									))}
-								</nav>
-							</div>
-						</aside>
-						<div class="reading-main min-w-0"><slot /></div>
-					</div>
-				) : <slot />}
-				<PostHog />
-			</main>
-			<script is:inline>
-				document.querySelectorAll('[data-scrollbar-region]').forEach((region) => {
-					let timer;
-					region.addEventListener('scroll', () => { region.classList.add('is-scrolling'); clearTimeout(timer); timer = setTimeout(() => region.classList.remove('is-scrolling'), 700); }, { passive: true });
-				});
-			</script>
+		<main id="main" class:list={[hasIndexHeading && "site-page site-shell"]}>
+			<slot name="index-heading" />
+			<slot />
+			<PostHog />
+		</main>
+		<Footer />
+		<PostPreview />
+		<button id="back-to-top" class="back-to-top" aria-label="回到顶部" type="button" hidden inert>
+			<span aria-hidden="true">↑</span>
+		</button>
 
-					<Footer />
-				<PostPreview />
-				<button id="back-to-top" class="back-to-top floating-glass" type="button" hidden inert>
-					<span aria-hidden="true">↑</span> 回到顶部
-				</button>
-
-				<!-- Copy Toast -->
-			<div id="copy-toast" class="fixed right-6 z-[9999] bg-neutral-900 dark:bg-white text-white dark:text-neutral-900 px-4 py-2.5 rounded-xl shadow-lg select-none" style="opacity: 0; transform: translateY(8px); transition: opacity 0.3s ease, transform 0.3s ease; pointer-events: none;">
-				<div class="toast-title text-sm font-semibold">Copied</div>
-					<div class="toast-sub text-xs opacity-70">Copied to clipboard</div>
-				</div>
+		<!-- Copy Toast -->
+		<div
+			id="copy-toast"
+			role="status"
+			class="fixed right-6 z-[9999] bg-neutral-900 dark:bg-white text-white dark:text-neutral-900 px-4 py-2.5 rounded-xl shadow-lg select-none"
+			style="opacity: 0; transform: translateY(8px); transition: opacity 0.3s ease, transform 0.3s ease; pointer-events: none;"
+		>
+			<div class="toast-title text-sm font-semibold">Copied</div>
+			<div class="toast-sub text-xs opacity-70">Copied to clipboard</div>
+		</div>
 
 		<script>
+			function hideBrokenThumbnail(target: EventTarget | null) {
+				if (target instanceof HTMLImageElement && target.matches(".thumbnail, .mast img"))
+					target.hidden = true;
+			}
+			document.addEventListener("error", (e) => hideBrokenThumbnail(e.target), true);
+			document.addEventListener("astro:page-load", () => {
+				document.querySelectorAll<HTMLImageElement>(".thumbnail, .mast img").forEach((img) => {
+					if (img.complete && !img.naturalWidth) hideBrokenThumbnail(img);
+				});
+			});
 			function syncScrollControls() {
-				const header = document.querySelector<HTMLElement>(".site-header");
 				const button = document.getElementById("back-to-top");
-				if (!header || !button) return;
-
-				if (window.scrollY > 0) {
-					button.hidden = false;
-					button.inert = false;
-					if (header.hidden) return;
-					if (header.contains(document.activeElement)) button.focus({ preventScroll: true });
-					header.querySelector("#header-contact-toggle[aria-expanded='true']")?.setAttribute("aria-expanded", "false");
-					header.inert = true;
-					header.hidden = true;
-				} else {
-					header.hidden = false;
-					header.inert = false;
-					if (document.activeElement === button) {
-						header.querySelector<HTMLElement>(".header-brand")?.focus({ preventScroll: true });
-					}
-					button.inert = true;
-					button.hidden = true;
-				}
+				if (!button) return;
+				button.hidden = button.inert = window.scrollY < 480;
 			}
 
 			window.addEventListener("scroll", syncScrollControls, { passive: true });
@@ -297,174 +244,100 @@ const giscusConfig = {
 		</script>
 
 		<script is:inline>
-					// ===== Copy button for code blocks =====
-					document.addEventListener('click', function(e) {
-						var btn = e.target.closest('.copy-btn');
-						if (!btn) return;
-						var codeBlock = btn.closest('.expressive-code');
-						if (!codeBlock) return;
-						var codeElement = codeBlock.querySelector('code');
-						if (!codeElement) return;
-						var text = codeElement.innerText;
-						navigator.clipboard.writeText(text).then(function() {
-							btn.classList.add('success');
-							btn.querySelector('.rhine-copy-text') && (btn.querySelector('.rhine-copy-text').textContent = 'COPIED!');
-							setTimeout(function() {
-								btn.classList.remove('success');
-								btn.querySelector('.rhine-copy-text') && (btn.querySelector('.rhine-copy-text').textContent = 'COPY');
-							}, 2000);
+			async function copyText(text, label, html) {
+				try {
+					if (html && window.ClipboardItem && navigator.clipboard?.write) {
+						const item = new ClipboardItem({
+							"text/html": new Blob([html], { type: "text/html" }),
+							"text/plain": new Blob([text], { type: "text/plain" }),
 						});
-					});
-
-						// ===== Title & Content copy buttons (event delegation) =====
-						document.addEventListener('click', function(e) {
-							var titleBtn = e.target.closest('.title-copy-btn');
-							if (titleBtn) {
-								var title = document.querySelector('article h1');
-								if (title) {
-									copyWithToast(title.innerText, '标题已复制');
-								}
-								return;
-							}
-							var contentBtn = e.target.closest('.content-copy-btn');
-							if (contentBtn) {
-								var contentEl = document.querySelector('.prose.custom-md.max-w-none');
-								if (contentEl) {
-									var clone = contentEl.cloneNode(true);
-									// Remove anchor link icons for clean paste
-									var anchors = clone.querySelectorAll('a.anchor');
-									anchors.forEach(function(a) { a.remove(); });
-									// Remove any stray copy buttons inside
-									var strayBtns = clone.querySelectorAll('.content-copy-btn, .title-copy-btn, .copy-btn');
-									strayBtns.forEach(function(b) { b.remove(); });
-									// Convert relative image paths to absolute URLs for clipboard
-									var images = clone.querySelectorAll('img');
-									images.forEach(function(img) {
-										var src = img.getAttribute('src');
-										if (src && src.startsWith('/')) {
-											img.setAttribute('src', window.location.origin + src);
-										}
-									});
-									var html = clone.innerHTML;
-									var text = clone.innerText;
-									copyRichWithToast(html, text, '全文已复制');
-								}
-								return;
-							}
-						});
-
-						function copyWithToast(text, label) {
-							navigator.clipboard.writeText(text).then(function() {
-								showToast(label);
-							})['catch'](function() {});
-						}
-
-						function copyRichWithToast(html, text, label) {
-							try {
-								var item = new ClipboardItem({
-									'text/html': new Blob([html], {type: 'text/html'}),
-									'text/plain': new Blob([text], {type: 'text/plain'})
-								});
-								navigator.clipboard.write([item]).then(function() {
-									showToast(label);
-								})['catch'](function() {
-									// Fallback to plain text if ClipboardItem not supported
-									navigator.clipboard.writeText(text).then(function() {
-										showToast(label);
-									})['catch'](function() {});
-								});
-							} catch(e) {
-								// Fallback for browsers that don't support ClipboardItem
-								navigator.clipboard.writeText(text).then(function() {
-									showToast(label);
-								})['catch'](function() {});
-							}
-						}
-
-						function showToast(label) {
-							var toast = document.getElementById('copy-toast');
-							if (!toast) return;
-							var titleEl = toast.querySelector('.toast-title');
-							var subEl = toast.querySelector('.toast-sub');
-							if (titleEl) titleEl.textContent = label;
-							if (subEl) subEl.textContent = '已复制到剪贴板';
-							toast.style.opacity = '1';
-							toast.style.transform = 'translateY(0)';
-							setTimeout(function() {
-								toast.style.opacity = '0';
-								toast.style.transform = 'translateY(8px)';
-							}, 2000);
-						}
-
-				// ===== Theme toggle (event delegation - survives view transitions) =====
-				document.addEventListener('click', function(e) {
-					var btn = e.target.closest('.theme-toggle');
-					if (!btn) return;
-					var html = document.documentElement;
-					if (html.classList.contains('dark')) {
-						html.classList.remove('dark');
-						localStorage.setItem('theme', 'light');
-						html.setAttribute('data-color-scheme', 'light');
+						await navigator.clipboard.write([item]).catch(() => navigator.clipboard.writeText(text));
 					} else {
-						html.classList.add('dark');
-						localStorage.setItem('theme', 'dark');
-						html.setAttribute('data-color-scheme', 'dark');
+						await navigator.clipboard.writeText(text);
 					}
-				});
+					showToast(label, "已复制到剪贴板");
+				} catch {
+					showToast("无法访问剪贴板", "请选中文字后手动复制");
+				}
+			}
 
-				// ===== Theme sync after view transitions =====
-				document.addEventListener('astro:after-swap', function() {
-					var theme = localStorage.getItem('theme') || 'system';
-					var isDark = theme === 'dark' || (theme === 'system' && window.matchMedia('(prefers-color-scheme: dark)').matches);
-					document.documentElement.classList.toggle('dark', isDark);
-				});
+			document.addEventListener("click", (event) => {
+				const button = event.target.closest(".copy-btn, .title-copy-btn, .content-copy-btn");
+				if (!button) return;
+				if (button.matches(".copy-btn")) {
+					const code = button.closest(".expressive-code")?.querySelector("code");
+					if (code) copyText(code.innerText, "代码已复制");
+				} else if (button.matches(".title-copy-btn")) {
+					copyText(document.querySelector("article h1").innerText, "标题已复制");
+				} else {
+					const article = document.querySelector(".article-main .prose.custom-md");
+					if (!article) return;
+					const clone = article.cloneNode(true);
+					clone.querySelectorAll("a.anchor, .copy-btn, .rhine-badge").forEach(el => el.remove());
+					clone.querySelectorAll("img").forEach(img => img.setAttribute("src", img.src));
+					copyText(clone.textContent, "全文已复制", clone.innerHTML);
+				}
+			});
 
-			</script>
+			function showToast(label, message) {
+				const toast = document.getElementById("copy-toast");
+				toast.querySelector(".toast-title").textContent = label;
+				toast.querySelector(".toast-sub").textContent = message;
+				toast.style.opacity = "1";
+				toast.style.transform = "translateY(0)";
+				setTimeout(() => {
+					toast.style.opacity = "0";
+					toast.style.transform = "translateY(8px)";
+				}, 2000);
+			}
 
-			<!-- Giscus comments loader -->
-			{enableComments && (
-				<script is:inline define:vars={{
-					giscusRepo: giscusConfig.repo,
-					giscusRepoId: giscusConfig.repoId,
-					giscusCategory: giscusConfig.category,
-					giscusCategoryId: giscusConfig.categoryId,
-					giscusMapping: giscusConfig.mapping,
-					giscusTheme: giscusConfig.theme,
-					giscusLang: giscusConfig.lang,
-				}}>
-					function loadGiscus() {
-						const div = document.querySelector('.giscus');
-						if (!div) return;
-						// 已经加载过就不再重复注入
-						if (div.querySelector('iframe.giscus-frame')) return;
-						const s = document.createElement('script');
-						s.src = 'https://giscus.app/client.js';
-						s.setAttribute('data-repo', giscusRepo);
-						s.setAttribute('data-repo-id', giscusRepoId);
-						s.setAttribute('data-category', giscusCategory);
-						s.setAttribute('data-category-id', giscusCategoryId);
-						s.setAttribute('data-mapping', giscusMapping);
-						s.setAttribute('data-strict', '0');
-						s.setAttribute('data-reactions-enabled', '1');
-						s.setAttribute('data-emit-metadata', '0');
-						s.setAttribute('data-input-position', 'bottom');
-						s.setAttribute('data-theme', giscusTheme);
-						s.setAttribute('data-lang', giscusLang);
-						s.setAttribute('crossorigin', 'anonymous');
-						s.async = true;
-						div.appendChild(s);
-					}
-					// 首次加载 + view transitions 导航后都触发
-					document.addEventListener('astro:page-load', loadGiscus);
-					loadGiscus();
-				</script>
-		)}
+			// ===== Theme toggle (event delegation - survives view transitions) =====
+			document.addEventListener("click", function (e) {
+				var btn = e.target.closest(".theme-toggle");
+				if (!btn) return;
+				var html = document.documentElement;
+				if (html.classList.contains("dark")) {
+					html.classList.remove("dark");
+					try {
+						localStorage.setItem("theme", "light");
+					} catch {}
+					html.setAttribute("data-color-scheme", "light");
+				} else {
+					html.classList.add("dark");
+					try {
+						localStorage.setItem("theme", "dark");
+					} catch {}
+					html.setAttribute("data-color-scheme", "dark");
+				}
+			});
+
+			// ===== Theme sync after view transitions =====
+			document.addEventListener("astro:after-swap", function () {
+				var theme = "system";
+				try {
+					theme = localStorage.getItem("theme") || theme;
+				} catch {}
+				var isDark =
+					theme === "dark" ||
+					(theme === "system" && window.matchMedia("(prefers-color-scheme: dark)").matches);
+				document.documentElement.classList.toggle("dark", isDark);
+				document.documentElement.dataset.colorScheme = isDark ? "dark" : "light";
+			});
+		</script>
+
 		<!-- Mermaid diagrams loader: the remark plugin turns ```mermaid fences
 		     into <pre class="mermaid-src">, this renders them into SVG in the browser.
 		     Loads the library from CDN only on pages that actually have diagrams. -->
 		<style is:inline>
-			.mermaid-diagram { overflow-x: auto; margin: 1.5rem 0; text-align: center; }
-			.mermaid-diagram svg { max-width: 100%; height: auto; }
+			.mermaid-diagram {
+				overflow-x: auto;
+				margin: 1.5rem 0;
+				text-align: center;
+			}
+			.mermaid-diagram svg {
+				max-width: 100%;
+				height: auto;
+			}
 		</style>
 		<script is:inline>
 			function initMermaid() {
@@ -473,28 +346,38 @@ const giscusConfig = {
 				function render() {
 					if (!window.mermaid) return;
 					try {
-						var dark = document.documentElement.classList.contains('dark');
-						window.mermaid.initialize({ startOnLoad: false, theme: dark ? 'dark' : 'default' });
+						var dark = document.documentElement.classList.contains("dark");
+						window.mermaid.initialize({ startOnLoad: false, theme: dark ? "dark" : "default" });
 						Array.prototype.forEach.call(nodes, function (node, i) {
 							var code = node.textContent;
-							var id = 'mermaid-svg-' + Date.now() + '-' + i;
-							window.mermaid.render(id, code).then(function (result) {
-								var wrapper = document.createElement('div');
-								wrapper.className = 'mermaid-diagram';
-								wrapper.innerHTML = result.svg;
-								node.replaceWith(wrapper);
-							}).catch(function () { /* 渲染失败时保留原始代码块 */ });
+							var id = "mermaid-svg-" + Date.now() + "-" + i;
+							window.mermaid
+								.render(id, code)
+								.then(function (result) {
+									var wrapper = document.createElement("div");
+									wrapper.className = "mermaid-diagram";
+									wrapper.innerHTML = result.svg;
+									node.replaceWith(wrapper);
+								})
+								.catch(function () {
+									/* 渲染失败时保留原始代码块 */
+								});
 						});
-					} catch (e) { /* 保留原始代码块 */ }
+					} catch (e) {
+						/* 保留原始代码块 */
+					}
 				}
-				if (window.mermaid) { render(); return; }
-				var s = document.createElement('script');
-				s.src = 'https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js';
+				if (window.mermaid) {
+					render();
+					return;
+				}
+				var s = document.createElement("script");
+				s.src = "https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js";
 				s.onload = render;
 				document.head.appendChild(s);
 			}
 			window.initMermaid = initMermaid;
-			document.addEventListener('astro:page-load', initMermaid);
+			document.addEventListener("astro:page-load", initMermaid);
 			initMermaid();
 		</script>
 	</body>

@@ -7,17 +7,16 @@ import Layout from "../layouts/Layout.astro";
 <Layout title={`404 - ${i18n(I18nKey.notFound)}`}>
 	<div class="site-page not-found-page">
 		<div class="site-shell not-found-content">
-			<p class="site-eyebrow">LOST IN THE GARDEN</p>
-			<h1 class="not-found-code">404</h1>
+			<p class="site-eyebrow">Page not found</p>
+			<h1 aria-label="404" class="not-found-code">
+				4<img src="/images/echo1-small.webp" width="220" height="220" alt="" />4
+			</h1>
 			<h2 class="site-title">{i18n(I18nKey.notFound)}</h2>
 			<p class="mt-4 text-neutral-500 dark:text-neutral-400">
 				{i18n(I18nKey.notFoundDesc)}
 			</p>
 			<div class="mt-8">
-				<a
-					href="/"
-					class="site-button site-button-primary"
-				>
+				<a href="/" class="site-button site-button-primary">
 					{i18n(I18nKey.returnHome)}
 				</a>
 			</div>
@@ -26,10 +25,36 @@ import Layout from "../layouts/Layout.astro";
 </Layout>
 
 <style>
-	.not-found-page { display: grid; place-items: center; min-height: 82vh; }
-	.not-found-content { max-width: 560px; text-align: center; }
-	.not-found-content .site-eyebrow { justify-content: center; }
-	.not-found-code { margin: 0 0 18px; color: var(--accent); font: 700 clamp(96px,18vw,180px)/.9 var(--font-mono); letter-spacing: -.1em; opacity: .16; }
-	.not-found-content > p:not(.site-eyebrow) { color: var(--text-secondary); line-height: 1.8; }
-	.not-found-content .site-button { margin-top: 12px; text-decoration: none; }
+	.not-found-page {
+		display: grid;
+		place-items: center;
+		min-height: 82vh;
+	}
+	.not-found-content {
+		max-width: 560px;
+		text-align: center;
+	}
+	.not-found-content .site-eyebrow {
+		justify-content: center;
+	}
+	.not-found-code {
+		margin: 0 0 18px;
+		color: var(--accent);
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		font: 800 clamp(96px, 22vw, 200px)/1 var(--display);
+	}
+	.not-found-code img {
+		width: 1.15em;
+		height: 1.15em;
+	}
+	.not-found-content > p:not(.site-eyebrow) {
+		color: var(--text-secondary);
+		line-height: 1.8;
+	}
+	.not-found-content .site-button {
+		margin-top: 12px;
+		text-decoration: none;
+	}
 </style>

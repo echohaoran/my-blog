@@ -22,7 +22,7 @@ const pageTitle = `关于 - ${siteConfig.title}`;
 			<section class="about-intro">
 				<p class="site-eyebrow">ABOUT THE AUTHOR</p>
 				<div class="about-author">
-					<div class="about-avatar"><img src={profileConfig.avatar} alt={profileConfig.name} /></div>
+					<div class="about-avatar"><img src="/images/avatars/sticker_03.png" alt={profileConfig.name} /></div>
 					<div><h1>{profileConfig.name}</h1><p>“{profileConfig.bio}”</p></div>
 				</div>
 
@@ -198,9 +198,9 @@ const pageTitle = `关于 - ${siteConfig.title}`;
 	.about-shell { width: min(var(--reading-width), calc(100% - (var(--site-gutter) * 2))); }
 	.about-intro { margin-bottom: 72px; }
 	.about-author { display: flex; align-items: center; gap: 28px; margin: 28px 0 44px; padding-bottom: 36px; border-bottom: 1px solid var(--border-color); }
-	.about-avatar { display: grid; place-items: center; flex-shrink: 0; width: 112px; height: 112px; border: 1px dashed var(--accent); border-radius: 50%; background: var(--accent-soft); }
+	.about-avatar { display: grid; place-items: center; flex-shrink: 0; width: 112px; height: 112px; background: var(--signal); transform:rotate(-6deg); }
 	.about-avatar img { width: 92px; height: 92px; object-fit: contain; }
-	.about-author h1 { margin: 0; color: var(--text-primary); font-size: clamp(30px,4vw,44px); line-height: 1.2; letter-spacing: -.045em; }
+	.about-author h1 { margin: 0; color: var(--text-primary); font-size: clamp(32px,5vw,78px);font-weight:800; line-height: 1.2; letter-spacing: -.045em; }
 	.about-author p { margin: 12px 0 0; color: var(--text-secondary); font-size: 14px; }
 	.about-page section > h2 { padding-bottom: 12px; border-bottom: 1px solid var(--border-color); color: var(--text-primary) !important; font-size: 25px !important; letter-spacing: -.035em; }
 	.about-page section > h2 + p { color: var(--text-muted) !important; font-family: var(--font-mono); font-size: 11px !important; }
@@ -210,7 +210,7 @@ const pageTitle = `关于 - ${siteConfig.title}`;
 	.about-page a:hover { color: var(--accent) !important; }
 	.about-page .prose strong { color: var(--accent); }
 	.about-page .prose a { color: var(--accent); text-decoration-color: color-mix(in srgb, var(--accent) 35%, transparent); }
-	.about-page section > div.mt-10.p-6 { border-color: var(--border-color) !important; border-radius: 8px; background: var(--accent-soft); }
+	.about-page section > div.mt-10.p-6 { border-color: var(--border-color) !important;  background: var(--accent-soft); }
 	.about-page section > div.mt-10.p-6 p:last-child { color: var(--accent) !important; font-family: var(--font-mono); }
 	@media (max-width: 560px) {
 		.about-author { align-items: flex-start; gap: 18px; }

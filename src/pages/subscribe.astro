@@ -1,24 +1,110 @@
 ---
-import SubscribePage from "@components/pages/SubscribePage";
 import Layout from "@layouts/Layout.astro";
+import IndexHeading from "../components/layout/IndexHeading.astro";
 import { siteConfig } from "../config";
 import I18nKey from "../i18n/i18nKey";
 import { i18n } from "../i18n/translation";
-
-const subscribeLabel = i18n(I18nKey.subscribe);
-const pageTitle = `${subscribeLabel} - ${siteConfig.title}`;
-const metaDescription = `${siteConfig.title} - ${subscribeLabel}`;
+const label = i18n(I18nKey.subscribe);
+const feeds = [
+	{ name: "Atom 1.0", path: "/atom.xml" },
+	{ name: "RSS 2.0", path: "/rss.xml" },
+];
 ---
 
-<Layout title={pageTitle} description={metaDescription}>
-	<div class="site-page">
-		<div class="site-shell">
-			<header class="site-page-header">
-				<p class="site-eyebrow">STAY IN THE LOOP</p>
-				<h1 class="site-title">{subscribeLabel}</h1>
-				<p class="site-description">订阅更新，不错过新的教程、实践与思考。</p>
-			</header>
-			<SubscribePage client:load />
-		</div>
-	</div>
+<Layout title={`${label} - ${siteConfig.title}`} description={i18n(I18nKey.subscribeDesc)}>
+	<IndexHeading slot="index-heading" title={label} label="Subscribe"
+		>将订阅地址粘贴到你的阅读器中，获取最新文章。</IndexHeading
+	>
+	{
+		feeds.map(({ name, path }) => (
+			<section>
+				<h2>{name}</h2>
+				<a data-astro-reload href={path}>
+					{new URL(path, siteConfig.url).href}
+				</a>
+				<button class="site-button" data-feed aria-live="polite">
+					复制地址
+				</button>
+			</section>
+		))
+	}
+	<details id="feed-preview">
+		<summary>预览 Atom 源</summary>
+		<pre tabindex="0">正在加载…</pre>
+		<a data-astro-reload href="/atom.xml">查看完整内容 ↗</a>
+	</details>
 </Layout>
+<script>
+	function initFeeds() {
+		document.querySelectorAll<HTMLButtonElement>("[data-feed]").forEach((button) => {
+			button.onclick = async () => {
+				try {
+					await navigator.clipboard.writeText(button.previousElementSibling!.textContent!.trim());
+					button.textContent = "地址已复制";
+				} catch {
+					button.textContent = "请手动复制链接";
+				}
+				setTimeout(() => (button.textContent = "复制地址"), 2400);
+			};
+		});
+		const preview = document.querySelector<HTMLDetailsElement>("#feed-preview");
+		if (!preview) return;
+		preview.ontoggle = async () => {
+			if (!preview.open || preview.dataset.loaded) return;
+			const output = preview.querySelector("pre")!;
+			try {
+				const res = await fetch("/atom.xml");
+				if (!res.ok) throw new Error();
+				output.textContent = (await res.text()).slice(0, 4500) + "…";
+				preview.dataset.loaded = "true";
+			} catch {
+				output.textContent = "预览暂时不可用，请打开下方链接。";
+			}
+		};
+	}
+	initFeeds();
+	document.addEventListener("astro:page-load", initFeeds);
+</script>
+<style>
+	section {
+		display: grid;
+		grid-template-columns: 20% minmax(0, 1fr) auto;
+		align-items: center;
+		gap: 16px;
+		padding: 28px 0;
+		border-bottom: 1px solid var(--border-color);
+	}
+	h2 {
+		font-weight: 750;
+		font-size: 26px;
+	}
+	a {
+		font: 14px var(--font-mono);
+		text-decoration: underline;
+		overflow-wrap: anywhere;
+	}
+	summary {
+		padding: 28px 0;
+		font-weight: 650;
+	}
+	pre {
+		max-height: 42svh;
+		color: #ddd;
+		background: #141517;
+		padding: 20px;
+		white-space: pre-wrap;
+		overflow: auto;
+		overflow-wrap: anywhere;
+		margin-bottom: 20px;
+		font-size: 13px;
+	}
+	@media (max-width: 740px) {
+		section {
+			grid-template-columns: 1fr auto;
+		}
+		section a {
+			grid-row: 2;
+			grid-column: 1/-1;
+		}
+	}
+</style>

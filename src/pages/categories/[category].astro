@@ -1,10 +1,9 @@
 ---
-import { categories } from "../../data/taxonomies";
 import Layout from "../../layouts/Layout.astro";
-import { getSortedPosts } from "../../utils/content-utils";
+import { getSortedPosts, getCategoryList } from "../../utils/content-utils";
 
 export async function getStaticPaths() {
-	return categories.map((cat) => ({ params: { category: cat.name }, props: { name: cat.name, count: cat.count } }));
+	return (await getCategoryList()).map((cat) => ({ params: { category: cat.name }, props: { name: cat.name, count: cat.count } }));
 }
 const { name, count } = Astro.props;
 const posts = (await getSortedPosts()).filter((post) => post.data.category === name);

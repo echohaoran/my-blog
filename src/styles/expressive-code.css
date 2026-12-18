@@ -1,13 +1,13 @@
 /* Minimal expressive code overrides for modern theme */
 .expressive-code {
   margin: 1.5rem 0;
-  border-radius: 0.5rem;
+  border-radius: 0;
   overflow: hidden;
   box-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.05);
 }
 
 .expressive-code .frame {
-  border-radius: 0.5rem !important;
+  border-radius: 0 !important;
 }
 
 .expressive-code .frame .header {
@@ -20,6 +20,7 @@
 
 .expressive-code pre {
   padding: 1rem 0 !important;
+  background: #151619 !important;
 }
 
 .expressive-code .code {

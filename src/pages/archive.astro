@@ -15,49 +15,119 @@ const years = Array.from(grouped.keys()).sort((a, b) => Number(b) - Number(a));
 const formatDate = (date: Date) => date.toLocaleDateString("zh-CN", { month: "2-digit", day: "2-digit" });
 ---
 
-<Layout title={`归档 - ${siteConfig.title}`} description={`按时间浏览 ${siteConfig.title} 的 ${sortedPosts.length} 篇文章`}>
+<Layout
+	title={`归档 - ${siteConfig.title}`}
+	description={`按时间浏览 ${siteConfig.title} 的 ${sortedPosts.length} 篇文章`}
+>
 	<IndexHeading slot="index-heading" title="文章归档">
 		按年份浏览 {sortedPosts.length} 篇公开文章
 	</IndexHeading>
 	<div class="archive-timeline">
-		{years.map((year) => {
-			const posts = grouped.get(year)!;
-			return (
-				<section class="archive-year">
-					<div class="year-label"><strong>{year}</strong><span>{posts.length} 篇</span></div>
-					<div class="site-card archive-list">
-						{posts.map((post) => (
-							<article>
-								<a href={`/posts/${post.slug}/`} class="site-post-row">
-									<time datetime={post.data.published.toISOString()}>{formatDate(post.data.published)}</time>
-									<div><h2>{post.data.title}</h2><p>{post.data.category || "技术笔记"}</p></div>
-									<span class="row-arrow" aria-hidden="true">↗</span>
-								</a>
-							</article>
-						))}
-					</div>
-				</section>
-			);
-		})}
+		{
+			years.map((year) => {
+				const posts = grouped.get(year)!;
+				return (
+					<section class="archive-year">
+						<div class="year-label">
+							<>
+								<strong>{year}</strong>
+								<span>{posts.length} 篇</span>
+							</>
+						</div>
+						<div class="archive-list">
+							{posts.map((post) => (
+								<article>
+									<a href={`/posts/${post.slug}/`} class="site-post-row">
+										<time datetime={post.data.published.toISOString()}>
+											{formatDate(post.data.published)}
+										</time>
+										<div>
+											<h2>{post.data.title}</h2>
+											<p>{post.data.category || "技术笔记"}</p>
+										</div>
+										<span class="row-arrow" aria-hidden="true">
+											↗
+										</span>
+									</a>
+								</article>
+							))}
+						</div>
+					</section>
+				);
+			})
+		}
 	</div>
 </Layout>
 
 <style>
-	.archive-timeline { display: grid; gap: 64px; }
-	.archive-year { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 38px; }
-	.year-label { display: flex; flex-direction: column; gap: 8px; padding-top: 2px; }
-	.year-label strong { color: var(--accent); font: 600 30px/1 var(--font-mono); letter-spacing: -.06em; }
-	.year-label span { color: var(--text-muted); font-size: 11px; }
-	.archive-list { padding-inline: 20px; }
-	.archive-list article:last-child .site-post-row { border-bottom: 0; }
-	.archive-year .site-post-row { grid-template-columns: 60px minmax(0, 1fr) auto; padding-block: 20px; }
-	.archive-year .site-post-row p { margin-top: 4px; font-size: 11px; -webkit-line-clamp: 1; }
+	.archive-timeline {
+		display: grid;
+		gap: 64px;
+	}
+	.archive-year {
+		display: grid;
+		grid-template-columns: minmax(115px, 20%) minmax(0, 1fr);
+		gap: 38px;
+	}
+	.year-label {
+		display: flex;
+		flex-direction: column;
+		gap: 12px;
+		padding-top: 16px;
+		position: sticky;
+		top: calc(var(--bar) + 20px);
+		align-self: start;
+	}
+	.year-label strong {
+		color: var(--accent);
+		font: 800 clamp(44px, 5vw, 76px)/1 var(--display);
+		letter-spacing: -0.06em;
+	}
+	.year-label span {
+		color: var(--text-muted);
+		font-size: 11px;
+	}
+	.archive-list {
+		border-top: 1px solid var(--border-color);
+	}
+	.archive-list article:last-child .site-post-row {
+		border-bottom: 0;
+	}
+	.archive-year .site-post-row {
+		grid-template-columns: 60px minmax(0, 1fr) auto;
+		padding-block: 20px;
+	}
+	.archive-year h2 {
+		font-size: 17px;
+	}
+	.archive-year .site-post-row p {
+		margin-top: 4px;
+		font-size: 11px;
+		-webkit-line-clamp: 1;
+	}
 	@media (max-width: 640px) {
-		.archive-timeline { gap: 48px; }
-		.archive-year { grid-template-columns: 1fr; gap: 18px; }
-		.year-label { flex-direction: row; align-items: baseline; gap: 12px; }
-		.year-label strong { font-size: 26px; }
-		.archive-year .site-post-row { grid-template-columns: 46px minmax(0, 1fr) auto; gap: 12px; }
-		.archive-year .site-post-row time { grid-column: auto; }
+		.archive-timeline {
+			gap: 48px;
+		}
+		.archive-year {
+			grid-template-columns: 1fr;
+			gap: 18px;
+		}
+		.year-label {
+			position: static;
+			flex-direction: row;
+			align-items: baseline;
+			gap: 12px;
+		}
+		.year-label strong {
+			font-size: 34px;
+		}
+		.archive-year .site-post-row {
+			grid-template-columns: 46px minmax(0, 1fr) auto;
+			gap: 12px;
+		}
+		.archive-year .site-post-row time {
+			grid-column: auto;
+		}
 	}
 </style>

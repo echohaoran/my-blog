@@ -3,17 +3,75 @@ import { siteYaml } from "../../config";
 
 const enableComments = siteYaml.features.comments;
 const giscus = siteYaml.giscus;
+const giscusConfig = {
+	repo: siteYaml.giscus.repo,
+	repoId: siteYaml.giscus.repo_id,
+	category: siteYaml.giscus.category,
+	categoryId: siteYaml.giscus.category_id,
+	mapping: siteYaml.giscus.mapping,
+	theme: siteYaml.giscus.theme,
+	lang: siteYaml.giscus.lang || "zh-CN",
+};
 ---
-{enableComments && giscus.repo_id && giscus.category_id && (
-<div class="w-full" data-nosnippet aria-label="评论">
-    <h3 class="text-lg font-semibold text-neutral-900 dark:text-white mb-6">Comments</h3>
-    <div class="giscus" style="min-height: 200px;"></div>
-</div>
-)}
-{enableComments && !giscus.repo_id && (
-<div class="w-full rounded-xl border border-neutral-200 bg-white/50 p-6 text-center dark:border-white/10 dark:bg-white/[0.02]">
-    <p class="text-sm text-neutral-400 dark:text-neutral-500">
-        Comments not configured. Set Giscus <code class="text-xs px-1 py-0.5 rounded bg-neutral-100 dark:bg-neutral-800">repo_id</code> and <code class="text-xs px-1 py-0.5 rounded bg-neutral-100 dark:bg-neutral-800">category_id</code> in <code class="text-xs px-1 py-0.5 rounded bg-neutral-100 dark:bg-neutral-800">src/site.yml</code>.
-    </p>
-</div>
-)}
+
+{
+	enableComments && giscus.repo_id && giscus.category_id && (
+		<div class="w-full" data-nosnippet aria-label="评论">
+			<h3 class="text-lg font-semibold text-neutral-900 dark:text-white mb-6">Comments</h3>
+			<div class="giscus" data-config={JSON.stringify(giscusConfig)} style="min-height: 200px;" />
+		</div>
+	)
+}
+{
+	enableComments && !giscus.repo_id && (
+		<div class="w-full rounded-xl border border-neutral-200 bg-white/50 p-6 text-center dark:border-white/10 dark:bg-white/[0.02]">
+			<p class="text-sm text-neutral-400 dark:text-neutral-500">
+				Comments not configured. Set Giscus{" "}
+				<code class="text-xs px-1 py-0.5 rounded bg-neutral-100 dark:bg-neutral-800">repo_id</code> and{" "}
+				<code class="text-xs px-1 py-0.5 rounded bg-neutral-100 dark:bg-neutral-800">category_id</code> in{" "}
+				<code class="text-xs px-1 py-0.5 rounded bg-neutral-100 dark:bg-neutral-800">src/site.yml</code>.
+			</p>
+		</div>
+	)
+}
+<script>
+	function loadGiscus() {
+		const div = document.querySelector<HTMLElement>(".giscus");
+		if (!div || div.dataset.watching) return;
+		div.dataset.watching = "true";
+		const giscusConfig = JSON.parse(div.dataset.config!);
+		// 已经加载过就不再重复注入
+		if (div.querySelector("script, iframe.giscus-frame")) return;
+		const s = document.createElement("script");
+		s.src = "https://giscus.app/client.js";
+		s.setAttribute("data-repo", giscusConfig.repo);
+		s.setAttribute("data-repo-id", giscusConfig.repoId);
+		s.setAttribute("data-category", giscusConfig.category);
+		s.setAttribute("data-category-id", giscusConfig.categoryId);
+		s.setAttribute("data-mapping", giscusConfig.mapping);
+		s.setAttribute("data-strict", "0");
+		s.setAttribute("data-reactions-enabled", "1");
+		s.setAttribute("data-emit-metadata", "0");
+		s.setAttribute("data-input-position", "bottom");
+		s.setAttribute("data-theme", giscusConfig.theme);
+		s.setAttribute("data-lang", giscusConfig.lang);
+		s.setAttribute("crossorigin", "anonymous");
+		s.async = true;
+		if ("IntersectionObserver" in window) {
+			const observer = new IntersectionObserver(
+				([entry]) => {
+					if (entry.isIntersecting) {
+						observer.disconnect();
+						div.appendChild(s);
+					}
+				},
+				{ rootMargin: "400px" },
+			);
+			observer.observe(div);
+			document.addEventListener("astro:before-swap", () => observer.disconnect(), { once: true });
+		} else div.appendChild(s);
+	}
+	// 首次加载 + view transitions 导航后都触发
+	document.addEventListener("astro:page-load", loadGiscus);
+	loadGiscus();
+</script>

@@ -1,157 +1,281 @@
 ---
 import type { NavBarLink } from "../types/config";
-import { Icon } from "astro-icon/components";
+import { siteYaml } from "../config";
 import { contactLinks } from "../data/contacts";
-
-export interface Props {
-  links: NavBarLink[];
-  siteTitle: string;
-  avatar: string;
+import EchoMark from "./layout/EchoMark.astro";
+import Search from "./search/Search.astro";
+interface Props {
+	links: NavBarLink[];
+	siteTitle: string;
 }
-
-const { links, siteTitle, avatar } = Astro.props;
-const currentPath = Astro.url.pathname.replace(/\/$/, "") || "/";
+const { links, siteTitle } = Astro.props;
+const pages = [{ name: "首页", url: "/" }, ...links, { name: "关于", url: "/about/" }];
+const current = (url: string) =>
+	url === "/" ? Astro.url.pathname === "/" : Astro.url.pathname.startsWith(url);
 ---
 
+<a href="#main" class="skip">跳到正文</a>
 <header class="site-header">
-  <div class="header-inner">
-    <a class="header-brand floating-glass" href="/" aria-label={`${siteTitle}，返回首页`}>
-      <img src={avatar} alt="" width="32" height="32" />
-      <span>{siteTitle}</span>
-    </a>
-    <nav class="header-nav floating-glass" aria-label="主导航">
-      <div class="header-nav-links">
-      {links.map((link) => {
-        const linkPath = link.url.replace(/\/$/, "") || "/";
-        const active = linkPath === "/" ? currentPath === "/" : currentPath === linkPath || currentPath.startsWith(`${linkPath}/`);
-        return <a href={link.url} aria-current={active ? "page" : undefined}>{link.name}</a>;
-      })}
-      </div>
-    </nav>
-    <div class="header-contact-menu">
-      <button class="contact-toggle floating-glass" id="header-contact-toggle" type="button" aria-label="联系方式" aria-controls="header-contacts" aria-expanded="false">
-        <Icon name="fa6-regular:address-card" aria-hidden="true" />
-      </button>
-      <nav class="header-contacts floating-glass" id="header-contacts" aria-label="联系方式">
-        {contactLinks.map((contact, index) => {
-          const external = !contact.url.startsWith("mailto:");
-          const qrId = contact.image ? `contact-qr-${index}` : undefined;
-          return (
-            <div class="contact-item">
-              <a class="contact-link" href={contact.url} target={external ? "_blank" : undefined} rel={external ? "noopener noreferrer" : undefined} aria-label={contact.name} aria-describedby={qrId} title={contact.image ? undefined : contact.name}>
-                <img class="contact-favicon" src={contact.favicon} alt="" width="19" height="19" loading="lazy" />
-                <span class="contact-name" aria-hidden="true">{contact.name}</span>
-              </a>
-              {contact.image && (
-                <div class="contact-popover" id={qrId} role="tooltip">
-                  <strong>{contact.name}</strong>
-                  <img src={contact.image} alt={`${contact.name}二维码`} width="200" height="200" loading="lazy" />
-                  <span>扫码查看，或点击图标打开</span>
-                </div>
-              )}
-            </div>
-          );
-        })}
-      </nav>
-    </div>
-    <button class="theme-toggle header-theme floating-glass" type="button" aria-label="切换明暗主题" title="切换明暗主题">
-      <svg class="theme-sun" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42m0-14.14-1.42 1.42M6.35 17.65l-1.42 1.42"/></svg>
-      <svg class="theme-moon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.9 12.5A9 9 0 1 1 11.5 3a6 6 0 0 0 9.4 9.5Z"/></svg>
-    </button>
-  </div>
+	<div class="bar">
+		<a href="/" class="brand"><EchoMark />{siteTitle}</a>
+		<nav aria-label="主导航">
+			{
+				pages.map(({ name, url }) => (
+					<a href={url} aria-current={current(url) ? "page" : undefined}>
+						{name}
+					</a>
+				))
+			}
+		</nav>
+		<div class="tools">
+			{
+				siteYaml.features.search && (
+					<a href="/blog/#search-input" aria-label="搜索文章" data-search title="搜索 Ctrl / ⌘ K">
+						<svg viewBox="0 0 24 24">
+							<>
+								<circle cx="10.5" cy="10.5" r="7.5" />
+								<path d="m16 16 6 6" />
+							</>
+						</svg>
+					</a>
+				)
+			}
+			<button class="theme-toggle" aria-label="切换明暗主题"
+				><svg viewBox="0 0 24 24"
+					><circle cx="12" cy="12" r="9"></circle><path fill="currentColor" d="M12 3a9 9 0 0 0 0 18Z"
+					></path></svg
+				></button
+			>
+			<details class="menu">
+				<summary aria-label="导航和联系方式"
+					><svg viewBox="0 0 24 24"><path d="M1 8h22M1 16h22"></path></svg></summary
+				>
+				<div class="panel">
+					<nav aria-label="更多导航">
+						{
+							[...pages, { name: "订阅", url: "/subscribe/" }].map(({ name, url }) => (
+								<a href={url} aria-current={current(url) ? "page" : undefined}>
+									{name} <span>↗</span>
+								</a>
+							))
+						}
+					</nav>
+					<p>联系方式</p>
+					<div class="contacts">
+						{
+							contactLinks.map((c) => (
+								<div>
+									<a href={c.url} target="_blank" rel="noopener noreferrer">
+										{c.name} ↗
+									</a>
+									{c.image && (
+										<details>
+											<summary aria-label={`${c.name}二维码`}>扫码</summary>
+											<img src={c.image} width="160" height="160" loading="lazy" alt={`${c.name}二维码`} />
+										</details>
+									)}
+								</div>
+							))
+						}
+					</div>
+				</div>
+			</details>
+		</div>
+	</div>
 </header>
-
+{siteYaml.features.search && <Search />}
 <script>
-  document.addEventListener("click", (event) => {
-    const toggle = document.getElementById("header-contact-toggle");
-    if (!toggle || !(event.target instanceof Element)) return;
-    if (toggle.contains(event.target)) {
-      toggle.setAttribute("aria-expanded", String(toggle.getAttribute("aria-expanded") !== "true"));
-    } else if (!event.target.closest("#header-contacts")) {
-      toggle.setAttribute("aria-expanded", "false");
-    }
-  });
-
-  document.addEventListener("keydown", (event) => {
-    if (event.key !== "Escape") return;
-    const toggle = document.getElementById("header-contact-toggle");
-    if (toggle?.getAttribute("aria-expanded") === "true" && toggle.getClientRects().length) {
-      toggle.setAttribute("aria-expanded", "false");
-      if (document.getElementById("header-contacts")?.contains(document.activeElement)) toggle.focus();
-    }
-  });
+	document.addEventListener("keydown", (e) => {
+		const menu = document.querySelector<HTMLDetailsElement>(".menu[open]");
+		if (menu && e.key === "Escape") {
+			menu.open = false;
+			menu.querySelector("summary")?.focus();
+		}
+	});
+	function dismiss(e: Event) {
+		const menu = document.querySelector<HTMLDetailsElement>(".menu[open]");
+		if (
+			menu &&
+			e.target instanceof Element &&
+			(!menu.contains(e.target) || (e.type === "click" && e.target.closest("a")))
+		)
+			menu.open = false;
+	}
+	document.addEventListener("click", dismiss);
+	document.addEventListener("focusin", dismiss);
 </script>
-
 <style>
-  .site-header { position: fixed; top: 0; inset-inline: 0; z-index: 50; pointer-events: none; }
-  .site-header[hidden] { display: none; }
-  .header-inner { width: min(1280px, calc(100% - 48px)); min-height: 72px; margin: auto; display: flex; align-items: center; gap: 12px; }
-  .header-inner > * { pointer-events: auto; }
-  .header-brand, .header-nav, .header-contacts, .contact-toggle, .header-theme { border-radius: 9999px; }
-  .header-brand { display: inline-flex; align-items: center; gap: 10px; flex: none; min-height: 52px; padding-inline: 12px; color: var(--text-primary); font-weight: 700; font-size: 17px; text-decoration: none; white-space: nowrap; }
-  .header-brand img { width: 32px; height: 32px; border-radius: 50%; object-fit: cover; }
-  .header-nav { display: flex; align-items: center; min-width: 0; min-height: 52px; margin-inline-end: auto; padding-inline: 4px; }
-  .header-nav-links { display: flex; align-items: center; gap: 2px; min-width: 0; overflow-x: auto; scrollbar-width: none; }
-  .header-nav-links::-webkit-scrollbar { display: none; }
-  .header-contact-menu { flex: none; }
-  .contact-toggle { display: none; }
-  .header-contacts { display: flex; align-items: center; gap: 2px; min-height: 52px; padding-inline: 4px; }
-  .contact-item { position: relative; }
-  .contact-link { display: grid; place-items: center; width: 40px; height: 44px; color: var(--text-secondary); border-radius: 9999px; text-decoration: none; }
-  .contact-link:hover, .contact-link:focus-visible, .contact-toggle:hover, .contact-toggle[aria-expanded="true"] { color: var(--accent); background: var(--surface-hover); }
-  .contact-link :global(svg), .contact-toggle :global(svg) { width: 19px; height: 19px; }
-  .contact-name { display: none; }
-  .contact-favicon { width: 19px; height: 19px; border-radius: 4px; flex: none; }
-  .contact-popover { position: absolute; top: 100%; right: -4px; z-index: 60; display: none; width: 224px; padding: 12px; border: 1px solid var(--border-color); border-radius: 12px; background: var(--card-bg); box-shadow: 0 8px 24px rgba(0, 0, 0, .14); text-align: center; }
-  .contact-item:hover .contact-popover, .contact-item:focus-within .contact-popover { display: block; }
-  .contact-popover strong { display: block; margin-bottom: 8px; color: var(--text-primary); font-size: 14px; }
-  .contact-popover img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: contain; border-radius: 4px; }
-  .contact-popover span { display: block; margin-top: 8px; color: var(--text-secondary); font-size: 12px; line-height: 1.5; white-space: normal; }
-  .header-nav a { display: flex; align-items: center; min-height: 44px; padding-inline: 12px; border-radius: 9999px; color: var(--text-secondary); font-size: 14px; font-weight: 500; text-decoration: none; white-space: nowrap; }
-  .header-nav a:hover, .header-nav a[aria-current="page"] { color: var(--accent); background: var(--surface-hover); }
-  .header-nav a:focus-visible { outline-offset: -3px; }
-  .header-theme { display: grid; place-items: center; width: 52px; height: 52px; flex: none; color: var(--text-primary); }
-  .header-theme:hover { color: var(--accent); background: var(--surface-hover); }
-  .header-theme svg { grid-area: 1 / 1; width: 20px; height: 20px; }
-  .theme-moon, :global(.dark) .theme-sun { opacity: 0; }
-  :global(.dark) .theme-moon { opacity: 1; }
-  @media (prefers-reduced-motion: no-preference) {
-    .header-nav a, .contact-link, .contact-toggle, .header-theme {
-      transition: background-color 160ms ease, color 160ms ease, scale 160ms ease;
-    }
-    .header-nav a:active, .contact-link:active, .contact-toggle:active, .header-theme:active { scale: .96; }
-    .header-theme svg { transition: opacity 180ms ease, rotate 200ms ease; }
-    .theme-moon { rotate: 18deg; }
-    :global(.dark) .theme-sun { rotate: -18deg; }
-    :global(.dark) .theme-moon { rotate: 0deg; }
-  }
-  @media (min-width: 768px) and (max-width: 900px) {
-    .header-inner { gap: 8px; }
-    .contact-link { width: 36px; }
-  }
-  @media (max-width: 767px) {
-    .header-inner { position: relative; width: calc(100% - 32px); min-height: 0; display: grid; grid-template-columns: minmax(0, 1fr) auto auto; gap: 6px 8px; padding-top: 8px; }
-    .header-brand { justify-self: start; min-height: 48px; }
-    .header-theme { width: 48px; height: 48px; }
-    .header-nav { grid-column: 1 / -1; grid-row: 2; justify-self: start; min-height: 48px; max-width: 100%; }
-    .contact-toggle { display: grid; place-items: center; width: 48px; height: 48px; color: var(--text-primary); }
-    .header-contacts {
-      position: absolute;
-      inset-block-start: 60px;
-      inset-inline-end: 0;
-      display: none;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      width: min(304px, 100%);
-      gap: 4px;
-      padding: 8px;
-      border-radius: 18px;
-      z-index: 1;
-    }
-    .contact-toggle[aria-expanded="true"] + .header-contacts { display: grid; }
-    .contact-item { position: static; }
-    .contact-link { display: flex; gap: 8px; width: 100%; padding-inline: 8px; }
-    .contact-link :global(svg) { flex: none; }
-    .contact-name { display: block; font-size: 12px; }
-    .contact-popover { right: 0; }
-  }
+	.skip {
+		position: fixed;
+		top: -100px;
+		left: 10px;
+		background: var(--signal);
+		color: black;
+		z-index: 99;
+		padding: 12px;
+	}
+	.skip:focus {
+		top: 10px;
+	}
+	.site-header {
+		position: fixed;
+		inset: 0 0 auto;
+		z-index: 50;
+		background: #090a0c;
+		color: white;
+		border-bottom: 1px solid #ffffff32;
+	}
+	.bar,
+	.brand,
+	nav,
+	.tools,
+	.tools > a,
+	button,
+	.menu > summary {
+		display: flex;
+		align-items: center;
+	}
+	.bar {
+		height: var(--bar);
+		width: min(1640px, 87%);
+		margin: auto;
+		justify-content: space-between;
+	}
+	.brand {
+		gap: 12px;
+		letter-spacing: -0.055em;
+		font-size: 21px;
+		font-weight: 800;
+	}
+	.brand :global(.echo-mark) {
+		width: 40px;
+		height: auto;
+	}
+	.bar > nav {
+		gap: clamp(24px, 3.4vw, 64px);
+		position: absolute;
+		left: 50%;
+		transform: translateX(-50%);
+		height: 100%;
+	}
+	nav a {
+		display: flex;
+		align-items: center;
+		height: 100%;
+		color: #d0d0d0;
+		font-size: 14px;
+		font-weight: 550;
+		position: relative;
+		letter-spacing: 0.06em;
+	}
+	a:hover,
+	button:hover,
+	summary:hover,
+	nav a[aria-current] {
+		color: var(--signal);
+	}
+	.bar > nav a:after {
+		content: "";
+		position: absolute;
+		bottom: 0;
+		width: 100%;
+		height: 3px;
+		background: var(--signal);
+		transform: scaleX(0);
+		transition: transform 0.24s;
+	}
+	.bar > nav a:is([aria-current], :hover):after {
+		transform: none;
+	}
+	.tools {
+		gap: 6px;
+		margin-right: -10px;
+	}
+	.tools > a,
+	button,
+	.menu > summary {
+		width: 44px;
+		height: 44px;
+		justify-content: center;
+	}
+	svg {
+		width: 21px;
+		fill: none;
+		stroke: currentColor;
+		stroke-width: 1.8;
+	}
+	summary {
+		list-style: none;
+	}
+	summary::-webkit-details-marker {
+		display: none;
+	}
+	.menu {
+		position: relative;
+	}
+	.menu[open] > summary {
+		color: var(--signal);
+	}
+	.panel {
+		position: absolute;
+		right: 0;
+		top: calc(22px + var(--bar) / 2 + 1px);
+		width: min(400px, calc(100vw - 28px));
+		max-height: calc(100dvh - var(--bar) - 12px);
+		background: #101113;
+		padding: 24px;
+		overflow: auto;
+		box-shadow: 0 20px 60px #0005;
+	}
+	.panel nav,
+	.contacts {
+		display: grid;
+		grid-template-columns: 1fr 1fr;
+		gap: 0 22px;
+	}
+	.panel nav a,
+	.contacts > div {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		border-bottom: 1px solid #444;
+		min-height: 48px;
+	}
+	.panel p {
+		margin: 30px 0 8px;
+		font-size: 12px;
+		color: #aaa;
+	}
+	.contacts > div {
+		flex-wrap: wrap;
+		font-size: 13px;
+	}
+	.contacts summary {
+		color: var(--signal);
+		padding: 12px 0;
+	}
+	.contacts a {
+		padding: 12px 0;
+	}
+	@media (max-width: 850px) {
+		.bar {
+			width: calc(100% - 44px);
+		}
+		.bar > nav {
+			display: none;
+		}
+		.brand {
+			font-size: 17px;
+			gap: 8px;
+		}
+		.brand :global(.echo-mark) {
+			width: 32px;
+		}
+		.tools {
+			gap: 0;
+		}
+		.panel {
+			padding: 18px;
+		}
+	}
 </style>

@@ -6,101 +6,374 @@ import Layout from "../../layouts/Layout.astro";
 import { getSortedPosts } from "../../utils/content-utils";
 const allPosts = await getSortedPosts();
 const allSeries = await getCollection("seri");
-const seriesPosts = (seri: (typeof allSeries)[number]) => allPosts.filter(post => post.data.series === (seri.data.filter?.series || seri.id) || post.data.series === seri.data.title);
-const nonEmptySeries = allSeries.filter(seri => seriesPosts(seri).length > 0);
-const panels = [{ title: "最新发布", posts: allPosts.slice(0, 10) }, { title: "可能感兴趣", posts: [...allPosts].sort(() => Math.random() - .5).slice(0, 10) }];
+const seriesPosts = (seri: (typeof allSeries)[number]) =>
+	allPosts.filter(
+		(post) =>
+			post.data.series === (seri.data.filter?.series || seri.id) || post.data.series === seri.data.title,
+	);
+const nonEmptySeries = allSeries.filter((seri) => seriesPosts(seri).length > 0);
+const panels = [
+	{ title: "最新发布", posts: allPosts.slice(0, 10) },
+	{ title: "可能感兴趣", posts: [...allPosts].sort(() => Math.random() - 0.5).slice(0, 10) },
+];
 ---
+
 <Layout title={`专题 - ${siteConfig.title}`} description="按专题浏览教程、工具与技术文章">
-  <IndexHeading slot="index-heading" title="专题">
-    按专题浏览教程、工具与技术文章
-  </IndexHeading>
-  <div class="topics-page">
-    <div class="site-shell topics-layout">
-      <aside class="topics-nav" aria-label="专题导航">
-        <div class="topics-nav-content">
-          <div class="topics-nav-heading">浏览专题 <span>{nonEmptySeries.length}</span></div>
-          <div class="topics-nav-scroll glass-scrollbar" data-scrollbar-region>
-            <button class="topic-choice" data-topic="" aria-pressed="true"><span>最新与推荐</span><span>全部</span></button>
-            {nonEmptySeries.map(seri => <button class="topic-choice" data-topic={seri.id} aria-pressed="false"><span>{seri.data.title}</span><span>{seriesPosts(seri).length}</span></button>)}
-          </div>
-          <button class="topics-scroll-more" hidden aria-label="向下滚动专题列表"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 4v16m-6-6 6 6 6-6" /></svg></button>
-        </div>
-      </aside>
-      <div class="topics-main">
-        <div id="default-panels" class="topics-panels">
-          {panels.map(panel => <section class="topics-panel site-card"><h2>{panel.title}<span>{panel.posts.length} 篇</span></h2><div class="topics-posts">{panel.posts.map((post,index) => <a class="topic-post" href={`/posts/${post.slug}/`}><span class="topic-number">{String(index+1).padStart(2,"0")}</span><span><strong>{post.data.title}</strong><time>{post.data.published.toLocaleDateString("zh-CN")}</time></span><span class="topic-arrow">↗</span></a>)}</div></section>)}
-        </div>
-        {nonEmptySeries.map(seri => <section data-topic-content={seri.id} class="topics-panel site-card" hidden><h2>{seri.data.title}<span>{seriesPosts(seri).length} 篇</span></h2>{seri.data.description && <p class="topic-description">{seri.data.description}</p>}<div class="topics-posts">{seriesPosts(seri).map((post,index) => <a class="topic-post" href={`/posts/${post.slug}/`}><span class="topic-number">{String(index+1).padStart(2,"0")}</span><span><strong>{post.data.title}</strong><time>{post.data.published.toLocaleDateString("zh-CN")}</time></span><span class="topic-arrow">↗</span></a>)}</div></section>)}
-      </div>
-    </div>
-  </div>
-  <script>
-    function initTopics() {
-      const page = document.querySelector('.topics-page');
-      if (!page || page.hasAttribute('data-ready')) return;
-      page.setAttribute('data-ready', '');
-      const scroller = page.querySelector<HTMLElement>('.topics-nav-scroll');
-      const more = page.querySelector<HTMLButtonElement>('.topics-scroll-more');
-      if (scroller && more) {
-        let hideTimer: ReturnType<typeof setTimeout>;
-        let scrolling = false;
-        const updateHint = () => { more.hidden = !scrolling || scroller.scrollHeight - scroller.clientHeight - scroller.scrollTop <= 2; };
-        scroller.addEventListener('scroll', () => { scrolling = true; clearTimeout(hideTimer); updateHint(); hideTimer = setTimeout(() => { scrolling = false; updateHint(); }, 700); }, { passive: true });
-        const observer = new ResizeObserver(updateHint);
-        observer.observe(scroller);
-        more.addEventListener('click', () => scroller.scrollBy({ top: scroller.clientHeight * .7, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }));
-        updateHint();
-        document.addEventListener('astro:before-swap', () => observer.disconnect(), { once: true });
-      }
-      const buttons = page.querySelectorAll<HTMLButtonElement>('[data-topic]');
-      buttons.forEach(button => button.addEventListener('click', () => {
-        const id = button.dataset.topic || '';
-        const defaults = page.querySelector<HTMLElement>('#default-panels');
-        if (defaults) defaults.hidden = !!id;
-        page.querySelectorAll<HTMLElement>('[data-topic-content]').forEach(panel => panel.hidden = panel.dataset.topicContent !== id);
-        buttons.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
-      }));
-    }
-    initTopics();
-    document.addEventListener('astro:page-load', initTopics);
-  </script>
+	<IndexHeading slot="index-heading" title="专题"> 按专题浏览教程、工具与技术文章 </IndexHeading>
+	<div class="topics-page">
+		<div class="topics-layout">
+			<aside class="topics-nav" aria-label="专题导航">
+				<div class="topics-nav-content">
+					<div class="topics-nav-heading">浏览专题 <span>{nonEmptySeries.length}</span></div>
+					<div class="topics-nav-scroll glass-scrollbar" data-scrollbar-region>
+						<button class="topic-choice" data-topic="" aria-pressed="true"
+							><span>最新与推荐</span><span>全部</span></button
+						>
+						{
+							nonEmptySeries.map((seri) => (
+								<button class="topic-choice" data-topic={seri.id} aria-pressed="false">
+									<>
+										<span>{seri.data.title}</span>
+										<span>{seriesPosts(seri).length}</span>
+									</>
+								</button>
+							))
+						}
+					</div>
+					<button class="topics-scroll-more" hidden aria-label="向下滚动专题列表"
+						><svg
+							width="18"
+							height="18"
+							viewBox="0 0 24 24"
+							fill="none"
+							stroke="currentColor"
+							stroke-width="1.8"
+							aria-hidden="true"><path d="M12 4v16m-6-6 6 6 6-6"></path></svg
+						></button
+					>
+				</div>
+			</aside>
+			<div class="topics-main">
+				<div id="default-panels" class="topics-panels">
+					{
+						panels.map((panel) => (
+							<section class="topics-panel site-card">
+								<>
+									<h2>
+										{panel.title}
+										<span>{panel.posts.length} 篇</span>
+									</h2>
+									<div class="topics-posts">
+										{panel.posts.map((post, index) => (
+											<a class="topic-post" href={`/posts/${post.slug}/`}>
+												<span class="topic-number">{String(index + 1).padStart(2, "0")}</span>
+												<span>
+													<strong>{post.data.title}</strong>
+													<time>{post.data.published.toLocaleDateString("zh-CN")}</time>
+												</span>
+												<span class="topic-arrow">↗</span>
+											</a>
+										))}
+									</div>
+								</>
+							</section>
+						))
+					}
+				</div>
+				{
+					nonEmptySeries.map((seri) => (
+						<section data-topic-content={seri.id} class="topics-panel site-card" hidden>
+							<h2>
+								<>
+									<a href={`/seri/${seri.id}/`}>{seri.data.title} ↗</a>
+									<span>{seriesPosts(seri).length} 篇</span>
+								</>
+							</h2>
+							{seri.data.description && <p class="topic-description">{seri.data.description}</p>}
+							<div class="topics-posts">
+								{seriesPosts(seri).map((post, index) => (
+									<a class="topic-post" href={`/posts/${post.slug}/`}>
+										<span class="topic-number">{String(index + 1).padStart(2, "0")}</span>
+										<span>
+											<strong>{post.data.title}</strong>
+											<time>{post.data.published.toLocaleDateString("zh-CN")}</time>
+										</span>
+										<span class="topic-arrow">↗</span>
+									</a>
+								))}
+							</div>
+						</section>
+					))
+				}
+			</div>
+		</div>
+	</div>
+	<script>
+		function initTopics() {
+			const page = document.querySelector(".topics-page");
+			if (!page || page.hasAttribute("data-ready")) return;
+			page.setAttribute("data-ready", "");
+			const scroller = page.querySelector<HTMLElement>(".topics-nav-scroll");
+			const more = page.querySelector<HTMLButtonElement>(".topics-scroll-more");
+			if (scroller && more) {
+				let hideTimer: ReturnType<typeof setTimeout>;
+				let scrolling = false;
+				const updateHint = () => {
+					more.hidden = !scrolling || scroller.scrollHeight - scroller.clientHeight - scroller.scrollTop <= 2;
+				};
+				scroller.addEventListener(
+					"scroll",
+					() => {
+						scrolling = true;
+						clearTimeout(hideTimer);
+						updateHint();
+						hideTimer = setTimeout(() => {
+							scrolling = false;
+							updateHint();
+						}, 700);
+					},
+					{ passive: true },
+				);
+				const observer = new ResizeObserver(updateHint);
+				observer.observe(scroller);
+				more.addEventListener("click", () =>
+					scroller.scrollBy({
+						top: scroller.clientHeight * 0.7,
+						behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",
+					}),
+				);
+				updateHint();
+				document.addEventListener("astro:before-swap", () => observer.disconnect(), { once: true });
+			}
+			const buttons = page.querySelectorAll<HTMLButtonElement>("[data-topic]");
+			buttons.forEach((button) =>
+				button.addEventListener("click", () => {
+					const id = button.dataset.topic || "";
+					const defaults = page.querySelector<HTMLElement>("#default-panels");
+					if (defaults) defaults.hidden = !!id;
+					page
+						.querySelectorAll<HTMLElement>("[data-topic-content]")
+						.forEach((panel) => (panel.hidden = panel.dataset.topicContent !== id));
+					buttons.forEach((item) => item.setAttribute("aria-pressed", String(item === button)));
+				}),
+			);
+		}
+		initTopics();
+		document.addEventListener("astro:page-load", initTopics);
+	</script>
 </Layout>
 <style>
-.topics-layout { display:grid; grid-template-columns:220px minmax(0,1fr); gap:var(--site-gap); align-items:start; }
-.topics-nav { position:sticky; top:72px; display:flex; align-items:center; height:calc(100dvh - 72px); width:220px; margin-top:-32px; padding:0; z-index:30; }
-.topics-nav-content { position:relative; width:100%; }
-.topics-main { min-width:0; }
-.topics-scroll-more { position:absolute; top:100%; left:50%; transform:translateX(-50%); display:flex; align-items:center; justify-content:center; width:36px; height:32px; color:var(--accent); opacity:.7; }
-.topics-scroll-more:hover { background:var(--accent-soft); }
-.topics-nav-scroll.glass-scrollbar, .topics-nav-scroll.glass-scrollbar.is-scrolling { scrollbar-width:none; padding-right:8px; }
-.topics-nav-scroll.glass-scrollbar::-webkit-scrollbar, .topics-nav-scroll.glass-scrollbar.is-scrolling::-webkit-scrollbar { width:0; height:0; }
-.topics-nav-scroll { --topic-row-height:44px; height:calc(10 * var(--topic-row-height)); max-height:calc(100dvh - 150px); overflow-y:auto; overscroll-behavior:contain; }
-.topics-nav-scroll .topic-choice { height:var(--topic-row-height); padding-block:0; align-items:center; }
-.topics-nav-scroll .topic-choice span:first-child { white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
-.topics-nav-heading { display:flex; justify-content:space-between; padding:0 10px 18px; color:var(--accent); font:600 10px var(--font-mono); letter-spacing:.12em; }
-.topic-choice { display:flex; justify-content:space-between; gap:12px; width:100%; padding:12px 10px; border-left:2px solid transparent; text-align:left; font-size:13px; line-height:1.5; color:var(--text-secondary); transition:color .2s,background .2s,border-color .2s; }
-.topic-choice span:last-child { flex-shrink:0; font:400 10px var(--font-mono); opacity:.65; }
-.topic-choice:hover,.topic-choice[aria-pressed=true] { border-left-color:var(--accent); background:var(--accent-soft); color:var(--accent); }
-.topics-panels { display:grid; gap:24px; }
-.topics-panel { padding:24px; }
-.topics-panel h2 { display:flex; justify-content:space-between; align-items:center; gap:16px; color:var(--text-primary); font-size:19px; font-weight:650; letter-spacing:-.02em; margin-bottom:18px; }
-.topics-panel h2 span { font:400 10px var(--font-mono); color:var(--text-muted); flex-shrink:0; }
-.topics-posts { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:0 24px; }
-.topic-post { display:grid; grid-template-columns:24px minmax(0,1fr) 16px; gap:10px; padding:15px 0; border-top:1px solid var(--border-subtle); color:var(--text-primary); text-decoration:none; min-width:0; }
-.topic-number { color:var(--text-muted); font:400 10px var(--font-mono); padding-top:4px; }
-.topic-post strong { display:block; font-weight:550; font-size:13px; line-height:1.65; overflow-wrap:anywhere; transition:color .2s; }
-.topic-post time { display:block; margin-top:5px; font:400 10px var(--font-mono); color:var(--text-muted); }
-.topic-arrow { color:var(--text-muted); font-size:12px; opacity:0; transition:opacity .2s,color .2s; }
-.topic-post:is(:hover, :focus-visible) strong, .topic-post:is(:hover, :focus-visible) .topic-arrow { color:var(--accent); }
-.topic-post:is(:hover, :focus-visible) .topic-arrow { opacity:1; }
-.topic-description { color:var(--text-secondary); font-size:13px; line-height:1.8; margin-bottom:20px; }
-[hidden] { display:none!important; }
-@media(max-width:1024px) {
-.topics-layout { grid-template-columns:minmax(0,1fr); gap:34px; }
-.topics-nav { position:relative; top:auto; width:100%; height:auto; margin-top:0; }
-.topics-nav-scroll { max-height:220px; }
-.topics-posts { grid-template-columns:minmax(0,1fr); }
-.topics-panel { padding:20px; }
-}
-@media(prefers-reduced-motion:reduce) { .topic-choice,.topic-post,.topic-arrow { transition:none; } }
+	.topics-layout {
+		display: grid;
+		grid-template-columns: 220px minmax(0, 1fr);
+		gap: var(--site-gap);
+		align-items: start;
+	}
+	.topics-nav {
+		position: sticky;
+		top: calc(var(--bar) + 28px);
+		width: 220px;
+		padding: 0;
+		z-index: 30;
+	}
+	.topics-nav-content {
+		position: relative;
+		width: 100%;
+	}
+	.topics-main {
+		min-width: 0;
+	}
+	.topics-scroll-more {
+		position: absolute;
+		top: 100%;
+		left: 50%;
+		transform: translateX(-50%);
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		width: 36px;
+		height: 32px;
+		color: var(--accent);
+		opacity: 0.7;
+	}
+	.topics-scroll-more:hover {
+		background: var(--accent-soft);
+	}
+	.topics-nav-scroll.glass-scrollbar,
+	.topics-nav-scroll.glass-scrollbar.is-scrolling {
+		scrollbar-width: none;
+		padding-right: 8px;
+	}
+	.topics-nav-scroll.glass-scrollbar::-webkit-scrollbar,
+	.topics-nav-scroll.glass-scrollbar.is-scrolling::-webkit-scrollbar {
+		width: 0;
+		height: 0;
+	}
+	.topics-nav-scroll {
+		--topic-row-height: 44px;
+		height: calc(10 * var(--topic-row-height));
+		max-height: calc(100dvh - 150px);
+		overflow-y: auto;
+		overscroll-behavior: contain;
+	}
+	.topics-nav-scroll .topic-choice {
+		height: var(--topic-row-height);
+		padding-block: 0;
+		align-items: center;
+	}
+	.topics-nav-scroll .topic-choice span:first-child {
+		white-space: nowrap;
+		overflow: hidden;
+		text-overflow: ellipsis;
+	}
+	.topics-nav-heading {
+		display: flex;
+		justify-content: space-between;
+		padding: 0 10px 18px;
+		color: var(--accent);
+		font: 600 10px var(--font-mono);
+		letter-spacing: 0.12em;
+	}
+	.topic-choice {
+		display: flex;
+		justify-content: space-between;
+		gap: 12px;
+		width: 100%;
+		padding: 12px 10px;
+		border-left: 2px solid transparent;
+		text-align: left;
+		font-size: 15px;
+		line-height: 1.5;
+		color: var(--text-secondary);
+		transition:
+			color 0.2s,
+			background 0.2s,
+			border-color 0.2s;
+	}
+	.topic-choice span:last-child {
+		flex-shrink: 0;
+		font: 400 12px var(--font-mono);
+		opacity: 0.65;
+	}
+	.topic-choice:hover,
+	.topic-choice[aria-pressed="true"] {
+		border-left-color: var(--accent);
+		background: var(--accent-soft);
+		color: var(--accent);
+	}
+	.topic-choice[aria-pressed="true"] {
+		background: var(--signal);
+		color: black;
+		border-color: black;
+	}
+	.topics-panels {
+		display: grid;
+		gap: 24px;
+	}
+	.topics-panel {
+		padding: 0 0 32px;
+	}
+	.topics-panel h2 {
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		gap: 16px;
+		color: var(--text-primary);
+		font-size: 26px;
+		font-weight: 650;
+		letter-spacing: -0.02em;
+		margin-bottom: 18px;
+	}
+	.topics-panel h2 span {
+		font: 400 12px var(--font-mono);
+		color: var(--text-muted);
+		flex-shrink: 0;
+	}
+	.topics-posts {
+		display: grid;
+		grid-template-columns: minmax(0, 1fr);
+		gap: 0 24px;
+	}
+	.topic-post {
+		display: grid;
+		grid-template-columns: 24px minmax(0, 1fr) 16px;
+		gap: 10px;
+		padding: 15px 0;
+		border-top: 1px solid var(--border-subtle);
+		color: var(--text-primary);
+		text-decoration: none;
+		min-width: 0;
+	}
+	.topic-number {
+		color: var(--text-muted);
+		font: 400 12px var(--font-mono);
+		padding-top: 4px;
+	}
+	.topic-post strong {
+		display: block;
+		font-weight: 550;
+		font-size: 15px;
+		line-height: 1.65;
+		overflow-wrap: anywhere;
+		transition: color 0.2s;
+	}
+	.topic-post time {
+		display: block;
+		margin-top: 5px;
+		font: 400 12px var(--font-mono);
+		color: var(--text-muted);
+	}
+	.topic-arrow {
+		color: var(--text-muted);
+		font-size: 12px;
+		opacity: 0;
+		transition:
+			opacity 0.2s,
+			color 0.2s;
+	}
+	.topic-post:is(:hover, :focus-visible) strong,
+	.topic-post:is(:hover, :focus-visible) .topic-arrow {
+		color: var(--accent);
+	}
+	.topic-post:is(:hover, :focus-visible) .topic-arrow {
+		opacity: 1;
+	}
+	.topic-description {
+		color: var(--text-secondary);
+		font-size: 15px;
+		line-height: 1.8;
+		margin-bottom: 20px;
+	}
+	[hidden] {
+		display: none !important;
+	}
+	@media (max-width: 1024px) {
+		.topics-layout {
+			grid-template-columns: minmax(0, 1fr);
+			gap: 34px;
+		}
+		.topics-nav {
+			position: relative;
+			top: auto;
+			width: 100%;
+			height: auto;
+			margin-top: 0;
+		}
+		.topics-nav-scroll {
+			max-height: 220px;
+		}
+		.topics-posts {
+			grid-template-columns: minmax(0, 1fr);
+		}
+		.topics-panel {
+			padding: 0;
+		}
+	}
+	@media (prefers-reduced-motion: reduce) {
+		.topic-choice,
+		.topic-post,
+		.topic-arrow {
+			transition: none;
+		}
+	}
 </style>

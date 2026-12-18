@@ -1,5 +1,13 @@
 [
   {
+    "slug": "用Remotion把Grok角色做成AI早报动画的完整实践",
+    "title": "用Remotion把Grok角色做成AI早报动画的完整实践",
+    "category": "前端工程",
+    "published": "2026-11-16",
+    "excerpt": "最近在折腾一条自动化视频管线：让一个仿 Grok 的 blob 小人播报每日 AI 早报。整个流程走下来踩的坑比写的代码还多，值得记录一下。技术栈是 Remotion 4.0 + chromeheadlessshell，渲染跑在一台 4 核 8G 的容器主机上。 核心思路：让动画可复现 视频渲染最大的敌人是不确定性。同一个 timeline 渲两次结果不一样，就没法逐帧调试。所以整个架构围绕「确定",
+    "url": "/posts/用Remotion把Grok角色做成AI早报动画的完整实践/"
+  },
+  {
     "slug": "php-8-5-12-rce-fix",
     "title": "PHP 发布 8.5.12、8.4.27、8.3.36、8.2.35，修两项可致未认证 RCE 的关键漏洞",
     "category": "资讯",
@@ -1822,6 +1830,102 @@
     "published": "2026-01-01",
     "excerpt": "Tailscale 子路由部署教程 x01 概述 本文介绍如何将 Tailscale 部署为子路由（Subnet Router），使 Tailscale 网络中的其他设备能够访问部署节点所在的局域网，同时实现 NAT 转发和流量代理。 前置条件：已有可用的 Tailscale 账号，部署节点已安装 Tailscale 并完成认证。 x02 核心概念 x02.1 什么是子路由 子路由（Subnet ",
     "url": "/posts/Tailscale子路由部署教程/"
+  },
+  {
+    "slug": "2026-11-27-127-0-0-1-80-loopback-explained",
+    "title": "127.0.0.1:80",
+    "category": "网络与安全",
+    "published": "'2026-11-27T10:30:00+08:00'",
+    "excerpt": "你使用 AI 制作了一个网页。在开发中，工具会自动打开侧边栏。里面的 http://127.0.0.1:80 地址就是你的网页。这时候你兴高采烈的复制下地址发送给朋友。朋友回你一句：\"打不开啊。\" 知道为什么打不开吗？朋友怎样可以访问？大家好，我是多多。这期内容来解答这些问题。 本机实测截图：左边是 AI 工具。右边浏览器里就是它。 先认识这栋楼 我们把这件事放进一栋楼里看。整栋房子就是局域网。你",
+    "url": "/posts/2026-11-27-127-0-0-1-80-loopback-explained/"
+  },
+  {
+    "slug": "2026-11-27-fcc-starmind-million-satellites",
+    "title": "FCC 批准 SpaceX 部署至多 100 万颗 AI 卫星：批的是备用测控频谱，但 2040 年前要发完",
+    "category": "资讯",
+    "published": "'2026-11-27T07:00:00+08:00'",
+    "excerpt": "2026 年 11 月 25 日，美国联邦通信委员会（FCC）空间局发布一份 29 页的备忘录意见与授权书（文号 DA 261273），批准 SpaceX 的 Starmind 星座：至多 100 万颗低轨卫星，作为在轨数据中心运行。 这是 FCC 第一次为一整套\"AI 卫星星座\"发牌，数量级也确实惊人——SpaceX 目前在天上的星链约 1.1 万颗。但把批文读完会发现，它批准的东西比标题克制得",
+    "url": "/posts/2026-11-27-fcc-starmind-million-satellites/"
+  },
+  {
+    "slug": "2026-11-26-riemann-hypothesis-lean-verified",
+    "title": "黎曼猜想的 Lean 证明被社区认证：1700 万行代码、5 个定理、122 小时交叉验证，但没有数学家通读",
+    "category": "资讯",
+    "published": "'2026-11-26T16:00:00+08:00'",
+    "excerpt": "2026 年 11 月 20 日，在 Anthropic 工作的数学家 Levent Alpöge 公布了一份黎曼猜想的证明——不是论文，而是一个约 1700 万行代码的 Lean 4 库。第二天，Lean FRO 与 Mathlib Initiative 发表联合声明，认证陈述与证明都正确。11 月 25 日，Anthropic 研究员 Luke Sernau 与同事及 Claude 又发布了同",
+    "url": "/posts/2026-11-26-riemann-hypothesis-lean-verified/"
+  },
+  {
+    "slug": "2026-11-26-ai-employment-gap-young-workers",
+    "title": "生成式 AI 没有造成全面失业，但 22–25 岁岗位的门变窄了：Stanford 论文六个事实",
+    "category": "资讯",
+    "published": "'2026-11-26'",
+    "excerpt": "2026 年 8 月 12 日，斯坦福数字经济实验室更新了从 2025 年 8 月起持续跟踪的论文《Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence》。修订版把 ADP 的高频行政薪资数据扩展到 2026 年 6 月、覆盖数百万美国劳动者，结论比首版",
+    "url": "/posts/2026-11-26-ai-employment-gap-young-workers/"
+  },
+  {
+    "slug": "2026-11-26-gpt6-protein-design",
+    "title": "GPT-6 不靠专用生物模型也能设计蛋白质：322 个设计有 35 个在湿实验里结合成功，但端到端还差一步",
+    "category": "资讯",
+    "published": "'2026-11-26'",
+    "excerpt": "2026 年 11 月 24 日，OpenAI 发布预印本《GPT‑6 as a Universal Foundation Model for Protein Biology: Beyond Specialized Models》，称 GPT‑6 系列模型仅凭推理和通用编码工具，就能设计新蛋白的三维形状与氨基酸序列，不必调用专用生物学模型来生成设计。与研究伙伴 Onava 合作的湿实验中，基于 G",
+    "url": "/posts/2026-11-26-gpt6-protein-design/"
+  },
+  {
+    "slug": "2026-11-25-claude-ship-pr-review-approve",
+    "title": "Anthropic 发布 Claude Ship 测试版：AI 审查、修复并批准 PR，/ship 一条命令走完合并前全程",
+    "category": "资讯",
+    "published": "'2026-11-25'",
+    "excerpt": "2026 年 11 月 23 日，Anthropic 发布 Claude Ship 测试版，把开发流程里最磨人的那一段——开完 PR 之后的事——交给了 AI。它能审查 PR、修掉问题，并按团队自己写的策略决定哪些改动可以直接批准。Anthropic 的说法很直白：既然 Agent 写代码的速度已经上来了，PR 之后的部分也该跟上。 这不是一个新聊天框，而是一套接在 GitHub PR 上的 Ag",
+    "url": "/posts/2026-11-25-claude-ship-pr-review-approve/"
+  },
+  {
+    "slug": "2026-11-24-nvidia-reinstates-jensen-huang-ceo",
+    "title": "英伟达董事会全票恢复黄仁勋职务：辞职 11 天后 CEO 回归，股价盘前大涨约 30%",
+    "category": "资讯",
+    "published": "'2026-11-24'",
+    "excerpt": "2026 年 11 月 23 日（星期一），英伟达董事会一致投票，即刻恢复黄仁勋的总裁、首席执行官及董事职务。距他 11 月 12 日辞职仅过去 11 天。公司声明称，董事会在与黄仁勋进行一系列讨论和会谈后，对他的坦率和领导能力感到满意，并在征询美国政府高层意见后认定，复职不构成国家安全风险。消息公布后，英伟达股价盘前大涨约 30%。 董事长 Harvey C. Jones 在声明中说：「董事会相",
+    "url": "/posts/2026-11-24-nvidia-reinstates-jensen-huang-ceo/"
+  },
+  {
+    "slug": "2026-11-24-zhipu-glm-5-4-loop-transformer",
+    "title": "智谱发布 GLM-5.4：28 层循环跑两遍，750B 参数叫板 2–3T 模型",
+    "category": "资讯",
+    "published": "'2026-11-24'",
+    "excerpt": "2026 年 11 月 23 日，智谱（Z.ai）发布旗舰模型 GLM5.4。这是该公司首个采用 Loop Transformer 架构的旗舰模型：它把 GLM5 基座模型的 28 层共享权重循环执行两轮，在参数量不变的情况下获得更深的推理。模型规模约为 750B 参数，智谱称其智能水平达到 2–3T 级模型效果。发布当天，模型已向 GLM Coding Plan 全量用户开放，同步上线 ZCod",
+    "url": "/posts/2026-11-24-zhipu-glm-5-4-loop-transformer/"
+  },
+  {
+    "slug": "2026-11-23-openai-perplexity-safety-cap",
+    "title": "OpenAI 首席科学家提议设共同安全上限：建议以困惑度衡量预训练进展",
+    "category": "资讯",
+    "published": "'2026-11-23'",
+    "excerpt": "2026 年 11 月 22 日，OpenAI 首席科学家 Pachocki 发文建议，模型开发者可以用困惑度作为共同度量，比较预训练进展，并结合其他测量指标讨论共同安全上限。TechCrunch 在美国太平洋时间同一天报道了这项提议。OpenAI 随文公开了在内部代码库固定快照上测得的一组数据。 共同安全上限怎么设 困惑度衡量模型平均而言能多好地预测下一个 token。困惑度越低，预测表现越好。",
+    "url": "/posts/2026-11-23-openai-perplexity-safety-cap/"
+  },
+  {
+    "slug": "2026-11-19-uv-venv-redirect",
+    "title": "uv 0.13.9 预览支持 PEP 832 .venv 重定向文件：本机实测",
+    "category": "AI开发工具",
+    "published": "'2026-11-19'",
+    "excerpt": "2026 年 11 月 17 日，astralsh/uv 发布 0.13.9。发布说明的「Preview features」一节写着：支持用于项目环境的 PEP 832 .venv 重定向文件（21822）。本篇记录 2026 年 11 月 19 日在本机的一次命令行实测：下载并校验官方二进制、在项目目录外面建一个虚拟环境、把项目里的 .venv 换成一行指向它的文本，然后看 uv 的各条命令实际",
+    "url": "/posts/2026-11-19-uv-venv-redirect/"
+  },
+  {
+    "slug": "2026-11-18-cheesedb-memory-recall",
+    "title": "CheeseDB v0.3.0 本地实测：删掉来源，记忆跟着消失",
+    "category": "AI开发工具",
+    "published": "'2026-11-18'",
+    "excerpt": "2026 年 11 月 16 日，GitHub 项目 govinargolabs/cheesedb 发布 v0.3.0（preview），发布标题写的是「search by meaning, and recall that asks first」。项目主页把它定位成给 AI 智能体用的嵌入式记忆数据库：每条记忆都要登记来源，撤销一个来源时，从它学来的记忆也一起处理。本篇记录 2026 年 11 月",
+    "url": "/posts/2026-11-18-cheesedb-memory-recall/"
+  },
+  {
+    "slug": "2026-11-17-aws-emulator-local-s3",
+    "title": "在本地跑通 AWS Emulator 的 S3：一次 Boto3 实测",
+    "category": "AI开发工具",
+    "published": "'2026-11-17'",
+    "excerpt": "2026 年 11 月 11 日，AWS 发布 AWS Emulator。发布文章《AWS Emulator and the engineer's job when agents write the code》的作者是 Swaminathan Sivasubramanian，新闻入口在这里，项目仓库是 https://github.com/aws/awsemulator 。本篇记录 2026 年 ",
+    "url": "/posts/2026-11-17-aws-emulator-local-s3/"
   },
   {
     "slug": "2026-10-16-aliyun-digital-human-sunset",

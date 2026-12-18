@@ -11,8 +11,9 @@
   --tw-prose-quotes: var(--prose-quotes);
   --tw-prose-quote-borders: var(--prose-quote-borders);
 
-  font-size: 1rem;
-  line-height: 1.8;
+  overflow-wrap: anywhere;
+  font-size: clamp(16px, 1.2vw, 18px);
+  line-height: 1.9;
 }
 
 .prose.custom-md h1,
@@ -52,7 +53,7 @@
 
 .prose.custom-md p {
   margin-bottom: 1.25rem;
-  line-height: 1.8;
+  line-height: 1.9;
 }
 
 .prose.custom-md a {
@@ -93,7 +94,7 @@
 }
 
 .prose.custom-md img {
-  border-radius: 0.5rem;
+  border-radius: 0;
   margin: 1.5rem auto;
   max-height: 70vh;
   object-fit: contain;
@@ -105,6 +106,10 @@
 }
 
 .prose.custom-md table {
+  display: block;
+  overflow-x: auto;
+  overflow-wrap: normal;
+  word-break: normal;
   width: 100%;
   border-collapse: collapse;
   margin: 1.5rem 0;
@@ -116,6 +121,7 @@
   border: 1px solid var(--border-color);
   padding: 0.625rem 1rem;
   text-align: left;
+  min-width: 7em;
 }
 
 .prose.custom-md th {
@@ -124,7 +130,7 @@
 }
 
 .prose.custom-md pre {
-  border-radius: 0.5rem;
+  border-radius: 0;
   overflow-x: auto;
   font-size: 0.875rem;
   line-height: 1.7;
@@ -147,7 +153,7 @@
 
 /* Admonition styles */
 .prose.custom-md .admonition {
-  border-radius: 0.5rem;
+  border-radius: 0;
   border: 1px solid var(--border-color);
   padding: 1rem 1.25rem;
   margin: 1.5rem 0;
@@ -177,7 +183,7 @@
 /* GitHub card */
 .prose.custom-md .card-github {
   border: 1px solid var(--border-color);
-  border-radius: 0.5rem;
+  border-radius: 0;
   padding: 1rem;
   margin: 1.5rem 0;
   display: flex;
@@ -202,6 +208,7 @@
   transition: opacity 0.15s ease;
 }
 
+.prose.custom-md .anchor:focus-visible,
 .prose.custom-md h1:hover .anchor,
 .prose.custom-md h2:hover .anchor,
 .prose.custom-md h3:hover .anchor,
@@ -212,7 +219,7 @@
 /* Details/summary */
 .prose.custom-md details {
   border: 1px solid var(--border-color);
-  border-radius: 0.5rem;
+  border-radius: 0;
   padding: 0.75rem 1rem;
   margin: 1rem 0;
 }
@@ -225,10 +232,10 @@
 /* Expressive code overrides */
 .expressive-code {
   margin: 1.5rem 0;
-  border-radius: 0.5rem;
+  border-radius: 0;
   overflow: hidden;
 }
 
 .expressive-code .frame {
-  border-radius: 0.5rem !important;
+  border-radius: 0 !important;
 }

@@ -7,17 +7,17 @@ import Layout from "../../layouts/Layout.astro";
 <Layout title={i18n(I18nKey.redirectConfirm)}>
 	<div class="min-h-screen pt-24 pb-20 px-6 flex items-center justify-center">
 		<div class="max-w-lg mx-auto w-full">
-			<div class="rounded-xl border border-neutral-200 bg-white p-8 shadow-sm dark:border-white/10 dark:bg-neutral-900/50">
-				<h1 class="text-2xl font-bold tracking-tight text-neutral-900 dark:text-white mb-6">{i18n(I18nKey.redirectConfirm)}</h1>
+			<div class="site-page-header">
+				<p class="site-eyebrow">External link</p><h1 class="site-section-title mb-6">{i18n(I18nKey.redirectConfirm)}</h1>
 
 				<p class="text-sm text-neutral-500 dark:text-neutral-400 mb-6">{i18n(I18nKey.redirectWarning)}</p>
 
-				<div class="rounded-lg bg-neutral-50 dark:bg-neutral-800/50 border border-neutral-200 dark:border-neutral-700 p-4 mb-8">
+				<div class="bg-neutral-50 dark:bg-neutral-800/50 border border-neutral-200 dark:border-neutral-700 p-4 mb-8">
 					<div id="target-url" data-invalid={i18n(I18nKey.invalidParams)} class="text-sm font-mono text-neutral-700 dark:text-neutral-300 break-all">{i18n(I18nKey.loading)}</div>
 				</div>
 
 				<div class="flex justify-end">
-					<a id="continue-link" href="#" target="_blank" rel="nofollow noopener noreferrer" class="rounded-full bg-neutral-900 px-5 py-2.5 text-sm font-medium text-white text-center transition-all hover:bg-neutral-800 dark:bg-white dark:text-neutral-950 dark:hover:bg-neutral-100">
+					<a id="continue-link" href="#" target="_blank" rel="nofollow noopener noreferrer" class="site-button site-button-primary">
 						继续访问 →
 					</a>
 				</div>

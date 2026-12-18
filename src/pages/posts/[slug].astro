@@ -3,9 +3,7 @@ import { getCollection, render } from "astro:content";
 import Comments from "../../components/post/Comments.astro";
 import Markdown from "../../components/post/Markdown.astro";
 import Outline from "../../components/post/Outline.astro";
-import { profileConfig, siteConfig, siteYaml } from "../../config";
-import I18nKey from "../../i18n/i18nKey";
-import { i18n } from "../../i18n/translation";
+import { profileConfig, siteConfig } from "../../config";
 import Layout from "../../layouts/Layout.astro";
 import { getPostCover, getSortedPosts } from "../../utils/content-utils";
 
@@ -18,14 +16,15 @@ export async function getStaticPaths() {
 }
 
 const { entry, posts } = Astro.props;
-const { Content } = await render(entry);
+const { Content, headings } = await render(entry);
 const recommendedPosts = posts
 	.filter((post) => post.slug !== entry.slug)
-	.sort(() => Math.random() - 0.5)
+	.sort(
+		(a, b) =>
+			Number(b.data.category === entry.data.category) - Number(a.data.category === entry.data.category),
+	)
 	.slice(0, 10);
-const seriesPosts = entry.data.series
-	? posts.filter((post) => post.data.series === entry.data.series)
-	: [];
+const seriesPosts = entry.data.series ? posts.filter((post) => post.data.series === entry.data.series) : [];
 const seriesEntry = entry.data.series
 	? (
 			(await getCollection("seri")) as Array<{
@@ -35,26 +34,23 @@ const seriesEntry = entry.data.series
 		).find((seri) => seri.id === entry.data.series)
 	: undefined;
 const leftRailPosts = seriesPosts.length > 1 ? seriesPosts : recommendedPosts;
-const leftRailTitle = seriesPosts.length > 1
-	? (seriesEntry?.data.title || entry.data.series)
-	: "推荐文章";
+const leftRailTitle = seriesPosts.length > 1 ? seriesEntry?.data.title || entry.data.series : "推荐文章";
 const leftRailLabel = seriesPosts.length > 1 ? "专题文章" : "推荐文章";
 
 const currentIndex = posts.findIndex((p) => p.slug === entry.slug);
-const prevPost =
-	currentIndex < posts.length - 1 ? posts[currentIndex + 1] : null;
+const prevPost = currentIndex < posts.length - 1 ? posts[currentIndex + 1] : null;
 const nextPost = currentIndex > 0 ? posts[currentIndex - 1] : null;
 
 const pageTitle = `${entry.data.title} - ${siteConfig.title}`;
 const cover = getPostCover(entry.data.image);
-const hasCustomCover = Boolean(entry.data.image?.trim());
 const metaDescription = entry.data.description
 	? entry.data.description.length > 160
 		? `${entry.data.description.substring(0, 157)}...`
 		: entry.data.description
 	: siteConfig.subtitle;
 
-const wordCount = entry.data.description?.split(/\s+/).length || 0;
+const wordCount =
+	(entry.body || "").replace(/<[^>]+>/g, " ").match(/\p{Script=Han}|[a-zA-Z0-9]+/gu)?.length || 0;
 const readingTime = Math.max(1, Math.ceil(wordCount / 300));
 ---
 
@@ -69,127 +65,248 @@ const readingTime = Math.max(1, Math.ceil(wordCount / 300));
 	tags={entry.data.tags}
 	wordCount={wordCount}
 >
-	<article class="site-page">
-		<div class="reading-grid">
-			<aside id="post-left-rail" class="reading-rail">
-				<div class="reading-rail-content glass-scrollbar" data-scrollbar-region>
-					<div class="mb-6">
-						<p class="text-xs uppercase tracking-[0.2em] text-neutral-400 dark:text-neutral-500">{leftRailLabel}</p>
-						<p class="mt-2 text-sm text-neutral-500 dark:text-neutral-400">{leftRailPosts.length} posts</p>
-						{seriesPosts.length > 1 && <p class="mt-1 truncate text-base font-semibold text-neutral-700 dark:text-neutral-300">{leftRailTitle}</p>}
-					</div>
-					<nav aria-label={leftRailTitle} class="space-y-1">
-						{leftRailPosts.map((post, index) => (
-							<a href={`/posts/${post.slug}/`} class={`group flex w-full gap-3 overflow-hidden rounded-lg py-2 text-left transition-colors hover:text-cyan-600 dark:hover:text-cyan-400 ${post.slug === entry.slug ? "bg-neutral-100 dark:bg-white/5" : ""}`} aria-current={post.slug === entry.slug ? "page" : undefined}>
-								<span class="w-6 shrink-0 pt-0.5 font-mono text-xs tabular-nums text-neutral-300 dark:text-neutral-600">{String(index + 1).padStart(2, "0")}</span>
-								<span class="min-w-0"><span class="block text-sm leading-6 text-neutral-600 group-hover:text-neutral-900 dark:text-neutral-400 dark:group-hover:text-white">{post.data.title}</span><time class="mt-1 block text-xs text-neutral-400 dark:text-neutral-600">{post.data.published.toLocaleDateString("zh-CN")}</time></span>
-							</a>
-						))}
-					</nav>
+	<article class="reader">
+		<header class="mast">
+			<div class="site-shell">
+				<div class="byline">
+					<a href="/blog/">博客</a> /
+					{
+						entry.data.category && (
+							<>
+								<a href={`/categories/${entry.data.category}/`}>{entry.data.category}</a> /
+							</>
+						)
+					}
+					<time datetime={entry.data.published.toISOString()}
+						>{entry.data.published.toISOString().slice(0, 10).replaceAll("-", ".")}</time
+					>
 				</div>
-			</aside>
-			<div class="relative reading-main article-main min-w-0">
-			<!-- Post Header -->
-			<header class="site-prose-header">
-				<div class="flex items-center gap-3 text-sm text-neutral-500 dark:text-neutral-400 mb-4">
-					<time datetime={entry.data.published.toISOString().split('T')[0]}>
-						{entry.data.published.toLocaleDateString('zh-CN', { year: 'numeric', month: 'long', day: 'numeric' })}
-					</time>
-					<span class="text-neutral-300 dark:text-neutral-600">·</span>
-					<span>{readingTime} min read</span>
-					{entry.data.category && (
-						<>
-							<span class="text-neutral-300 dark:text-neutral-600">·</span>
-							<a href={`/categories/${entry.data.category}/`} class="hover:text-neutral-900 dark:hover:text-white transition-colors">
-								{entry.data.category}
-							</a>
-						</>
-					)}
+				<h1>{entry.data.title}</h1>
+				<div class="author">
+					<a href="/about/">{profileConfig.name}</a><span>约 {readingTime} 分钟阅读</span>
 				</div>
-
-				<div class="flex items-start justify-between gap-3">
-					<h1 class="site-title">
-						{entry.data.title}
-					</h1>
-					<button class="title-copy-btn flex-shrink-0 mt-2 p-1.5 text-neutral-400 hover:text-neutral-600 dark:hover:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-800 transition-colors cursor-pointer" aria-label="复制标题">
-						<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-							<rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
-							<path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
-						</svg>
-					</button>
-				</div>
-
-				{entry.data.description && (
-					<p class="mt-4 text-lg text-neutral-500 dark:text-neutral-400 leading-relaxed">
-						{entry.data.description}
-					</p>
-				)}
-
-				{entry.data.tags && entry.data.tags.length > 0 && (
-					<div class="flex flex-wrap gap-2 mt-6">
-						{entry.data.tags.map((tag) => (
-							<a
-								href={`/tags/${tag}/`}
-								class="site-chip"
-							>
-								{tag}
-							</a>
-						))}
-					</div>
-				)}
-			</header>
-
-			{(!hasCustomCover || entry.slug === "用Remotion把Grok角色做成AI早报动画的完整实践") && (
-				<figure class="mb-8 overflow-hidden rounded-xl">
-					<img src={cover} alt={hasCustomCover ? `${entry.data.title}封面` : ""} class="w-full aspect-video object-cover" />
-				</figure>
-			)}
-
-			<!-- Post Content -->
-				<div class="relative flex justify-end mb-3">
-					<button class="content-copy-btn inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-medium text-neutral-400 hover:text-neutral-600 dark:hover:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-800 transition-colors cursor-pointer" aria-label="复制全文">
-						<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-							<rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
-							<path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
-						</svg>
-						<span>复制全文</span>
-					</button>
-				</div>
-				<div class="prose custom-md max-w-none">
-				<Markdown>
-					<Content />
-				</Markdown>
+				<img src="/images/echo0-small.webp" width="340" height="340" alt="" />
 			</div>
-
-			<!-- Post Footer Navigation -->
-			<nav class="mt-16 pt-8 border-t border-neutral-200 dark:border-neutral-800">
-				<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-					{prevPost && (
-						<a href={`/posts/${prevPost.slug}/`} class="group flex flex-col">
-							<span class="text-xs font-medium text-neutral-400 dark:text-neutral-500 mb-1">← Previous</span>
-							<span class="text-sm font-medium text-neutral-700 dark:text-neutral-300 group-hover:text-neutral-900 dark:group-hover:text-white transition-colors line-clamp-1">
+		</header>
+		<div class="story">
+			<Outline headings={headings} />
+			<div class="article-main">
+				{entry.data.description && <p class="intro">{entry.data.description}</p>}
+				<div class="tools">
+					<button class="title-copy-btn">复制标题</button><button class="content-copy-btn">复制全文</button>
+				</div>
+				{
+					entry.slug === "用Remotion把Grok角色做成AI早报动画的完整实践" && (
+						<img src={cover} alt={`${entry.data.title}封面`} />
+					)
+				}
+				<Markdown><Content /></Markdown>
+				<div class="tags">
+					{
+						entry.data.tags.map((tag) => (
+							<a class="site-chip" href={`/tags/${tag}/`}>
+								#{tag}
+							</a>
+						))
+					}
+				</div>
+				<nav class="adjacent" aria-label="相邻文章">
+					{
+						prevPost && (
+							<a href={`/posts/${prevPost.slug}/`}>
+								<span>← 上一篇</span>
 								{prevPost.data.title}
-							</span>
-						</a>
-					)}
-					{nextPost && (
-						<a href={`/posts/${nextPost.slug}/`} class="group flex flex-col md:text-right md:col-start-2">
-							<span class="text-xs font-medium text-neutral-400 dark:text-neutral-500 mb-1">Next →</span>
-							<span class="text-sm font-medium text-neutral-700 dark:text-neutral-300 group-hover:text-neutral-900 dark:group-hover:text-white transition-colors line-clamp-1">
+							</a>
+						)
+					}
+					{
+						nextPost && (
+							<a href={`/posts/${nextPost.slug}/`}>
+								<span>下一篇 →</span>
 								{nextPost.data.title}
-							</span>
-						</a>
-					)}
-				</div>
-			</nav>
-
-
-			<!-- Comments -->
-			<section class="mt-12 pt-8 border-t border-neutral-200 dark:border-neutral-800">
+							</a>
+						)
+					}
+				</nav>
+				<details class="related" open={seriesPosts.length > 1}>
+					<summary>{leftRailLabel} {seriesPosts.length > 1 && ` / ${leftRailTitle}`}</summary>
+					<nav aria-label={leftRailTitle}>
+						{
+							leftRailPosts.map((post, index) => (
+								<a href={`/posts/${post.slug}/`} aria-current={post.slug === entry.slug ? "page" : undefined}>
+									<span>{String(index + 1).padStart(2, "0")}</span>
+									{post.data.title}
+								</a>
+							))
+						}
+					</nav>
+				</details>
 				<Comments />
-			</section>
 			</div>
-			<Outline />
 		</div>
 	</article>
 </Layout>
+<style>
+	.reader {
+		padding: var(--bar) 0 90px;
+	}
+	.mast {
+		background: #101113 url("/images/grain.png");
+		background-blend-mode: multiply;
+		color: white;
+		overflow: hidden;
+	}
+	.mast .site-shell {
+		position: relative;
+		padding: 64px 30% 62px 0;
+		isolation: isolate;
+	}
+	.mast img {
+		position: absolute;
+		top: 50%;
+		right: 2%;
+		width: min(30%, 380px);
+		transform: translateY(-50%) rotate(20deg);
+		z-index: -1;
+	}
+	.byline,
+	.author,
+	.tools,
+	.tags {
+		display: flex;
+		align-items: center;
+		flex-wrap: wrap;
+		gap: 12px;
+	}
+	.byline {
+		color: #b8b9bb;
+		font: 13px var(--font-mono);
+	}
+	.byline a {
+		color: var(--signal);
+	}
+	h1 {
+		font-weight: 750;
+		font-size: clamp(32px, 3.65vw, 68px);
+		letter-spacing: -0.03em;
+		line-height: 1.28;
+		margin: 24px 0;
+		overflow-wrap: anywhere;
+		text-wrap: pretty;
+	}
+	.author {
+		font-size: 14px;
+		gap: 22px;
+	}
+	.author span {
+		color: #bbb;
+	}
+	.author a:hover {
+		color: var(--signal);
+	}
+	.story {
+		max-width: var(--reading-width);
+		width: calc(100% - 2 * var(--site-gutter));
+		margin: 44px auto 0;
+	}
+	.article-main {
+		min-width: 0;
+	}
+	.intro {
+		font-size: clamp(17px, 1.32vw, 21px);
+		line-height: 1.84;
+		font-weight: 500;
+		color: var(--text-secondary);
+		border-left: 3px solid var(--text-primary);
+		padding-left: 20px;
+		overflow-wrap: anywhere;
+	}
+	.tools {
+		justify-content: end;
+		gap: 22px;
+		margin: 12px 0 22px;
+		padding-bottom: 8px;
+		border-bottom: 1px solid var(--border-color);
+	}
+	.tools button {
+		color: var(--text-secondary);
+		font-size: 13px;
+		min-height: 44px;
+	}
+	.tools button:hover,
+	.related a:hover,
+	.adjacent a:hover {
+		text-decoration: underline;
+	}
+	.tags {
+		margin: 48px 0 32px;
+	}
+	.adjacent {
+		display: grid;
+		grid-template-columns: repeat(2, 1fr);
+		gap: 30px;
+		border-block: 1px solid var(--border-color);
+		padding: 28px 0;
+		overflow-wrap: anywhere;
+	}
+	.adjacent span {
+		display: block;
+		margin-bottom: 10px;
+		color: var(--text-muted);
+		font-size: 13px;
+	}
+	.related {
+		margin: 28px 0 48px;
+	}
+	.related summary {
+		font-size: 17px;
+		font-weight: 700;
+		padding-block: 12px;
+	}
+	.related a {
+		display: flex;
+		gap: 18px;
+		padding: 12px 0;
+		border-bottom: 1px solid var(--border-color);
+	}
+	.related span {
+		font: 13px var(--font-mono);
+	}
+	@media (min-width: 1080px) {
+		.story:has(aside) {
+			display: grid;
+			gap: var(--site-gap);
+			grid-template-columns: minmax(0, var(--reading-width)) 220px;
+			max-width: calc(var(--reading-width) + var(--site-gap) + 220px);
+			margin-top: 68px;
+		}
+	}
+	@media (max-width: 760px) {
+		.mast .site-shell {
+			padding: 38px 0;
+		}
+		.mast img {
+			width: 70px;
+			right: 0;
+			top: auto;
+			bottom: 8px;
+			transform: rotate(20deg);
+		}
+		.byline {
+			font-size: 11px;
+			gap: 8px;
+		}
+		.story {
+			margin-top: 26px;
+		}
+		.adjacent {
+			grid-template-columns: 1fr;
+		}
+		.author {
+			font-size: 12px;
+		}
+		.intro {
+			padding-left: 14px;
+		}
+	}
+</style>

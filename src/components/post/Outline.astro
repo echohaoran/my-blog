@@ -1,73 +1,130 @@
 ---
+import type { MarkdownHeading } from "astro";
+interface Props {
+	headings: MarkdownHeading[];
+}
+const sections = Astro.props.headings.filter(({ depth }) => depth === 2 || depth === 3);
 ---
-<aside id="post-outline" class="post-outline" data-outline aria-label="本文目录">
-  <p class="post-outline-eyebrow">本文目录</p>
-  <nav class="post-outline-list" aria-label="文章小节" data-outline-list></nav>
-</aside>
-<script is:inline>
-(() => {
-  const escapeHtml = (value) => value.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-  const build = () => {
-    const root = document.querySelector('[data-outline]');
-    const list = root?.querySelector('[data-outline-list]');
-    const article = document.querySelector('article');
-    if (!root || !list || !article) return;
-    const readLabel = (heading) => {
-      const clone = heading.cloneNode(true);
-      clone.querySelectorAll('a.anchor, a[aria-hidden="true"], svg, .heading-anchor').forEach((node) => node.remove());
-      return clone.textContent.replace(/\s*#\s*$/, '').trim();
-    };
-    const scope = article.querySelector('.prose') || article;
-    const headings = [...scope.querySelectorAll('h2, h3')].filter(
-      (h) => readLabel(h) && !h.closest('[data-outline]'),
-    );
-    if (headings.length < 2) {
-      root.remove();
-      return;
-    }
-    list.innerHTML = headings
-      .map((heading, index) => {
-        if (!heading.id) heading.id = `outline-${index}-${Math.random().toString(36).slice(2, 7)}`;
-        const depth = heading.tagName === 'H3' ? ' post-outline-item--sub' : '';
-        return `<a href="#${heading.id}" data-outline-index="${index}" class="post-outline-item${depth}"><span class="post-outline-tick" aria-hidden="true"></span><span class="post-outline-label">${escapeHtml(readLabel(heading))}</span></a>`;
-      })
-      .join('');
-    const items = [...list.querySelectorAll('.post-outline-item')];
-    let active = -1;
-    const paint = () => {
-      items.forEach((item, index) => {
-        item.classList.toggle('is-current', index === active);
-        item.classList.toggle('is-passed', index < active);
-        if (index === active) item.setAttribute('aria-current', 'location');
-        else item.removeAttribute('aria-current');
-      });
-      const current = items[active];
-      if (current && list.scrollHeight > list.clientHeight) {
-        const box = list.getBoundingClientRect();
-        const rect = current.getBoundingClientRect();
-        if (rect.top < box.top || rect.bottom > box.bottom) {
-          list.scrollTop += rect.top - box.top - box.height / 2 + rect.height / 2;
-        }
-      }
-    };
-    const sync = () => {
-      const marker = window.innerHeight * 0.3;
-      let next = 0;
-      headings.forEach((heading, index) => {
-        if (heading.getBoundingClientRect().top <= marker) next = index;
-      });
-      if (next !== active) {
-        active = next;
-        paint();
-      }
-    };
-    sync();
-    window.addEventListener('scroll', sync, { passive: true });
-    window.addEventListener('resize', sync, { passive: true });
-  };
-  const start = () => requestAnimationFrame(() => requestAnimationFrame(build));
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start, { once: true });
-  else start();
-  document.addEventListener('astro:page-load', start);
-})();
+
+{
+	sections.length > 0 && (
+		<aside id="post-outline" aria-label="本文目录">
+			<details open>
+				<summary class="post-outline-eyebrow">
+					本文目录 <span> / {sections.length}</span>
+				</summary>
+				<nav class="post-outline-list" aria-label="文章小节">
+					{sections.map(({ slug, text, depth }) => (
+						<a class:list={["post-outline-item", { sub: depth === 3 }]} href={`#${slug}`}>
+							{text.replace(/\s*#\s*$/, "")}
+						</a>
+					))}
+				</nav>
+			</details>
+		</aside>
+	)
+}
+<script>
+	function outline() {
+		const menu = document.querySelector<HTMLDetailsElement>("#post-outline details");
+		if (!menu || menu.dataset.ready) return;
+		menu.dataset.ready = "true";
+		const desktop = matchMedia("(min-width:1080px)");
+		const adjust = () => (menu.open = desktop.matches);
+		adjust();
+		const links = Array.from(menu.querySelectorAll("a"));
+		const headings = links.map((link) => document.getElementById(decodeURIComponent(link.hash.slice(1))));
+		let current = -1;
+		const update = () => {
+			const marker = Math.max(100, innerHeight * 0.25);
+			let index = 0;
+			for (let i = 0; i < headings.length; i++) {
+				if ((headings[i]?.getBoundingClientRect().top ?? Infinity) <= marker) index = i;
+			}
+			if (index === current) return;
+			links[current]?.removeAttribute("aria-current");
+			current = index;
+			const active = links[current];
+			active.setAttribute("aria-current", "location");
+			const list = active.parentElement!;
+			if (menu.open && list.scrollHeight > list.clientHeight)
+				list.scrollTop = active.offsetTop - list.clientHeight / 2;
+		};
+		menu.addEventListener("click", (e) => {
+			if (!desktop.matches && e.target instanceof Element && e.target.closest("a")) menu.open = false;
+		});
+		const controller = new AbortController();
+		desktop.addEventListener("change", adjust, { signal: controller.signal });
+		window.addEventListener("scroll", update, { passive: true, signal: controller.signal });
+		document.addEventListener("astro:before-swap", () => controller.abort(), { once: true });
+		update();
+	}
+	outline();
+	document.addEventListener("astro:page-load", outline);
 </script>
+<style>
+	aside {
+		margin-bottom: 28px;
+		border-block: 1px solid var(--border-color);
+	}
+	summary {
+		margin: 0;
+		list-style: none;
+		padding: 16px 0;
+		font-size: 14px;
+		font-weight: 650;
+	}
+	summary span {
+		color: var(--text-muted);
+		font-weight: 400;
+		font-size: 12px;
+	}
+	summary:after {
+		content: "+";
+		margin-left: auto;
+		font-size: 18px;
+	}
+	details[open] summary:after {
+		content: "−";
+	}
+	nav {
+		position: relative;
+		padding-bottom: 12px;
+	}
+	a {
+		display: block;
+		color: var(--text-secondary);
+		line-height: 1.55;
+		padding: 8px 10px;
+		font-size: 13px;
+		border-left: 2px solid var(--border-color);
+		overflow-wrap: anywhere;
+		outline-offset: -2px;
+	}
+	a.sub {
+		padding-left: 22px;
+		font-size: 12px;
+	}
+	a:hover {
+		color: var(--text-primary);
+		background: var(--surface-hover);
+	}
+	a[aria-current] {
+		background: var(--signal);
+		color: black;
+		border-color: #151515;
+		font-weight: 650;
+	}
+	@media (min-width: 1080px) {
+		aside {
+			position: sticky;
+			top: calc(var(--bar) + 32px);
+			grid-area: 1/2;
+			align-self: start;
+			border: none;
+		}
+		summary {
+			padding-top: 0;
+		}
+	}
+</style>

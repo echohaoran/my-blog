@@ -242,6 +242,10 @@ export const tags: TaxonomyItem[] = [
     "count": 1
   },
   {
+    "name": "Remotion",
+    "count": 1
+  },
+  {
     "name": "Siri AI",
     "count": 1
   },
@@ -390,6 +394,10 @@ export const tags: TaxonomyItem[] = [
     "count": 1
   },
   {
+    "name": "视频自动化",
+    "count": 1
+  },
+  {
     "name": "端侧AI",
     "count": 1
   },
@@ -426,6 +434,10 @@ export const tags: TaxonomyItem[] = [
     "count": 1
   },
   {
+    "name": "踩坑实录",
+    "count": 1
+  },
+  {
     "name": "运维",
     "count": 1
   },
@@ -453,12 +465,12 @@ export const categories: TaxonomyItem[] = [
     "count": 89
   },
   {
-    "name": "AI应用",
-    "count": 14
+    "name": "资讯",
+    "count": 21
   },
   {
-    "name": "资讯",
-    "count": 13
+    "name": "AI应用",
+    "count": 14
   },
   {
     "name": "OpenClaw",
@@ -505,7 +517,15 @@ export const categories: TaxonomyItem[] = [
     "count": 5
   },
   {
+    "name": "AI开发工具",
+    "count": 4
+  },
+  {
     "name": "Windows技巧",
+    "count": 4
+  },
+  {
+    "name": "网络与安全",
     "count": 4
   },
   {
@@ -526,10 +546,6 @@ export const categories: TaxonomyItem[] = [
   },
   {
     "name": "操作系统体验",
-    "count": 3
-  },
-  {
-    "name": "网络与安全",
     "count": 3
   },
   {
@@ -577,15 +593,15 @@ export const categories: TaxonomyItem[] = [
     "count": 1
   },
   {
-    "name": "AI开发工具",
-    "count": 1
-  },
-  {
     "name": "AI日报",
     "count": 1
   },
   {
     "name": "AI资讯",
+    "count": 1
+  },
+  {
+    "name": "前端工程",
     "count": 1
   },
   {

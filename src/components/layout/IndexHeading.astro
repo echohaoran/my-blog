@@ -1,20 +1,36 @@
 ---
 interface Props {
 	title: string;
+	label?: string;
 }
-
-const { title } = Astro.props;
+const { title, label } = Astro.props;
 ---
 
 <header class="site-page-header index-heading">
 	<div>
+		<p class="site-eyebrow">{label ?? (title === "专题" ? "Series" : "Archive")}</p>
 		<h1 class="site-title">{title}</h1>
-		{Astro.slots.has("default") && <p class="site-description"><slot /></p>}
 	</div>
-	{Astro.slots.has("actions") && <div class="index-actions"><slot name="actions" /></div>}
+	<div class="index-actions">
+		<slot name="actions" />
+		<p class="site-description"><slot /></p>
+	</div>
 </header>
-
 <style>
-	.index-heading { display: flex; justify-content: space-between; align-items: end; flex-wrap: wrap; gap: 16px 24px; }
-	.index-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 16px; }
+	.index-heading {
+		display: flex;
+		justify-content: space-between;
+		align-items: end;
+		gap: 16px 24px;
+		flex-wrap: wrap;
+	}
+	.index-actions {
+		display: flex;
+		align-items: center;
+		gap: 16px;
+		flex-wrap: wrap;
+	}
+	.site-description {
+		margin: 0;
+	}
 </style>

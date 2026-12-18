@@ -1,10 +1,9 @@
 ---
-import { tags } from "../../data/taxonomies";
 import Layout from "../../layouts/Layout.astro";
-import { getSortedPosts } from "../../utils/content-utils";
+import { getSortedPosts, getTagList } from "../../utils/content-utils";
 
 export async function getStaticPaths() {
-	return tags.map((tag) => ({ params: { tag: tag.name }, props: { name: tag.name, count: tag.count } }));
+	return (await getTagList()).map((tag) => ({ params: { tag: tag.name }, props: { name: tag.name, count: tag.count } }));
 }
 const { name, count } = Astro.props;
 const posts = (await getSortedPosts()).filter((post) => post.data.tags.includes(name));

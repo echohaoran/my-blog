@@ -1,41 +1,55 @@
 ---
 import { copyrightConfig, profileConfig, siteConfig } from "../../config";
+import EchoMark from "./EchoMark.astro";
 ---
 
-<footer class="site-footer">
-  <div class="footer-shell footer-main">
-    <div class="footer-brand">
-      <a href="/" class="footer-identity"><img src={profileConfig.avatar} alt="" /><span>{siteConfig.title}</span></a>
-      <p>{siteConfig.subtitle}</p>
-    </div>
-    <nav class="footer-links" aria-label="页脚导航">
-      <a href="/blog/">文章</a>
-      <a href="/seri/">专题</a>
-      <a href="/archive/">归档</a>
-    </nav>
-  </div>
-  <div class="footer-shell footer-bottom">
-    <span>&copy; {copyrightConfig.startYear}–{copyrightConfig.endYear} {profileConfig.name}</span>
-    <span>保持好奇，持续构建。<i></i></span>
-  </div>
+<footer>
+	<div class="footer-shell">
+		<a href="/" class="signature"><EchoMark />{siteConfig.title}</a>
+		<nav aria-label="页脚导航">
+			<a href="/blog/">博客</a><a href="/seri/">专题</a><a href="/archive/">归档</a><a href="/about/">关于</a
+			><a href="/subscribe/">订阅</a><a href="/rss.xml" data-astro-reload>RSS ↗</a>
+		</nav>
+		<p>© {copyrightConfig.startYear}–{copyrightConfig.endYear} {profileConfig.name}</p>
+	</div>
 </footer>
-
 <style>
-  .site-footer { margin-top: 72px; padding: 42px 0 26px; border-top: 1px solid var(--border-color); background: var(--page-bg); }
-  .footer-shell { width: min(1080px, calc(100% - 48px)); margin-inline: auto; }
-  .footer-main, .footer-bottom { display: flex; align-items: center; justify-content: space-between; gap: 28px; }
-  .footer-identity { display: inline-flex; align-items: center; gap: 10px; color: var(--text-primary); font-size: 16px; font-weight: 650; text-decoration: none; }
-  .footer-identity img { width: 30px; height: 30px; object-fit: contain; }
-  .footer-brand p { margin: 10px 0 0; color: var(--text-muted); font-size: 11px; }
-  .footer-links { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 22px; }
-  .footer-links a { display: inline-flex; align-items: center; min-height: 32px; color: var(--text-secondary); font-size: 12px; text-decoration: none; transition: color .2s; }
-  .footer-links a:hover { color: var(--accent); }
-  .footer-bottom { margin-top: 26px; padding-top: 20px; border-top: 1px solid var(--border-subtle); color: var(--text-muted); font: 400 10px var(--font-mono); }
-  .footer-bottom i { display: inline-block; width: 5px; height: 5px; margin-left: 8px; border-radius: 50%; background: var(--accent); }
-  @media (max-width: 700px) {
-    .footer-shell { width: calc(100% - 32px); }
-    .footer-main, .footer-bottom { align-items: flex-start; flex-direction: column; gap: 16px; }
-    .footer-links { gap: 8px 16px; }
-    .footer-bottom { gap: 8px; }
-  }
+	footer {
+		background: #090a0c;
+		color: white;
+		padding: 60px 0 32px;
+	}
+	.footer-shell,
+	.signature,
+	nav {
+		display: flex;
+		align-items: center;
+		flex-wrap: wrap;
+		gap: 22px;
+	}
+	.signature {
+		font-size: clamp(28px, 4vw, 58px);
+		font-weight: 800;
+		letter-spacing: -0.06em;
+		gap: 16px;
+		margin-right: auto;
+	}
+	.signature :global(.echo-mark) {
+		width: clamp(36px, 4vw, 58px);
+		height: auto;
+	}
+	nav a {
+		font-size: 14px;
+		padding: 12px 0;
+	}
+	a:hover {
+		color: var(--signal);
+	}
+	p {
+		width: 100%;
+		border-top: 1px solid #444;
+		padding-top: 22px;
+		color: #aaa;
+		font: 12px var(--font-mono);
+	}
 </style>

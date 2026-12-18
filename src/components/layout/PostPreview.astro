@@ -50,6 +50,7 @@ import { makeUrl } from "../../utils/url-utils";
 	}
 
 	function postSlug(trigger: HTMLElement, panel: HTMLElement) {
+		if (trigger.closest(".cover, dialog")) return;
 		if (trigger.dataset.postPreviewSlug) return trigger.dataset.postPreviewSlug;
 		if (!(trigger instanceof HTMLAnchorElement) || trigger.hasAttribute("download")) return;
 		if (trigger.getAttribute("href")?.startsWith("#")) return;
