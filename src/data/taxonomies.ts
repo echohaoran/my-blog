@@ -50,11 +50,27 @@ export const tags: TaxonomyItem[] = [
     "count": 1
   },
   {
+    "name": "AI",
+    "count": 1
+  },
+  {
+    "name": "Prompt",
+    "count": 1
+  },
+  {
     "name": "Remotion",
     "count": 1
   },
   {
     "name": "企业AI",
+    "count": 1
+  },
+  {
+    "name": "大模型",
+    "count": 1
+  },
+  {
+    "name": "提示词",
     "count": 1
   },
   {
@@ -71,6 +87,10 @@ export const tags: TaxonomyItem[] = [
   },
   {
     "name": "视频自动化",
+    "count": 1
+  },
+  {
+    "name": "经验分享",
     "count": 1
   },
   {
@@ -143,6 +163,10 @@ export const categories: TaxonomyItem[] = [
   {
     "name": "监控与日志",
     "count": 2
+  },
+  {
+    "name": "AI 经验分享",
+    "count": 1
   },
   {
     "name": "企业AI",
