@@ -134,3 +134,15 @@
 - 竖版封面：https://images.echohaoran.top/my-blog/cover-portrait-file-extension-20261130.png
 - 方形封面：https://images.echohaoran.top/my-blog/cover-square-file-extension-20261130.png
 - 微信封面：https://images.echohaoran.top/my-blog/cover-wechat-file-extension-20261130.png
+
+## 2026 年 12 月 18 日｜AI 提示词少写点，反而更聪明
+
+- 博客链接：https://blog.echohaoran.top/posts/AI提示词少写点反而更聪明/
+- 完成日期：2026 年 12 月 19 日 09:47（Asia/Shanghai，手动发布）
+- 文章提交：`e8e2c861fccca6dad00235b2050d34535822d1b5`（已推送到 GitHub `main`）
+
+- 横版封面：https://images.echohaoran.top/my-blog/ai-prompts/cover-1920.png
+- 正文插图 01：https://images.echohaoran.top/my-blog/ai-prompts/gen-illus-01-cage.png
+- 正文插图 02：https://images.echohaoran.top/my-blog/ai-prompts/gen-illus-02-jargon.png
+- 正文插图 03：https://images.echohaoran.top/my-blog/ai-prompts/gen-illus-03-wish-compare.png
+- 正文插图 04：https://images.echohaoran.top/my-blog/ai-prompts/gen-illus-04-boundaries.png
