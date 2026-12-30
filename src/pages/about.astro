@@ -31,12 +31,12 @@ const pageTitle = `关于 - ${siteConfig.title}`;
 						我是 Echo HaoRan，一名热爱技术的内容创作者和全栈探索者。这个博客是我从 2024 年开始持续更新的技术笔记，目前已经积累了 <strong>{totalPosts} 篇文章</strong>，覆盖 AI 技术栈、Linux 运维、自托管服务等多个领域。
 					</p>
 
-					<h3 class="text-base font-semibold text-neutral-900 dark:text-white mt-10 mb-3">技术之路</h3>
+					<h3 class="text-base font-semibold text-neutral-900 dark:text-white mt-10 mb-3" data-zh="技术之路" data-en="My Journey">技术之路</h3>
 					<p>
 						我的技术之路从电脑城装机员起步，先后担任过基础架构工程师、基础设施运维，于一线大厂旗下负责华为云外包业务。内容涉及服务器管理、容器化部署、监控体系搭建。后来深度投入 AI 领域，从大模型 API 调用到 Agent 开发，从 Prompt Engineering 到 MCP 协议，从 Dify 工作流到本地 Ollama 部署，一路实践一路记录。
 					</p>
 
-					<h3 class="text-base font-semibold text-neutral-900 dark:text-white mt-10 mb-3">Vibe Coding & 个人 Agent 体系</h3>
+					<h3 class="text-base font-semibold text-neutral-900 dark:text-white mt-10 mb-3" data-zh="Vibe Coding & 个人 Agent 体系" data-en="Vibe Coding & Personal Agent Systems">Vibe Coding & 个人 Agent 体系</h3>
 					<p>
 						近年来，我将主要精力投入到了 <strong>Vibe Coding</strong> —— 一种用自然语言驱动开发、在松弛状态下与 AI 对话式构建产品的全新工作方式。
 					</p>
@@ -78,7 +78,7 @@ const pageTitle = `关于 - ${siteConfig.title}`;
 
 			<!-- 我的工作流 -->
 			<section class="mb-20">
-				<h2 class="text-2xl font-bold tracking-tight text-neutral-900 dark:text-white mb-2">我的 Vibe Coding 工作流</h2>
+				<h2 class="text-2xl font-bold tracking-tight text-neutral-900 dark:text-white mb-2" data-zh="我的 Vibe Coding 工作流" data-en="My Vibe Coding Workflow">我的 Vibe Coding 工作流</h2>
 				<p class="text-sm text-neutral-400 dark:text-neutral-500 mb-8">从想法到上线，一种松弛但高效的 AI 协作方式</p>
 
 				<div class="space-y-8">
@@ -109,7 +109,7 @@ const pageTitle = `关于 - ${siteConfig.title}`;
 
 			<!-- 技术能力 -->
 			<section class="mb-20">
-				<h2 class="text-2xl font-bold tracking-tight text-neutral-900 dark:text-white mb-2">工具箱</h2>
+				<h2 class="text-2xl font-bold tracking-tight text-neutral-900 dark:text-white mb-2" data-zh="工具箱" data-en="Toolbox">工具箱</h2>
 				<p class="text-sm text-neutral-400 dark:text-neutral-500 mb-8">我日常高频使用的工具与技术</p>
 
 				<div class="space-y-8">
@@ -136,7 +136,7 @@ const pageTitle = `关于 - ${siteConfig.title}`;
 
 			<!-- 写作领域 -->
 			<section class="mb-20">
-				<h2 class="text-2xl font-bold tracking-tight text-neutral-900 dark:text-white mb-2">写作领域</h2>
+				<h2 class="text-2xl font-bold tracking-tight text-neutral-900 dark:text-white mb-2" data-zh="写作领域" data-en="Writing Topics">写作领域</h2>
 				<p class="text-sm text-neutral-400 dark:text-neutral-500 mb-8">按文章数排序的主要分类</p>
 
 				<div class="space-y-5">
@@ -153,7 +153,7 @@ const pageTitle = `关于 - ${siteConfig.title}`;
 
 				<div class="mt-8">
 					<a href="/blog/" class="text-sm font-medium text-neutral-600 hover:text-neutral-900 dark:text-neutral-400 dark:hover:text-white transition-colors underline underline-offset-2">
-						浏览全部 {totalPosts} 篇文章 →
+						<span data-zh="浏览全部" data-en="Browse all">浏览全部</span> {totalPosts} <span data-zh="篇文章 →" data-en="articles →">篇文章 →</span>
 					</a>
 				</div>
 			</section>
@@ -162,7 +162,7 @@ const pageTitle = `关于 - ${siteConfig.title}`;
 
 			<!-- 开源项目 -->
 			<section class="mb-20">
-				<h2 class="text-2xl font-bold tracking-tight text-neutral-900 dark:text-white mb-2">开源项目</h2>
+				<h2 class="text-2xl font-bold tracking-tight text-neutral-900 dark:text-white mb-2" data-zh="开源项目" data-en="Open Source Projects">开源项目</h2>
 				<p class="text-sm text-neutral-400 dark:text-neutral-500 mb-8">用 Vibe Coding 方式构建的 Side Projects</p>
 
 				<div class="space-y-10">
@@ -198,9 +198,9 @@ const pageTitle = `关于 - ${siteConfig.title}`;
 	.about-shell { width: min(var(--reading-width), calc(100% - (var(--site-gutter) * 2))); }
 	.about-intro { margin-bottom: 72px; }
 	.about-author { display: flex; align-items: center; gap: 28px; margin: 28px 0 44px; padding-bottom: 36px; border-bottom: 1px solid var(--border-color); }
-	.about-avatar { display: grid; place-items: center; flex-shrink: 0; width: 112px; height: 112px; background: var(--signal); transform:rotate(-6deg); }
+	.about-avatar { display: grid; place-items: center; flex-shrink: 0; width: 108px; height: 108px; background: #ffffff; border: 1px solid #111111; border-radius: 50%; box-shadow: 5px 5px 0 rgba(17,17,249,0.14); }
 	.about-avatar img { width: 92px; height: 92px; object-fit: contain; }
-	.about-author h1 { margin: 0; color: var(--text-primary); font-size: clamp(32px,5vw,78px);font-weight:800; line-height: 1.2; letter-spacing: -.045em; }
+	.about-author h1 { margin: 0; color: var(--text-primary); font-family: var(--font-editorial); font-size: clamp(32px,4.4vw,58px); font-weight: 600; line-height: 1.25; letter-spacing: .03em; }
 	.about-author p { margin: 12px 0 0; color: var(--text-secondary); font-size: 14px; }
 	.about-page section > h2 { padding-bottom: 12px; border-bottom: 1px solid var(--border-color); color: var(--text-primary) !important; font-size: 25px !important; letter-spacing: -.035em; }
 	.about-page section > h2 + p { color: var(--text-muted) !important; font-family: var(--font-mono); font-size: 11px !important; }
@@ -210,8 +210,8 @@ const pageTitle = `关于 - ${siteConfig.title}`;
 	.about-page a:hover { color: var(--accent) !important; }
 	.about-page .prose strong { color: var(--accent); }
 	.about-page .prose a { color: var(--accent); text-decoration-color: color-mix(in srgb, var(--accent) 35%, transparent); }
-	.about-page section > div.mt-10.p-6 { border-color: var(--border-color) !important;  background: var(--accent-soft); }
-	.about-page section > div.mt-10.p-6 p:last-child { color: var(--accent) !important; font-family: var(--font-mono); }
+	.about-page section > div.mt-10.p-6 { border-color: var(--ink) !important; background: var(--card-bg) !important; border-radius: 0; }
+	.about-page section > div.mt-10.p-6 p:last-child { color: var(--accent) !important; font-family: var(--font-editorial); letter-spacing: .04em; }
 	@media (max-width: 560px) {
 		.about-author { align-items: flex-start; gap: 18px; }
 		.about-avatar { width: 76px; height: 76px; }

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 128 128">
+  <title>EchoBlog</title>
+  <style>
+    @media (max-width: 20px) {
+      .eyes { stroke: #101114; stroke-width: 4; }
+      .glint { display: none; }
+    }
+  </style>
+  <defs>
+    <path id="head" d="M9 10Q10 5 15 8L44 26Q64 21 84 26L113 8Q118 5 119 10L117 52C123 61 126 71 124 80C120 99 91 115 72 119Q64 121 56 119C37 115 8 99 4 80C2 71 5 61 11 52Z"/>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2=".38">
+      <stop stop-color="#777982"/><stop offset=".1" stop-color="#fff"/><stop offset=".21" stop-color="#313236"/><stop offset=".4" stop-color="#fdfdff"/><stop offset=".52" stop-color="#343539"/><stop offset=".65" stop-color="#101114"/><stop offset=".74" stop-color="#ecedf1"/><stop offset=".85" stop-color="#47494e"/><stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+    <linearGradient id="chrome" x1=".16" y1="0" x2=".8" y2="1">
+      <stop stop-color="#fff"/><stop offset=".11" stop-color="#d5d8e0"/><stop offset=".25" stop-color="#85878e"/><stop offset=".43" stop-color="#f1f4fc"/><stop offset=".54" stop-color="#fff"/><stop offset=".67" stop-color="#afb2ba"/><stop offset=".85" stop-color="#54575d"/><stop offset=".96" stop-color="#e3e5ea"/><stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+    <linearGradient id="bevel" x1="0" y1="0" x2=".44" y2="1">
+      <stop stop-color="#eef1f4"/><stop offset=".24" stop-color="#3d3f43"/><stop offset=".38" stop-color="#fff"/><stop offset=".68" stop-color="#666970"/><stop offset=".79" stop-color="#101115"/><stop offset="1" stop-color="#ccd0d7"/>
+    </linearGradient>
+  </defs>
+  <use xlink:href="#head" fill="#101114" stroke="#101114" stroke-width="5"/>
+  <use xlink:href="#head" fill="url(#edge)" stroke="#e9edf3" stroke-width="1.6"/>
+  <use xlink:href="#head" transform="translate(3.2 2.8) scale(.95)" fill="#0f1012"/>
+  <path d="M7 74C5 94 37 112 58 116Q64 118 70 116C91 112 123 94 121 74" fill="none" stroke="#2d4bff" stroke-width="4.2"/>
+  <use xlink:href="#head" transform="translate(5.8 3.6) scale(.91 .9)" fill="url(#bevel)" stroke="url(#edge)" stroke-width="2"/>
+  <use xlink:href="#head" transform="translate(9 6) scale(.86 .84)" fill="url(#chrome)" stroke="url(#bevel)" stroke-width="1.7"/>
+  <path d="M21 46L19 18 39 33ZM107 46L109 18 89 33Z" fill="url(#bevel)"/>
+  <path d="M21 21L36 33 23 41ZM107 21L92 33 105 41Z" fill="#1b1c20"/>
+  <path class="eyes" d="M25 59Q49 64 54 78Q33 80 25 59ZM103 59Q79 64 74 78Q95 80 103 59Z" fill="#101114"/>
+  <path class="glint" d="M33 65L48 74Q38 74 33 65ZM95 65L80 74Q90 74 95 65Z" fill="#2d4bff"/>
+</svg>

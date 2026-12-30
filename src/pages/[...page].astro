@@ -1,9 +1,9 @@
 ---
 import type { GetStaticPaths, Page } from "astro";
+import FeaturedGallery from "../components/home/FeaturedGallery.astro";
 import { profileConfig } from "../config";
-import { blogDescription } from "../seo/meta";
 import { PAGE_SIZE } from "../constants/constants";
-import Feature from "../components/home/Feature.astro";
+import { blogDescription } from "../seo/meta";
 import Layout from "../layouts/Layout.astro";
 import { getSortedPosts, type PostForList } from "../utils/content-utils";
 
@@ -15,6 +15,17 @@ interface Props {
 	page: Page<PostForList>;
 }
 const { page } = Astro.props;
+const allPosts = await getSortedPosts();
+const featured = (allPosts.filter((p) => p.data.image?.trim()).slice(0, 2).concat(allPosts).filter((p, i, arr) => arr.findIndex((x) => x.slug === p.slug) === i)).slice(0, 4).map((post) => ({
+	slug: post.slug,
+	title: post.data.title,
+	description: post.data.description || "深入拆解原理、步骤与实战细节的技术笔记。",
+	category: post.data.category || "技术笔记",
+	date: post.data.published.toISOString().slice(0, 10),
+	image: post.data.image?.trim() || "/brand/blog-tutorials-visual.webp",
+	href: `/posts/${post.slug}/`,
+}));
+
 const title = page.currentPage > 1 ? `最近更新 · 第 ${page.currentPage} 页` : undefined;
 const paymentCodes = [
 	{
@@ -30,79 +41,112 @@ const paymentCodes = [
 		height: 725,
 	},
 ];
-
-const formatDate = (date: Date) =>
-	date.toLocaleDateString("zh-CN", {
-		year: "numeric",
-		month: "2-digit",
-		day: "2-digit",
-	});
+const formatDate = (date: Date) => date.toISOString().slice(0, 10).replaceAll("-", ".");
 ---
 
 <Layout title={title} description={`${profileConfig.name} 的个人技术博客 — ${blogDescription}`}>
-	{page.currentPage === 1 && <Feature />}
-	<section id="latest-posts" class="site-page site-shell" aria-labelledby="latest-title">
-		<header class="site-page-header latest-heading">
+	{
+		page.currentPage === 1 && (
+			<section class="home-hero site-shell" aria-labelledby="hero-heading">
+				<div class="hero-copy">
+					<div class="offset-rule" aria-hidden="true"><span></span><span></span><span></span></div>
+					<p class="hero-eyebrow" data-zh="ECHOBLOG · 实战技术志" data-en="ECHOBLOG · FIELD NOTES">ECHOBLOG · 实战技术志</p>
+					<h1 id="hero-heading"><span data-zh="均衡存在你我之间" data-en="Balance lives between us.">均衡存在你我之间</span></h1>
+					<p class="hero-italic"><em>AI, Linux, Homelab &amp; Automation</em></p>
+					<p class="hero-lead" data-zh="AI Agent、Linux、家庭实验室与自托管的长期实测记录。版本写清，命令可复现，少一点空话。" data-en="Tested notes on AI agents, Linux, homelabs, and self-hosting — exact versions, reproducible steps.">AI Agent、Linux、家庭实验室与自托管的长期实测记录。版本写清，命令可复现，少一点空话。</p>
+					<div class="hero-actions">
+						<div class="cta-wrap">
+							<a class="circle-cta" href="/blog/" aria-label="进入全部文章">
+								<span data-zh="全部文章" data-en="Articles">全部文章</span>
+								<em aria-hidden="true">↗</em>
+							</a>
+						</div>
+						<div class="secondary-actions">
+							<a class="text-cta" href="/links/"><span data-zh="友链矩阵" data-en="Links Matrix">友链矩阵</span> <span>→</span></a>
+							<a class="text-cta muted" href="/seri/" data-zh="专题系列" data-en="Series">专题系列</a>
+						</div>
+					</div>
+					<div class="social-row" aria-label="社交与订阅链接">
+						<a href="https://github.com/echohaoran" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+							<svg viewBox="0 0 24 24"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21" /></svg>
+						</a>
+						<a href="mailto:echohaoran@gmail.com" aria-label="电子邮件" title="Email">
+							<svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" /><path d="m3 6 9 7 9-7" /></svg>
+						</a>
+						<a href="/rss.xml" data-astro-reload aria-label="RSS 订阅" title="RSS">
+							<svg viewBox="0 0 24 24"><path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16" /><circle cx="5" cy="19" r="1" fill="currentColor" /></svg>
+						</a>
+						<a href="/about/" aria-label="关于作者" title="关于作者" class="about-mini" data-zh="关于我" data-en="About">关于我</a>
+					</div>
+				</div>
+				<div class="hero-gallery">
+					<FeaturedGallery items={featured} uid="home-featured" />
+					<p class="gallery-caption">Selected notes &amp; field guides — updated regularly</p>
+				</div>
+			</section>
+		)
+	}
+
+	<section id="latest-posts" class:list={["home-catalogue", "site-shell", { "paged-only": page.currentPage > 1 }]} aria-labelledby="latest-title">
+		<header class="catalogue-head">
 			<div>
-				<p class="site-eyebrow">Latest posts</p>{
+				<p class="site-eyebrow" data-zh="Recent Notes · 编目" data-en="Recent Notes · Index">Recent Notes · 编目</p>
+				{
 					page.currentPage === 1 ? (
-						<h2 class="site-title" id="latest-title">
-							最近更新
-						</h2>
+						<h2 id="latest-title" data-zh="最近更新" data-en="Latest Notes">最近更新</h2>
 					) : (
-						<h1 class="site-title" id="latest-title">
-							最近更新
-						</h1>
+						<h1 id="latest-title" data-zh={`最近更新 · 第 ${page.currentPage} 页`} data-en={`Latest Notes · Page ${page.currentPage}`}>最近更新 · 第 {page.currentPage} 页</h1>
 					)
 				}
 			</div>
-			<a href="/blog/" class="site-button">全部文章 · {page.total} ↗</a>
+			<a href="/blog/" class="index-link"><span data-zh="全部文章" data-en="All articles">全部文章</span> · {page.total} <span>↗</span></a>
 		</header>
-		{
-			page.data.map(({ slug, data }) => (
-				<a class="site-post-row" href={`/posts/${slug}/`}>
-					<time datetime={data.published.toISOString()}>{formatDate(data.published)}</time>
-					<div>
-						<>
+
+		<div class="catalogue-list">
+			{
+				page.data.map(({ slug, data }, index) => (
+					<a class="site-post-row" href={`/posts/${slug}/`}>
+						<div class="row-meta">
+							<span class="row-index">{String((page.currentPage - 1) * PAGE_SIZE + index + 1).padStart(2, "0")}</span>
+							<time datetime={data.published.toISOString()}>{formatDate(data.published)}</time>
+						</div>
+						<div class="summary">
 							<h3>{data.title}</h3>
-							<p>{data.category}</p>
-						</>
-					</div>
-					{data.image && <img class="thumbnail" loading="lazy" alt="" src={data.image} />}
-					<span class="row-arrow" aria-hidden="true">
-						↗
-					</span>
-				</a>
-			))
-		}
+							<p>{data.description || data.category || "技术笔记"}</p>
+							<small>{[data.category || "笔记", ...data.tags.slice(0, 3)].join("  ·  ")}</small>
+						</div>
+						<span class="row-arrow" aria-hidden="true">→</span>
+					</a>
+				))
+			}
+		</div>
+
 		{
 			page.lastPage > 1 && (
 				<nav class="home-pagination" aria-label="最近更新分页">
 					<div>
 						{page.url.prev && (
-							<a href={`${page.url.prev}#latest-posts`} rel="prev" class="site-button">
-								← 上一页
-							</a>
+							<a href={`${page.url.prev}#latest-posts`} rel="prev" class="site-button" data-zh="← 上一页" data-en="← Prev">← 上一页</a>
 						)}
 					</div>
-					<span class="page-status">
-						第 {page.currentPage} / {page.lastPage} 页
-					</span>
+					<span class="page-status">第 {page.currentPage} / {page.lastPage} 页</span>
 					<div>
 						{page.url.next && (
-							<a href={`${page.url.next}#latest-posts`} rel="next" class="site-button">
-								下一页 →
-							</a>
+							<a href={`${page.url.next}#latest-posts`} rel="next" class="site-button" data-zh="下一页 →" data-en="Next →">下一页 →</a>
 						)}
 					</div>
 				</nav>
 			)
 		}
-		<aside class="author">
-			<a href="/about/"><strong>{profileConfig.name} ↗</strong><p>{profileConfig.bio}</p></a><details
-				class="coffee-support"
-			>
-				<summary>☕ Buy me a coffee</summary>
+
+		<aside class="author-strip">
+			<div>
+				<span class="author-label">ABOUT THE AUTHOR</span>
+				<a href="/about/"><strong>{profileConfig.name}</strong> ↗</a>
+				<p>{profileConfig.bio}</p>
+			</div>
+			<details class="coffee-support">
+				<summary data-zh="☕ 请作者喝咖啡" data-en="☕ Buy me a coffee">☕ 请作者喝咖啡</summary>
 				<div class="coffee-panel">
 					{
 						paymentCodes.map(({ name, image, width, height }) => (
@@ -119,79 +163,290 @@ const formatDate = (date: Date) =>
 </Layout>
 
 <style>
-	.latest-heading,
-	.author {
+	.home-hero {
+		min-height: min(88svh, 900px);
+		padding-top: calc(var(--bar) + clamp(44px, 6.5vw, 96px));
+		padding-bottom: clamp(56px, 7vw, 104px);
+		display: grid;
+		grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+		gap: clamp(40px, 6vw, 96px);
+		align-items: center;
+	}
+	.hero-copy {
+		position: relative;
+		padding-left: 34px;
+	}
+	.offset-rule {
+		position: absolute;
+		left: 0;
+		top: 6px;
+		bottom: 8px;
+		width: 14px;
+		border-left: 1px solid rgba(17, 17, 17, 0.22);
+		display: flex;
+		flex-direction: column;
+		justify-content: space-between;
+	}
+	.offset-rule span {
+		display: block;
+		width: 14px;
+		height: 1px;
+		background: var(--ink);
+	}
+	.offset-rule span:nth-child(2) {
+		width: 8px;
+		background: var(--accent);
+	}
+	.hero-eyebrow {
+		margin: 0 0 26px;
+		font: 500 11px var(--font-mono);
+		letter-spacing: 0.22em;
+		color: var(--text-secondary);
+	}
+	.hero-copy h1 {
+		margin: 0;
+		font-family: var(--font-editorial);
+		font-weight: 600;
+		font-size: clamp(32px, 3.7vw, 54px);
+		line-height: 1.32;
+		letter-spacing: 0.02em;
+		color: var(--text-primary);
+	}
+	.hero-copy h1 span {
+		white-space: nowrap;
+	}
+	.hero-italic {
+		margin: 22px 0 0;
+		font-family: Georgia, "Times New Roman", serif;
+		font-size: clamp(17px, 1.5vw, 21px);
+		color: var(--accent);
+		letter-spacing: 0.02em;
+	}
+	.hero-lead {
+		margin: 24px 0 0;
+		max-width: 470px;
+		color: var(--text-secondary);
+		font-size: 15px;
+		line-height: 2;
+	}
+	.hero-actions {
+		margin-top: 44px;
 		display: flex;
 		align-items: center;
-		justify-content: space-between;
+		gap: 36px;
+	}
+	.cta-wrap {
+		padding: 7px;
+	}
+	.circle-cta {
+		position: relative;
+		width: 112px;
+		height: 112px;
+		border-radius: 50%;
+		background: var(--accent);
+		color: #ffffff;
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		justify-content: center;
+		gap: 4px;
+		box-shadow: 0 0 0 7px var(--page-bg), 0 0 0 8px var(--ink);
+		transition: transform 0.3s var(--ease), background 0.25s;
+	}
+	.circle-cta span {
+		font-size: 13px;
+		letter-spacing: 0.12em;
+	}
+	.circle-cta em {
+		font-style: normal;
+		font-size: 20px;
+		line-height: 1;
+	}
+	.circle-cta:hover {
+		background: #3382f9;
+		transform: translateY(-3px) rotate(-4deg);
+		color: #ffffff;
+	}
+	.secondary-actions {
+		display: flex;
+		flex-direction: column;
 		gap: 12px;
-		flex-wrap: wrap;
 	}
-	.author {
-		margin-top: 64px;
-		border-top: 1px solid var(--border-color);
-		padding-top: 32px;
-	}
-	.author p {
+	.text-cta {
 		font-size: 14px;
-		color: var(--text-secondary);
-		margin-top: 6px;
+		letter-spacing: 0.1em;
+		color: var(--text-primary);
+		width: fit-content;
+		border-bottom: 1px solid rgba(17, 17, 17, 0.28);
+		padding-bottom: 3px;
 	}
-	.site-post-row {
-		grid-template-columns: 120px 1fr auto auto;
+	.text-cta span {
+		color: var(--accent);
+		margin-left: 4px;
 	}
-	.thumbnail {
-		width: 128px;
-		aspect-ratio: 2;
-		object-fit: cover;
-		filter: grayscale(1);
-		transition: filter 0.25s;
+	.text-cta.muted {
+		font-size: 12.5px;
+		color: var(--text-muted);
+		border-bottom-color: transparent;
 	}
-	a:hover .thumbnail {
-		filter: none;
+	.text-cta:hover {
+		color: var(--accent);
+		border-bottom-color: var(--accent);
 	}
-	.row-arrow {
-		grid-column: 4;
+	.social-row {
+		margin-top: 40px;
+		display: flex;
+		align-items: center;
+		gap: 14px;
 	}
-	@media (max-width: 760px) {
-		.thumbnail {
-			display: none;
-		}
-		.site-post-row {
-			grid-template-columns: 1fr auto;
-		}
-		.row-arrow {
-			grid-column: 2;
-		}
+	.social-row a {
+		width: 36px;
+		height: 36px;
+		display: grid;
+		place-items: center;
+		border: 1px solid rgba(17, 17, 17, 0.2);
+		border-radius: 50%;
+		color: var(--text-primary);
+		transition: border-color 0.2s, color 0.2s, background 0.2s;
+	}
+	.social-row a:hover {
+		color: var(--accent);
+		border-color: var(--accent);
+		background: var(--card-bg);
+	}
+	.social-row svg {
+		width: 16px;
+		height: 16px;
+		fill: none;
+		stroke: currentColor;
+		stroke-width: 1.6;
+		stroke-linecap: round;
+		stroke-linejoin: round;
+	}
+	.social-row .about-mini {
+		width: auto;
+		border-radius: 0;
+		border: 0;
+		border-bottom: 1px solid rgba(17, 17, 17, 0.3);
+		margin-left: 4px;
+		font-size: 12px;
+		padding: 0 2px 2px;
+	}
+	.hero-gallery {
+		min-width: 0;
+	}
+	.gallery-caption {
+		margin: 16px 0 0;
+		text-align: right;
+		font-family: Georgia, serif;
+		font-style: italic;
+		font-size: 12px;
+		color: var(--text-muted);
+	}
+
+	.home-catalogue {
+		padding-bottom: 108px;
+	}
+	.home-catalogue.paged-only {
+		padding-top: calc(var(--bar) + 64px);
+	}
+	.catalogue-head {
+		display: flex;
+		align-items: flex-end;
+		justify-content: space-between;
+		gap: 20px;
+		padding-bottom: 24px;
+		border-bottom: 1px solid var(--ink);
+	}
+	.catalogue-head h2,
+	.catalogue-head h1 {
+		margin: 0;
+		font-family: var(--font-editorial);
+		font-size: clamp(28px, 3vw, 40px);
+		font-weight: 600;
+		letter-spacing: 0.03em;
+		line-height: 1.35;
+	}
+	.index-link {
+		font-size: 13px;
+		letter-spacing: 0.08em;
+		padding-bottom: 4px;
+		border-bottom: 1px solid rgba(17, 17, 17, 0.3);
+	}
+	.index-link span {
+		color: var(--accent);
+	}
+	.catalogue-list {
+		border-top: 0;
+	}
+	.row-meta {
+		display: flex;
+		flex-direction: column;
+		gap: 6px;
+	}
+	.row-index {
+		font: 11px var(--font-mono);
+		color: var(--accent);
+		letter-spacing: 0.1em;
+	}
+	.summary small {
+		display: block;
+		margin-top: 10px;
+		font: 11px var(--font-mono);
+		color: var(--text-muted);
+		letter-spacing: 0.04em;
 	}
 	.home-pagination {
 		display: grid;
 		grid-template-columns: 1fr auto 1fr;
 		align-items: center;
 		gap: 12px;
-		margin-top: 36px;
+		margin-top: 40px;
 	}
 	.home-pagination > div:last-child {
 		justify-self: end;
 	}
-	.home-pagination a {
-		white-space: nowrap;
-	}
 	.page-status {
 		color: var(--text-muted);
+		font: 12px var(--font-mono);
+	}
+	.author-strip {
+		margin-top: 72px;
+		padding: 28px 0 0;
+		border-top: 1px solid rgba(17, 17, 17, 0.18);
+		display: flex;
+		justify-content: space-between;
+		align-items: flex-start;
+		gap: 28px;
+	}
+	.author-label {
+		display: block;
+		font: 10px var(--font-mono);
+		letter-spacing: 0.18em;
+		color: var(--text-muted);
+		margin-bottom: 8px;
+	}
+	.author-strip strong {
+		font-family: var(--font-editorial);
+		font-size: 18px;
+		font-weight: 600;
+	}
+	.author-strip p {
+		margin: 8px 0 0;
 		font-size: 13px;
-		font-variant-numeric: tabular-nums;
+		color: var(--text-muted);
 	}
 	.coffee-support {
 		position: relative;
 		z-index: 5;
 	}
 	.coffee-support summary {
-		display: flex;
-		align-items: center;
-		min-height: 44px;
-		color: var(--accent);
 		list-style: none;
+		padding: 10px 16px;
+		border: 1px solid rgba(17, 17, 17, 0.3);
+		background: var(--card-bg);
+		font-size: 12.5px;
+		color: var(--text-primary);
 		white-space: nowrap;
 	}
 	.coffee-support summary::-webkit-details-marker {
@@ -199,42 +454,65 @@ const formatDate = (date: Date) =>
 	}
 	.coffee-panel {
 		position: absolute;
-		inset-block-start: calc(100% + 8px);
-		inset-inline-end: 0;
+		right: 0;
+		top: calc(100% + 8px);
 		display: grid;
-		grid-template-columns: repeat(2, minmax(0, 1fr));
+		grid-template-columns: repeat(2, 1fr);
 		gap: 12px;
-		width: min(360px, calc(100vw - 32px));
-		padding: 12px;
-		border: 1px solid var(--border-color);
-		border-radius: 12px;
+		width: min(340px, calc(100vw - 32px));
+		padding: 16px;
 		background: var(--card-bg);
-		box-shadow: 0 12px 28px rgb(0 0 0 / 18%);
+		border: 1px solid #111111;
+		box-shadow: 0 18px 48px rgba(9, 9, 9, 0.12);
 	}
 	.coffee-panel a {
 		display: grid;
 		gap: 8px;
+		font-size: 12px;
 		text-align: center;
-		font-size: 13px;
 	}
 	.coffee-panel img {
 		width: 100%;
 		height: auto;
 		aspect-ratio: 1;
 		object-fit: contain;
-		border-radius: 4px;
-		background: #fff;
 	}
-	@media (max-width: 520px) {
+
+	@media (max-width: 1020px) {
+		.home-hero {
+			grid-template-columns: 1fr;
+			min-height: 0;
+			gap: 56px;
+		}
+		.hero-copy {
+			max-width: 640px;
+		}
+	}
+	@media (max-width: 640px) {
+		.hero-copy {
+			padding-left: 22px;
+		}
+		.hero-actions {
+			gap: 26px;
+		}
+		.circle-cta {
+			width: 100px;
+			height: 100px;
+		}
+		.catalogue-head {
+			align-items: flex-start;
+			flex-direction: column;
+		}
+		.row-meta {
+			flex-direction: row;
+			gap: 12px;
+		}
+		.author-strip {
+			flex-direction: column;
+		}
 		.coffee-panel {
-			width: min(290px, calc(100vw - 44px));
 			position: static;
-		}
-		.coffee-support {
-			width: 100%;
-		}
-		.home-pagination {
-			gap: 8px;
+			margin-top: 10px;
 		}
 		.home-pagination a {
 			padding-inline: 10px;

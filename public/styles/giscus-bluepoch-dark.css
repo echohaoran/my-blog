@@ -1,0 +1,99 @@
+/* Bluepoch moonlight dark theme for Giscus */
+:root {
+	color-scheme: dark;
+	--color-canvas-default: #161922;
+	--color-canvas-subtle: #1c202b;
+	--color-bg-default: #161922;
+	--color-bg-overlay: #1c202b;
+	--color-fg-default: #eceff5;
+	--color-fg-muted: #9aa3b2;
+	--color-fg-subtle: #8c95a6;
+	--color-border-default: rgba(236, 239, 245, 0.16);
+	--color-border-muted: rgba(236, 239, 245, 0.09);
+	--color-neutral-muted: rgba(236, 239, 245, 0.06);
+	--color-accent-fg: #4c7dff;
+	--color-accent-emphasis: #4c7dff;
+	--color-accent-subtle: rgba(76, 125, 255, 0.12);
+	--color-btn-bg: #1c202b;
+	--color-btn-hover-bg: #242936;
+	--color-btn-border: rgba(236, 239, 245, 0.2);
+	--color-btn-primary-bg: #4c7dff;
+	--color-btn-primary-hover-bg: #6d96ff;
+	--color-btn-primary-selected-bg: #4c7dff;
+	--color-btn-primary-border: #4c7dff;
+	--color-btn-primary-fg: #ffffff;
+	--color-primer-bg-canvas: #161922;
+	--color-primer-fg-default: #eceff5;
+	--color-primer-fg-muted: #9aa3b2;
+	--color-primer-border-default: rgba(236, 239, 245, 0.16);
+	--color-primer-btn-primary-bg: #4c7dff;
+}
+
+body,
+.giscus,
+.giscus-frame,
+.color-bg-default {
+	background-color: #161922 !important;
+	color: #eceff5 !important;
+}
+
+*,
+.btn,
+button,
+input,
+textarea,
+.markdown-body {
+	border-radius: 0 !important;
+}
+
+.btn,
+button {
+	box-shadow: none !important;
+	border: 1px solid rgba(236, 239, 245, 0.2) !important;
+	background-color: #1c202b !important;
+	color: #eceff5 !important;
+}
+
+.btn-primary,
+button[type="submit"],
+.btn[type="submit"] {
+	background-color: #4c7dff !important;
+	border-color: #4c7dff !important;
+	color: #ffffff !important;
+}
+
+.btn-primary:hover,
+button[type="submit"]:hover {
+	background-color: #6d96ff !important;
+	border-color: #6d96ff !important;
+	color: #ffffff !important;
+}
+
+textarea,
+input[type="text"],
+.form-control {
+	background-color: #161922 !important;
+	border: 1px solid rgba(236, 239, 245, 0.2) !important;
+	color: #eceff5 !important;
+}
+
+textarea:focus,
+.form-control:focus {
+	border-color: #4c7dff !important;
+	outline: 1px solid #4c7dff !important;
+}
+
+a,
+.link,
+.text-blue,
+.f6-link,
+.color-fg-accent {
+	color: #6d96ff !important;
+}
+
+.timeline-comment,
+.comment,
+.reactions {
+	background-color: transparent !important;
+	border-color: rgba(236, 239, 245, 0.12) !important;
+}

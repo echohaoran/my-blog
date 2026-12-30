@@ -20,8 +20,9 @@
 .prose.custom-md h2,
 .prose.custom-md h3,
 .prose.custom-md h4 {
-  font-weight: 700;
-  letter-spacing: -0.02em;
+  font-family: var(--font-editorial);
+  font-weight: 600;
+  letter-spacing: 0.01em;
   color: var(--prose-headings);
 }
 
@@ -32,11 +33,11 @@
 }
 
 .prose.custom-md h2 {
-  font-size: 1.5rem;
-  margin-top: 2rem;
-  margin-bottom: 0.75rem;
-  padding-bottom: 0.5rem;
-  border-bottom: 1px solid var(--border-color);
+  font-size: 1.6rem;
+  margin-top: 3.2rem;
+  margin-bottom: 1rem;
+  padding-bottom: 0.6rem;
+  border-bottom: 1px solid rgba(17, 17, 17, 0.14);
 }
 
 .prose.custom-md h3 {
@@ -52,7 +53,7 @@
 }
 
 .prose.custom-md p {
-  margin-bottom: 1.25rem;
+  margin-bottom: 1.4rem;
   line-height: 1.9;
 }
 
@@ -75,11 +76,12 @@
 }
 
 .prose.custom-md blockquote {
-  border-left: 3px solid var(--prose-quote-borders);
-  padding-left: 1.25rem;
+  border-left: 2px solid var(--prose-quote-borders);
+  background: var(--card-bg);
+  padding: 0.9rem 1.35rem;
   color: var(--prose-quotes);
   font-style: normal;
-  margin: 1.5rem 0;
+  margin: 1.8rem 0;
 }
 
 .prose.custom-md ul,
@@ -136,12 +138,14 @@
   line-height: 1.7;
 }
 
-.prose.custom-md code {
+.prose.custom-md :not(pre) > code {
   font-family: var(--font-mono);
   font-size: 0.85em;
-  padding: 0.15em 0.4em;
-  border-radius: 0.25rem;
+  padding: 0.12em 0.38em;
+  border-radius: 0;
+  border: 1px solid rgba(17, 17, 17, 0.08);
   background-color: var(--code-bg);
+  color: var(--prose-code);
   font-weight: 500;
 }
 

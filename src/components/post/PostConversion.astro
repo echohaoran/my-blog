@@ -1,0 +1,218 @@
+---
+import { contactLinks } from "../../data/contacts";
+import { siteYaml } from "../../config";
+
+interface Props {
+	compact?: boolean;
+}
+const { compact = false } = Astro.props;
+
+const qqGroup = contactLinks.find((c) => c.name === "QQ群");
+const email = siteYaml.site.email;
+---
+
+<aside class:list={["conversion", { compact }]} aria-label="交流与资源推荐" data-aria-zh="交流与资源推荐" data-aria-en="Community and resources">
+	<div class="conversion-head">
+		<span class="eyebrow">{compact ? "04 · AFTERWORD" : "AFTERWORD"}</span>
+		<h2 data-zh="交流与同行" data-en="Connect &amp; Explore">交流与同行</h2>
+	</div>
+	<div class="conversion-grid">
+		<div class="conv-card">
+			<div class="conv-copy">
+				<span class="conv-index">01 / COMMUNITY</span>
+				<h3 data-zh="读者交流" data-en="Community">读者交流</h3>
+				<p data-zh="教程踩坑、环境报错或选题建议，欢迎加群交流。" data-en="Troubleshooting a tutorial or have a topic idea? Join the group.">教程踩坑、环境报错或选题建议，欢迎加群交流。</p>
+			</div>
+			{qqGroup && (
+				<a class="conv-cta" href={qqGroup.url} target="_blank" rel="noopener noreferrer" aria-label="加入 QQ 群" data-aria-zh="加入 QQ 群" data-aria-en="Join QQ Group">
+					<span class="circle-arrow" aria-hidden="true">↗</span>
+					<span class="cta-label" data-zh="加入 QQ 群" data-en="Join QQ Group">加入 QQ 群</span>
+				</a>
+			)}
+		</div>
+		<div class="conv-card">
+			<div class="conv-copy">
+				<span class="conv-index">02 / ECHONOTE</span>
+				<h3 data-zh="EchoNote" data-en="EchoNote">EchoNote</h3>
+				<p data-zh="你的 AGI 字典与 AI 笔记本，收录所有重要的 Prompt、Skill、工具、MCP 与 Bot。" data-en="Your AGI dictionary and AI notebook — curated Prompts, Skills, tools, MCP and Bots.">你的 AGI 字典与 AI 笔记本，收录所有重要的 Prompt、Skill、工具、MCP 与 Bot。</p>
+			</div>
+			<a class="conv-cta" href="https://note.echohaoran.top/" target="_blank" rel="noopener noreferrer" aria-label="前往 EchoNote" data-aria-zh="前往 EchoNote" data-aria-en="Visit EchoNote">
+				<span class="circle-arrow" aria-hidden="true">↗</span>
+				<span class="cta-label" data-zh="查看笔记" data-en="Visit EchoNote">查看笔记</span>
+			</a>
+		</div>
+		<div class="conv-card">
+			<div class="conv-copy">
+				<span class="conv-index">03 / CONTACT</span>
+				<h3 data-zh="合作与咨询" data-en="Work Together">合作与咨询</h3>
+				<p data-zh="部署协助、排错咨询或商务合作欢迎来信。" data-en="Deployment help, troubleshooting or business inquiries.">部署协助、排错咨询或商务合作欢迎来信。</p>
+			</div>
+			<a class="conv-cta" href={`mailto:${email}`} aria-label="邮件咨询" data-aria-zh="邮件咨询" data-aria-en="Email me">
+				<span class="circle-arrow" aria-hidden="true">↗</span>
+				<span class="cta-label" data-zh="邮件咨询" data-en="Email Me">邮件咨询</span>
+			</a>
+		</div>
+	</div>
+	<p class="disclosure" data-zh="透明说明：部分链接为联盟推广，购买不会增加你的费用，佣金仅用于维持站点运营。" data-en="Disclosure: Some links are affiliate links. They never cost you extra and help cover hosting.">透明说明：部分链接为联盟推广，购买不会增加你的费用，佣金仅用于维持站点运营。</p>
+</aside>
+
+<style>
+	.conversion {
+		margin-top: 56px;
+		background: var(--card-bg);
+		border: 1px solid var(--ink);
+		border-radius: 0;
+	}
+	.conversion-head {
+		padding: 26px 28px 20px;
+		border-bottom: 1px solid var(--border-color);
+	}
+	.eyebrow {
+		font: 600 10px/1.4 var(--font-mono);
+		letter-spacing: 0.18em;
+		color: var(--accent);
+	}
+	h2 {
+		margin: 6px 0 0;
+		font-family: var(--font-editorial);
+		font-size: 22px;
+		line-height: 1.4;
+		font-weight: 600;
+		color: var(--text-primary);
+	}
+	.conversion-grid {
+		display: grid;
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+	}
+	.conv-card {
+		padding: 22px 20px 24px;
+		display: flex;
+		flex-direction: column;
+		gap: 14px;
+		border-right: 1px solid var(--border-color);
+	}
+	.conv-card:last-child {
+		border-right: 0;
+	}
+	.conv-index {
+		font: 10px var(--font-mono);
+		letter-spacing: 0.1em;
+		color: var(--text-muted);
+	}
+	.conv-card h3 {
+		margin: 6px 0;
+		font-family: var(--font-editorial);
+		font-size: 17px;
+		font-weight: 600;
+		color: var(--text-primary);
+	}
+	.conv-card p {
+		margin: 0;
+		font-size: 12.5px;
+		line-height: 1.75;
+		color: var(--text-secondary);
+	}
+	.conv-cta {
+		display: inline-flex;
+		align-items: center;
+		gap: 10px;
+		color: var(--text-primary);
+		font-size: 13px;
+		font-weight: 600;
+		text-decoration: none;
+	}
+	.circle-arrow {
+		width: 38px;
+		height: 38px;
+		border-radius: 50%;
+		display: grid;
+		place-items: center;
+		background: var(--accent);
+		color: #ffffff;
+		font-size: 17px;
+		font-weight: 400;
+		transition: transform 0.25s var(--ease), background 0.2s;
+	}
+	.conv-cta:hover .circle-arrow {
+		background: var(--accent-hover);
+		transform: rotate(45deg);
+	}
+	.conv-cta:hover {
+		color: var(--accent);
+	}
+	.disclosure {
+		margin: 0;
+		padding: 14px 28px 18px;
+		border-top: 1px solid var(--border-color);
+		font-size: 11px;
+		line-height: 1.75;
+		color: var(--text-muted);
+	}
+
+	/* Compact single-column rail edition */
+	.conversion.compact {
+		margin-top: 18px;
+		padding-top: 16px;
+		background: transparent;
+		border: 0;
+		border-top: 1px solid var(--border-color);
+	}
+	.conversion.compact .conversion-head {
+		padding: 0 0 8px;
+		border-bottom: 0;
+	}
+	.conversion.compact .eyebrow {
+		font-size: 9px;
+	}
+	.conversion.compact h2 {
+		margin-top: 3px;
+		font-size: 17px;
+	}
+	.conversion.compact .conversion-grid {
+		grid-template-columns: minmax(0, 1fr);
+	}
+	.conversion.compact .conv-card {
+		flex-direction: row;
+		align-items: center;
+		justify-content: space-between;
+		gap: 10px;
+		padding: 10px 0;
+		border-right: 0;
+		border-bottom: 1px solid var(--border-color);
+	}
+	.conversion.compact .conv-index {
+		font-size: 9px;
+		letter-spacing: 0.08em;
+	}
+	.conversion.compact .conv-card h3 {
+		margin: 2px 0 0;
+		font-size: 14px;
+	}
+	.conversion.compact .conv-card p,
+	.conversion.compact .cta-label {
+		display: none;
+	}
+	.conversion.compact .circle-arrow {
+		width: 28px;
+		height: 28px;
+		font-size: 14px;
+		flex-shrink: 0;
+	}
+	.conversion.compact .disclosure {
+		margin-top: 8px;
+		padding: 0;
+		border-top: 0;
+		font-size: 10px;
+		line-height: 1.6;
+	}
+
+	@media (max-width: 860px) {
+		.conversion:not(.compact) .conversion-grid {
+			grid-template-columns: 1fr;
+		}
+		.conversion:not(.compact) .conv-card {
+			border-right: 0;
+			border-bottom: 1px solid var(--border-color);
+		}
+	}
+</style>

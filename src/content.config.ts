@@ -54,6 +54,7 @@ const postsCollection = defineCollection({
 			pv_offset: z.number().optional().default(0),
 			password: z.preprocess((val) => val?.toString(), z.string().optional()),
 			archive: z.boolean().optional().default(false),
+			video_script: z.boolean().optional().default(false),
 		}),
 	),
 });

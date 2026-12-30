@@ -1,0 +1,49 @@
+---
+/**
+ * Google AdSense 广告槽位（合规开关控制）
+ * 仅在环境变量 PUBLIC_ADSENSE_CLIENT（如 ca-pub-XXXXXXXXXXXXXXXX）配置后渲染。
+ * slot 参数为 AdSense 后台对应广告单元的 ad-slot ID；未配置时完全不输出 DOM，避免空框。
+ */
+interface Props {
+	slot?: string;
+	label?: string;
+}
+const { slot = "", label = "广告" } = Astro.props;
+const client = import.meta.env.PUBLIC_ADSENSE_CLIENT as string | undefined;
+const enabled = Boolean(client && client.startsWith("ca-pub-") && slot);
+---
+
+{
+	enabled && (
+		<div class="ad-slot" aria-label={label}>
+			<span class="ad-label">{label}</span>
+			<ins
+				class="adsbygoogle"
+				style="display:block"
+				data-ad-client={client}
+				data-ad-slot={slot}
+				data-ad-format="auto"
+				data-full-width-responsive="true"
+			/>
+			<script is:inline>
+				(adsbygoogle = window.adsbygoogle || []).push({});
+			</script>
+		</div>
+	)
+}
+
+<style>
+	.ad-slot {
+		margin: 32px 0;
+		padding: 12px 0;
+		border-block: 1px solid var(--border-color);
+		text-align: center;
+	}
+	.ad-label {
+		display: block;
+		margin-bottom: 6px;
+		font-size: 11px;
+		color: var(--text-muted);
+		letter-spacing: 0.08em;
+	}
+</style>

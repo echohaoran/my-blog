@@ -39,7 +39,6 @@ const filteredPosts = allPosts.filter((post) => {
 
 const sortOrder = seri.data.sortOrder || "desc";
 const sortedPosts = sortOrder === "asc" ? [...filteredPosts].reverse() : filteredPosts;
-
 const renderedPosts = await Promise.all(
 	sortedPosts.map(async (post) => ({
 		post,
@@ -49,93 +48,74 @@ const renderedPosts = await Promise.all(
 const pageTitle = `${title} - ${subtitle || i18n(I18nKey.series)}`;
 ---
 
-<Layout title={pageTitle} description={description}>
-	<div class="site-page">
-		<div class="reading-grid">
-			<aside id="series-left-rail" class="reading-rail">
-				<div class="reading-rail-content glass-scrollbar" data-scrollbar-region>
-					<div class="mb-6">
-						<p class="rail-title">文章列表</p>
-						<p class="mt-2 text-sm text-neutral-500 dark:text-neutral-400">{filteredPosts.length} posts</p>
-					</div>
-					<nav aria-label={`${title} 文章列表`} class="space-y-1">
-						{
-							renderedPosts.map(({ post }, index) => (
-								<button
-									type="button"
-									data-series-index={index}
-									aria-pressed={index === 0}
-									class={`series-post-button group flex w-full gap-3 overflow-hidden py-2 text-left transition-colors hover:text-cyan-600 dark:hover:text-cyan-400 ${index === 0 ? "text-cyan-600 dark:text-cyan-400" : ""}`}
-								>
-									<span class="w-6 shrink-0 pt-0.5 font-mono text-xs tabular-nums text-neutral-300 dark:text-neutral-600">
-										{String(index + 1).padStart(2, "0")}
-									</span>
-									<span class="min-w-0">
-										<>
-											<span class="block text-sm leading-6 text-neutral-600 group-hover:text-neutral-900 dark:text-neutral-400 dark:group-hover:text-white">
-												{post.data.title}
-											</span>
-											<time class="mt-1 block text-xs text-neutral-400 dark:text-neutral-600">
-												{post.data.published.toLocaleDateString("zh-CN")}
-											</time>
-										</>
-									</span>
-								</button>
-							))
-						}
-					</nav>
-				</div>
-			</aside>
-			<div class="reading-main article-main min-w-0">
-				<div class="site-prose-header">
-					<div class="mb-2 flex items-center gap-3 text-sm text-neutral-400 dark:text-neutral-500">
-						<span class="font-mono uppercase tracking-wider">{seri.id}</span><span
-							class="text-neutral-300 dark:text-neutral-600">/</span
-						><span>{i18n(I18nKey.series)}</span>
-					</div>
-					<h1 class="site-title">{title}</h1>
-					{subtitle && <p class="mt-2 text-lg text-neutral-500 dark:text-neutral-400">{subtitle}</p>}
-					{description && <p class="mt-4 text-neutral-600 dark:text-neutral-400">{description}</p>}
-					<p class="mt-4 text-sm text-neutral-400 dark:text-neutral-500">{filteredPosts.length} posts</p>
-				</div>
+<Layout title={`${pageTitle} - ${siteConfig.title}`} description={description}>
+	<div class="series-page site-shell">
+		<header class="series-header">
+			<nav class="series-crumb" aria-label="面包屑导航">
+				<a href="/seri/" data-zh="专题系列" data-en="Series">专题系列</a><span>/</span><em>Series · {seri.id}</em>
+			</nav>
+			<h1>{title}</h1>
+			{subtitle && subtitle !== title && <p class="series-sub">{subtitle}</p>}
+			{description && <p class="series-desc">{description}</p>}
+			<p class="series-count"><span data-zh="共" data-en="Total">共</span> {filteredPosts.length} <span data-zh="篇收录文章" data-en="articles collected">篇收录文章</span></p>
+		</header>
 
-				<section aria-label="当前文章内容">
+		<div class="series-body">
+			<aside class="series-rail" aria-label={`${title} 文章列表`}>
+				<p class="rail-heading"><span data-zh="章节编目" data-en="Chapters">章节编目</span> <span>{String(filteredPosts.length).padStart(2, "0")}</span></p>
+				<nav class="rail-list">
 					{
-						renderedPosts.map(({ post, Content }, index) => (
-							<article
-								data-series-content={index}
-								class={index === 0 ? "series-content" : "series-content hidden"}
+						renderedPosts.map(({ post }, index) => (
+							<button
+								type="button"
+								data-series-index={index}
+								aria-pressed={index === 0}
+								class="series-post-button"
 							>
-								<h2 class="text-3xl font-bold text-neutral-900 dark:text-white">{post.data.title}</h2>
-								<time class="mt-3 block text-sm text-neutral-400 dark:text-neutral-500">
-									{post.data.published.toLocaleDateString("zh-CN")}
-								</time>
-								<div class="prose prose-neutral mt-8 max-w-none dark:prose-invert">
-									<Markdown>
-										<Content />
-									</Markdown>
-								</div>
-							</article>
+								<span class="btn-index">{String(index + 1).padStart(2, "0")}</span>
+								<span class="btn-copy">
+									<strong>{post.data.title}</strong>
+									<time>{post.data.published.toISOString().slice(0, 10).replaceAll("-", ".")}</time>
+								</span>
+							</button>
 						))
 					}
-				</section>
+				</nav>
+			</aside>
+
+			<div class="reading-main article-main">
+				{
+					renderedPosts.length > 0 ? (
+						renderedPosts.map(({ post, Content }, index) => (
+							<article data-series-content={index} class:list={["series-content", { hidden: index !== 0 }]}>
+								<div class="chapter-head">
+									<p class="chapter-eyebrow">CHAPTER {String(index + 1).padStart(2, "0")}</p>
+									<h2>{post.data.title}</h2>
+									<time>{post.data.published.toISOString().slice(0, 10).replaceAll("-", ".")}</time>
+								</div>
+								<Markdown><Content /></Markdown>
+								<p class="chapter-link"><a href={`/posts/${post.slug}/`}>打开独立文章页 ↗</a></p>
+							</article>
+						))
+					) : (
+						<div class="site-empty">该专题暂未收录公开文章。<a href="/blog/" class="site-button">浏览全部文章</a></div>
+					)
+				}
 			</div>
 		</div>
 	</div>
+
 	<script>
 		const setupSeriesReader = () => {
 			const buttons = document.querySelectorAll<HTMLButtonElement>(".series-post-button");
 			const contents = document.querySelectorAll<HTMLElement>("[data-series-content]");
-			buttons.forEach(
-				(button) =>
-					(button.onclick = () => {
-						const index = button.dataset.seriesIndex;
-						buttons.forEach((item) => item.setAttribute("aria-pressed", String(item === button)));
-						contents.forEach((content) =>
-							content.classList.toggle("hidden", content.dataset.seriesContent !== index),
-						);
-					}),
-			);
+			buttons.forEach((button) => {
+				button.onclick = () => {
+					const index = button.dataset.seriesIndex;
+					buttons.forEach((item) => item.setAttribute("aria-pressed", String(item === button)));
+					contents.forEach((content) => content.classList.toggle("hidden", content.dataset.seriesContent !== index));
+				};
+			});
 		};
 		document.addEventListener("astro:page-load", setupSeriesReader);
 		setupSeriesReader();
@@ -143,17 +123,162 @@ const pageTitle = `${title} - ${subtitle || i18n(I18nKey.series)}`;
 </Layout>
 
 <style>
+	.series-page {
+		padding-top: calc(var(--bar) + clamp(44px, 6vw, 86px));
+		padding-bottom: 108px;
+	}
+	.series-header {
+		max-width: 900px;
+		padding-bottom: 34px;
+		margin-bottom: 44px;
+		border-bottom: 1px solid var(--ink);
+	}
+	.series-crumb {
+		display: flex;
+		gap: 10px;
+		font: 11px var(--font-mono);
+		letter-spacing: 0.12em;
+		color: var(--text-muted);
+	}
+	.series-crumb em {
+		color: var(--accent);
+		font-style: normal;
+	}
+	.series-header h1 {
+		margin: 22px 0 12px;
+		font-family: var(--font-editorial);
+		font-size: clamp(36px, 4.6vw, 60px);
+		font-weight: 600;
+		letter-spacing: 0.04em;
+		color: var(--text-primary);
+	}
+	.series-sub {
+		margin: 0 0 8px;
+		font-family: Georgia, serif;
+		font-style: italic;
+		font-size: 18px;
+		color: var(--accent);
+	}
+	.series-desc {
+		margin: 12px 0 0;
+		font-size: 14.5px;
+		line-height: 1.9;
+		color: var(--text-secondary);
+	}
+	.series-count {
+		margin: 16px 0 0;
+		font: 11px var(--font-mono);
+		color: var(--text-muted);
+	}
+	.series-body {
+		display: grid;
+		grid-template-columns: 250px minmax(0, 760px);
+		justify-content: space-between;
+		gap: clamp(32px, 5vw, 76px);
+		align-items: start;
+	}
+	.series-rail {
+		position: sticky;
+		top: calc(var(--bar) + 28px);
+		max-height: calc(100svh - var(--bar) - 64px);
+		overflow: auto;
+	}
+	.rail-heading {
+		display: flex;
+		justify-content: space-between;
+		margin: 0 0 12px;
+		padding-bottom: 12px;
+		border-bottom: 1px solid var(--ink);
+		font: 11px var(--font-mono);
+		letter-spacing: 0.14em;
+		color: var(--text-secondary);
+	}
+	.rail-heading span {
+		color: var(--accent);
+	}
 	.series-post-button {
-		padding: 10px;
-		border-bottom: 1px solid var(--border-color);
+		display: flex;
+		width: 100%;
+		gap: 12px;
+		padding: 12px 8px;
+		text-align: left;
+		background: transparent;
+		border: 0;
+		border-bottom: 1px solid rgba(17, 17, 17, 0.1);
+		border-left: 2px solid transparent;
+		transition: background 0.2s, border-color 0.2s;
+	}
+	.btn-index {
+		font: 11px var(--font-mono);
+		color: var(--text-muted);
+		padding-top: 3px;
+	}
+	.btn-copy {
+		min-width: 0;
+	}
+	.btn-copy strong {
+		display: block;
+		font-size: 13px;
+		font-weight: 500;
+		line-height: 1.6;
+		color: var(--text-secondary);
+	}
+	.btn-copy time {
+		display: block;
+		margin-top: 3px;
+		font: 10px var(--font-mono);
+		color: var(--text-muted);
 	}
 	.series-post-button[aria-pressed="true"] {
-		background: var(--signal);
+		background: rgba(17, 17, 249, 0.055);
+		border-left-color: var(--accent);
 	}
-	.series-post-button[aria-pressed="true"] :is(span, time) {
-		color: #111;
+	.series-post-button[aria-pressed="true"] .btn-copy strong,
+	.series-post-button[aria-pressed="true"] .btn-index {
+		color: var(--accent);
 	}
-	.series-post-button time {
+	.series-content.hidden {
+		display: none;
+	}
+	.chapter-head {
+		margin-bottom: 36px;
+		padding-bottom: 24px;
+		border-bottom: 1px solid rgba(17, 17, 17, 0.14);
+	}
+	.chapter-eyebrow {
+		margin: 0 0 12px;
+		font: 11px var(--font-mono);
+		letter-spacing: 0.2em;
+		color: var(--accent);
+	}
+	.chapter-head h2 {
+		margin: 0 0 12px;
+		font-family: var(--font-editorial);
+		font-size: clamp(25px, 2.8vw, 34px);
+		font-weight: 600;
+		line-height: 1.42;
+		color: var(--text-primary);
+	}
+	.chapter-head time {
+		font: 11.5px var(--font-mono);
 		color: var(--text-muted);
+	}
+	.chapter-link {
+		margin-top: 36px;
+		padding-top: 18px;
+		border-top: 1px solid rgba(17, 17, 17, 0.14);
+		font-size: 13px;
+	}
+	.chapter-link a {
+		color: var(--accent);
+	}
+	@media (max-width: 980px) {
+		.series-body {
+			grid-template-columns: minmax(0, 1fr);
+		}
+		.series-rail {
+			position: static;
+			max-height: 280px;
+		}
 	}
 </style>

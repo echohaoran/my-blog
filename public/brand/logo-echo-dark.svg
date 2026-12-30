@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 84" fill="none">
+  <title>ECHO · Cold Titanium Embodied AI Logo (Dark)</title>
+  <defs>
+    <linearGradient id="md-bg" x1="4" y1="8" x2="72" y2="76" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3778e5"/>
+      <stop offset="100%" stop-color="#1b3f84"/>
+    </linearGradient>
+    <linearGradient id="md-ti" x1="16" y1="16" x2="60" y2="66" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="60%" stop-color="#e4ebf3"/>
+      <stop offset="100%" stop-color="#b5c4d6"/>
+    </linearGradient>
+  </defs>
+  <path d="M14 10H62L70 18V66L62 74H14L6 66V18L14 10Z" fill="url(#md-bg)" stroke="#6fa6f2" stroke-width="1.2"/>
+  <path d="M21 29L24.5 18.5L33 25.5H43L51.5 18.5L55 29L58 38.5L52.5 52.5L44 58H32L23.5 52.5L18 38.5L21 29Z" fill="url(#md-ti)"/>
+  <path d="M31.5 28.5L34.5 33L38 29.8L41.5 33L44.5 28.5" stroke="#3778e5" stroke-width="2.4" stroke-linecap="square"/>
+  <path d="M22.5 39.5L26.5 36.8H49.5L53.5 39.5L50.8 46H25.2L22.5 39.5Z" fill="#141820"/>
+  <rect x="27.5" y="39.6" width="6.5" height="3.4" rx="0.8" fill="#4ea1d9"/>
+  <rect x="42" y="39.6" width="6.5" height="3.4" rx="0.8" fill="#4ea1d9"/>
+  <text x="88" y="45" fill="#f8f9fb" font-family="'HarmonyOS Sans SC', 'PingFang SC', 'Helvetica Neue', Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="0.12em">ECHO</text>
+  <path d="M218 20L212 46H216L222 20H218Z" fill="#4ea1d9"/>
+  <text x="230" y="41" fill="#c7d2e0" font-family="'PingFang SC', 'HarmonyOS Sans SC', sans-serif" font-size="13.5" font-weight="600" letter-spacing="0.08em">汪多多是只猫</text>
+  <text x="89" y="64" fill="#4ea1d9" font-family="'Fira Code', ui-monospace, monospace" font-size="10.5" font-weight="600" letter-spacing="0.18em">EMBODIED · AGI · RSI</text>
+  <path d="M334 22H344V32M344 54V64H334" stroke="#334155" stroke-width="2"/>
+</svg>

@@ -1,69 +1,55 @@
 ---
 import Comments from "../components/post/Comments.astro";
-import { siteConfig } from "../config";
 import links from "../data/links.yml";
-import I18nKey from "../i18n/i18nKey";
-import { i18n } from "../i18n/translation";
 import Layout from "../layouts/Layout.astro";
 
-const getAvatar = (avatar: string) => {
-	if (!avatar) return null;
-	if (avatar.startsWith("@/assets/")) {
-		return `/${avatar.replace("@/assets/", "")}`;
-	}
-	return avatar;
-};
-
-const linksLabel = i18n(I18nKey.links);
-const pageTitle = `${linksLabel} - ${siteConfig.title}`;
-const metaDescription = `${siteConfig.title} ${linksLabel}`;
-const totalLinks = links.reduce(
-	(acc: number, curr: any) => acc + curr.links.length,
-	0,
-);
+const totalLinks = links.reduce((acc: number, curr: any) => acc + curr.links.length, 0);
 ---
 
-<Layout title={pageTitle} description={metaDescription}>
-	<div class="site-page">
+<Layout title="友链与站点媒体矩阵" description="Echo 的个人站点矩阵、社交媒体与代码托管主页，以及常来常往的朋友链接。">
+	<div class="site-page links-page">
 		<div class="site-shell">
-			<header class="site-page-header">
-				<p class="site-eyebrow">FRIENDS & NEIGHBORS</p>
-				<h1 class="site-title">{linksLabel}</h1>
-				<p class="site-description">互联网很大，幸好能在这些地方遇见同类。共收录 {totalLinks} 个站点。</p>
+			<header class="links-hero">
+				<div>
+					<p class="site-eyebrow">Links &amp; Matrix</p>
+					<h1 class="site-title" data-zh="站点与媒体矩阵" data-en="Sites & Media Matrix">站点与媒体矩阵</h1>
+				</div>
+				<div class="links-intro">
+					<p class="italic-en"><em data-zh="Neighbors on the open web" data-en="Neighbors on the open web">Neighbors on the open web</em></p>
+					<p class="site-description"><span data-zh="从主站门面到 EchoNote，从代码仓库到读者社群，共收录" data-en="From my homepage and EchoNote to code repos and reader communities —">从主站门面到 EchoNote，从代码仓库到读者社群，共收录</span> {totalLinks} <span data-zh="个常去的坐标。" data-en="curated destinations.">个常去的坐标。</span></p>
+				</div>
 			</header>
 
-			{links.map((category: any) => (
-				<section class="mb-12">
-					<h2 class="site-section-title mb-6">{category.title}</h2>
-					<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-						{category.links.map((friend: any, i: number) => (
-							<a href={`/go/?url=${encodeURIComponent(friend.link)}`} target="_blank"
-							   class="group flex items-start gap-4 rounded-xl border border-neutral-200 bg-white/50 p-5 transition-all hover:bg-white hover:shadow-sm dark:border-white/10 dark:bg-white/[0.02] dark:hover:bg-white/5">
-								<div class="w-12 h-12 rounded-full overflow-hidden bg-neutral-100 dark:bg-neutral-800 shrink-0 border border-neutral-200 dark:border-white/10 flex items-center justify-center">
-									{friend.avatar ? (
-										<img src={getAvatar(friend.avatar)} class="w-full h-full object-cover" alt={friend.name} />
-									) : (
-										<svg class="w-6 h-6 text-neutral-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-											<path d="M12 21a9 9 0 100-18 9 9 0 000 18z" stroke-linecap="round" stroke-linejoin="round"/>
-											<path d="M12 12v6m0-6l-3-3m3 3l3-3" stroke-linecap="round" stroke-linejoin="round"/>
-										</svg>
-									)}
-								</div>
-								<div class="flex-1 min-w-0">
-									<h3 class="text-base font-semibold text-neutral-900 dark:text-white group-hover:text-neutral-600 dark:group-hover:text-neutral-300 transition-colors">
-										{friend.name}
-									</h3>
-									<p class="text-sm text-neutral-500 dark:text-neutral-400 line-clamp-2 mt-1">
-										{friend.description || i18n(I18nKey.noDescription)}
-									</p>
-								</div>
-							</a>
-						))}
-					</div>
-				</section>
-			))}
+			{
+				links.map((category: any, groupIndex: number) => (
+					<section class="links-section" aria-labelledby={`group-${groupIndex}`}>
+						<div class="group-head">
+							<h2 id={`group-${groupIndex}`} data-zh={category.title} data-en={category.en}>{category.title}</h2>
+							<span>{category.en} · {category.links.length}</span>
+						</div>
+						<div class="links-grid">
+							{category.links.map((friend: any, index: number) => (
+								<a href={friend.link} target="_blank" rel="noopener noreferrer" class="link-card">
+									<div class="card-top">
+										<span class="badge">{friend.badge || String(index + 1).padStart(2, "0")}</span>
+										<span class="domain">{new URL(friend.link).hostname.replace(/^www\./, "")}</span>
+									</div>
+									<div class="card-body">
+										<h3 data-zh={friend.name} data-en={friend.nameEn || friend.name}>{friend.name}</h3>
+										<p data-zh={friend.description} data-en={friend.descriptionEn || friend.description}>{friend.description}</p>
+									</div>
+									<div class="card-foot">
+										<span data-zh="访问站点" data-en="Visit">访问站点</span>
+										<i aria-hidden="true">↗</i>
+									</div>
+								</a>
+							))}
+						</div>
+					</section>
+				))
+			}
 
-			<section class="mt-16 pt-8 border-t border-neutral-200 dark:border-neutral-800">
+			<section class="comments-block">
 				<Comments />
 			</section>
 		</div>
@@ -71,9 +57,148 @@ const totalLinks = links.reduce(
 </Layout>
 
 <style>
-	.site-page section > .grid > a { border-color: var(--border-color) !important; border-radius: 0 !important; background: var(--card-bg) !important; }
-	.site-page section > .grid > a:hover { border-color: var(--accent) !important; box-shadow: none !important; transform: translateY(-2px); }
-	.site-page section > .grid > a h3 { color: var(--text-primary) !important; }
-	.site-page section > .grid > a:hover h3 { color: var(--accent) !important; }
-	.site-page section > .grid > a p { color: var(--text-secondary) !important; }
+	.links-page {
+		padding-top: calc(var(--bar) + clamp(44px, 6vw, 86px));
+	}
+	.links-hero {
+		display: flex;
+		align-items: flex-end;
+		justify-content: space-between;
+		flex-wrap: wrap;
+		gap: 24px 48px;
+		padding-bottom: 32px;
+		margin-bottom: 48px;
+		border-bottom: 1px solid var(--ink);
+	}
+	.italic-en {
+		margin: 0 0 4px;
+		font-family: Georgia, serif;
+		font-size: 17px;
+		color: var(--accent);
+	}
+	.links-intro {
+		max-width: 460px;
+	}
+	.links-intro .site-description {
+		margin: 6px 0 0;
+	}
+	.links-section {
+		margin-bottom: 64px;
+	}
+	.group-head {
+		display: flex;
+		align-items: baseline;
+		justify-content: space-between;
+		padding-bottom: 14px;
+		border-bottom: 1px solid rgba(17, 17, 17, 0.16);
+		margin-bottom: 24px;
+	}
+	.group-head h2 {
+		margin: 0;
+		font-family: var(--font-editorial);
+		font-size: 25px;
+		font-weight: 600;
+		letter-spacing: 0.03em;
+	}
+	.group-head span {
+		font: 11px var(--font-mono);
+		letter-spacing: 0.12em;
+		color: var(--text-muted);
+	}
+	.links-grid {
+		display: grid;
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+		gap: 20px;
+	}
+	.link-card {
+		position: relative;
+		display: flex;
+		flex-direction: column;
+		padding: 24px 24px 20px;
+		background: var(--card-bg);
+		border: 1px solid var(--border-color);
+		border-top: 2px solid var(--ink);
+		border-radius: 0;
+		transition: border-color 0.22s, transform 0.25s var(--ease), box-shadow 0.25s;
+	}
+	.link-card:hover {
+		border-color: var(--accent);
+		border-top-color: var(--accent);
+		transform: translateY(-3px);
+		box-shadow: 6px 6px 0 rgba(17, 17, 249, 0.1);
+	}
+	.card-top {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		gap: 12px;
+		margin-bottom: 20px;
+	}
+	.badge {
+		display: inline-grid;
+		place-items: center;
+		min-width: 40px;
+		height: 30px;
+		padding: 0 8px;
+		border: 1px solid rgba(17, 17, 17, 0.25);
+		font-size: 11px;
+		color: var(--text-primary);
+		background: var(--surface-secondary);
+	}
+	.domain {
+		font: 10.5px var(--font-mono);
+		color: var(--text-muted);
+		overflow: hidden;
+		text-overflow: ellipsis;
+		white-space: nowrap;
+	}
+	.card-body h3 {
+		margin: 0 0 10px;
+		font-family: var(--font-editorial);
+		font-size: 18px;
+		font-weight: 600;
+		line-height: 1.5;
+		color: var(--text-primary);
+		transition: color 0.2s;
+	}
+	.link-card:hover .card-body h3 {
+		color: var(--accent);
+	}
+	.card-body p {
+		margin: 0 0 22px;
+		font-size: 13px;
+		line-height: 1.85;
+		color: var(--text-secondary);
+	}
+	.card-foot {
+		margin-top: auto;
+		padding-top: 14px;
+		border-top: 1px solid rgba(17, 17, 17, 0.1);
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		font-size: 12px;
+		letter-spacing: 0.08em;
+		color: var(--text-muted);
+	}
+	.card-foot i {
+		font-style: normal;
+		font-size: 17px;
+		color: var(--accent);
+	}
+	.comments-block {
+		padding-top: 32px;
+		border-top: 1px solid rgba(17, 17, 17, 0.16);
+	}
+	@media (max-width: 1020px) {
+		.links-grid {
+			grid-template-columns: repeat(2, minmax(0, 1fr));
+		}
+	}
+	@media (max-width: 640px) {
+		.links-grid {
+			grid-template-columns: minmax(0, 1fr);
+			gap: 14px;
+		}
+	}
 </style>

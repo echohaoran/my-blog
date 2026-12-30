@@ -38,13 +38,20 @@ function parsePost(filePath) {
     .replace(/\s+/g, " ")
     .trim();
 
+  const tagsBlock = match ? match[1].match(/^tags:\s*\n((?:\s+-\s+.*\n?)+)/m) : null;
+  const tags = tagsBlock
+    ? (tagsBlock[1].match(/-\s+["']?([^"'\n]+)["']?/g) || []).map(s => s.replace(/^-\s+["']?/, '').replace(/["']?$/, '').trim()).filter(Boolean)
+    : [];
+
   return {
     slug,
     title: fm.title || slug,
     category: fm.category || "",
+    tags,
+    description: fm.description || "",
     published: fm.published || "",
     excerpt: plainText.slice(0, 200),
-    url: `${BASE}/posts/${slug}/`,
+    url: `${BASE}/posts/${encodeURIComponent(slug)}/`,
   };
 }
 

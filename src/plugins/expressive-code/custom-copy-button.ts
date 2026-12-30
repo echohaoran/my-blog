@@ -19,7 +19,7 @@ export function pluginCustomCopyButton(): ExpressiveCodePlugin {
 			}
 			.rhine-copy-btn:is(:hover,:focus-visible,.success) {
 				background: var(--signal);
-				color: black;
+				color: #ffffff;
 			}
 		`,
 		hooks: {

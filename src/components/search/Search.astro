@@ -1,84 +1,143 @@
-<dialog aria-label="搜索文章" id="lookup">
+<dialog aria-label="搜索文章" data-aria-zh="搜索文章" data-aria-en="Search articles" id="lookup">
 	<form method="dialog">
-		<label for="term">搜索文章 / SEARCH</label><button aria-label="关闭搜索">✕</button>
+		<label for="term" data-zh="搜索文章 / SEARCH" data-en="SEARCH ARTICLES">搜索文章 / SEARCH</label>
+		<button value="close" aria-label="关闭搜索" data-aria-zh="关闭搜索" data-aria-en="Close search">✕</button>
 	</form>
-	<input type="search" id="term" autofocus placeholder="输入关键词…" autocomplete="off" />
-	<p role="status"></p>
+	<input type="search" id="term" placeholder="输入关键词…" data-ph-zh="标题、摘要、标签或分类…" data-ph-en="Title, summary, tag or category…" autocomplete="off" />
+	<p role="status" aria-live="polite"></p>
 	<div class="matches"></div>
-	<a class="site-button" href="/blog/">浏览文章索引 ↗</a>
+	<p class="hint" data-zh="↑↓ 选择 · Enter 打开 · Esc 关闭" data-en="↑↓ Navigate · Enter Open · Esc Close">↑↓ 选择 · Enter 打开 · Esc 关闭</p>
+	<a class="site-button browse-link" href="/blog/" data-zh="浏览文章索引 ↗" data-en="Browse article index ↗">浏览文章索引 ↗</a>
 </dialog>
+
 <script>
-	type Item = { title: string; category: string; excerpt: string; slug: string };
+	type Item = { title: string; category: string; excerpt: string; description?: string; tags?: string[]; slug: string; published?: string };
 	let items: Item[] | undefined;
+	let openSearchFn: (() => void) | null = null;
+
+	function notifySearchState() {
+		const dialog = document.querySelector<HTMLDialogElement>("#lookup");
+		if (dialog?.open) {
+			document.querySelector(".site-header")?.classList.remove("is-hidden");
+		}
+		document.dispatchEvent(new CustomEvent("echo:search-state", { detail: { open: !!dialog?.open } }));
+	}
+
+	function setupSearch() {
+		const dialog = document.querySelector<HTMLDialogElement>("#lookup");
+		if (!dialog || dialog.dataset.bound) return;
+		dialog.dataset.bound = "true";
+		dialog.addEventListener("close", notifySearchState);
+		dialog.addEventListener("cancel", () => setTimeout(notifySearchState, 0));
+	}
+	setupSearch();
+	document.addEventListener("astro:page-load", setupSearch);
+
 	async function openSearch() {
 		const dialog = document.querySelector<HTMLDialogElement>("#lookup");
-		if (!dialog || dialog.open) return;
-		const input = dialog.querySelector("input")!;
-		const results = dialog.querySelector(".matches")!;
-		const status = dialog.querySelector("p")!;
+		if (!dialog) return;
+		if (dialog.open) {
+			dialog.close();
+			return;
+		}
+		const input = dialog.querySelector<HTMLInputElement>("input")!;
+		const results = dialog.querySelector<HTMLElement>(".matches")!;
+		const status = dialog.querySelector<HTMLElement>('p[role="status"]')!;
+		input.placeholder = document.documentElement.dataset.lang === "en" ? "Title, summary, tag or category…" : "标题、摘要、标签或分类…";
 		dialog.showModal();
+		input.value = "";
+		input.focus();
 		input.select();
-		status.textContent = "正在载入索引…";
+		notifySearchState();
+
+		const dict = () =>
+			document.documentElement.dataset.lang === "en"
+				? { loading: "Loading search index…", none: "No matching articles. Try another keyword.", recent: "Recently published", found: (n: number) => `${n} article${n === 1 ? "" : "s"} found`, fail: "Failed to load search index. Please try again." }
+				: { loading: "正在载入索引…", none: "没有匹配的文章，试试其他关键词。", recent: "最近发布", found: (n: number) => `找到 ${n} 篇文章`, fail: "索引加载失败，请重新打开搜索或使用文章索引。" };
+
 		function render() {
+			const d = dict();
 			const term = input.value.trim().toLowerCase();
 			const matches = (items || [])
 				.map((item) => {
-					const score = [item.title, item.category, item.excerpt].findIndex((text) =>
-						text?.toLowerCase().includes(term),
-					);
+					const score = [
+						item.title,
+						item.category,
+						(item.tags || []).join(" "),
+						item.description || "",
+						item.excerpt,
+					].findIndex((text) => text?.toLowerCase().includes(term));
 					return { item, score };
 				})
-				.filter((x) => x.score >= 0)
+				.filter((x) => (term ? x.score >= 0 : true))
 				.sort((a, b) => a.score - b.score);
-			status.textContent = term
-				? matches.length
-					? `找到 ${matches.length} 篇文章`
-					: "没有匹配的文章，试试其他关键词。"
-				: "最近发布";
+			status.textContent = term ? (matches.length ? d.found(matches.length) : d.none) : d.recent;
 			results.replaceChildren(
-				...matches.slice(0, term ? undefined : 5).map(({ item }) => {
+				...matches.slice(0, term ? 30 : 6).map(({ item }) => {
 					const a = document.createElement("a");
 					a.href = `/posts/${encodeURIComponent(item.slug)}/`;
-					a.textContent = item.title;
+					a.innerHTML = "";
+					const titleSpan = document.createElement("span");
+					titleSpan.textContent = item.title;
+					const metaSpan = document.createElement("small");
+					metaSpan.textContent = [item.category, ...(item.tags || []).slice(0, 2).map((t) => `#${t}`)].filter(Boolean).join(" · ");
+					a.append(titleSpan, metaSpan);
 					return a;
 				}),
 			);
 		}
+
+		status.textContent = dict().loading;
 		try {
 			if (!items) {
 				const response = await fetch("/search-index.json");
 				if (!response.ok) throw new Error();
-				items = ((await response.json()) as (Item & { published: string })[]).sort((a, b) =>
-					b.published.localeCompare(a.published),
-				);
+				items = (await response.json()) as Item[];
 			}
 			input.oninput = render;
 			render();
 		} catch {
-			status.textContent = "索引加载失败，请重新打开搜索或使用文章索引。";
+			status.textContent = dict().fail;
 		}
-		input.onkeydown = (e) => {
-			if (e.isComposing) return;
-			const first = results.querySelector("a");
-			if (e.key === "Enter") first?.click();
-			if (e.key === "ArrowDown") first?.focus();
-		};
+
+		if (!(dialog as any).__keysBound) {
+			(dialog as any).__keysBound = true;
+			dialog.addEventListener("keydown", (e: KeyboardEvent) => {
+				if (e.key === "Escape") {
+					e.preventDefault();
+					dialog.close();
+					notifySearchState();
+					return;
+				}
+				const links = Array.from(dialog.querySelectorAll<HTMLAnchorElement>(".matches a"));
+				const idx = links.indexOf(document.activeElement as HTMLAnchorElement);
+				if (e.key === "ArrowDown") {
+					e.preventDefault();
+					links[Math.min(idx + 1, links.length - 1)]?.focus();
+				} else if (e.key === "ArrowUp") {
+					e.preventDefault();
+					if (idx <= 0) input.focus();
+					else links[idx - 1]?.focus();
+				} else if (e.key === "Enter" && document.activeElement === input) {
+					e.preventDefault();
+					links[0]?.click();
+				}
+			});
+		}
 		dialog.onclick = (e) => {
 			if (e.target instanceof Element && e.target.closest("a")) dialog.close();
 			const r = dialog.getBoundingClientRect();
-			if (
-				e.target === dialog &&
-				(e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom)
-			)
-				dialog.close();
+			if (e.target === dialog && (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom)) dialog.close();
 		};
 	}
+	openSearchFn = openSearch;
+
 	document.addEventListener(
 		"click",
 		(e) => {
 			if (e.target instanceof Element && e.target.closest("[data-search]")) {
 				e.preventDefault();
-				openSearch();
+				openSearchFn?.();
 			}
 		},
 		true,
@@ -86,62 +145,107 @@
 	document.addEventListener("keydown", (e) => {
 		if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k" && document.getElementById("lookup")) {
 			e.preventDefault();
-			openSearch();
+			openSearchFn?.();
+		}
+	});
+	document.addEventListener("echo:langchange", () => {
+		const dialog = document.querySelector<HTMLDialogElement>("#lookup");
+		if (dialog?.open) {
+			// Re-run render through input event
+			dialog.querySelector("input")?.dispatchEvent(new Event("input"));
 		}
 	});
 </script>
+
 <style>
 	dialog {
-		margin: 10svh auto auto;
-		width: min(740px, 92%);
+		margin: 11svh auto auto;
+		width: min(680px, calc(100% - 32px));
 		max-height: 80dvh;
-		padding: clamp(18px, 4vw, 50px);
-		background: var(--page-bg);
+		padding: clamp(20px, 3.4vw, 38px);
+		background: var(--card-bg);
 		color: var(--text-primary);
-		border-top: 5px solid var(--signal);
+		border: 1px solid var(--ink);
+		border-top: 3px solid var(--accent);
+		border-radius: 8px;
+		box-shadow: 0 30px 80px rgba(0, 0, 0, 0.25);
 	}
 	dialog::backdrop {
-		background: #050608ce;
+		background: rgba(15, 17, 23, 0.48);
+		backdrop-filter: blur(4px);
 	}
 	form {
 		display: flex;
 		align-items: center;
 		justify-content: space-between;
 		font: 12px var(--font-mono);
-		letter-spacing: 0.1em;
+		letter-spacing: 0.12em;
+		color: var(--accent);
 	}
-	button {
-		height: 44px;
-		width: 44px;
-		font-size: 20px;
+	form button {
+		height: 36px;
+		width: 36px;
+		font-size: 18px;
+		color: var(--text-primary);
+		background: transparent;
+		border: 0;
 	}
 	input {
 		width: 100%;
 		background: transparent;
+		color: var(--text-primary);
 		padding: 12px 0;
-		border-bottom: 2px solid currentColor;
-		font-size: clamp(22px, 4vw, 36px);
-		font-weight: 700;
+		margin-top: 6px;
+		border: 0;
+		border-bottom: 1px solid var(--border-strong);
+		outline: none;
+		font-size: clamp(20px, 3vw, 30px);
+		font-family: var(--font-editorial);
 	}
-	p {
+	input:focus {
+		border-bottom-color: var(--accent);
+	}
+	p[role="status"] {
 		font-size: 13px;
 		color: var(--text-secondary);
-		margin: 20px 0 6px;
+		margin: 16px 0 6px;
 	}
 	.matches {
-		max-height: 38dvh;
+		max-height: 42dvh;
 		overflow: auto;
-		margin-bottom: 24px;
+		margin-bottom: 14px;
 	}
 	.matches :global(a) {
-		display: block;
-		padding: 14px 6px;
+		display: flex;
+		flex-direction: column;
+		gap: 3px;
+		padding: 12px 10px;
 		border-bottom: 1px solid var(--border-color);
+		color: var(--text-primary);
+		text-decoration: none;
 		overflow-wrap: anywhere;
-		outline-offset: -3px;
 	}
-	.matches :global(a:hover) {
-		background: var(--signal);
-		color: black;
+	.matches :global(a small) {
+		font: 11px var(--font-mono);
+		color: var(--text-muted);
+	}
+	.matches :global(a:hover),
+	.matches :global(a:focus-visible) {
+		background: var(--accent);
+		color: #ffffff;
+		outline: none;
+	}
+	.matches :global(a:hover small),
+	.matches :global(a:focus-visible small) {
+		color: rgba(255, 255, 255, 0.85);
+	}
+	.hint {
+		margin: 0 0 14px;
+		font: 11px var(--font-mono);
+		color: var(--text-muted);
+	}
+	.browse-link {
+		min-height: 40px;
+		font-size: 13px;
 	}
 </style>
