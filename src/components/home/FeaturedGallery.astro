@@ -1,0 +1,403 @@
+---
+interface FeatureItem {
+	slug: string;
+	title: string;
+	description: string;
+	category: string;
+	date: string;
+	image: string;
+	href: string;
+}
+
+interface Props {
+	items: FeatureItem[];
+	uid?: string;
+	label?: string;
+}
+
+const { items, uid = "hero-gallery", label = "F E A T U R E D" } = Astro.props;
+const first = items[0];
+const payload = JSON.stringify(items);
+---
+
+{
+	first && (
+		<div class="featured-gallery" id={uid} data-gallery={payload}>
+			<div class="gallery-topline">
+				<span class="featured-word">{label}</span>
+				<div class="gallery-controls">
+					<span class="gallery-counter" data-counter>
+						01 / {String(items.length).padStart(2, "0")}
+					</span>
+					<button type="button" data-prev aria-label="上一篇精选" data-aria-zh="上一篇精选" data-aria-en="Previous featured">‹</button>
+					<button type="button" data-next aria-label="下一篇精选" data-aria-zh="下一篇精选" data-aria-en="Next featured">›</button>
+				</div>
+			</div>
+			<div class="progress-track" aria-hidden="true">
+				<span class="progress-bar" data-progress></span>
+			</div>
+
+			<div class="gallery-frame">
+				<div class="gallery-media">
+					<img
+						data-cover
+						src={first.image}
+						alt=""
+						loading="eager"
+						onerror="this.onerror=null;this.src='/brand/blog-tutorials-visual.webp'"
+					/>
+					<span class="media-tag" data-category>{first.category}</span>
+				</div>
+				<div class="gallery-card">
+					<div class="card-copy">
+						<p class="card-date" data-date>{first.date.replaceAll("-", ".")}</p>
+						<h3 data-title>{first.title}</h3>
+						<p class="card-desc" data-desc>{first.description || ""}</p>
+					</div>
+					<span class="slash" aria-hidden="true">/</span>
+					<div class="card-action">
+						<a class="read-link" data-link href={first.href}>
+							<span data-zh="阅读全文" data-en="Read article">阅读全文</span>
+							<em>read more</em>
+						</a>
+						<span class="blue-dot" aria-hidden="true"></span>
+					</div>
+				</div>
+			</div>
+		</div>
+	)
+}
+
+<script>
+	function initFeaturedGalleries() {
+		document.querySelectorAll<HTMLElement>(".featured-gallery").forEach((gallery) => {
+			if (gallery.dataset.ready) return;
+			gallery.dataset.ready = "true";
+			let items: Array<{ slug: string; title: string; description: string; category: string; date: string; image: string; href: string }> = [];
+			try {
+				items = JSON.parse(gallery.dataset.gallery || "[]");
+			} catch {
+				return;
+			}
+			if (items.length < 2) return;
+
+			const DURATION = 5000;
+			const motionQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
+			let reducedMotion = motionQuery.matches;
+			let index = 0;
+			let elapsed = 0;
+			let paused = false;
+			let lastTime = performance.now();
+
+			const cover = gallery.querySelector<HTMLImageElement>("[data-cover]")!;
+			const title = gallery.querySelector<HTMLElement>("[data-title]")!;
+			const desc = gallery.querySelector<HTMLElement>("[data-desc]")!;
+			const category = gallery.querySelector<HTMLElement>("[data-category]")!;
+			const date = gallery.querySelector<HTMLElement>("[data-date]")!;
+			const link = gallery.querySelector<HTMLAnchorElement>("[data-link]")!;
+			const counter = gallery.querySelector<HTMLElement>("[data-counter]")!;
+			const progress = gallery.querySelector<HTMLElement>("[data-progress]")!;
+
+			const resetTimer = () => {
+				elapsed = 0;
+				progress.style.transform = "scaleX(0)";
+			};
+			const show = (next: number) => {
+				index = (next + items.length) % items.length;
+				const item = items[index];
+				gallery.classList.remove("is-switching");
+				void gallery.offsetWidth;
+				gallery.classList.add("is-switching");
+				cover.src = item.image || "/brand/blog-tutorials-visual.webp";
+				title.textContent = item.title;
+				desc.textContent = item.description || "";
+				category.textContent = item.category;
+				date.textContent = item.date.replaceAll("-", ".");
+				link.href = item.href || `/posts/${encodeURIComponent(item.slug)}/`;
+				counter.textContent = `${String(index + 1).padStart(2, "0")} / ${String(items.length).padStart(2, "0")}`;
+				resetTimer();
+			};
+
+			gallery.querySelector("[data-prev]")?.addEventListener("click", () => show(index - 1));
+			gallery.querySelector("[data-next]")?.addEventListener("click", () => show(index + 1));
+
+			gallery.addEventListener("pointerenter", () => {
+				paused = true;
+			});
+			gallery.addEventListener("pointerleave", () => {
+				paused = false;
+			});
+			gallery.addEventListener("focusin", () => {
+				paused = true;
+			});
+			gallery.addEventListener("focusout", (event) => {
+				if (!event.relatedTarget || !gallery.contains(event.relatedTarget as Node)) paused = false;
+			});
+			motionQuery.addEventListener("change", (e) => {
+				reducedMotion = e.matches;
+				resetTimer();
+			});
+
+			let raf = 0;
+			const tick = (now: number) => {
+				const delta = Math.min(Math.max(now - lastTime, 0), 250);
+				lastTime = now;
+				if (!paused && !reducedMotion && !document.hidden) {
+					elapsed += delta;
+					if (elapsed >= DURATION) {
+						show(index + 1);
+					} else {
+						progress.style.transform = `scaleX(${(elapsed / DURATION).toFixed(4)})`;
+					}
+				}
+				raf = requestAnimationFrame(tick);
+			};
+			raf = requestAnimationFrame(tick);
+			document.addEventListener("astro:before-swap", () => cancelAnimationFrame(raf), { once: true });
+		});
+	}
+	initFeaturedGalleries();
+	document.addEventListener("astro:page-load", initFeaturedGalleries);
+</script>
+
+<style>
+	.featured-gallery {
+		position: relative;
+	}
+	.gallery-topline {
+		height: 42px;
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		padding-bottom: 10px;
+		box-sizing: border-box;
+	}
+	.progress-track {
+		position: relative;
+		height: 2px;
+		width: 100%;
+		background: rgba(17, 17, 249, 0.16);
+		overflow: hidden;
+	}
+	.progress-bar {
+		position: absolute;
+		inset: 0;
+		background: var(--accent);
+		transform: scaleX(0);
+		transform-origin: left center;
+		will-change: transform;
+	}
+	.featured-word {
+		font-family: Georgia, "Times New Roman", serif;
+		font-size: 12px;
+		font-style: italic;
+		letter-spacing: 0.22em;
+		color: var(--accent);
+	}
+	.gallery-controls {
+		display: flex;
+		align-items: center;
+		gap: 6px;
+	}
+	.gallery-counter {
+		margin-right: 8px;
+		font: 11px var(--font-mono);
+		color: var(--text-muted);
+	}
+	.gallery-controls button {
+		width: 30px;
+		height: 30px;
+		border: 1px solid var(--border-color);
+		border-radius: 50%;
+		background: transparent;
+		color: var(--text-primary);
+		font-size: 20px;
+		line-height: 1;
+		display: grid;
+		place-items: center;
+		padding-bottom: 3px;
+		transition: background 0.2s, color 0.2s, border-color 0.2s;
+	}
+	.gallery-controls button:hover {
+		background: var(--accent);
+		border-color: var(--accent);
+		color: #ffffff;
+	}
+	.gallery-frame {
+		margin-top: 14px;
+		background: var(--card-bg);
+		border: 1px solid var(--ink);
+		box-shadow: 12px 12px 0 rgba(17, 17, 17, 0.04);
+	}
+	.gallery-media {
+		position: relative;
+		width: 100%;
+		aspect-ratio: 16 / 9;
+		overflow: hidden;
+		background: #eceef3;
+		border-bottom: 1px solid rgba(17, 17, 17, 0.14);
+	}
+	.gallery-media img {
+		width: 100%;
+		height: 100%;
+		object-fit: cover;
+		object-position: center;
+		display: block;
+		transition: transform 0.7s var(--ease);
+	}
+	.featured-gallery:hover .gallery-media img {
+		transform: scale(1.025);
+	}
+	.media-tag {
+		position: absolute;
+		left: 14px;
+		bottom: 14px;
+		padding: 4px 10px;
+		background: rgba(255, 255, 255, 0.92);
+		border: 1px solid rgba(17, 17, 17, 0.25);
+		font: 11px var(--font-mono);
+		color: var(--text-primary);
+		max-width: 70%;
+		white-space: nowrap;
+		overflow: hidden;
+		text-overflow: ellipsis;
+	}
+	/* Fixed-height editorial info bar: zero layout shift across any title/description */
+	.gallery-card {
+		position: relative;
+		box-sizing: border-box;
+		height: 152px;
+		overflow: hidden;
+		display: grid;
+		grid-template-columns: minmax(0, 1fr) 24px 116px;
+		align-items: center;
+		gap: 14px;
+		padding: 15px 22px;
+		background: var(--card-bg);
+		color: var(--text-primary);
+	}
+	.card-copy {
+		min-width: 0;
+		overflow: hidden;
+	}
+	.card-date {
+		margin: 0 0 4px;
+		font: 10.5px var(--font-mono);
+		line-height: 1.3;
+		color: var(--text-muted);
+	}
+	.card-copy h3 {
+		margin: 0;
+		font-family: var(--font-editorial);
+		font-size: 20px;
+		font-weight: 600;
+		line-height: 1.38;
+		color: var(--text-primary);
+		display: -webkit-box;
+		-webkit-line-clamp: 2;
+		-webkit-box-orient: vertical;
+		overflow: hidden;
+	}
+	.card-desc {
+		margin: 5px 0 0;
+		font-size: 12px;
+		line-height: 1.55;
+		color: var(--text-muted);
+		display: -webkit-box;
+		-webkit-line-clamp: 2;
+		-webkit-box-orient: vertical;
+		overflow: hidden;
+	}
+	.slash {
+		font-family: Georgia, serif;
+		font-style: italic;
+		font-size: 48px;
+		font-weight: 300;
+		line-height: 1;
+		color: rgba(17, 17, 17, 0.2);
+		text-align: center;
+		user-select: none;
+	}
+	.card-action {
+		display: flex;
+		flex-direction: column;
+		align-items: flex-start;
+		gap: 12px;
+	}
+	.read-link {
+		color: var(--text-primary);
+		display: inline-flex;
+		flex-direction: column;
+		gap: 2px;
+	}
+	.read-link span {
+		font-size: 13px;
+		letter-spacing: 0.1em;
+		white-space: nowrap;
+	}
+	.read-link em {
+		font-family: Georgia, serif;
+		font-size: 11.5px;
+		font-style: italic;
+		color: var(--text-muted);
+	}
+	.read-link:hover {
+		color: var(--accent);
+	}
+	.blue-dot {
+		width: 10px;
+		height: 10px;
+		border-radius: 50%;
+		background: var(--accent);
+		transition: transform 0.25s var(--ease);
+	}
+	.gallery-card:hover .blue-dot {
+		transform: translateX(6px);
+	}
+	@keyframes cardIn {
+		from {
+			opacity: 0.45;
+			transform: translateY(4px);
+		}
+		to {
+			opacity: 1;
+			transform: translateY(0);
+		}
+	}
+	.featured-gallery.is-switching .gallery-card,
+	.featured-gallery.is-switching .gallery-media img {
+		animation: cardIn 0.36s var(--ease);
+	}
+	@media (max-width: 560px) {
+		.gallery-card {
+			height: 156px;
+			grid-template-columns: minmax(0, 1fr) 80px;
+			gap: 12px;
+			padding: 14px 16px;
+		}
+		.card-copy h3 {
+			font-size: 17px;
+			line-height: 1.4;
+		}
+		.card-desc {
+			font-size: 11.5px;
+			line-height: 1.5;
+			margin-top: 4px;
+		}
+		.slash {
+			display: none;
+		}
+		.card-action {
+			gap: 10px;
+			padding-left: 10px;
+			border-left: 1px solid rgba(17, 17, 17, 0.12);
+		}
+		.read-link span {
+			font-size: 12px;
+			letter-spacing: 0.04em;
+		}
+		.read-link em {
+			font-size: 10.5px;
+		}
+	}
+</style>

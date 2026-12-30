@@ -19,7 +19,7 @@ const panels = [
 ---
 
 <Layout title={`专题 - ${siteConfig.title}`} description="按专题浏览教程、工具与技术文章">
-	<IndexHeading slot="index-heading" title="专题"> 按专题浏览教程、工具与技术文章 </IndexHeading>
+	<IndexHeading slot="index-heading" title="专 题" enTitle="Series" label="Series"> <span data-zh="按专题浏览教程、工具与技术文章" data-en="Explore tutorials, tools and technical notes by curated topic">按专题浏览教程、工具与技术文章</span> </IndexHeading>
 	<div class="topics-page">
 		<div class="topics-layout">
 			<aside class="topics-nav" aria-label="专题导航">
@@ -262,9 +262,9 @@ const panels = [
 		color: var(--accent);
 	}
 	.topic-choice[aria-pressed="true"] {
-		background: var(--signal);
-		color: black;
-		border-color: black;
+		background: rgba(17, 17, 249, 0.055);
+		color: var(--accent);
+		border-left: 2px solid var(--accent);
 	}
 	.topics-panels {
 		display: grid;

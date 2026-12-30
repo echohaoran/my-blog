@@ -8,10 +8,14 @@ const sections = Astro.props.headings.filter(({ depth }) => depth === 2 || depth
 
 {
 	sections.length > 0 && (
-		<aside id="post-outline" aria-label="本文目录">
+		<section id="post-outline" class="toc-section" aria-label="本文目录" data-aria-zh="本文目录" data-aria-en="Table of contents">
 			<details open>
-				<summary class="post-outline-eyebrow">
-					本文目录 <span> / {sections.length}</span>
+				<summary class="toc-summary">
+					<span class="toc-heading">
+						<span class="toc-eyebrow">01 · OUTLINE</span>
+						<span class="toc-title" data-zh="目录大纲" data-en="Outline / TOC">目录大纲</span>
+					</span>
+					<span class="toc-count">/ {sections.length}</span>
 				</summary>
 				<nav class="post-outline-list" aria-label="文章小节">
 					{sections.map(({ slug, text, depth }) => (
@@ -21,7 +25,7 @@ const sections = Astro.props.headings.filter(({ depth }) => depth === 2 || depth
 					))}
 				</nav>
 			</details>
-		</aside>
+		</section>
 	)
 }
 <script>
@@ -29,26 +33,25 @@ const sections = Astro.props.headings.filter(({ depth }) => depth === 2 || depth
 		const menu = document.querySelector<HTMLDetailsElement>("#post-outline details");
 		if (!menu || menu.dataset.ready) return;
 		menu.dataset.ready = "true";
-		const desktop = matchMedia("(min-width:1080px)");
-		const adjust = () => (menu.open = desktop.matches);
+		const desktop = matchMedia("(min-width:1100px)");
+		const adjust = () => {
+			menu.open = desktop.matches;
+		};
 		adjust();
 		const links = Array.from(menu.querySelectorAll("a"));
 		const headings = links.map((link) => document.getElementById(decodeURIComponent(link.hash.slice(1))));
 		let current = -1;
 		const update = () => {
-			const marker = Math.max(100, innerHeight * 0.25);
+			const marker = 120;
 			let index = 0;
 			for (let i = 0; i < headings.length; i++) {
 				if ((headings[i]?.getBoundingClientRect().top ?? Infinity) <= marker) index = i;
 			}
-			if (index === current) return;
+			if (index === current || !links.length) return;
 			links[current]?.removeAttribute("aria-current");
 			current = index;
 			const active = links[current];
-			active.setAttribute("aria-current", "location");
-			const list = active.parentElement!;
-			if (menu.open && list.scrollHeight > list.clientHeight)
-				list.scrollTop = active.offsetTop - list.clientHeight / 2;
+			if (active) active.setAttribute("aria-current", "location");
 		};
 		menu.addEventListener("click", (e) => {
 			if (!desktop.matches && e.target instanceof Element && e.target.closest("a")) menu.open = false;
@@ -63,68 +66,85 @@ const sections = Astro.props.headings.filter(({ depth }) => depth === 2 || depth
 	document.addEventListener("astro:page-load", outline);
 </script>
 <style>
-	aside {
-		margin-bottom: 28px;
-		border-block: 1px solid var(--border-color);
+	.toc-section {
+		position: static;
+		margin: 0;
+		padding: 0 0 20px;
+		border-bottom: 1px solid var(--border-color);
+		min-width: 0;
 	}
-	summary {
+	.toc-summary {
 		margin: 0;
 		list-style: none;
-		padding: 16px 0;
-		font-size: 14px;
-		font-weight: 650;
+		display: flex;
+		align-items: center;
+		gap: 8px;
+		padding: 0 0 12px;
+		font-size: 13px;
+		letter-spacing: 0.12em;
+		font-weight: 600;
+		color: var(--text-primary);
 	}
-	summary span {
+	.toc-heading {
+		display: flex;
+		flex-direction: column;
+		gap: 5px;
+		text-align: left;
+	}
+	.toc-eyebrow {
+		font: 500 10px var(--font-mono);
+		letter-spacing: 0.14em;
 		color: var(--text-muted);
-		font-weight: 400;
-		font-size: 12px;
 	}
-	summary:after {
-		content: "+";
-		margin-left: auto;
+	.toc-title {
+		font-family: var(--font-editorial);
 		font-size: 18px;
+		font-weight: 600;
+		color: var(--text-primary);
 	}
-	details[open] summary:after {
+	.toc-summary::-webkit-details-marker {
+		display: none;
+	}
+	.toc-count {
+		color: var(--text-muted);
+		font: 11px var(--font-mono);
+	}
+	.toc-summary::after {
+		content: "+";
+		font-size: 16px;
+		font-weight: 400;
+		color: var(--text-muted);
+	}
+	details[open] .toc-summary::after {
 		content: "−";
 	}
-	nav {
-		position: relative;
-		padding-bottom: 12px;
+	.post-outline-list {
+		position: static;
+		max-height: none;
+		overflow: visible;
 	}
-	a {
+	.post-outline-list a {
 		display: block;
 		color: var(--text-secondary);
 		line-height: 1.55;
-		padding: 8px 10px;
-		font-size: 13px;
-		border-left: 2px solid var(--border-color);
+		padding: 6px 8px;
+		font-size: 12.5px;
+		border-left: 1px solid var(--border-color);
 		overflow-wrap: anywhere;
-		outline-offset: -2px;
+		text-decoration: none;
+		transition: color 0.2s, border-color 0.2s, background 0.2s;
 	}
-	a.sub {
-		padding-left: 22px;
+	.post-outline-list a.sub {
+		padding-left: 20px;
 		font-size: 12px;
 	}
-	a:hover {
-		color: var(--text-primary);
-		background: var(--surface-hover);
+	.post-outline-list a:hover {
+		color: var(--accent);
 	}
-	a[aria-current] {
-		background: var(--signal);
-		color: black;
-		border-color: #151515;
-		font-weight: 650;
-	}
-	@media (min-width: 1080px) {
-		aside {
-			position: sticky;
-			top: calc(var(--bar) + 32px);
-			grid-area: 1/2;
-			align-self: start;
-			border: none;
-		}
-		summary {
-			padding-top: 0;
-		}
+	.post-outline-list a[aria-current] {
+		background: var(--accent-soft);
+		color: var(--accent);
+		border-left: 2px solid var(--accent);
+		font-weight: 600;
 	}
 </style>

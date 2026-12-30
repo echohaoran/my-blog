@@ -19,8 +19,8 @@ const formatDate = (date: Date) => date.toLocaleDateString("zh-CN", { month: "2-
 	title={`归档 - ${siteConfig.title}`}
 	description={`按时间浏览 ${siteConfig.title} 的 ${sortedPosts.length} 篇文章`}
 >
-	<IndexHeading slot="index-heading" title="文章归档">
-		按年份浏览 {sortedPosts.length} 篇公开文章
+	<IndexHeading slot="index-heading" title="文章归档" enTitle="Archive" label="Archive">
+		<span data-zh="按年份浏览" data-en="Browse">按年份浏览</span> {sortedPosts.length} <span data-zh="篇公开文章" data-en="public posts by year">篇公开文章</span>
 	</IndexHeading>
 	<div class="archive-timeline">
 		{
@@ -80,7 +80,7 @@ const formatDate = (date: Date) => date.toLocaleDateString("zh-CN", { month: "2-
 	}
 	.year-label strong {
 		color: var(--accent);
-		font: 800 clamp(44px, 5vw, 76px)/1 var(--display);
+		font: 500 clamp(40px, 4.4vw, 64px)/1 Georgia, var(--font-editorial);
 		letter-spacing: -0.06em;
 	}
 	.year-label span {

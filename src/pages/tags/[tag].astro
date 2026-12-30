@@ -17,9 +17,9 @@ const formatDate = (date: Date) => date.toLocaleDateString("zh-CN", { year: "num
 				<div>
 					<p class="site-eyebrow">TOPIC / TAG</p>
 					<h1 class="site-title"><span>#</span>{name}</h1>
-					<p class="site-description">与「{name}」相关的 {count} 篇笔记和教程。</p>
+					<p class="site-description"><span data-zh={`与「${name}」相关的`} data-en={`Notes and tutorials tagged "${name}"`}>与「{name}」相关的</span> {count} <span data-zh="篇笔记和教程。" data-en="entries.">篇笔记和教程。</span></p>
 				</div>
-				<a href="/blog/" class="site-button">全部文章 ↗</a>
+				<a href="/blog/" class="site-button" data-zh="全部文章 ↗" data-en="All articles ↗">全部文章 ↗</a>
 			</header>
 			{posts.length > 0 ? (
 				<div class="site-post-list">
@@ -33,7 +33,7 @@ const formatDate = (date: Date) => date.toLocaleDateString("zh-CN", { year: "num
 						</article>
 					))}
 				</div>
-			) : <div class="site-empty">这个标签暂时还没有公开文章。</div>}
+			) : <div class="site-empty" data-zh="这个标签暂时还没有公开文章。" data-en="No public posts under this tag yet.">这个标签暂时还没有公开文章。</div>}
 		</div>
 	</div>
 </Layout>

@@ -1,113 +1,122 @@
 ---
 import type { GetStaticPaths, Page } from "astro";
+import FeaturedGallery from "../../components/home/FeaturedGallery.astro";
 import { siteConfig } from "../../config";
 import { PAGE_SIZE } from "../../constants/constants";
-import IndexHeading from "../../components/layout/IndexHeading.astro";
 import Layout from "../../layouts/Layout.astro";
 import { getCategoryList, getSortedPosts, type PostForList } from "../../utils/content-utils";
+
 export const getStaticPaths = (async ({ paginate }) =>
 	paginate(await getSortedPosts(), { pageSize: PAGE_SIZE })) satisfies GetStaticPaths;
+
 interface Props {
 	page: Page<PostForList>;
 }
 const { page } = Astro.props;
-const posts = (await getSortedPosts()).map(({ data, slug }) => ({
+const allSorted = await getSortedPosts();
+const posts = allSorted.map(({ data, slug }) => ({
 	slug,
 	title: data.title,
-	image: data.image?.trim() || "",
-	art: [...slug].reduce((sum, char) => sum + char.charCodeAt(0), 0) % 3,
 	category: data.category || "未分类",
 	tags: data.tags,
-	description: data.description,
+	description: data.description || data.category || "技术笔记",
 	date: data.published.toISOString().slice(0, 10),
 }));
+const featured = allSorted.slice(0, 4).map((post) => ({
+	slug: post.slug,
+	title: post.data.title,
+	description: post.data.description || "深入拆解原理、步骤与实战细节的技术笔记。",
+	category: post.data.category || "技术笔记",
+	date: post.data.published.toISOString().slice(0, 10),
+	image: post.data.image?.trim() || "/brand/blog-tutorials-visual.webp",
+	href: `/posts/${post.slug}/`,
+}));
 const categories = (await getCategoryList()).map((c) => c.name);
+const visiblePosts = posts.slice(page.start, page.start + PAGE_SIZE);
 ---
 
-<Layout title={`博客 - ${siteConfig.title}`}>
-	<IndexHeading slot="index-heading" title="所有文章" label="Article index">
-		共 <span id="post-count" aria-live="polite">{page.total}</span> 篇文章
-	</IndexHeading>
-	<section class="catalogue" data-posts={JSON.stringify(posts)}>
-		<div class="filters">
-			<input
-				type="search"
-				class="site-input"
-				id="search-input"
-				aria-label="搜索标题、描述、分类或标签"
-				placeholder="搜索标题、描述、分类或标签…"
-			/>
-			<select class="site-input" aria-label="选择分类">
-				<option value="">全部分类</option>
-				{categories.map((category) => <option>{category}</option>)}
-			</select>
-			<div class="chips">
+<Layout title={`文章 - ${siteConfig.title}`} description={`浏览全部 ${page.total} 篇教程与技术笔记`}>
+	<div class="blog-page">
+		<section class="blog-hero site-shell" aria-labelledby="blog-heading">
+			<div class="blog-hero-copy">
+				<p class="site-eyebrow">Article Index · 编目</p>
+				<h1 id="blog-heading" data-zh="文 章" data-en="Articles">文 章</h1>
+				<p class="blog-italic"><em>Articles, Tutorials &amp; Field Notes</em></p>
+				<p class="blog-desc"><span data-zh="共" data-en="A total of">共</span> <strong id="post-count" aria-live="polite">{page.total}</strong> <span data-zh="篇文章，按时间编目。用关键词或分类检索你需要的答案。" data-en="articles catalogued by date. Search by keyword or category to find what you need.">篇文章，按时间编目。用关键词或分类检索你需要的答案。</span></p>
+				<div class="hero-rule" aria-hidden="true"></div>
+			</div>
+			<FeaturedGallery items={featured} uid="blog-featured" label="L A T E S T  P I C K S" />
+		</section>
+
+		<section class="catalogue site-shell" data-posts={JSON.stringify(posts)} aria-label="文章列表与筛选">
+			<div class="filters">
+				<label class="search-field">
+					<span data-zh="SEARCH · 检索" data-en="SEARCH">SEARCH · 检索</span>
+					<input
+						type="search"
+						class="site-input"
+						id="search-input"
+						aria-label="搜索标题、描述、分类或标签"
+						placeholder="输入关键词、分类或标签…" data-ph-zh="输入关键词、分类或标签…" data-ph-en="Search titles, tags or categories…"
+					/>
+				</label>
+				<label class="category-field">
+					<span data-zh="CATEGORY · 分类" data-en="CATEGORY">CATEGORY · 分类</span>
+					<select class="site-input" aria-label="选择分类">
+						<option value="" data-zh="全部分类" data-en="All categories">全部分类</option>
+						{categories.map((category) => <option>{category}</option>)}
+					</select>
+				</label>
+				<div class="chips">
+					{
+						["", ...categories.slice(0, 7)].map((c) => (
+							<button type="button" data-cat={c} aria-pressed={!c} class="site-chip" data-zh={c || "全部"} data-en={c || "All"}>{c || "全部"}</button>
+						))
+					}
+				</div>
+			</div>
+
+			<div class="list-caption">
+				<span data-zh="INDEX · 编目" data-en="INDEX">INDEX</span><span>PUBLISHED</span>
+			</div>
+			<div id="post-grid" class="site-post-list">
 				{
-					["", ...categories.slice(0, 7)].map((c) => (
-						<button data-cat={c} aria-pressed={!c} class="site-chip">
-							{c || "全部"}
-						</button>
+					visiblePosts.map((post, index) => (
+						<a class="site-post-row" href={`/posts/${post.slug}/`}>
+							<div class="row-meta">
+								<span class="row-num">{String(index + 1).padStart(2, "0")}</span>
+								<time datetime={post.date}>{post.date.replaceAll("-", ".")}</time>
+							</div>
+							<div class="summary">
+								<h2>{post.title}</h2>
+								<p>{post.description}</p>
+								<small>{[post.category, ...post.tags.slice(0, 3).map((t) => `#${t}`)].join("　")}</small>
+							</div>
+							<span class="row-arrow" aria-hidden="true">→</span>
+						</a>
 					))
 				}
 			</div>
-		</div>
-		<div id="post-grid">
-			{
-				posts.slice(page.start, page.start + PAGE_SIZE).map((post) => (
-					<a class="site-post-row" href={`/posts/${post.slug}/`}>
-						<time datetime={post.date}>{post.date.replaceAll("-", ".")}</time>
-						<div class="summary">
-							<h2>{post.title}</h2>
-							<p>{post.description}</p>
-							<small>{[post.category, ...post.tags.slice(0, 3).map((t) => `#${t}`)].join("　")}</small>
-						</div>
-						<div class="cover-art" data-art={post.art} aria-hidden="true">
-							<span>{post.category}</span>
-							<img src={post.image || undefined} alt="" loading="lazy" decoding="async" />
-						</div>
-						<span class="row-arrow" aria-hidden="true">
-							↗
-						</span>
-					</a>
-				))
-			}
-		</div>
-		<div id="empty-state" class="site-empty" hidden>
-			没有匹配的文章　<button class="site-button">重置筛选</button>
-		</div>
-		<nav id="pagination" aria-label="文章分页">
-			<div>
-				{
-					page.url.prev && (
-						<a href={page.url.prev} rel="prev" class="site-button">
-							← 上一页
-						</a>
-					)
-				}
+
+			<div id="empty-state" class="site-empty" hidden>
+				<span data-zh="没有匹配的文章" data-en="No matching articles">没有匹配的文章</span>　<button type="button" class="site-button" data-zh="重置筛选" data-en="Reset filters">重置筛选</button>
 			</div>
-			<form>
-				<input
-					aria-label="页码"
-					class="site-input"
-					type="number"
-					value={page.currentPage}
-					min="1"
-					max={page.lastPage}
-					required
-				/> / {page.lastPage}<button class="site-button">跳转</button>
-			</form>
-			<div>
-				{
-					page.url.next && (
-						<a href={page.url.next} rel="next" class="site-button">
-							下一页 →
-						</a>
-					)
-				}
-			</div>
-		</nav>
-	</section>
+
+			<nav id="pagination" aria-label="文章分页">
+				<div>
+					{page.url.prev && <a href={page.url.prev} rel="prev" class="site-button" data-zh="← 上一页" data-en="← Prev">← 上一页</a>}
+				</div>
+				<form>
+					<input aria-label="页码" class="site-input" type="number" value={page.currentPage} min="1" max={page.lastPage} required /> / {page.lastPage}<button type="submit" class="site-button" data-zh="跳转" data-en="Go">跳转</button>
+				</form>
+				<div>
+					{page.url.next && <a href={page.url.next} rel="next" class="site-button" data-zh="下一页 →" data-en="Next →">下一页 →</a>}
+				</div>
+			</nav>
+		</section>
+	</div>
 </Layout>
+
 <script>
 	function setupCatalogue() {
 		const root = document.querySelector<HTMLElement>(".catalogue");
@@ -116,27 +125,20 @@ const categories = (await getCategoryList()).map((c) => c.name);
 		const posts = JSON.parse(root.dataset.posts!) as {
 			slug: string;
 			title: string;
-			image: string;
-			art: number;
 			category: string;
 			tags: string[];
 			date: string;
 			description: string;
 		}[];
-		const input = root.querySelector("input")!;
-		const select = root.querySelector("select")!;
+		const input = root.querySelector<HTMLInputElement>("input[type='search']")!;
+		const select = root.querySelector<HTMLSelectElement>("select")!;
 		const chips = root.querySelectorAll<HTMLButtonElement>("[data-cat]");
-		const rows = root.querySelector("#post-grid")!;
-		// Keep the local illustrated cover visible if a remote image is unavailable.
-		rows.addEventListener("error", (event) => {
-			if (event.target instanceof HTMLImageElement) event.target.removeAttribute("src");
-		}, true);
-		rows.querySelectorAll<HTMLImageElement>("img[src]").forEach((image) => {
-			if (image.complete && !image.naturalWidth) image.removeAttribute("src");
-		});
+		const rows = root.querySelector<HTMLElement>("#post-grid")!;
 		const initial = Array.from(rows.children);
 		const empty = root.querySelector<HTMLElement>("#empty-state")!;
-		const nav = root.querySelector("nav")!;
+		const nav = root.querySelector<HTMLElement>("#pagination")!;
+		const caption = root.querySelector<HTMLElement>(".list-caption")!;
+
 		function filter() {
 			const query = input.value.trim().toLowerCase();
 			const filtered = posts.filter(
@@ -147,24 +149,20 @@ const categories = (await getCategoryList()).map((c) => c.name);
 			chips.forEach((chip) => chip.setAttribute("aria-pressed", String(chip.dataset.cat === select.value)));
 			document.getElementById("post-count")!.textContent = String(filtered.length);
 			nav.hidden = !!(query || select.value);
+			caption.hidden = !!(query || select.value);
 			empty.hidden = filtered.length > 0;
 			if (!nav.hidden) {
 				rows.replaceChildren(...initial);
 				return;
 			}
 			rows.replaceChildren(
-				...filtered.map((post) => {
+				...filtered.map((post, index) => {
 					const link = initial[0].cloneNode(true) as HTMLAnchorElement;
 					link.href = `/posts/${encodeURIComponent(post.slug)}/`;
+					link.querySelector(".row-num")!.textContent = String(index + 1).padStart(2, "0");
 					const time = link.querySelector("time")!;
 					time.dateTime = post.date;
 					time.textContent = post.date.replaceAll("-", ".");
-					const art = link.querySelector<HTMLElement>(".cover-art")!;
-					art.dataset.art = String(post.art);
-					art.querySelector("span")!.textContent = post.category;
-					const image = art.querySelector("img")!;
-					if (post.image) image.src = post.image;
-					else image.removeAttribute("src");
 					link.querySelector("h2")!.textContent = post.title;
 					link.querySelector("p")!.textContent = post.description;
 					link.querySelector("small")!.textContent = [
@@ -175,13 +173,12 @@ const categories = (await getCategoryList()).map((c) => c.name);
 				}),
 			);
 		}
-		chips.forEach(
-			(chip) =>
-				(chip.onclick = () => {
-					select.value = chip.dataset.cat === select.value ? "" : chip.dataset.cat!;
-					filter();
-				}),
-		);
+		chips.forEach((chip) => {
+			chip.onclick = () => {
+				select.value = chip.dataset.cat === select.value ? "" : chip.dataset.cat!;
+				filter();
+			};
+		});
 		input.oninput = select.onchange = filter;
 		empty.querySelector("button")!.onclick = () => {
 			input.value = select.value = "";
@@ -190,116 +187,147 @@ const categories = (await getCategoryList()).map((c) => c.name);
 		};
 		nav.querySelector("form")!.onsubmit = (e) => {
 			e.preventDefault();
-			const n = nav.querySelector("input")!.valueAsNumber;
-			location.href = n === 1 ? "/blog/" : `/blog/${n}/`;
+			const n = nav.querySelector<HTMLInputElement>("input")!.valueAsNumber;
+			location.href = n <= 1 ? "/blog/" : `/blog/${n}/`;
 		};
-		if (input.value || select.value) filter();
 	}
 	setupCatalogue();
 	document.addEventListener("astro:page-load", setupCatalogue);
 </script>
+
 <style>
-	.site-post-row {
-		grid-template-columns: 100px minmax(0, 1fr) clamp(220px, 23vw, 320px) 36px;
-		gap: clamp(16px, 2vw, 32px);
+	.blog-hero {
+		padding-top: calc(var(--bar) + clamp(44px, 6vw, 86px));
+		padding-bottom: clamp(44px, 5vw, 72px);
+		display: grid;
+		grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+		gap: clamp(36px, 6vw, 92px);
+		align-items: center;
 	}
-	.cover-art {
-		position: relative;
-		overflow: hidden;
-		aspect-ratio: 2 / 1;
-		background: #101113 url('/images/echo0-small.webp') 125% 45% / 66% auto no-repeat;
+	.blog-hero-copy h1 {
+		margin: 0;
+		font-family: var(--font-editorial);
+		font-size: clamp(44px, 5.4vw, 76px);
+		font-weight: 600;
+		letter-spacing: 0.14em;
+		line-height: 1.2;
 	}
-	.cover-art[data-art="1"] { background-image: url('/images/echo1-small.webp'); }
-	.cover-art[data-art="2"] { background-image: url('/images/echo2-small.webp'); }
-	.cover-art span {
-		position: absolute;
-		left: 7%;
-		top: 50%;
-		translate: 0 -50%;
-		max-width: 34%;
-		font: 700 clamp(14px, 1.35vw, 22px)/1.25 var(--font-sans);
-		color: white;
+	.blog-italic {
+		margin: 18px 0 0;
+		font-family: Georgia, serif;
+		font-size: 20px;
+		color: var(--accent);
 	}
-	.cover-art span::before {
-		content: '';
-		display: block;
-		width: 1.25em;
-		height: .4em;
-		background: var(--signal);
-		transform: skewX(-25deg);
-		margin: 0 0 .55em .1em;
+	.blog-desc {
+		margin: 26px 0 0;
+		font-size: 14.5px;
+		line-height: 1.95;
+		color: var(--text-secondary);
+		max-width: 420px;
 	}
-	.cover-art img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: scale .5s var(--ease); }
-	.cover-art img:not([src]) { display: none; }
-	@media (hover: hover) {
-		.site-post-row:hover img { scale: 1.035; }
+	.blog-desc strong {
+		font-family: var(--font-mono);
+		font-weight: 500;
+		color: var(--accent);
 	}
-	@media (max-width: 1000px) {
-		.site-post-row { grid-template-columns: minmax(0, 1fr) 32%; gap: 10px 22px; }
-		.site-post-row time { grid-column: 1; }
-		.cover-art { grid-area: 1 / 2 / 3; }
-		.row-arrow { display: none; }
+	.hero-rule {
+		margin-top: 34px;
+		width: 64px;
+		height: 1px;
+		background: var(--ink);
+		box-shadow: 22px 6px 0 rgba(17, 17, 17, 0.25);
 	}
-	@media (max-width: 680px) {
-		.site-post-row { grid-template-columns: 1fr auto; gap: 12px; padding-block: 24px; }
-		.cover-art { grid-area: 1 / 1 / 2 / -1; }
-		.cover-art span { font-size: clamp(18px, 5vw, 26px); }
-		.summary { grid-column: 1 / -1; }
-		.row-arrow { display: grid; grid-area: 2 / 2; width: 26px; height: 26px; }
+	.catalogue {
+		padding-bottom: 112px;
 	}
 	.filters {
 		display: grid;
-		grid-template-columns: 1fr minmax(190px, 24%);
-		gap: 16px;
-		margin-bottom: 24px;
+		grid-template-columns: minmax(0, 1.5fr) minmax(200px, 0.5fr);
+		gap: 18px 24px;
+		padding: 28px 0 24px;
+		border-top: 1px solid var(--ink);
 	}
-	.filters input,
-	.filters select {
-		background: var(--card-bg);
-		min-height: 54px;
+	.search-field span,
+	.category-field span {
+		display: block;
+		margin-bottom: 8px;
+		font: 10.5px var(--font-mono);
+		letter-spacing: 0.16em;
+		color: var(--text-muted);
+	}
+	.filters .site-input {
+		min-height: 50px;
 	}
 	.chips {
-		grid-column: 1/-1;
+		grid-column: 1 / -1;
 		display: flex;
 		gap: 8px;
 		flex-wrap: wrap;
 	}
-	small {
+	.list-caption {
+		display: flex;
+		gap: 40px;
+		padding: 14px 6px;
+		font: 10px var(--font-mono);
+		letter-spacing: 0.16em;
+		color: var(--text-muted);
+		border-bottom: 1px solid rgba(17, 17, 17, 0.14);
+	}
+	#post-grid.site-post-list {
+		border-top: 0;
+	}
+	.row-meta {
+		display: flex;
+		flex-direction: column;
+		gap: 6px;
+	}
+	.row-num {
+		font: 11px var(--font-mono);
+		color: var(--accent);
+	}
+	.summary small {
 		display: block;
 		color: var(--text-muted);
-		font: 12px/1.7 var(--font-mono);
-		margin-top: 12px;
+		font: 11px/1.7 var(--font-mono);
+		margin-top: 10px;
 	}
-	nav,
-	form {
+	#pagination,
+	#pagination form {
 		display: flex;
 		align-items: center;
 		justify-content: space-between;
 		gap: 12px;
 	}
-	nav {
+	#pagination {
 		margin-top: 44px;
 	}
-	form {
+	#pagination form {
 		font: 13px var(--font-mono);
+		color: var(--text-muted);
 	}
-	form input {
-		width: 74px;
+	#pagination form input {
+		width: 76px;
 		padding: 0 10px;
+	}
+	[hidden] {
+		display: none !important;
+	}
+	@media (max-width: 980px) {
+		.blog-hero {
+			grid-template-columns: 1fr;
+		}
 	}
 	@media (max-width: 720px) {
 		.filters {
 			grid-template-columns: 1fr;
-			gap: 10px;
 		}
 		.chips {
 			display: none;
 		}
-		nav {
-			gap: 4px;
+		#pagination {
 			flex-wrap: wrap;
 		}
-		form {
+		#pagination form {
 			order: 3;
 			width: 100%;
 			justify-content: center;

@@ -44,7 +44,7 @@ export default defineConfig({
             provider: fontProviders.fontsource("noto-serif-sc"),
             cssVariable: "--font-serif",
             options: {
-                weights: [400, 900],
+                weights: [400, 600],
             }
         },
         {
@@ -89,21 +89,21 @@ export default defineConfig({
             },
         },
         styleOverrides: {
-            codeBackground: "#1A1814",
+            codeBackground: "#0d1117",
             borderRadius: "0px",
-            borderColor: "rgba(255, 255, 255, 0.05)",
+            borderColor: "#111111",
             codeFontSize: "13px",
             codeFontFamily:
                 "'Fira Code', 'Fira Code Variable', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace",
             codeLineHeight: "1.7",
             uiLineHeight: "1.7",
             frames: {
-                editorBackground: "#1A1814",
-                terminalBackground: "#1A1814",
-                terminalTitlebarBackground: "none",
+                editorBackground: "#0d1117",
+                terminalBackground: "#0d1117",
+                terminalTitlebarBackground: "#151922",
                 editorTabBarBackground: "none",
                 editorActiveTabBackground: "none",
-                editorActiveTabIndicatorBottomColor: "#D4621A",
+                editorActiveTabIndicatorBottomColor: "#1111f9",
                 editorActiveTabIndicatorTopColor: "none",
                 editorTabBarBorderBottomColor: "transparent",
                 terminalTitlebarBorderBottomColor: "transparent",

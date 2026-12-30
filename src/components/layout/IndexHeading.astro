@@ -2,33 +2,61 @@
 interface Props {
 	title: string;
 	label?: string;
+	enTitle?: string;
 }
-const { title, label } = Astro.props;
+const { title, label, enTitle } = Astro.props;
+const english = label ?? (title === "专题" ? "Series & Collections" : title.includes("归档") ? "Archive" : title);
+const isAscii = /^[\x00-\x7F]+$/.test(english);
 ---
 
 <header class="site-page-header index-heading">
 	<div>
-		<p class="site-eyebrow">{label ?? (title === "专题" ? "Series" : "Archive")}</p>
-		<h1 class="site-title">{title}</h1>
+		<p class="site-eyebrow">{label ?? "Index"}</p>
+		<h1 class="site-title" data-zh={title} data-en={enTitle || title}>{title}</h1>
 	</div>
 	<div class="index-actions">
 		<slot name="actions" />
-		<p class="site-description"><slot /></p>
+		<div class="heading-note">
+			{isAscii && <em class="heading-italic">{english}</em>}
+			<p class="site-description"><slot /></p>
+		</div>
 	</div>
 </header>
 <style>
 	.index-heading {
 		display: flex;
 		justify-content: space-between;
-		align-items: end;
-		gap: 16px 24px;
+		align-items: flex-end;
+		gap: 20px 40px;
 		flex-wrap: wrap;
+		position: relative;
+	}
+	.index-heading::after {
+		content: "";
+		position: absolute;
+		bottom: -5px;
+		left: 0;
+		width: 56px;
+		height: 1px;
+		background: #1111f9;
 	}
 	.index-actions {
 		display: flex;
-		align-items: center;
-		gap: 16px;
+		align-items: flex-end;
+		gap: 20px;
 		flex-wrap: wrap;
+		max-width: 520px;
+	}
+	.heading-note {
+		text-align: left;
+	}
+	.heading-italic {
+		display: block;
+		font-family: Georgia, "Times New Roman", serif;
+		font-size: 15px;
+		font-style: italic;
+		color: var(--accent);
+		margin-bottom: 6px;
 	}
 	.site-description {
 		margin: 0;

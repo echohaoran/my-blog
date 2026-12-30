@@ -1,77 +1,174 @@
 ---
 import { siteYaml } from "../../config";
+interface Props {
+	compact?: boolean;
+}
+const { compact = false } = Astro.props;
 
 const enableComments = siteYaml.features.comments;
 const giscus = siteYaml.giscus;
 const giscusConfig = {
-	repo: siteYaml.giscus.repo,
-	repoId: siteYaml.giscus.repo_id,
-	category: siteYaml.giscus.category,
-	categoryId: siteYaml.giscus.category_id,
-	mapping: siteYaml.giscus.mapping,
-	theme: siteYaml.giscus.theme,
-	lang: siteYaml.giscus.lang || "zh-CN",
+	repo: giscus.repo,
+	repoId: giscus.repo_id,
+	category: giscus.category,
+	categoryId: giscus.category_id,
+	mapping: giscus.mapping || "pathname",
 };
 ---
 
 {
 	enableComments && giscus.repo_id && giscus.category_id && (
-		<div class="w-full" data-nosnippet aria-label="评论">
-			<h3 class="text-lg font-semibold text-neutral-900 dark:text-white mb-6">Comments</h3>
-			<div class="giscus" data-config={JSON.stringify(giscusConfig)} style="min-height: 200px;" />
-		</div>
+		<section class:list={["comments-section", { compact }]} id="comments" data-nosnippet aria-labelledby="comments-title">
+			<p class="comments-eyebrow">{compact ? "03 · DISCUSSION" : "DISCUSSION · GISCUS"}</p>
+			<h2 id="comments-title" data-zh="评论留言" data-en="Comments">评论留言</h2>
+			<p class="comments-desc" data-zh="使用 GitHub 登录后即可留言交流。" data-en="Sign in with GitHub to join the discussion.">使用 GitHub 登录后即可留言交流。</p>
+			<div class="giscus-frame-wrap">
+				<div class="giscus-shell" data-config={JSON.stringify(giscusConfig)}>
+					<div class="giscus" />
+				</div>
+			</div>
+		</section>
 	)
 }
 {
 	enableComments && !giscus.repo_id && (
-		<div class="w-full rounded-xl border border-neutral-200 bg-white/50 p-6 text-center dark:border-white/10 dark:bg-white/[0.02]">
-			<p class="text-sm text-neutral-400 dark:text-neutral-500">
-				Comments not configured. Set Giscus{" "}
-				<code class="text-xs px-1 py-0.5 rounded bg-neutral-100 dark:bg-neutral-800">repo_id</code> and{" "}
-				<code class="text-xs px-1 py-0.5 rounded bg-neutral-100 dark:bg-neutral-800">category_id</code> in{" "}
-				<code class="text-xs px-1 py-0.5 rounded bg-neutral-100 dark:bg-neutral-800">src/site.yml</code>.
-			</p>
-		</div>
+		<section class="comments-section" id="comments">
+			<p class="comments-eyebrow">DISCUSSION</p>
+			<h2 data-zh="评论留言" data-en="Comments">评论留言</h2>
+			<p class="comments-desc">Comments not configured in site.yml.</p>
+		</section>
 	)
 }
+
 <script>
-	function loadGiscus() {
-		const div = document.querySelector<HTMLElement>(".giscus");
-		if (!div || div.dataset.watching) return;
-		div.dataset.watching = "true";
-		const giscusConfig = JSON.parse(div.dataset.config!);
-		// 已经加载过就不再重复注入
-		if (div.querySelector("script, iframe.giscus-frame")) return;
+	function currentGiscusPrefs() {
+		const root = document.documentElement;
+		const mode = root.dataset.theme === "dark" ? "dark" : "light";
+		const isLocal = location.hostname === "127.0.0.1" || location.hostname === "localhost";
+		return {
+			mode,
+			theme: isLocal ? `noborder_${mode}` : `${location.origin}/styles/giscus-bluepoch-${mode}.css`,
+			lang: root.dataset.lang === "en" ? "en" : "zh-CN",
+		};
+	}
+
+	function syncGiscusIframe() {
+		const { theme, lang } = currentGiscusPrefs();
+		document.querySelectorAll<HTMLIFrameElement>("iframe.giscus-frame").forEach((iframe) => {
+			iframe.contentWindow?.postMessage({ giscus: { setConfig: { theme, lang } } }, "https://giscus.app");
+		});
+	}
+
+	function mountGiscus() {
+		const shell = document.querySelector<HTMLElement>(".giscus-shell");
+		if (!shell || shell.dataset.loaded) return;
+		const container = shell.querySelector<HTMLElement>(".giscus");
+		if (!container) return;
+		shell.dataset.loaded = "true";
+		const cfg = JSON.parse(shell.dataset.config || "{}");
+		const { theme, lang } = currentGiscusPrefs();
 		const s = document.createElement("script");
 		s.src = "https://giscus.app/client.js";
-		s.setAttribute("data-repo", giscusConfig.repo);
-		s.setAttribute("data-repo-id", giscusConfig.repoId);
-		s.setAttribute("data-category", giscusConfig.category);
-		s.setAttribute("data-category-id", giscusConfig.categoryId);
-		s.setAttribute("data-mapping", giscusConfig.mapping);
+		s.setAttribute("data-repo", cfg.repo);
+		s.setAttribute("data-repo-id", cfg.repoId);
+		s.setAttribute("data-category", cfg.category);
+		s.setAttribute("data-category-id", cfg.categoryId);
+		s.setAttribute("data-mapping", cfg.mapping || "pathname");
 		s.setAttribute("data-strict", "0");
-		s.setAttribute("data-reactions-enabled", "1");
+		s.setAttribute("data-reactions-enabled", "0");
 		s.setAttribute("data-emit-metadata", "0");
-		s.setAttribute("data-input-position", "bottom");
-		s.setAttribute("data-theme", giscusConfig.theme);
-		s.setAttribute("data-lang", giscusConfig.lang);
+		s.setAttribute("data-input-position", "top");
+		s.setAttribute("data-theme", theme);
+		s.setAttribute("data-lang", lang);
+		s.setAttribute("data-loading", "lazy");
 		s.setAttribute("crossorigin", "anonymous");
 		s.async = true;
-		if ("IntersectionObserver" in window) {
-			const observer = new IntersectionObserver(
-				([entry]) => {
-					if (entry.isIntersecting) {
-						observer.disconnect();
-						div.appendChild(s);
-					}
-				},
-				{ rootMargin: "400px" },
-			);
-			observer.observe(div);
-			document.addEventListener("astro:before-swap", () => observer.disconnect(), { once: true });
-		} else div.appendChild(s);
+		container.appendChild(s);
+		s.addEventListener("load", () => setTimeout(syncGiscusIframe, 1200));
 	}
-	// 首次加载 + view transitions 导航后都触发
-	document.addEventListener("astro:page-load", loadGiscus);
-	loadGiscus();
+
+	if (!(window as any).__giscusBridgeBound) {
+		(window as any).__giscusBridgeBound = true;
+		document.addEventListener("echo:langchange", () => syncGiscusIframe());
+		// Re-apply theme/lang once the Giscus iframe signals it is ready
+		window.addEventListener("message", (e) => {
+			if (e.origin === "https://giscus.app" && e.data && typeof e.data === "object" && e.data.giscus) {
+				if (!document.documentElement.dataset.giscusSynced) {
+					document.documentElement.dataset.giscusSynced = "1";
+					setTimeout(syncGiscusIframe, 200);
+					setTimeout(() => document.documentElement.removeAttribute("data-giscus-synced"), 3000);
+				}
+			}
+		});
+		const themeObserver = new MutationObserver((records) => {
+			if (records.some((r) => r.attributeName === "data-theme")) syncGiscusIframe();
+		});
+		themeObserver.observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
+		document.addEventListener("astro:after-swap", () => {
+			setTimeout(mountGiscus, 50);
+		});
+	}
+	document.addEventListener("astro:page-load", mountGiscus);
+	mountGiscus();
 </script>
+
+<style>
+	.comments-section {
+		margin-top: 40px;
+		padding-top: 28px;
+		border-top: 1px solid var(--ink);
+	}
+	.comments-eyebrow {
+		margin: 0 0 8px;
+		font: 600 10px var(--font-mono);
+		letter-spacing: 0.16em;
+		color: var(--accent);
+	}
+	h2 {
+		margin: 0 0 6px;
+		font-family: var(--font-editorial);
+		font-size: 24px;
+		font-weight: 600;
+		color: var(--text-primary);
+	}
+	.comments-desc {
+		margin: 0 0 16px;
+		font-size: 13px;
+		line-height: 1.75;
+		color: var(--text-secondary);
+	}
+	.giscus-frame-wrap {
+		box-sizing: border-box;
+		width: 100%;
+		padding: 8px;
+		background: var(--card-bg);
+		border: 1px solid var(--border-color);
+		border-radius: 0;
+	}
+	.giscus-shell {
+		width: 100%;
+		min-height: 120px;
+	}
+	.giscus-shell :global(.giscus) {
+		width: 100%;
+	}
+	.comments-section.compact {
+		margin-top: 18px;
+		padding-top: 16px;
+		border-top: 1px solid var(--border-color);
+	}
+	.comments-section.compact h2 {
+		font-size: 17px;
+	}
+	.comments-section.compact .comments-desc {
+		font-size: 11.5px;
+		margin-bottom: 10px;
+	}
+	.comments-section.compact .giscus-frame-wrap {
+		padding: 4px;
+		border-color: rgba(17, 17, 17, 0.1);
+	}
+	:root[data-theme="dark"] .comments-section.compact .giscus-frame-wrap {
+		border-color: rgba(236, 239, 245, 0.12);
+	}
+</style>

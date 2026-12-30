@@ -13,12 +13,19 @@ export function getMetaDescription(description?: string): string {
 		: raw;
 }
 
-export function getPageTitle(title: string | undefined): string {
-	const base = siteConfig.title;
-	if (!title || title === base) {
-		return `${base} - ${blogDescription}`;
-	}
-	// Remove siteConfig.title from title if it was accidentally included to prevent duplication
-	const cleanTitle = title.replace(` - ${base}`, "").replace(base, "");
-	return `${cleanTitle.trim()} - ${base}`;
+export function getPageTitle(title?: string, pathname = "/"): string {
+	const cleanTitle = (title || "")
+		.replace(` - ${siteConfig.title}`, "")
+		.replace(siteConfig.title, "")
+		.replace(/^EchoBlog\s*·\s*/, "")
+		.trim();
+	if (pathname === "/" || /^\/\d+\/?$/.test(pathname)) return "EchoBlog";
+	if (pathname.startsWith("/posts/")) return `EchoBlog · ${cleanTitle || "Article"}`;
+	if (pathname.startsWith("/blog")) return "EchoBlog · Articles";
+	if (pathname.startsWith("/seri")) return "EchoBlog · Series";
+	if (pathname.startsWith("/archive")) return "EchoBlog · Archive";
+	if (pathname.startsWith("/about")) return "EchoBlog · About";
+	if (pathname.startsWith("/links")) return "EchoBlog · Links";
+	if (pathname.startsWith("/privacy")) return "EchoBlog · Privacy";
+	return cleanTitle ? `EchoBlog · ${cleanTitle}` : "EchoBlog";
 }

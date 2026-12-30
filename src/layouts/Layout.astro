@@ -6,8 +6,10 @@ import "../styles/tokens.css";
 import "../styles/markdown.css";
 import "../styles/transition.css";
 import "../styles/expressive-code.css";
+import "../styles/scroll-unfurl.css";
 
 import "@fontsource-variable/fira-code";
+import { Font } from "astro:assets";
 import { ClientRouter } from "astro:transitions";
 import { navBarConfig, profileConfig, siteConfig, siteYaml } from "@/config";
 import Header from "../components/Header.astro";
@@ -54,7 +56,7 @@ let links: NavBarLink[] = navBarConfig.links.map((item: NavBarLink | LinkPreset)
 });
 const isHomePage = isHomePath(Astro.url.pathname);
 const hasIndexHeading = Astro.slots.has("index-heading");
-const pageTitle = getPageTitle(title);
+const pageTitle = getPageTitle(title, Astro.url.pathname);
 const metaDescription = getMetaDescription(description);
 const siteLang = (lang || siteConfig.lang).replace("_", "-");
 const trailingSlashNormalizer = /\/?$/;
@@ -71,6 +73,8 @@ if (!canonicalURL.endsWith("/")) {
 let ogImage = new URL(banner || siteYaml.site.og_image, Astro.site).toString();
 const ogType = setOGTypeArticle ? "article" : "website";
 const siteName = siteConfig.title;
+const adsenseClient = import.meta.env.PUBLIC_ADSENSE_CLIENT as string | undefined;
+const enableAdsense = Boolean(adsenseClient && adsenseClient.startsWith("ca-pub-"));
 const jsonLd = generateJsonLd({
 	siteUrl: (Astro.site?.toString() || "https://your-site.com").replace(/\/$/, ""),
 	canonicalURL,
@@ -135,33 +139,55 @@ jsonLd["@graph"].push({
 ---
 
 <!doctype html>
-<html lang={siteLang}>
+<html lang={siteLang} data-lang="zh" data-theme="light">
 	<head>
-		<!-- Inline theme script to prevent flash -->
+		<!-- Inline language + theme bootstrap (before paint, ClientRouter-safe) -->
 		<script is:inline>
 			(function () {
-				try {
-					var savedTheme = localStorage.getItem("theme") || "system";
-					var resolvedTheme = savedTheme;
-					if (savedTheme === "system") {
-						resolvedTheme = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
-					}
-					if (resolvedTheme === "dark") {
-						document.documentElement.classList.add("dark");
-					}
-					document.documentElement.setAttribute(
-						"data-color-scheme",
-						savedTheme === "system" ? resolvedTheme : savedTheme,
-					);
-				} catch (e) {}
+				function readLang() {
+					try {
+						var saved = localStorage.getItem("echo_lang");
+						if (saved === "zh" || saved === "en") return saved;
+					} catch (e) {}
+					var nav = (navigator.languages && navigator.languages[0]) || navigator.language || "";
+					return nav.toLowerCase().indexOf("en") === 0 ? "en" : "zh";
+				}
+				function readTheme() {
+					try {
+						var saved = localStorage.getItem("echo_theme");
+						if (saved === "dark" || saved === "light") return saved;
+					} catch (e) {}
+					return "light";
+				}
+				window.__echoSyncAttrs = function (root) {
+					var lang = readLang();
+					var theme = readTheme();
+					root = root || document.documentElement;
+					root.dataset.lang = lang;
+					root.lang = lang === "en" ? "en" : "zh-CN";
+					root.dataset.theme = theme;
+					root.setAttribute("data-color-scheme", theme);
+					root.classList.toggle("dark", theme === "dark");
+					return { lang: lang, theme: theme };
+				};
+				window.__echoSyncAttrs(document.documentElement);
 			})();
 		</script>
 		<title>{pageTitle}</title>
 		<link rel="preload" href="/fonts/PlusJakartaSans.woff2" as="font" type="font/woff2" crossorigin />
+		<Font cssVariable="--font-serif" />
+		<Font cssVariable="--font-mono-var" />
+		<style is:inline>
+			:root {
+				--font-editorial: var(--font-serif), "Songti SC", "STSong", serif;
+				--font-mono: var(--font-mono-var), "Fira Code Variable", ui-monospace, SFMono-Regular, Menlo, monospace;
+			}
+		</style>
 
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
 		<meta name="description" content={metaDescription} />
+		<meta name="keywords" content={[...(tags || []), siteYaml.seo.keywords].filter(Boolean).join(", ")} />
 		<meta name="generator" content={Astro.generator} />
 		<meta name="author" content={profileConfig.name} />
 		<meta name="robots" content="index, follow" />
@@ -174,22 +200,35 @@ jsonLd["@graph"].push({
 		<meta property="og:description" content={metaDescription} />
 		<meta property="og:image" content={ogImage} />
 		<meta property="og:site_name" content={siteName} />
+		<meta property="og:locale" content="zh_CN" />
 		{isPostPage && published && <meta property="article:published_time" content={published.toISOString()} />}
 		{isPostPage && updated && <meta property="article:modified_time" content={updated.toISOString()} />}
 		{isPostPage && category && <meta property="article:section" content={category} />}
 		{isPostPage && tags && tags.map((tag) => <meta property="article:tag" content={tag} />)}
-		<meta property="twitter:card" content="summary_large_image" />
-		<meta property="twitter:url" content={canonicalURL} />
-		<meta property="twitter:title" content={pageTitle} />
-		<meta property="twitter:description" content={metaDescription} />
-		<meta property="twitter:image" content={ogImage} />
+		<meta name="twitter:card" content="summary_large_image" />
+		<meta name="twitter:url" content={canonicalURL} />
+		<meta name="twitter:title" content={pageTitle} />
+		<meta name="twitter:description" content={metaDescription} />
+		<meta name="twitter:image" content={ogImage} />
 		<script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+		<link rel="icon" href="/brand/favicon-blog.svg" type="image/svg+xml" sizes="any" />
 		<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
-		<link rel="icon" href="/images/echo-cat.svg" type="image/svg+xml" sizes="any" />
-		<link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180" />
+		<link rel="apple-touch-icon" href="/brand/lihua-mascot-avatar.webp" sizes="180x180" />
+		{enableAdsense && (
+			<script
+				is:inline
+				async
+				src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${adsenseClient}`}
+				crossorigin="anonymous"
+			></script>
+		)}
 		<ClientRouter />
 	</head>
-	<body class="antialiased min-h-screen flex flex-col transition-colors duration-300">
+	<body class="antialiased min-h-screen flex flex-col">
+		<div class="sunlit-canvas" aria-hidden="true"></div>
+		<div class="page-unfurl-shadow" id="page-unfurl-shadow" aria-hidden="true"></div>
+		<div class="scroll-thread" aria-hidden="true"><span class="scroll-thread-bar" id="scroll-thread-bar"></span></div>
+		</div>
 		<Header links={links} siteTitle={siteConfig.title} />
 
 		<main id="main" class:list={[hasIndexHeading && "site-page site-shell"]}>
@@ -198,6 +237,63 @@ jsonLd["@graph"].push({
 			<PostHog />
 		</main>
 		<Footer />
+		<script is:inline>
+			(function () {
+				function renderLang(lang) {
+					lang = lang === "en" ? "en" : "zh";
+					var isEn = lang === "en";
+					document.documentElement.dataset.lang = lang;
+					document.documentElement.lang = isEn ? "en" : "zh-CN";
+					document.querySelectorAll("[data-zh][data-en]").forEach(function (el) {
+						var val = isEn ? el.getAttribute("data-en") : el.getAttribute("data-zh");
+						if (val !== null && el.textContent !== val) el.textContent = val;
+					});
+					document.querySelectorAll("[data-ph-zh][data-ph-en]").forEach(function (el) {
+						el.setAttribute("placeholder", isEn ? el.getAttribute("data-ph-en") : el.getAttribute("data-ph-zh"));
+					});
+					document.querySelectorAll("[data-aria-zh][data-aria-en]").forEach(function (el) {
+						el.setAttribute("aria-label", isEn ? el.getAttribute("data-aria-en") : el.getAttribute("data-aria-zh"));
+					});
+					document.querySelectorAll("[data-minutes]").forEach(function (el) {
+						el.textContent = isEn ? "About " + el.getAttribute("data-minutes") + " min read" : "约 " + el.getAttribute("data-minutes") + " 分钟阅读";
+					});
+					document.documentElement.setAttribute("data-lang-ready", "true");
+					document.dispatchEvent(new CustomEvent("echo:langchange", { detail: { lang: lang } }));
+				}
+				window.__echoRenderLang = renderLang;
+				renderLang(document.documentElement.dataset.lang || "zh");
+
+				document.addEventListener("click", function (e) {
+					if (!(e.target instanceof Element)) return;
+					var langBtn = e.target.closest("[data-lang-switch]");
+					if (langBtn) {
+						var nextLang = document.documentElement.dataset.lang === "en" ? "zh" : "en";
+						try { localStorage.setItem("echo_lang", nextLang); } catch (err) {}
+						renderLang(nextLang);
+						return;
+					}
+					var themeBtn = e.target.closest("[data-theme-switch], .theme-toggle");
+					if (themeBtn) {
+						var nextTheme = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+						try { localStorage.setItem("echo_theme", nextTheme); } catch (err) {}
+						var root = document.documentElement;
+						root.dataset.theme = nextTheme;
+						root.setAttribute("data-color-scheme", nextTheme);
+						root.classList.toggle("dark", nextTheme === "dark");
+					}
+				});
+
+				document.addEventListener("astro:before-swap", function (e) {
+					if (window.__echoSyncAttrs && e.detail && e.detail.newDocument) {
+						window.__echoSyncAttrs(e.detail.newDocument.documentElement);
+					}
+				});
+				document.addEventListener("astro:after-swap", function () {
+					if (window.__echoSyncAttrs) window.__echoSyncAttrs(document.documentElement);
+					renderLang(document.documentElement.dataset.lang || "zh");
+				});
+			})();
+		</script>
 		<button id="back-to-top" class="back-to-top" aria-label="回到顶部" type="button" hidden inert>
 			<span aria-hidden="true">↑</span>
 		</button>
@@ -241,6 +337,181 @@ jsonLd["@graph"].push({
 			syncScrollControls();
 		</script>
 
+		<script>
+			const LIST_DEPTH_SELECTOR = "#latest-posts .site-post-row, #post-grid .site-post-row, .topics-posts .topic-post, .archive-list .site-post-row, .links-grid .link-card";
+			const SOFT_DEPTH_SELECTOR = ".article-main .prose.custom-md > :is(p, h2, h3, figure, blockquote)";
+			const UNFURL_SELECTOR = "#latest-posts .site-post-row, .topics-posts .topic-post, .archive-list .site-post-row, .links-grid .link-card, .article-main .prose.custom-md > p";
+
+			let fxController: AbortController | null = null;
+			let unfurlObserver: IntersectionObserver | null = null;
+			let openTimer: ReturnType<typeof setTimeout> | undefined;
+			let lastOpenAt = 0;
+			let depthRaf = 0;
+
+			function docTopOf(el: HTMLElement) {
+				let y = 0;
+				let node: HTMLElement | null = el;
+				while (node) {
+					y += node.offsetTop;
+					node = node.offsetParent as HTMLElement | null;
+				}
+				return y;
+			}
+
+			function applyDepthStyles(reduce: boolean) {
+				const listEls = Array.from(document.querySelectorAll<HTMLElement>(LIST_DEPTH_SELECTOR));
+				const softEls = Array.from(document.querySelectorAll<HTMLElement>(SOFT_DEPTH_SELECTOR));
+				// Read batch (offsetTop/offsetHeight ignore transforms -> zero feedback jitter)
+				const batch = [
+					...listEls.map((el) => ({ el, kind: 1, top: docTopOf(el), h: el.offsetHeight })),
+					...softEls.map((el) => ({ el, kind: 0, top: docTopOf(el), h: el.offsetHeight })),
+				];
+				const vh = window.innerHeight || 800;
+				const half = vh / 2;
+				const scrollY = window.scrollY;
+				// Write batch (only touch DOM when value changed)
+				for (const item of batch) {
+					const el = item.el;
+					if (reduce) {
+						if ((el as any)._dval !== "clear") {
+							el.style.transform = "";
+							el.style.filter = "";
+							el.style.opacity = "";
+							(el as any)._dval = "clear";
+						}
+						continue;
+					}
+					const center = item.top + item.h / 2 - scrollY;
+					if (center < -vh * 0.75 || center > vh * 1.75) continue;
+					const d = Math.max(-1, Math.min(1, (center - half) / half));
+					const ad = Math.abs(d);
+					let transform: string, filter: string, opacity: string;
+					if (ad <= 0.36) {
+						transform = "perspective(1100px) rotateX(0deg) scale(1) translateY(0px)";
+						filter = "blur(0px)";
+						opacity = "1";
+					} else {
+						const e = Math.min(1, Math.max(0, (ad - 0.36) / 0.64));
+						const ease = e * e;
+						const k = item.kind === 1 ? 1 : 0.32; // gentler on long-form article body
+						const rot = (d > 0 ? -ease * 22 : ease * 22) * k;
+						const sc = 1 - ease * 0.14 * k;
+						const ty = (d > 0 ? -ease * 10 : ease * 10) * k;
+						const blur = ease * (item.kind === 1 ? 5.2 : 2.1);
+						const op = 1 - ease * (item.kind === 1 ? 0.58 : 0.28);
+						transform = `perspective(1100px) rotateX(${rot.toFixed(2)}deg) scale(${sc.toFixed(4)}) translateY(${ty.toFixed(2)}px)`;
+						filter = `blur(${blur.toFixed(2)}px)`;
+						opacity = op.toFixed(3);
+					}
+					const sig = `${transform}|${filter}|${opacity}`;
+					if ((el as any)._dval !== sig) {
+						el.style.transformOrigin = "center center";
+						el.style.transform = transform;
+						el.style.filter = filter;
+						el.style.opacity = opacity;
+						(el as any)._dval = sig;
+					}
+				}
+			}
+
+			function depthLoop() {
+				const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+				applyDepthStyles(reduce);
+				depthRaf = requestAnimationFrame(depthLoop);
+			}
+
+			function updateRoller() {
+				const doc = document.documentElement;
+				const bar = document.getElementById("scroll-thread-bar");
+				if (!bar) return;
+				const max = doc.scrollHeight - window.innerHeight;
+				const progress = max > 8 ? Math.min(1, Math.max(0, window.scrollY / max)) : 1;
+				bar.style.transform = `scaleY(${progress.toFixed(4)})`;
+			}
+
+			function playPageOpening() {
+				if (Date.now() - lastOpenAt < 200) return;
+				lastOpenAt = Date.now();
+				const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+				const main = document.getElementById("main");
+				const shadow = document.getElementById("page-unfurl-shadow");
+				clearTimeout(openTimer);
+				if (!main || reduce) return;
+				main.classList.remove("unfurl-opening");
+				shadow?.classList.remove("is-sweeping");
+				void main.offsetWidth;
+				main.classList.add("unfurl-opening");
+				shadow?.classList.add("is-sweeping");
+				openTimer = setTimeout(() => {
+					main.classList.remove("unfurl-opening");
+					shadow?.classList.remove("is-sweeping");
+				}, 540);
+			}
+
+			function initScrollFX() {
+				fxController?.abort();
+				unfurlObserver?.disconnect();
+				const controller = new AbortController();
+				fxController = controller;
+
+				let ticking = false;
+				const onScroll = () => {
+					if (!ticking) {
+						ticking = true;
+						requestAnimationFrame(() => {
+							updateRoller();
+							ticking = false;
+						});
+					}
+				};
+				window.addEventListener("scroll", onScroll, { passive: true, signal: controller.signal });
+				window.addEventListener("resize", updateRoller, { passive: true, signal: controller.signal });
+				updateRoller();
+
+				const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+				if (reduce) return;
+				const pending = new Set<HTMLElement>();
+				const reveal = (el: HTMLElement) => {
+					el.classList.add("is-unfurled");
+					pending.delete(el);
+					unfurlObserver?.unobserve(el);
+				};
+				const sweepVisible = () => {
+					for (const el of Array.from(pending)) {
+						const r = el.getBoundingClientRect();
+						if (r.top < window.innerHeight * 1.1 || r.bottom < 0) reveal(el);
+					}
+				};
+				unfurlObserver = new IntersectionObserver(
+					(entries) => {
+						entries.forEach((entry) => {
+							if (entry.isIntersecting) reveal(entry.target as HTMLElement);
+						});
+					},
+					{ rootMargin: "0px 0px 12% 0px", threshold: 0.01 },
+				);
+				document.querySelectorAll<HTMLElement>(UNFURL_SELECTOR).forEach((el) => {
+					if (el.getBoundingClientRect().top >= window.innerHeight * 0.92) {
+						el.classList.add("unfurl-item");
+						pending.add(el);
+						unfurlObserver!.observe(el);
+					}
+				});
+				window.addEventListener("scroll", sweepVisible, { passive: true, signal: controller.signal });
+				window.addEventListener("resize", sweepVisible, { passive: true, signal: controller.signal });
+				sweepVisible();
+			}
+
+		document.addEventListener("astro:page-load", () => {
+			initScrollFX();
+			playPageOpening();
+		});
+		initScrollFX();
+		playPageOpening();
+		cancelAnimationFrame(depthRaf);
+		depthRaf = requestAnimationFrame(depthLoop);
+		</script>
+
 		<script is:inline>
 			async function copyText(text, label, html) {
 				try {
@@ -253,9 +524,9 @@ jsonLd["@graph"].push({
 					} else {
 						await navigator.clipboard.writeText(text);
 					}
-					showToast(label, "已复制到剪贴板");
+					showToast(label, document.documentElement.dataset.lang === "en" ? "Copied to clipboard" : "已复制到剪贴板");
 				} catch {
-					showToast("无法访问剪贴板", "请选中文字后手动复制");
+					showToast(document.documentElement.dataset.lang === "en" ? "Clipboard unavailable" : "无法访问剪贴板", document.documentElement.dataset.lang === "en" ? "Please copy manually" : "请选中文字后手动复制");
 				}
 			}
 
@@ -289,38 +560,6 @@ jsonLd["@graph"].push({
 				}, 2000);
 			}
 
-			// ===== Theme toggle (event delegation - survives view transitions) =====
-			document.addEventListener("click", function (e) {
-				var btn = e.target.closest(".theme-toggle");
-				if (!btn) return;
-				var html = document.documentElement;
-				if (html.classList.contains("dark")) {
-					html.classList.remove("dark");
-					try {
-						localStorage.setItem("theme", "light");
-					} catch {}
-					html.setAttribute("data-color-scheme", "light");
-				} else {
-					html.classList.add("dark");
-					try {
-						localStorage.setItem("theme", "dark");
-					} catch {}
-					html.setAttribute("data-color-scheme", "dark");
-				}
-			});
-
-			// ===== Theme sync after view transitions =====
-			document.addEventListener("astro:after-swap", function () {
-				var theme = "system";
-				try {
-					theme = localStorage.getItem("theme") || theme;
-				} catch {}
-				var isDark =
-					theme === "dark" ||
-					(theme === "system" && window.matchMedia("(prefers-color-scheme: dark)").matches);
-				document.documentElement.classList.toggle("dark", isDark);
-				document.documentElement.dataset.colorScheme = isDark ? "dark" : "light";
-			});
 		</script>
 
 		<!-- Mermaid diagrams loader: the remark plugin turns ```mermaid fences

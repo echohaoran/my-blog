@@ -1,43 +1,44 @@
-/* Minimal expressive code overrides for modern theme */
+/* Expressive Code: keep github-dark contrast inside a sharp editorial frame */
 .expressive-code {
-  margin: 1.5rem 0;
+  margin: 2rem 0;
   border-radius: 0;
   overflow: hidden;
-  box-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.05);
+  border: 1px solid #111111;
+  box-shadow: 8px 8px 0 rgba(17, 17, 17, 0.04);
+}
+
+.expressive-code .frame,
+.expressive-code .frame .code,
+.expressive-code pre {
+  border-radius: 0 !important;
 }
 
 .expressive-code .frame {
-  border-radius: 0 !important;
+  position: relative;
+  border: 0 !important;
 }
 
 .expressive-code .frame .header {
   display: none !important;
 }
 
-.expressive-code .frame {
-  position: relative;
-}
-
 .expressive-code pre {
-  padding: 1rem 0 !important;
-  background: #151619 !important;
+  padding: 1.15rem 0 !important;
+  background: #0d1117 !important;
 }
 
 .expressive-code .code {
-  font-size: 0.8125rem;
-  line-height: 1.7;
+  font-size: 0.84rem;
+  line-height: 1.75;
 }
 
-/* Scrollbar styling */
 .expressive-code pre::-webkit-scrollbar {
   height: 6px;
 }
-
 .expressive-code pre::-webkit-scrollbar-track {
   background: transparent;
 }
-
 .expressive-code pre::-webkit-scrollbar-thumb {
-  background: rgba(255, 255, 255, 0.1);
-  border-radius: 3px;
+  background: rgba(255, 255, 255, 0.16);
+  border-radius: 0;
 }
