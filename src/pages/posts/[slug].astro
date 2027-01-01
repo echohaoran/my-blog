@@ -4,6 +4,7 @@ import AdSlot from "../../components/post/AdSlot.astro";
 import Comments from "../../components/post/Comments.astro";
 import Markdown from "../../components/post/Markdown.astro";
 import PostConversion from "../../components/post/PostConversion.astro";
+import PostEndNotes from "../../components/post/PostEndNotes.astro";
 import Outline from "../../components/post/Outline.astro";
 import { profileConfig, siteConfig } from "../../config";
 import Layout from "../../layouts/Layout.astro";
@@ -112,6 +113,7 @@ const categoryHref = entry.data.category ? `/categories/${encodeURIComponent(ent
 						</div>
 					)
 				}
+				<PostEndNotes entry={entry} />
 				<nav class="adjacent" aria-label="相邻文章">
 					{prevPost && (
 						<a href={`/posts/${prevPost.slug}/`}>
