@@ -76,6 +76,13 @@ export function generateJsonLd({
 		name: title || siteConfig.title,
 		description: metaDescription,
 		isPartOf: { "@id": websiteId },
+		relatedLink: [
+			"https://echohaoran.top/",
+			"https://note.echohaoran.top/",
+			"https://note.echohaoran.top/tools/",
+			"https://note.echohaoran.top/prompts/",
+			"https://note.echohaoran.top/mcps/",
+		],
 		inLanguage: "zh-CN",
 	};
 
@@ -91,6 +98,11 @@ export function generateJsonLd({
 			inLanguage: "zh-CN",
 			publisher: { "@id": personId },
 			author: { "@id": personId },
+			relatedLink: [
+				"https://echohaoran.top/",
+				"https://note.echohaoran.top/",
+				"https://note.echohaoran.top/tools/",
+			],
 		},
 		{
 			"@type": "Person",

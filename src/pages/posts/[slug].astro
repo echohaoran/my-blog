@@ -4,7 +4,6 @@ import AdSlot from "../../components/post/AdSlot.astro";
 import Comments from "../../components/post/Comments.astro";
 import Markdown from "../../components/post/Markdown.astro";
 import PostConversion from "../../components/post/PostConversion.astro";
-import PostEndNotes from "../../components/post/PostEndNotes.astro";
 import Outline from "../../components/post/Outline.astro";
 import { profileConfig, siteConfig } from "../../config";
 import Layout from "../../layouts/Layout.astro";
@@ -97,12 +96,6 @@ const categoryHref = entry.data.category ? `/categories/${encodeURIComponent(ent
 
 		<div class="story-grid">
 			<div class="article-main">
-				{isLegacy && (
-					<div class="legacy-notice" role="note">
-						<strong>早期学习笔记</strong>
-						<p>本文属于早期入门阶段的基础摘录或搭建碎片记录，仅保留备查（已设置 noindex），最新实测长文请浏览<a href="/blog/">全部文章</a>。</p>
-					</div>
-				)}
 				{entry.data.description && <p class="intro">{entry.data.description}</p>}
 				<div class="tools" aria-label="文章操作">
 					<button type="button" class="title-copy-btn" data-zh="复制标题" data-en="Copy title">复制标题</button>
@@ -119,7 +112,6 @@ const categoryHref = entry.data.category ? `/categories/${encodeURIComponent(ent
 						</div>
 					)
 				}
-				<PostEndNotes entry={entry} />
 				<nav class="adjacent" aria-label="相邻文章">
 					{prevPost && (
 						<a href={`/posts/${prevPost.slug}/`}>
@@ -257,28 +249,6 @@ const categoryHref = entry.data.category ? `/categories/${encodeURIComponent(ent
 	}
 	.side-rail :global(.giscus-shell) {
 		max-width: 100%;
-	}
-	.legacy-notice {
-		margin: 0 0 24px;
-		padding: 16px 20px;
-		border: 1px dashed var(--accent);
-		background: var(--card-bg);
-	}
-	.legacy-notice strong {
-		font: 600 12px var(--font-mono);
-		letter-spacing: 0.12em;
-		color: var(--accent);
-	}
-	.legacy-notice p {
-		margin: 6px 0 0;
-		font-size: 13.5px;
-		line-height: 1.8;
-		color: var(--text-secondary);
-	}
-	.legacy-notice a {
-		color: var(--accent);
-		text-decoration: underline;
-		margin-left: 6px;
 	}
 	.intro {
 		font-family: var(--font-editorial);

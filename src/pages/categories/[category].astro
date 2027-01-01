@@ -53,8 +53,8 @@ const formatDate = (date: Date) => date.toLocaleDateString("zh-CN", { year: "num
 							<article>
 								<a href={`/posts/${post.slug}/`} class="site-post-row">
 									<time datetime={post.data.published.toISOString()}>{formatDate(post.data.published)}</time>
-									<div><h3>{post.data.title}</h3><p>{post.data.description || "早期学习笔记"}</p></div>
-									<span class="legacy-badge">早期学习笔记</span>
+									<div><h3>{post.data.title}</h3><p>{post.data.description || name}</p></div>
+									<span class="row-arrow" aria-hidden="true">↗</span>
 								</a>
 							</article>
 						))}
@@ -72,5 +72,4 @@ const formatDate = (date: Date) => date.toLocaleDateString("zh-CN", { year: "num
 	.tag-legacy { margin-top: 48px; padding-top: 24px; border-top: 1px dashed var(--border-color); }
 	.legacy-heading { font-family: var(--font-editorial); font-size: 20px; margin: 0 0 14px; }
 	.tag-legacy h3 { margin: 0; font-size: 15px; font-weight: 500; }
-	.legacy-badge { font: 11px var(--font-mono); color: var(--text-muted); border: 1px solid var(--border-color); padding: 3px 8px; white-space: nowrap; }
 </style>

@@ -14,31 +14,25 @@ const postUrl = (slug: string) => new URL(`/posts/${slug}/`, SITE_URL).toString(
 export const GET: APIRoute = async () => {
 	const allPosts = await getSortedPosts();
 	const series = await getCollection("seri");
-
-	const latest = allPosts.slice(0, 24);
-	const latestSlugs = new Set(latest.map((p) => p.slug));
-	const featuredPool = allPosts.filter(
-		(p) =>
-			p.data.description &&
-			p.data.description.length >= 18 &&
-			(p.data.tags?.length || 0) >= 2,
-	);
-	const featured: typeof allPosts = [];
-	const seenCategories = new Set<string>();
-	for (const post of featuredPool) {
-		const cat = post.data.category || "其他";
-		if (latestSlugs.has(post.slug) && seenCategories.has(cat)) continue;
-		if (!seenCategories.has(cat) || featured.length < 6) {
-			featured.push(post);
-			seenCategories.add(cat);
-		}
-		if (featured.length >= 12) break;
-	}
+	const corePosts = allPosts.slice(0, 60);
 
 	const formatPost = (p: (typeof allPosts)[number]) => {
 		const summary = cleanLine(p.data.description || p.data.category || "技术实战笔记");
 		return `- [${cleanLine(p.data.title)}](${postUrl(p.slug)}): ${summary}（分类：${p.data.category || "未分类"}，发布：${p.data.published.toISOString().slice(0, 10)}）`;
 	};
+
+	const byCategory = new Map<string, typeof corePosts>();
+	for (const post of corePosts) {
+		const cat = post.data.category || "未分类";
+		if (!byCategory.has(cat)) byCategory.set(cat, []);
+		byCategory.get(cat)!.push(post);
+	}
+	const categoryBlock = Array.from(byCategory.entries())
+		.map(
+			([cat, posts]) =>
+				`### ${cleanLine(cat)}（${posts.length} 篇）\n\n${posts.map(formatPost).join("\n")}`,
+		)
+		.join("\n\n");
 
 	const seriesBlock = series
 		.map(
@@ -56,28 +50,27 @@ export const GET: APIRoute = async () => {
 		"",
 		"- [汪多多是只猫 · 个人门面](https://echohaoran.top/): 站长 EchoHaoRan 的个人主页、作品集与官方联系入口（含微信公众号与 QQ 群二维码）。",
 		"- [EchoNote · AI 笔记](https://note.echohaoran.top/): 你的 AGI 字典与 AI 笔记本，收录所有重要的 Prompt、Skill、工具、MCP 与 Bot。",
+		"- [EchoNote 在线工具箱](https://note.echohaoran.top/tools/): 23 款纯本地运行的开发者工具（JSON 格式化、正则测试、Base64 编解码、时间戳转换等）。",
+		"- [EchoNote 提示词库](https://note.echohaoran.top/prompts/) 与 [MCP 专区](https://note.echohaoran.top/mcps/): 可直接复用的 Prompt 模板、Skill SOP 与 MCP 服务配置。",
 		"- [EchoBlog · 技术博客](https://blog.echohaoran.top/): 本博客，收录深度技术教程与踩坑排错手册。",
+		"- 矩阵关系说明: EchoHome 是个人门面与作品总入口，EchoBlog 提供经过本机实测的深度技术长文与排错手册，EchoNote 沉淀配套的可复用提示词、Agent 配置与在线小工具，三者内容互补互链。",
 		"- 作者媒体与代码主页：[小红书 · AI 喵实验室](http://xhslink.com/m/8eqzBqQl4f)、[GitHub](https://github.com/echohaoran)、[Gitee](https://gitee.com/echohaoran)、[CNB](https://cnb.cool/u/echohaoran)。",
 		"",
 		"## 核心入口",
 		"",
 		`- [全部文章编目](${SITE_URL}/blog/): 按时间与分类浏览全部 ${allPosts.length} 篇公开文章。`,
 		`- [专题系列](${SITE_URL}/seri/): 按知识体系组织的系列教程。`,
-		`- [文章归档](${SITE_URL}/archive/): 按年份归档的历史文章。`,
+		`- [文章归档](${SITE_URL}/archive/): 按年份归档的公开长文（另有 24 篇早期学习碎片笔记仅保留原文备查、不参与收录）。`,
 		`- [站点与媒体矩阵](${SITE_URL}/links/): 作者站点、社交媒体与开源代码主页。`,
-		`- [RSS 订阅](${SITE_URL}/rss.xml) / [Sitemap](${SITE_URL}/sitemap-index.xml)`,
+		`- [RSS 订阅](${SITE_URL}/rss.xml) / [Sitemap](${SITE_URL}/sitemap.xml)`,
 		"",
 		"## 专题系列（Series）",
 		"",
 		seriesBlock || "- 暂无专题",
 		"",
-		"## 最新发布文章",
+		`## 核心实测长文（共 ${corePosts.length} 篇）`,
 		"",
-		...latest.map(formatPost),
-		"",
-		"## 精选实战教程",
-		"",
-		...featured.map(formatPost),
+		categoryBlock,
 		"",
 	].join("\n");
 
