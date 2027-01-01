@@ -4,13 +4,14 @@ import AdSlot from "../../components/post/AdSlot.astro";
 import Comments from "../../components/post/Comments.astro";
 import Markdown from "../../components/post/Markdown.astro";
 import PostConversion from "../../components/post/PostConversion.astro";
+import PostEndNotes from "../../components/post/PostEndNotes.astro";
 import Outline from "../../components/post/Outline.astro";
 import { profileConfig, siteConfig } from "../../config";
 import Layout from "../../layouts/Layout.astro";
 import { getPostCover, getSortedPosts } from "../../utils/content-utils";
 
 export async function getStaticPaths() {
-	const posts = await getSortedPosts(false);
+	const posts = await getSortedPosts(false, { includeLegacy: true });
 	return posts.map((entry) => ({
 		params: { slug: entry.slug },
 		props: { entry, posts },
@@ -29,17 +30,22 @@ const seriesEntry = entry.data.series
 		).find((seri) => seri.id.toLowerCase() === entry.data.series.toLowerCase() || seri.data.title === entry.data.series)
 	: undefined;
 const seriesHref = seriesEntry ? `/seri/${seriesEntry.id}/` : "/seri/";
-const relatedPosts = posts
+const isLegacy = entry.data.legacyNote || entry.data.noindex;
+const nonLegacyPool = posts.filter((post) => !post.data.legacyNote && !post.data.noindex);
+const currentIndex = nonLegacyPool.findIndex((p) => p.slug === entry.slug);
+const prevPost = currentIndex >= 0 && currentIndex < nonLegacyPool.length - 1 ? nonLegacyPool[currentIndex + 1] : null;
+const nextPost = currentIndex > 0 ? nonLegacyPool[currentIndex - 1] : null;
+const currentTags = new Set(entry.data.tags || []);
+const relatedPosts = nonLegacyPool
 	.filter((post) => post.slug !== entry.slug)
-	.sort(
-		(a, b) =>
-			Number(b.data.category === entry.data.category) - Number(a.data.category === entry.data.category),
-	)
+	.sort((a, b) => {
+		const score = (p: typeof entry) =>
+			(p.data.category === entry.data.category ? 5 : 0) +
+			p.data.tags.filter((t) => currentTags.has(t)).length * 3;
+		return score(b) - score(a) || b.data.published.getTime() - a.data.published.getTime();
+	})
 	.slice(0, 4);
 
-const currentIndex = posts.findIndex((p) => p.slug === entry.slug);
-const prevPost = currentIndex < posts.length - 1 ? posts[currentIndex + 1] : null;
-const nextPost = currentIndex > 0 ? posts[currentIndex - 1] : null;
 
 const cover = getPostCover(entry.data.image);
 const metaDescription = entry.data.description
@@ -64,6 +70,7 @@ const categoryHref = entry.data.category ? `/categories/${encodeURIComponent(ent
 	updated={entry.data.updated}
 	tags={entry.data.tags}
 	wordCount={wordCount}
+	noindex={isLegacy}
 >
 	<article class="reader">
 		<header class="mast">
@@ -90,6 +97,12 @@ const categoryHref = entry.data.category ? `/categories/${encodeURIComponent(ent
 
 		<div class="story-grid">
 			<div class="article-main">
+				{isLegacy && (
+					<div class="legacy-notice" role="note">
+						<strong>早期学习笔记</strong>
+						<p>本文属于早期入门阶段的基础摘录或搭建碎片记录，仅保留备查（已设置 noindex），最新实测长文请浏览<a href="/blog/">全部文章</a>。</p>
+					</div>
+				)}
 				{entry.data.description && <p class="intro">{entry.data.description}</p>}
 				<div class="tools" aria-label="文章操作">
 					<button type="button" class="title-copy-btn" data-zh="复制标题" data-en="Copy title">复制标题</button>
@@ -106,6 +119,7 @@ const categoryHref = entry.data.category ? `/categories/${encodeURIComponent(ent
 						</div>
 					)
 				}
+				<PostEndNotes entry={entry} />
 				<nav class="adjacent" aria-label="相邻文章">
 					{prevPost && (
 						<a href={`/posts/${prevPost.slug}/`}>
@@ -243,6 +257,28 @@ const categoryHref = entry.data.category ? `/categories/${encodeURIComponent(ent
 	}
 	.side-rail :global(.giscus-shell) {
 		max-width: 100%;
+	}
+	.legacy-notice {
+		margin: 0 0 24px;
+		padding: 16px 20px;
+		border: 1px dashed var(--accent);
+		background: var(--card-bg);
+	}
+	.legacy-notice strong {
+		font: 600 12px var(--font-mono);
+		letter-spacing: 0.12em;
+		color: var(--accent);
+	}
+	.legacy-notice p {
+		margin: 6px 0 0;
+		font-size: 13.5px;
+		line-height: 1.8;
+		color: var(--text-secondary);
+	}
+	.legacy-notice a {
+		color: var(--accent);
+		text-decoration: underline;
+		margin-left: 6px;
 	}
 	.intro {
 		font-family: var(--font-editorial);

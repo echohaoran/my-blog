@@ -29,6 +29,7 @@ Disallow: /*?tag=*
 Disallow: /*?category=*
 Disallow: /*?uncategorized=*
 
+Sitemap: ${siteUrl}/sitemap.xml
 Sitemap: ${siteUrl}/sitemap-index.xml
 `;
 

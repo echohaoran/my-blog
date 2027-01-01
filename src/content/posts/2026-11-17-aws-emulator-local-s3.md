@@ -2,7 +2,7 @@
 title: 在本地跑通 AWS Emulator 的 S3：一次 Boto3 实测
 published: '2026-11-17'
 updated: '2026-11-17'
-description: 本机安装 AWS Emulator 1.0.485 后，隔离云凭据并指向本地端点，用 Boto3 完成 S3 建桶、上传、下载与正文比对；附流程、实测输出和边界说明。
+description: "本机安装 AWS Emulator 1.0.485 后，隔离云凭据并指向本地端点，用 Boto3 完成 S3 建桶、上传、下载与正文比对；附流程、实测输出和边界说明。"
 category: AI开发工具
 lang: zh-CN
 draft: false
@@ -12,11 +12,13 @@ image_portrait: https://images.echohaoran.top/my-blog/cover-portrait-aws-emulato
 image_square: https://images.echohaoran.top/my-blog/cover-square-aws-emulator-20261117.png
 image_wechat: https://images.echohaoran.top/my-blog/cover-wechat-aws-emulator-20261117.png
 tags:
-- AWS Emulator
-- Boto3
-- S3
-- 本地测试
-- Agent
+  - "AWS Emulator"
+  - "Boto3"
+  - "S3"
+  - "本地测试"
+  - "Agent"
+featured: true
+featuredOrder: 4
 ---
 
 2026 年 11 月 11 日，AWS 发布 AWS Emulator。发布文章《AWS Emulator and the engineer's job when agents write the code》的作者是 Swaminathan Sivasubramanian，新闻入口在[这里](https://news.echohaoran.top/items/v3r1cz91hru6rxj5fsoghaf9w)，项目仓库是 https://github.com/aws/aws-emulator 。本篇记录 2026 年 11 月 17 日在本机的一次 S3 实测：安装并启动模拟器、隔离测试进程的 AWS 配置、用 Boto3 调用本地端点，核对请求状态和下载正文。

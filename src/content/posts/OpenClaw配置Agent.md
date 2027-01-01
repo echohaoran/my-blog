@@ -2,9 +2,12 @@
 title: "OpenClaw配置Agent"
 published: 2026-04-08
 tags:
-  - "技术手册"
+  - "OpenClaw"
+  - "本地模型"
+  - "AI Agent"
 category: "OpenClaw"
 series: "AI应用"
+description: "OpenClaw 配置 Agent 概述 Agent 是 OpenClaw 的核心组件，负责处理用户请求、执行任务和调用技能。本文将详细介绍如何配置和管理 …"
 ---
 
 # OpenClaw 配置 Agent

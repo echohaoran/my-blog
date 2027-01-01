@@ -3,21 +3,32 @@ import Layout from "../../layouts/Layout.astro";
 import { getSortedPosts, getCategoryList } from "../../utils/content-utils";
 
 export async function getStaticPaths() {
-	return (await getCategoryList()).map((cat) => ({ params: { category: cat.name }, props: { name: cat.name, count: cat.count } }));
+	const allPosts = await getSortedPosts(false, { includeLegacy: true });
+	const names = Array.from(new Set(allPosts.map((post) => post.data.category || "未分类")));
+	return names.map((catName) => ({
+		params: { category: catName },
+		props: {
+			name: catName,
+			count: allPosts.filter((post) => (post.data.category || "未分类") === catName && !post.data.legacyNote).length,
+		},
+	}));
 }
 const { name, count } = Astro.props;
-const posts = (await getSortedPosts()).filter((post) => post.data.category === name);
+const matchedPosts = (await getSortedPosts(false, { includeLegacy: true })).filter((post) => (post.data.category || "未分类") === name);
+const posts = matchedPosts.filter((post) => !post.data.legacyNote && !post.data.noindex);
+const legacyPosts = matchedPosts.filter((post) => post.data.legacyNote || post.data.noindex);
+const onlyLegacy = posts.length === 0 && legacyPosts.length > 0;
 const formatDate = (date: Date) => date.toLocaleDateString("zh-CN", { year: "numeric", month: "2-digit", day: "2-digit" });
 ---
 
-<Layout title={`${name} - 文章分类`} description={`浏览 ${name} 分类下的 ${count} 篇文章`}>
+<Layout title={`${name} - 文章分类`} description={`浏览 ${name} 分类下的 ${posts.length || legacyPosts.length} 篇文章`} noindex={onlyLegacy}>
 	<div class="site-page">
 		<div class="site-shell">
 			<header class="site-page-header taxonomy-header">
 				<div>
 					<p class="site-eyebrow">TOPIC / CATEGORY</p>
 					<h1 class="site-title">{name}</h1>
-					<p class="site-description"><span data-zh="这个主题下共有" data-en="A total of">这个主题下共有</span> {count} <span data-zh="篇文章，按发布时间从近到远排列。" data-en="posts in this category, newest first.">篇文章，按发布时间从近到远排列。</span></p>
+					<p class="site-description"><span data-zh="这个主题下共有" data-en="A total of">这个主题下共有</span> {posts.length} <span data-zh="篇精选文章，按发布时间从近到远排列。" data-en="featured posts in this category, newest first.">篇精选文章，按发布时间从近到远排列。</span></p>
 				</div>
 				<a href="/blog/" class="site-button" data-zh="全部文章 ↗" data-en="All articles ↗">全部文章 ↗</a>
 			</header>
@@ -33,7 +44,23 @@ const formatDate = (date: Date) => date.toLocaleDateString("zh-CN", { year: "num
 						</article>
 					))}
 				</div>
-			) : <div class="site-empty" data-zh="这个分类暂时还没有公开文章。" data-en="No public posts in this category yet.">这个分类暂时还没有公开文章。</div>}
+			) : legacyPosts.length === 0 ? <div class="site-empty" data-zh="这个分类暂时还没有公开文章。" data-en="No public posts in this category yet.">这个分类暂时还没有公开文章。</div> : null}
+			{legacyPosts.length > 0 && (
+				<section class="tag-legacy">
+					<h2 class="legacy-heading">早期学习笔记</h2>
+					<div class="site-post-list">
+						{legacyPosts.map((post) => (
+							<article>
+								<a href={`/posts/${post.slug}/`} class="site-post-row">
+									<time datetime={post.data.published.toISOString()}>{formatDate(post.data.published)}</time>
+									<div><h3>{post.data.title}</h3><p>{post.data.description || "早期学习笔记"}</p></div>
+									<span class="legacy-badge">早期学习笔记</span>
+								</a>
+							</article>
+						))}
+					</div>
+				</section>
+			)}
 		</div>
 	</div>
 </Layout>
@@ -42,4 +69,8 @@ const formatDate = (date: Date) => date.toLocaleDateString("zh-CN", { year: "num
 	.taxonomy-header { display: flex; align-items: end; justify-content: space-between; gap: 24px; }
 	.taxonomy-header .site-button { flex-shrink: 0; text-decoration: none; }
 	@media (max-width: 640px) { .taxonomy-header { align-items: start; flex-direction: column; } }
+	.tag-legacy { margin-top: 48px; padding-top: 24px; border-top: 1px dashed var(--border-color); }
+	.legacy-heading { font-family: var(--font-editorial); font-size: 20px; margin: 0 0 14px; }
+	.tag-legacy h3 { margin: 0; font-size: 15px; font-weight: 500; }
+	.legacy-badge { font: 11px var(--font-mono); color: var(--text-muted); border: 1px solid var(--border-color); padding: 3px 8px; white-space: nowrap; }
 </style>

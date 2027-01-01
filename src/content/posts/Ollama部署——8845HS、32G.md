@@ -3,6 +3,11 @@ title: "Ollama部署——8845HS、32G"
 published: 2026-03-24
 category: "Ollama本地模型"
 series: "AI应用"
+tags:
+  - "Ollama"
+  - "本地模型"
+  - "LLM"
+description: "简介： 我的设备是机械革命iminipro cpu:8845hs 内存：32G 硬盘：990evo 1T 系统：Ubuntu24.04 环境准备 Docke…"
 ---
 
 # 简介：

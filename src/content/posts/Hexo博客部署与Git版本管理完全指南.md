@@ -5,8 +5,11 @@ category: "博客与建站"
 lang: "zh"
 draft: false
 tags:
-  - "完成任务"
+  - "Hexo"
+  - "博客搭建"
 series: "效率工具"
+description: "本指南总结了您从零开始创建 Hexo 博客，解决配置问题，并最终实现双仓库（Source + Pages）分离管理的全部流程。 环境准备与 Hexo 初始化…"
+legacyNote: true
 ---
 
 本指南总结了您从零开始创建 Hexo 博客，解决配置问题，并最终实现双仓库（Source + Pages）分离管理的全部流程。

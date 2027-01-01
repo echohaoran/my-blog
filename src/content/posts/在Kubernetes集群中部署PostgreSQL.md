@@ -5,6 +5,11 @@ category: "容器与编排"
 lang: "zh"
 draft: false
 series: "容器、自部署"
+tags:
+  - "Kubernetes"
+  - "容器编排"
+  - "PostgreSQL"
+description: "🚀 一、准备环境 确保你的集群运行正常： bash 查看节点是否全部Ready kubectl get nodes o wide 如果有多个节点，建议选择一…"
 ---
 
 ## 🚀 一、准备环境

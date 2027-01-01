@@ -1,0 +1,315 @@
+---
+import type { CollectionEntry } from "astro:content";
+import { getRelatedPosts } from "../../utils/content-utils";
+
+interface Props {
+	entry: CollectionEntry<"posts">;
+}
+
+const { entry } = Astro.props;
+const related = (await getRelatedPosts(entry, 3)).filter(
+	(item) => item.slug !== entry.id && !item.data.legacyNote && !item.data.noindex,
+);
+
+const utm = "utm_source=echoblog&utm_medium=referral&utm_campaign=post_footer";
+const withUtm = (path: string) =>
+	`https://note.echohaoran.top${path}?${utm}`;
+
+interface MatrixTarget {
+	eyebrow: string;
+	title: string;
+	desc: string;
+	cta: string;
+	url: string;
+}
+
+const haystack = [
+	entry.data.title,
+	entry.data.category || "",
+	entry.data.series || "",
+	...(entry.data.tags || []),
+].join(" ").toLowerCase();
+
+let noteTarget: MatrixTarget = {
+	eyebrow: "ECHONOTE · AGI 词典",
+	title: "去 EchoNote 查 AI 提示词、Skill 与 MCP 配置",
+	desc: "收录可一键复制的高分 Prompt、SOP 技能包、Agent Bot 预设与 mcpServers 配置，附带验收标准。",
+	cta: "打开 EchoNote",
+	url: withUtm("/"),
+};
+
+if (/mcp|context protocol/.test(haystack)) {
+	noteTarget = {
+		eyebrow: "ECHONOTE · MCP 专区",
+		title: "查看更多开箱即用的 MCP 服务配置",
+		desc: "精选 mcpServers JSON 配置与接入说明，复制到客户端即可接入工具调用能力。",
+		cta: "浏览 MCP 词条",
+		url: withUtm("/mcps/"),
+	};
+} else if (/openclaw|bot|多agent|工作流/.test(haystack)) {
+	noteTarget = {
+		eyebrow: "ECHONOTE · BOT 预设",
+		title: "领取 OpenClaw / Agent 机器人预设与 SOP",
+		desc: "112+ 有边界、有验收标准的 Bot 角色设定与岗位 SOP，配合本文部署教程直接使用。",
+		cta: "查看 Bot 预设",
+		url: withUtm("/bots/"),
+	};
+} else if (/prompt|提示词|llm|大模型|rag|embedding|token|微调|fine-tuning/.test(haystack)) {
+	noteTarget = {
+		eyebrow: "ECHONOTE · PROMPT",
+		title: "复制即用的高分提示词与 AGI 词典",
+		desc: "把概念手册变成可操作的 Prompt 模板、变量占位说明与效果验收清单。",
+		cta: "前往提示词库",
+		url: withUtm("/prompts/"),
+	};
+} else if (/python|脚本|json|正则|编码|base64|时间戳|哈希|代码/.test(haystack)) {
+	const isJson = /json/.test(haystack);
+	const isRegex = /正则/.test(haystack);
+	const isEncode = /编码|base64/.test(haystack);
+	const isTime = /时间戳/.test(haystack);
+	const toolSlug = isJson
+		? "json-formatter"
+		: isRegex
+			? "regex-tester"
+			: isEncode
+				? "base64-encoder"
+				: isTime
+					? "timestamp-converter"
+					: "tools";
+	noteTarget = {
+		eyebrow: "ECHONOTE · 在线工具",
+		title: isJson
+			? "在线格式化 / 校验 JSON（本地运行）"
+			: isRegex
+				? "在线测试正则表达式，即输即测"
+				: isEncode
+					? "在线 Base64 编解码小工具"
+					: isTime
+						? "Unix 时间戳与日期互转工具"
+						: "23 款免费纯本地开发者小工具",
+		desc: "无需注册、不上传数据，全部计算在你的浏览器本地完成，写脚本与调接口时随手可用。",
+		cta: "立即使用工具",
+		url: withUtm(toolSlug === "tools" ? "/tools/" : `/tools/${toolSlug}/`),
+	};
+} else if (/网络|127\.0\.0\.1|端口|内网穿透|ip/.test(haystack)) {
+	noteTarget = {
+		eyebrow: "ECHONOTE · 在线工具",
+		title: "开发者常备的编码、换算与网络排查小工具",
+		desc: "URL 编码、进制转换、哈希计算、文本对比等 23 款纯本地工具，数据不出浏览器。",
+		cta: "打开工具箱",
+		url: withUtm("/tools/url-encoder/"),
+	};
+}
+
+const homeUrl = `https://echohaoran.top/?${utm}`;
+---
+
+<section class="post-endnotes" aria-label="延伸阅读与站点矩阵">
+	<div class="endnotes-block related-block">
+		<div class="endnotes-head">
+			<p class="endnotes-eyebrow">RELATED READING · 延伸阅读</p>
+			<h2>同主题精选长文</h2>
+		</div>
+		<div class="related-grid">
+			{
+				related.map((post, index) => (
+					<a class="related-card" href={`/posts/${post.slug}/`}>
+						<span class="related-index">{String(index + 1).padStart(2, "0")}</span>
+						<strong>{post.data.title}</strong>
+						<span class="related-meta">{post.data.category || "技术实战"} · {post.data.published.toISOString().slice(0, 10).replaceAll("-", ".")}</span>
+						<span class="related-arrow" aria-hidden="true">↗</span>
+					</a>
+				))
+			}
+		</div>
+	</div>
+
+	<div class="endnotes-block matrix-block">
+		<div class="endnotes-head">
+			<p class="endnotes-eyebrow">ECHO ECOSYSTEM · 矩阵联动</p>
+			<h2>把灵感变成工具与智能体</h2>
+		</div>
+		<div class="matrix-grid">
+			<a class="matrix-card note-card" href={noteTarget.url} target="_blank" rel="noopener noreferrer">
+				<div class="matrix-copy">
+					<span class="matrix-eyebrow">{noteTarget.eyebrow}</span>
+					<h3>{noteTarget.title}</h3>
+					<p>{noteTarget.desc}</p>
+				</div>
+				<span class="matrix-cta">
+					<span>{noteTarget.cta}</span>
+					<em aria-hidden="true">↗</em>
+				</span>
+			</a>
+			<a class="matrix-card home-card" href={homeUrl} target="_blank" rel="noopener noreferrer">
+				<div class="matrix-copy">
+					<span class="matrix-eyebrow">ECHOHOME · 个人主站</span>
+					<h3>了解作者与全部作品矩阵</h3>
+					<p>主站门面、AI 喵实验室内容合集、社群入口与更多项目动态都在这里汇总。</p>
+				</div>
+				<span class="matrix-cta">
+					<span>访问 EchoHome</span>
+					<em aria-hidden="true">↗</em>
+				</span>
+			</a>
+		</div>
+	</div>
+</section>
+
+<style>
+	.post-endnotes {
+		margin-top: 48px;
+		display: grid;
+		gap: 32px;
+	}
+	.endnotes-block {
+		background: var(--card-bg);
+		border: 1px solid var(--ink);
+		padding: 26px 28px 28px;
+	}
+	.endnotes-head {
+		padding-bottom: 18px;
+		border-bottom: 1px solid var(--border-color);
+		margin-bottom: 20px;
+	}
+	.endnotes-eyebrow {
+		display: flex;
+		align-items: center;
+		gap: 8px;
+		margin: 0 0 6px;
+		font: 500 10px/1.3 var(--font-mono);
+		letter-spacing: 0.16em;
+		color: var(--text-muted);
+	}
+	.endnotes-eyebrow::before {
+		content: "";
+		display: inline-block;
+		width: 14px;
+		height: 2px;
+		background: var(--accent);
+	}
+	.endnotes-head h2 {
+		margin: 0;
+		font-family: var(--font-editorial);
+		font-size: 21px;
+		font-weight: 600;
+		line-height: 1.4;
+		color: var(--text-primary);
+	}
+	.related-grid {
+		display: grid;
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+		gap: 16px;
+	}
+	.related-card {
+		position: relative;
+		display: flex;
+		flex-direction: column;
+		gap: 10px;
+		padding: 16px 16px 18px;
+		border: 1px solid var(--border-color);
+		color: var(--text-primary);
+		text-decoration: none;
+		transition: border-color 0.2s, transform 0.2s;
+	}
+	.related-card:hover {
+		border-color: var(--accent);
+		transform: translateY(-2px);
+	}
+	.related-index {
+		font: 11px var(--font-mono);
+		color: var(--accent);
+		letter-spacing: 0.1em;
+	}
+	.related-card strong {
+		font-family: var(--font-editorial);
+		font-size: 15px;
+		line-height: 1.6;
+		font-weight: 600;
+		overflow-wrap: anywhere;
+	}
+	.related-meta {
+		margin-top: auto;
+		font: 10.5px var(--font-mono);
+		color: var(--text-muted);
+	}
+	.related-arrow {
+		position: absolute;
+		top: 14px;
+		right: 14px;
+		color: var(--accent);
+		font-size: 14px;
+	}
+	.matrix-grid {
+		display: grid;
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		gap: 18px;
+	}
+	.matrix-card {
+		display: flex;
+		flex-direction: column;
+		justify-content: space-between;
+		gap: 18px;
+		padding: 20px;
+		border: 1px solid var(--border-color);
+		background: var(--page-bg);
+		color: var(--text-primary);
+		text-decoration: none;
+		transition: border-color 0.2s;
+	}
+	.matrix-card:hover {
+		border-color: var(--accent);
+	}
+	.note-card {
+		border-top: 2px solid var(--accent);
+	}
+	.matrix-eyebrow {
+		font: 500 10px var(--font-mono);
+		letter-spacing: 0.14em;
+		color: var(--accent);
+	}
+	.matrix-card h3 {
+		margin: 8px 0 8px;
+		font-family: var(--font-editorial);
+		font-size: 17px;
+		line-height: 1.5;
+		font-weight: 600;
+		color: var(--text-primary);
+	}
+	.matrix-card p {
+		margin: 0;
+		font-size: 13px;
+		line-height: 1.8;
+		color: var(--text-secondary);
+	}
+	.matrix-cta {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		padding-top: 12px;
+		border-top: 1px solid var(--border-color);
+		font-size: 13px;
+		font-weight: 600;
+		color: var(--text-primary);
+	}
+	.matrix-cta em {
+		font-style: normal;
+		display: grid;
+		place-items: center;
+		width: 32px;
+		height: 32px;
+		border-radius: 50%;
+		background: var(--accent);
+		color: #ffffff;
+		font-size: 15px;
+	}
+	@media (max-width: 720px) {
+		.endnotes-block {
+			padding: 22px 20px;
+		}
+		.related-grid,
+		.matrix-grid {
+			grid-template-columns: 1fr;
+		}
+	}
+</style>

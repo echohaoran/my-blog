@@ -1,10 +1,10 @@
 ---
 title: "AI_Agent智能体架构与实践"
 published: 2026-03-21
-tags:
-  - "技术手册"
+tags: []
 category: "AI核心基础"
 series: "AI基础"
+description: "概述 AI Agent（智能体）是一种能够自主感知环境、做出决策并执行行动的智能系统。与单纯的语言模型不同，Agent 具备 规划、记忆、工具使用 三大核心…"
 ---
 
 ## 概述

@@ -1,10 +1,10 @@
 ---
 title: "Prompt_Engineering_提示词工程完全指南"
 published: 2026-03-21
-tags:
-  - "技术手册"
+tags: []
 category: "AI核心基础"
 series: "AI基础"
+description: "概述 Prompt 工程（Prompt Engineering）是指通过 设计和优化输入提示词 ，引导 AI 模型产生更准确、更有价值的输出的一系列技术方法…"
 ---
 
 ## 概述

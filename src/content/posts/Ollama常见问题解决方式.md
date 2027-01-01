@@ -2,9 +2,12 @@
 title: "Ollama常见问题解决方式"
 published: 2026-03-24
 tags:
-  - "技术手册"
+  - "Ollama"
+  - "本地模型"
+  - "LLM"
 category: "Ollama本地模型"
 series: "AI应用"
+description: "概述 在使用 Ollama 的过程中，可能会遇到各种问题，包括安装失败、模型下载缓慢、GPU 不可用、内存不足、API 调用失败等。本文总结了常见问题及其解…"
 ---
 
 ## 概述

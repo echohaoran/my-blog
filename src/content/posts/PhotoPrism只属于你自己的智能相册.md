@@ -5,9 +5,12 @@ category: "媒体与存储"
 lang: "zh"
 draft: false
 tags:
-  - "计划任务"
-  - "预备项目"
+  - "PhotoPrism"
+  - "相册管理"
+  - "Docker"
+  - "自托管"
 series: "容器、自部署"
+description: "PhotoPrism智能相册 | 告别Google照片存储限制！ 还在为Google照片免费额度用完而烦恼吗？今天教你搭建自己的AI智能相册！ 为什么要自建…"
 ---
 
 #  PhotoPrism智能相册 | 告别Google照片存储限制！

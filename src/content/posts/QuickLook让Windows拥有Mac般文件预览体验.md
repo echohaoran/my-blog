@@ -5,6 +5,11 @@ category: "Windows技巧"
 lang: "zh"
 draft: false
 series: "桌面和操作系统"
+tags:
+  - "QuickLook"
+  - "Windows"
+  - "效率工具"
+description: "QuickLook 让Windows拥有Mac般文件预览体验 科技猎手 图片 快速访问 快速查看 预览 资源管理器 Windows Mac quickloo…"
 ---
 
 # QuickLook-让Windows拥有Mac般文件预览体验

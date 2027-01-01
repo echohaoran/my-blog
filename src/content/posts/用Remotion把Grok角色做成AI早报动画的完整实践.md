@@ -7,6 +7,7 @@ tags:
   - "Remotion"
   - "视频自动化"
   - "踩坑实录"
+  - "AI视频"
 category: "前端工程"
 draft: false
 lang: "zh"

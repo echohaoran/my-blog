@@ -2,7 +2,7 @@
 title: uv 0.13.9 预览支持 PEP 832 .venv 重定向文件：本机实测
 published: '2026-11-19'
 updated: '2026-11-19'
-description: 2026 年 11 月 17 日发布的 uv 0.13.9 把 PEP 832 .venv 重定向文件列为预览特性。本文在本机下载并校验官方二进制，建立外部虚拟环境、把项目里的 .venv 换成一行重定向文件，实测 uv python find、uv sync、uv run 和 uv pip list 的解析结果，并记录告警开关、路径写法与几种失败情形。
+description: "2026 年 11 月 17 日发布的 uv 0.13.9 把 PEP 832 .venv 重定向文件列为预览特性。本文在本机下载并校验官方二进制，建立外部虚拟环境、把项目里的 .venv 换成一行重定向文件，实测 uv python find、uv sync、uv run 和 uv pip list 的解析结果，并记录告警开关、路径写法与几种失败情形。"
 category: AI开发工具
 lang: zh-CN
 draft: false
@@ -12,11 +12,13 @@ image_portrait: https://images.echohaoran.top/my-blog/cover-portrait-uv-venv-red
 image_square: https://images.echohaoran.top/my-blog/cover-square-uv-venv-redirect-20261119.png
 image_wechat: https://images.echohaoran.top/my-blog/cover-wechat-uv-venv-redirect-20261119.png
 tags:
-- uv
-- Python
-- PEP 832
-- 虚拟环境
-- 本地实测
+  - "uv"
+  - "Python"
+  - "PEP 832"
+  - "虚拟环境"
+  - "本地实测"
+featured: true
+featuredOrder: 2
 ---
 
 2026 年 11 月 17 日，`astral-sh/uv` 发布 [0.13.9](https://github.com/astral-sh/uv/releases/tag/0.13.9)。发布说明的「Preview features」一节写着：支持用于项目环境的 PEP 832 `.venv` 重定向文件（#21822）。本篇记录 2026 年 11 月 19 日在本机的一次命令行实测：下载并校验官方二进制、在项目目录外面建一个虚拟环境、把项目里的 `.venv` 换成一行指向它的文本，然后看 uv 的各条命令实际解析到哪里。这项能力仍是 preview，发布说明和命令输出都提示行为可能变化；本文只陈述这次本机看到的结果。

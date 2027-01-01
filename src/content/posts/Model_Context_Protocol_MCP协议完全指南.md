@@ -1,10 +1,10 @@
 ---
 title: "Model_Context_Protocol_MCP协议完全指南"
 published: 2026-03-21
-tags:
-  - "技术手册"
+tags: []
 category: "AI核心基础"
 series: "AI基础"
+description: "概述 MCP（Model Context Protocol，模型上下文协议）是由 Anthropic 于 2024 年底开源的协议标准，旨在为 AI 模型与…"
 ---
 
 ## 概述

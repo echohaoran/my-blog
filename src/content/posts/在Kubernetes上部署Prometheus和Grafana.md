@@ -5,6 +5,11 @@ category: "容器与编排"
 lang: "zh"
 draft: false
 series: "容器、自部署"
+tags:
+  - "Prometheus"
+  - "运维监控"
+  - "Kubernetes"
+description: "在 K8s 上部署 Prometheus 和 Grafana 🔧 准备工作 环境要求 操作系统 : Ubuntu 20.04+ Kubernetes : 正…"
 ---
 
 # 在 K8s 上部署 Prometheus 和 Grafana

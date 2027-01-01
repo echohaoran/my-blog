@@ -5,8 +5,12 @@ category: "办公协作"
 lang: "zh"
 draft: false
 tags:
-  - "10办公协作"
+  - "Nextcloud"
+  - "私有云"
+  - "自托管"
+  - "Docker"
 series: "效率工具"
+description: "本文详解NextCloud的部署配置，打造功能完善的私有云存储服务。 前言 百度网盘限速、iCloud空间贵、Google Drive国内用不了... 不如…"
 ---
 
 > 本文详解NextCloud的部署配置，打造功能完善的私有云存储服务。

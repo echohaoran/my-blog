@@ -5,6 +5,11 @@ category: "Windows技巧"
 lang: "zh"
 draft: false
 series: "桌面和操作系统"
+tags:
+  - "PowerToys"
+  - "Windows"
+  - "效率工具"
+description: "PowerToys核心功能 高级粘贴: 支持 markdown 支持 json 支持 图像 转 文本 支持粘贴 png 支持转码: mp3 mp4 适用于程…"
 ---
 
 ## PowerToys核心功能

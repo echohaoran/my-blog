@@ -2,9 +2,11 @@
 title: "OpenClaw工作流的用法，实现多Agent协作"
 published: 2026-04-08
 tags:
-  - "技术手册"
+  - "OpenClaw"
+  - "AI Agent"
 category: "OpenClaw"
 series: "AI应用"
+description: "OpenClaw 工作流的用法，实现多 Agent 协作 概述 工作流是 OpenClaw 中实现多 Agent 协作的核心机制。通过定义工作流，可以让多个…"
 ---
 
 # OpenClaw 工作流的用法，实现多 Agent 协作

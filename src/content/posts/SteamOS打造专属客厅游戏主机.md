@@ -5,8 +5,12 @@ category: "操作系统体验"
 lang: "zh"
 draft: false
 tags:
-  - "完成任务"
+  - "SteamOS"
+  - "Linux游戏"
+  - "硬件折腾"
 series: "桌面和操作系统"
+description: "SteamOS 2300元打造专属客厅游戏主机 这是2300块的电脑实现的游戏效果，你觉得怎样呢？ 本次主机的选择是闲置下来的机械革命iminipro，搭载…"
+legacyNote: true
 ---
 
 # SteamOS-2300元打造专属客厅游戏主机

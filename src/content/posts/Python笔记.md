@@ -5,8 +5,11 @@ category: "Python学习"
 lang: "zh"
 draft: false
 tags:
-  - "StudyProject"
+  - "Python"
+  - "编程基础"
 series: "Python"
+description: "早期 Python 入门学习笔记汇总，涵盖解释器环境、基础语法、数据类型与容器操作要点，归档备查。"
+legacyNote: true
 ---
 
 - [link](https://connect.huaweicloud.com/courses/learn/course-v1:HuaweiX+CBUCNXX121+Self-paced/about)

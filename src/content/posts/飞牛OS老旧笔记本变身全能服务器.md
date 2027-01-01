@@ -5,6 +5,11 @@ category: "媒体与存储"
 lang: "zh"
 draft: false
 series: "容器、自部署"
+tags:
+  - "fnOS"
+  - "NAS"
+  - "家庭服务器"
+description: "飞牛OS 废物转生 老旧笔记本变身全能服务器 一台2018年的老笔记本，如何让他继续发光发热，不如给它换个赛道，NAS服务器如何。 为什么会选择飞牛OS 轻…"
 ---
 
 ***

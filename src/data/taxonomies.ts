@@ -6,47 +6,103 @@ export interface TaxonomyItem {
 
 export const tags: TaxonomyItem[] = [
   {
-    "name": "技术手册",
-    "count": 27
+    "name": "OpenClaw",
+    "count": 13
   },
   {
-    "name": "StudyProject",
-    "count": 12
+    "name": "自托管",
+    "count": 11
   },
   {
-    "name": "计划任务",
+    "name": "本地模型",
+    "count": 10
+  },
+  {
+    "name": "Linux",
     "count": 7
   },
   {
-    "name": "预备项目",
-    "count": 7
-  },
-  {
-    "name": "ScriptFile",
+    "name": "Docker",
     "count": 6
   },
   {
-    "name": "Python",
+    "name": "踩坑排查",
     "count": 5
   },
   {
-    "name": "完成任务",
-    "count": 5
+    "name": "LLM",
+    "count": 4
   },
   {
-    "name": "技术学习路径",
-    "count": 5
+    "name": "Ollama",
+    "count": 4
   },
   {
-    "name": "笔记",
-    "count": 5
+    "name": "Kubernetes",
+    "count": 3
   },
   {
-    "name": "10办公协作",
-    "count": 1
+    "name": "Nextcloud",
+    "count": 3
+  },
+  {
+    "name": "Prometheus",
+    "count": 3
+  },
+  {
+    "name": "Ubuntu",
+    "count": 3
+  },
+  {
+    "name": "Windows",
+    "count": 3
+  },
+  {
+    "name": "私有云",
+    "count": 3
+  },
+  {
+    "name": "运维监控",
+    "count": 3
   },
   {
     "name": "Agent",
+    "count": 2
+  },
+  {
+    "name": "AI Agent",
+    "count": 2
+  },
+  {
+    "name": "fnOS",
+    "count": 2
+  },
+  {
+    "name": "NAS",
+    "count": 2
+  },
+  {
+    "name": "家庭服务器",
+    "count": 2
+  },
+  {
+    "name": "效率工具",
+    "count": 2
+  },
+  {
+    "name": "本地实测",
+    "count": 2
+  },
+  {
+    "name": "软件源",
+    "count": 2
+  },
+  {
+    "name": "127.0.0.1",
+    "count": 1
+  },
+  {
+    "name": "1Panel",
     "count": 1
   },
   {
@@ -54,7 +110,91 @@ export const tags: TaxonomyItem[] = [
     "count": 1
   },
   {
+    "name": "AI视频",
+    "count": 1
+  },
+  {
+    "name": "AI记忆",
+    "count": 1
+  },
+  {
+    "name": "AI语音",
+    "count": 1
+  },
+  {
+    "name": "AWS Emulator",
+    "count": 1
+  },
+  {
+    "name": "Bitwarden",
+    "count": 1
+  },
+  {
+    "name": "Boto3",
+    "count": 1
+  },
+  {
+    "name": "CheeseDB",
+    "count": 1
+  },
+  {
+    "name": "Go",
+    "count": 1
+  },
+  {
+    "name": "GPT-SoVITS",
+    "count": 1
+  },
+  {
+    "name": "Jellyfin",
+    "count": 1
+  },
+  {
+    "name": "Linux发行版",
+    "count": 1
+  },
+  {
+    "name": "LiveSync",
+    "count": 1
+  },
+  {
+    "name": "MCP",
+    "count": 1
+  },
+  {
+    "name": "Obsidian",
+    "count": 1
+  },
+  {
+    "name": "PEP 832",
+    "count": 1
+  },
+  {
+    "name": "PhotoPrism",
+    "count": 1
+  },
+  {
+    "name": "PostgreSQL",
+    "count": 1
+  },
+  {
+    "name": "PowerToys",
+    "count": 1
+  },
+  {
     "name": "Prompt",
+    "count": 1
+  },
+  {
+    "name": "PVE",
+    "count": 1
+  },
+  {
+    "name": "Python",
+    "count": 1
+  },
+  {
+    "name": "QuickLook",
     "count": 1
   },
   {
@@ -62,11 +202,63 @@ export const tags: TaxonomyItem[] = [
     "count": 1
   },
   {
+    "name": "S3",
+    "count": 1
+  },
+  {
+    "name": "Shell",
+    "count": 1
+  },
+  {
+    "name": "Systemd",
+    "count": 1
+  },
+  {
+    "name": "uv",
+    "count": 1
+  },
+  {
+    "name": "Vibe Coding",
+    "count": 1
+  },
+  {
     "name": "企业AI",
     "count": 1
   },
   {
+    "name": "内网穿透",
+    "count": 1
+  },
+  {
+    "name": "同步备份",
+    "count": 1
+  },
+  {
+    "name": "回环地址",
+    "count": 1
+  },
+  {
+    "name": "多屏协作",
+    "count": 1
+  },
+  {
     "name": "大模型",
+    "count": 1
+  },
+  {
+    "name": "安全审计",
+    "count": 1
+  },
+  {
+    "name": "容器编排",
+    "count": 1
+  },
+  {
+    "name": "密码管理",
+    "count": 1
+  },
+  {
+    "name": "影音服务器",
     "count": 1
   },
   {
@@ -82,7 +274,27 @@ export const tags: TaxonomyItem[] = [
     "count": 1
   },
   {
+    "name": "本地测试",
+    "count": 1
+  },
+  {
     "name": "权限治理",
+    "count": 1
+  },
+  {
+    "name": "桌面系统",
+    "count": 1
+  },
+  {
+    "name": "相册管理",
+    "count": 1
+  },
+  {
+    "name": "硬件直通",
+    "count": 1
+  },
+  {
+    "name": "磁盘管理",
     "count": 1
   },
   {
@@ -90,7 +302,39 @@ export const tags: TaxonomyItem[] = [
     "count": 1
   },
   {
+    "name": "端口",
+    "count": 1
+  },
+  {
+    "name": "系统配置",
+    "count": 1
+  },
+  {
     "name": "经验分享",
+    "count": 1
+  },
+  {
+    "name": "网络基础",
+    "count": 1
+  },
+  {
+    "name": "网络配置",
+    "count": 1
+  },
+  {
+    "name": "自动化运维",
+    "count": 1
+  },
+  {
+    "name": "虚拟化",
+    "count": 1
+  },
+  {
+    "name": "虚拟环境",
+    "count": 1
+  },
+  {
+    "name": "语音合成",
     "count": 1
   },
   {
@@ -109,15 +353,7 @@ export const categories: TaxonomyItem[] = [
     "count": 10
   },
   {
-    "name": "Python学习",
-    "count": 10
-  },
-  {
     "name": "系统管理",
-    "count": 7
-  },
-  {
-    "name": "运维脚本",
     "count": 6
   },
   {
@@ -130,7 +366,7 @@ export const categories: TaxonomyItem[] = [
   },
   {
     "name": "Windows技巧",
-    "count": 4
+    "count": 3
   },
   {
     "name": "办公协作",
@@ -139,18 +375,6 @@ export const categories: TaxonomyItem[] = [
   {
     "name": "媒体与存储",
     "count": 3
-  },
-  {
-    "name": "操作系统体验",
-    "count": 3
-  },
-  {
-    "name": "前端学习",
-    "count": 2
-  },
-  {
-    "name": "博客与建站",
-    "count": 2
   },
   {
     "name": "容器与编排",
@@ -174,6 +398,10 @@ export const categories: TaxonomyItem[] = [
   },
   {
     "name": "前端工程",
+    "count": 1
+  },
+  {
+    "name": "操作系统体验",
     "count": 1
   },
   {

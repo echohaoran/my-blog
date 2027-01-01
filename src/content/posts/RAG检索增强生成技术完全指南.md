@@ -1,10 +1,10 @@
 ---
 title: "RAG检索增强生成技术完全指南"
 published: 2026-03-21
-tags:
-  - "技术手册"
+tags: []
 category: "AI核心基础"
 series: "AI基础"
+description: "概述 RAG（Retrieval Augmented Generation，检索增强生成）是由 Meta AI 研究团队于 2020 年提出的技术架构，其核…"
 ---
 
 ## 概述

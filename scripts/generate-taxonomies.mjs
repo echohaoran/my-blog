@@ -4,6 +4,7 @@
  * Run as part of prebuild to generate static data for tag/category pages.
  */
 import fs from "node:fs";
+import yaml from "js-yaml";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -29,27 +30,13 @@ for (const file of files) {
 	
 	const frontmatter = fmMatch[1];
 	
-	// Parse tags (inline array or YAML block list)
-	const tagsInline = frontmatter.match(/^tags:\s*\[([^\]]*)\]/m);
-	let tags = [];
-	if (tagsInline) {
-		tags = tagsInline[1].split(",").map(t => t.trim().replace(/['"]/g, "")).filter(Boolean);
-	} else {
-		const tagLines = frontmatter.match(/^tags:\n([\s\S]*?)(?=\n\S|\n$)/m);
-		if (tagLines) {
-			const block = tagLines[1];
-			const items = block.split("\n").filter(line => line.match(/^\s+-\s/));
-			tags = items.map(item => item.replace(/^\s+-\s['"]?|['"]?$/g, "").trim()).filter(Boolean);
-		}
-	}
-	
+	const parsed = yaml.load(frontmatter) || {};
+	if (parsed.legacyNote || parsed.noindex || parsed.draft) continue;
+	const tags = Array.isArray(parsed.tags) ? parsed.tags : [];
 	tags.forEach(tag => tagSet.set(tag, (tagSet.get(tag) || 0) + 1));
-	
-	const catMatch = frontmatter.match(/^category:\s*['"]?([^'"\n]+)['"]?/m);
-	if (catMatch) {
-		const cat = catMatch[1].trim();
-		catSet.set(cat, (catSet.get(cat) || 0) + 1);
-	}
+
+	const cat = (parsed.category || (Array.isArray(parsed.categories) ? parsed.categories[0] : '')).toString().trim();
+	if (cat) catSet.set(cat, (catSet.get(cat) || 0) + 1);
 }
 
 const tags = Array.from(tagSet.entries())

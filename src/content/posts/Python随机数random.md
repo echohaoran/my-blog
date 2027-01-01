@@ -5,11 +5,11 @@ category: "Python学习"
 lang: "zh"
 draft: false
 tags:
-  - "StudyProject"
-  - "技术学习路径"
   - "Python"
-  - "笔记"
+  - "编程基础"
 series: "Python"
+description: "随机的 在 Python 中,模块是 。py 包含可在另一个 Python 程序中导入的 Python 代码的文件。Python 标准库包含我们可以使用的 …"
+legacyNote: true
 ---
 
 ## [#](https://www.codedex.io/python/14-magic-8-ball#random) 随机的

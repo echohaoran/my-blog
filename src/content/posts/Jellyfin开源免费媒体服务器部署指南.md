@@ -5,9 +5,12 @@ category: "媒体与存储"
 lang: "zh"
 draft: false
 tags:
-  - "计划任务"
-  - "预备项目"
+  - "Jellyfin"
+  - "影音服务器"
+  - "Docker"
+  - "自托管"
 series: "容器、自部署"
+description: "今天推荐的软件是Jellyfin，一款开源免费的媒体服务器，让你轻松打造私人影音库。 为什么要自建媒体服务器？ 1. 省钱 ：替代Plex、Emby等付费媒…"
 ---
 
 > 今天推荐的软件是Jellyfin，一款开源免费的媒体服务器，让你轻松打造私人影音库。

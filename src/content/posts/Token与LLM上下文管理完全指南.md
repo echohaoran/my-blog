@@ -1,10 +1,10 @@
 ---
 title: "Token与LLM上下文管理完全指南"
 published: 2026-03-21
-tags:
-  - "技术手册"
+tags: []
 category: "AI核心基础"
 series: "AI基础"
+description: "概述 Token（词元）是 AI 模型处理文本的 最小单元 。理解 Token 对于控制 AI 使用成本和优化输入至关重要。 当你说\"你好\"时，模型实际处理…"
 ---
 
 ## 概述

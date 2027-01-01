@@ -5,6 +5,11 @@ category: "系统管理"
 lang: "zh"
 draft: false
 series: "系统运维与自动化"
+tags:
+  - "Linux"
+  - "Ubuntu"
+  - "软件源"
+description: "常用国内镜像源 阿里云镜像源 deb https://mirrors.aliyun.com/ubuntu/ noble main restricted un…"
 ---
 
 ## 常用国内镜像源

@@ -55,6 +55,10 @@ const postsCollection = defineCollection({
 			password: z.preprocess((val) => val?.toString(), z.string().optional()),
 			archive: z.boolean().optional().default(false),
 			video_script: z.boolean().optional().default(false),
+			featured: z.boolean().optional().default(false),
+			featuredOrder: z.number().optional(),
+			legacyNote: z.boolean().optional().default(false),
+			noindex: z.boolean().optional().default(false),
 		}),
 	),
 });

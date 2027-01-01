@@ -5,11 +5,11 @@ category: "Python学习"
 lang: "zh"
 draft: false
 tags:
-  - "StudyProject"
-  - "技术学习路径"
   - "Python"
-  - "笔记"
+  - "编程基础"
 series: "Python"
+description: "一个或多个 elif 语句(“else if”的缩写）可以选择性地添加到 if 和 else 提供额外的条件来检查。有时两个根本不够。 py if grad…"
+legacyNote: true
 ---
 
 一个或多个 `elif` 语句(“else if”的缩写）可以选择性地添加到 `if` 和 `else` 提供额外的条件来检查。有时两个根本不够。

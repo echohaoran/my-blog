@@ -16,13 +16,80 @@
     "url": "/posts/AI%E6%8F%90%E7%A4%BA%E8%AF%8D%E5%B0%91%E5%86%99%E7%82%B9%E5%8F%8D%E8%80%8C%E6%9B%B4%E8%81%AA%E6%98%8E/"
   },
   {
+    "slug": "2026-11-27-127-0-0-1-80-loopback-explained",
+    "title": "127.0.0.1:80 是什么？为什么本地能打开、发给朋友却打不开",
+    "category": "网络与安全",
+    "tags": [
+      "127.0.0.1",
+      "回环地址",
+      "端口",
+      "Vibe Coding",
+      "内网穿透",
+      "网络基础"
+    ],
+    "description": "用 AI 做完网页，工具给的是 http://127.0.0.1:80。自己打开很顺，发给朋友却打不开。这一期讲怎么把监听改到 0.0.0.0，查出局域网 IP，让朋友直接访问。",
+    "published": "2026-11-27",
+    "excerpt": "你使用 AI 制作了一个网页。在开发中，工具会自动打开侧边栏。里面的 http://127.0.0.1:80 地址就是你的网页。这时候你兴高采烈的复制下地址发送给朋友。朋友回你一句：\"打不开啊。\" 知道为什么打不开吗？朋友怎样可以访问？大家好，我是多多。这期内容来解答这些问题。 本机实测截图：左边是 AI 工具。右边浏览器里就是它。 先认识这栋楼 我们把这件事放进一栋楼里看。整栋房子就是局域网。你",
+    "url": "/posts/2026-11-27-127-0-0-1-80-loopback-explained/"
+  },
+  {
+    "slug": "2026-11-19-uv-venv-redirect",
+    "title": "uv 0.13.9 预览支持 PEP 832 .venv 重定向文件：本机实测",
+    "category": "AI开发工具",
+    "tags": [
+      "uv",
+      "Python",
+      "PEP 832",
+      "虚拟环境",
+      "本地实测"
+    ],
+    "description": "2026 年 11 月 17 日发布的 uv 0.13.9 把 PEP 832 .venv 重定向文件列为预览特性。本文在本机下载并校验官方二进制，建立外部虚拟环境、把项目里的 .venv 换成一行重定向文件，实测 uv python find、uv sync、uv run 和 uv pip list 的解析结果，并记录告警开关、路径写法与几种失败情形。",
+    "published": "2026-11-19",
+    "excerpt": "2026 年 11 月 17 日，astralsh/uv 发布 0.13.9。发布说明的「Preview features」一节写着：支持用于项目环境的 PEP 832 .venv 重定向文件（21822）。本篇记录 2026 年 11 月 19 日在本机的一次命令行实测：下载并校验官方二进制、在项目目录外面建一个虚拟环境、把项目里的 .venv 换成一行指向它的文本，然后看 uv 的各条命令实际",
+    "url": "/posts/2026-11-19-uv-venv-redirect/"
+  },
+  {
+    "slug": "2026-11-18-cheesedb-memory-recall",
+    "title": "CheeseDB v0.3.0 本地实测：删掉来源，记忆跟着消失",
+    "category": "AI开发工具",
+    "tags": [
+      "CheeseDB",
+      "AI记忆",
+      "MCP",
+      "Go",
+      "本地实测",
+      "Linux"
+    ],
+    "description": "2026 年 11 月 16 日发布的 CheeseDB v0.3.0 加入按语义搜索和两步撤销确认。本文在本机安装命令行工具，跑通来源登记、记忆依赖、Fair/Strict 撤销与磁盘擦除，并记录没有配置嵌入模型时的边界。",
+    "published": "2026-11-18",
+    "excerpt": "2026 年 11 月 16 日，GitHub 项目 govinargolabs/cheesedb 发布 v0.3.0（preview），发布标题写的是「search by meaning, and recall that asks first」。项目主页把它定位成给 AI 智能体用的嵌入式记忆数据库：每条记忆都要登记来源，撤销一个来源时，从它学来的记忆也一起处理。本篇记录 2026 年 11 月",
+    "url": "/posts/2026-11-18-cheesedb-memory-recall/"
+  },
+  {
+    "slug": "2026-11-17-aws-emulator-local-s3",
+    "title": "在本地跑通 AWS Emulator 的 S3：一次 Boto3 实测",
+    "category": "AI开发工具",
+    "tags": [
+      "AWS Emulator",
+      "Boto3",
+      "S3",
+      "本地测试",
+      "Agent"
+    ],
+    "description": "本机安装 AWS Emulator 1.0.485 后，隔离云凭据并指向本地端点，用 Boto3 完成 S3 建桶、上传、下载与正文比对；附流程、实测输出和边界说明。",
+    "published": "2026-11-17",
+    "excerpt": "2026 年 11 月 11 日，AWS 发布 AWS Emulator。发布文章《AWS Emulator and the engineer's job when agents write the code》的作者是 Swaminathan Sivasubramanian，新闻入口在这里，项目仓库是 https://github.com/aws/awsemulator 。本篇记录 2026 年 ",
+    "url": "/posts/2026-11-17-aws-emulator-local-s3/"
+  },
+  {
     "slug": "用Remotion把Grok角色做成AI早报动画的完整实践",
     "title": "用Remotion把Grok角色做成AI早报动画的完整实践",
     "category": "前端工程",
     "tags": [
       "Remotion",
       "视频自动化",
-      "踩坑实录"
+      "踩坑实录",
+      "AI视频"
     ],
     "description": "用 Remotion 将 Grok 风格角色做成 AI 早报动画：确定性时钟、内容与角色分层、参考版式复刻和渲染验证的完整实践。",
     "published": "2026-11-16",
@@ -33,9 +100,15 @@
     "slug": "企业接入大模型后，数据库为什么必须重做",
     "title": "企业接入大模型后，数据库为什么要重做",
     "category": "企业AI",
-    "tags": [],
+    "tags": [
+      "数据库",
+      "Agent",
+      "数据治理",
+      "企业AI",
+      "权限治理"
+    ],
     "description": "企业大模型项目频频卡在数据、权限和任务状态，而不是模型能力；数据库需要从记录结果转向支撑可恢复的业务任务。",
-    "published": "2026-09-03T13:43:42.000+08:00",
+    "published": "2026-09-03",
     "excerpt": "企业接入大模型后，数据库为什么要重做 大模型项目常死在模型下面那一层 不少大模型项目死得很安静。前几周很热闹，大家往知识库里塞 PDF，做了个问答入口，演示时效果不错。过一阵子，业务部门开始抱怨答案不准、资料找不到、权限不敢放，最后只剩少数人偶尔拿它润色文案。 <strong问题往往不在模型。</strong模型只是浮在最上面的一层。下面的数据还是旧的：客户资料躺在 CRM，合同在文件服务器，交易",
     "url": "/posts/%E4%BC%81%E4%B8%9A%E6%8E%A5%E5%85%A5%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%90%8E%EF%BC%8C%E6%95%B0%E6%8D%AE%E5%BA%93%E4%B8%BA%E4%BB%80%E4%B9%88%E5%BF%85%E9%A1%BB%E9%87%8D%E5%81%9A/"
   },
@@ -44,56 +117,41 @@
     "title": "Nextcloud搭建",
     "category": "办公协作",
     "tags": [
-      "10办公协作"
+      "Nextcloud",
+      "私有云",
+      "自托管",
+      "Docker"
     ],
-    "description": "",
+    "description": "本文详解NextCloud的部署配置，打造功能完善的私有云存储服务。 前言 百度网盘限速、iCloud空间贵、Google Drive国内用不了... 不如…",
     "published": "2026-05-18",
     "excerpt": "本文详解NextCloud的部署配置，打造功能完善的私有云存储服务。 前言 百度网盘限速、iCloud空间贵、Google Drive国内用不了... 不如自建一个私有云盘： 数据完全自己掌控 不限速、不限容量 功能比网盘还多 NextCloud是最流行的开源私有云方案。 NextCloud简介 功能特点 diff 核心功能： 文件存储与同步 多设备同步 文件分享 版本历史 扩展功能： 在线Off",
     "url": "/posts/Nextcloud%E6%90%AD%E5%BB%BA/"
-  },
-  {
-    "slug": "AnduinOS让Windows用户无痛转型Linux",
-    "title": "Linux发行版-AnduinOS让Windows用户无痛转型Linux",
-    "category": "操作系统体验",
-    "tags": [
-      "完成任务"
-    ],
-    "description": "",
-    "published": "2026-04-08",
-    "excerpt": "Linux发行版AnduinOS让Windows用户无痛转型Linux 大家好，我是Echo。 很多人一听linux就想到密密麻麻的命令搞得头都大，又听那些使用过linux的人说系统容易滚炸。但我今天我推荐这个AnduinOS，简直就是想要尝试Linux的小白福音，安装简单，界面友好，日常使用几乎完全可以丢掉终端，真正做到了“Windows用户无痛转型”。 AnduinOS 是一个基于 Ubunt",
-    "url": "/posts/AnduinOS%E8%AE%A9Windows%E7%94%A8%E6%88%B7%E6%97%A0%E7%97%9B%E8%BD%AC%E5%9E%8BLinux/"
   },
   {
     "slug": "Bitwarden免费密码自托管管理器",
     "title": "Bitwarden-免费密码自托管管理器",
     "category": "密码与管理",
     "tags": [
-      "计划任务",
-      "预备项目"
+      "Bitwarden",
+      "密码管理",
+      "自托管",
+      "Docker"
     ],
-    "description": "",
+    "description": "今天推荐的软件是Bitwarden，一款开源安全的自部署密码管理工具。 为什么要自建密码管理器？ 1. 省钱 ：类似于1password这种全平台软件价格很…",
     "published": "2026-04-08",
     "excerpt": "今天推荐的软件是Bitwarden，一款开源安全的自部署密码管理工具。 为什么要自建密码管理器？ 1. 省钱：类似于1password这种全平台软件价格很贵。 2. 全平台同步：各个手机品牌，不同的浏览器都有自己的密码管理，要么是不能全平台同步，要么就是不能所有软件都可以调用。 3. 隐私保护：除了自己搭建的密码管理器，其他所有的密码管理都是存在云端，有很大的安全风险。 4. 无限制：没有设备限制",
     "url": "/posts/Bitwarden%E5%85%8D%E8%B4%B9%E5%AF%86%E7%A0%81%E8%87%AA%E6%89%98%E7%AE%A1%E7%AE%A1%E7%90%86%E5%99%A8/"
   },
   {
-    "slug": "CSS学习",
-    "title": "CSS",
-    "category": "前端学习",
-    "tags": [
-      "StudyProject"
-    ],
-    "description": "",
-    "published": "2026-04-08",
-    "excerpt": "语法规范: 语法: h1 {color:red; fontsize:25px;}:h1<sup选择器</supcolor:<sup属性</supred:<sup值</sup 需要写在头文件的<style标签内 紧凑格式:h1 {color:red; fontsize:25px;} 展开格式: h1 { color:red; fontsize:25px; } <small都是用小写</small <",
-    "url": "/posts/CSS%E5%AD%A6%E4%B9%A0/"
-  },
-  {
     "slug": "Fedora换源教程",
     "title": "Fedora换源教程",
     "category": "系统管理",
-    "tags": [],
-    "description": "",
+    "tags": [
+      "Linux",
+      "系统配置",
+      "软件源"
+    ],
+    "description": "常用国内镜像源 阿里云镜像源 Fedora: https://mirrors.aliyun.com/fedora/ Updates: https://mir…",
     "published": "2026-04-08",
     "excerpt": "常用国内镜像源 阿里云镜像源 Fedora: https://mirrors.aliyun.com/fedora/ Updates: https://mirrors.aliyun.com/fedora/updates/ 清华大学镜像源 Fedora: https://mirrors.tuna.tsinghua.edu.cn/fedora/ Updates: https://mirrors.tuna",
     "url": "/posts/Fedora%E6%8D%A2%E6%BA%90%E6%95%99%E7%A8%8B/"
@@ -103,58 +161,26 @@
     "title": "使用GPT-SoVITS训练专属语音模型",
     "category": "AI开发工具",
     "tags": [
-      "技术手册"
+      "GPT-SoVITS",
+      "语音合成",
+      "AI语音"
     ],
-    "description": "",
+    "description": "如何使用 GPT SoVITS 训练专属语音模型 概述 本文介绍如何在个人电脑上，使用自己的声音数据训练一个专属的文本转语音（Text to Speech,…",
     "published": "2026-04-08",
     "excerpt": "如何使用 GPTSoVITS 训练专属语音模型 概述 本文介绍如何在个人电脑上，使用自己的声音数据训练一个专属的文本转语音（TexttoSpeech, TTS）模型。训练完成后，你可以通过 API 调用这个模型，让 AI Agent 使用你的声音进行对话。 核心技术栈： 模型框架：GPTSoVITS v4（专为中文少样本语音克隆设计） 训练方式：零样本克隆（5秒音频）+ 少样本微调（1分钟以上） ",
     "url": "/posts/GPT-SoVITS%E8%AF%AD%E9%9F%B3%E8%AE%AD%E7%BB%83/"
-  },
-  {
-    "slug": "HTML学习",
-    "title": "HTML学习",
-    "category": "前端学习",
-    "tags": [
-      "StudyProject"
-    ],
-    "description": "",
-    "published": "2026-04-08",
-    "excerpt": "语法规范 兄弟标签 html 1. <html <head </head <body </body </html 2. <html <title </title </html 单标签 <br / 基本结构 html <html <!根标签 <head <!头标签 <title</title <!标题 </head <body <!主体 Test,Test1,Test2 </body </html ",
-    "url": "/posts/HTML%E5%AD%A6%E4%B9%A0/"
-  },
-  {
-    "slug": "Hexo博客NexT主题进阶配置指南",
-    "title": "Hexo-博客-NexT-主题进阶配置指南",
-    "category": "博客与建站",
-    "tags": [
-      "完成任务"
-    ],
-    "description": "",
-    "published": "2026-04-08",
-    "excerpt": "这是一个非常详尽的 Hexo Next 主题进阶配置指南。 本文记录了对 Hexo + NexT 博客进行定制和美化的进阶技巧。 作者：多多是只猫 (https://blog.echospace.top) 原作者：木鸟杂记 （https://www.qtmuniao.com） 此贴仅进行主题的教学需要了解怎么部署点[[Hexo 博客完整部署与 Git 管理指南]] 🎨 Hexo NexT 主题进",
-    "url": "/posts/Hexo%E5%8D%9A%E5%AE%A2NexT%E4%B8%BB%E9%A2%98%E8%BF%9B%E9%98%B6%E9%85%8D%E7%BD%AE%E6%8C%87%E5%8D%97/"
-  },
-  {
-    "slug": "Hexo博客部署与Git版本管理完全指南",
-    "title": "Hexo-博客部署与-Git-版本管理完全指南",
-    "category": "博客与建站",
-    "tags": [
-      "完成任务"
-    ],
-    "description": "",
-    "published": "2026-04-08",
-    "excerpt": "本指南总结了您从零开始创建 Hexo 博客，解决配置问题，并最终实现双仓库（Source + Pages）分离管理的全部流程。 环境准备与 Hexo 初始化 在开始之前，确保您的电脑上已安装 Node.js 和 Git。 1. 全局安装 Hexo 命令行工具 (CLI)： bash npm install g hexocli 如果出现报错提示,请使用命令提权(Linux系统可以忽略这个步骤) sh",
-    "url": "/posts/Hexo%E5%8D%9A%E5%AE%A2%E9%83%A8%E7%BD%B2%E4%B8%8EGit%E7%89%88%E6%9C%AC%E7%AE%A1%E7%90%86%E5%AE%8C%E5%85%A8%E6%8C%87%E5%8D%97/"
   },
   {
     "slug": "Jellyfin开源免费媒体服务器部署指南",
     "title": "Jellyfin-开源免费媒体服务器部署指南",
     "category": "媒体与存储",
     "tags": [
-      "计划任务",
-      "预备项目"
+      "Jellyfin",
+      "影音服务器",
+      "Docker",
+      "自托管"
     ],
-    "description": "",
+    "description": "今天推荐的软件是Jellyfin，一款开源免费的媒体服务器，让你轻松打造私人影音库。 为什么要自建媒体服务器？ 1. 省钱 ：替代Plex、Emby等付费媒…",
     "published": "2026-04-08",
     "excerpt": "今天推荐的软件是Jellyfin，一款开源免费的媒体服务器，让你轻松打造私人影音库。 为什么要自建媒体服务器？ 1. 省钱：替代Plex、Emby等付费媒体服务器，完全免费使用。 2. 数据掌控：所有媒体文件存储在自己的服务器上，完全掌控数据安全。 3. 无广告干扰：没有商业广告，纯净的观影体验。 4. 多平台支持：支持各种设备访问，包括手机、平板、电视、电脑等。 5. 功能强大：自动刮削海报、字",
     "url": "/posts/Jellyfin%E5%BC%80%E6%BA%90%E5%85%8D%E8%B4%B9%E5%AA%92%E4%BD%93%E6%9C%8D%E5%8A%A1%E5%99%A8%E9%83%A8%E7%BD%B2%E6%8C%87%E5%8D%97/"
@@ -163,8 +189,11 @@
     "slug": "Linux磁盘分区自动挂载配置指南",
     "title": "Linux-磁盘分区自动挂载配置指南-(fstab)",
     "category": "系统管理",
-    "tags": [],
-    "description": "",
+    "tags": [
+      "Linux",
+      "磁盘管理"
+    ],
+    "description": "Linux 磁盘分区自动挂载配置指南 🔍 前期准备 在开始配置自动挂载之前，请确保： 具有 root 或 sudo 权限 了解目标磁盘的文件系统类型 备份重…",
     "published": "2026-04-08",
     "excerpt": "Linux 磁盘分区自动挂载配置指南 🔍 前期准备 在开始配置自动挂载之前，请确保： 具有 root 或 sudo 权限 了解目标磁盘的文件系统类型 备份重要数据（如修改 fstab） 📋 详细步骤 🧩 步骤 1：查看磁盘信息 首先需要获取磁盘的 UUID 和文件系统类型： bash 显示所有磁盘的详细信息，包括 UUID 和文件系统类型 sudo lsblk f 或使用 blkid 命令（",
     "url": "/posts/Linux%E7%A3%81%E7%9B%98%E5%88%86%E5%8C%BA%E8%87%AA%E5%8A%A8%E6%8C%82%E8%BD%BD%E9%85%8D%E7%BD%AE%E6%8C%87%E5%8D%97/"
@@ -173,8 +202,11 @@
     "slug": "Linux自动清理内存缓存脚本及Systemd服务配置",
     "title": "Linux-自动清理内存缓存脚本及-Systemd-服务配置",
     "category": "系统管理",
-    "tags": [],
-    "description": "",
+    "tags": [
+      "Linux",
+      "Systemd"
+    ],
+    "description": "🛡️ Linux 自动内存缓存清理方案 (Systemd 版本) 📂 1. 创建缓存清理脚本 创建脚本文件： bash sudo vim /usr/loca…",
     "published": "2026-04-08",
     "excerpt": "🛡️ Linux 自动内存缓存清理方案 (Systemd 版本) 📂 1. 创建缓存清理脚本 创建脚本文件： bash sudo vim /usr/local/bin/cachecleaner.sh 脚本内容 bash !/bin/bash 内存缓存清理脚本 v1.2 安全模式：当可用内存 20% 时不执行清理 MINFREEPERCENT=20 触发清理的阈值 echo \"[$(date +",
     "url": "/posts/Linux%E8%87%AA%E5%8A%A8%E6%B8%85%E7%90%86%E5%86%85%E5%AD%98%E7%BC%93%E5%AD%98%E8%84%9A%E6%9C%AC%E5%8F%8ASystemd%E6%9C%8D%E5%8A%A1%E9%85%8D%E7%BD%AE/"
@@ -184,10 +216,12 @@
     "title": "Nextcloud-开源私有云存储解决方案",
     "category": "办公协作",
     "tags": [
-      "计划任务",
-      "预备项目"
+      "Nextcloud",
+      "私有云",
+      "自托管",
+      "Docker"
     ],
-    "description": "",
+    "description": "Nextcloud私有云部署教程 | 告别网盘刺客！ 还在为网盘限速、文件被和谐、隐私泄露而烦恼吗？今天手把手教你搭建自己的私有云盘！ 为什么要自建Next…",
     "published": "2026-04-08",
     "excerpt": "Nextcloud私有云部署教程 告别网盘刺客！ 还在为网盘限速、文件被和谐、隐私泄露而烦恼吗？今天手把手教你搭建自己的私有云盘！ 为什么要自建Nextcloud？ 省钱大法：一次性投入，终身免费使用 隐私保护：数据完全掌握在自己手中 无限制：没有容量限制，没有速度限制 随时随地：手机、电脑、平板全平台同步 准备工作：fnOS系统环境 在fnOS系统中，我们已经内置了容器化环境，无需手动安装Doc",
     "url": "/posts/Nextcloud%E5%BC%80%E6%BA%90%E7%A7%81%E6%9C%89%E4%BA%91%E5%AD%98%E5%82%A8%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88/"
@@ -197,10 +231,12 @@
     "title": "ONLYOFFICE-开源在线的全平台office编辑器",
     "category": "办公协作",
     "tags": [
-      "计划任务",
-      "预备项目"
+      "Nextcloud",
+      "私有云",
+      "自托管",
+      "Docker"
     ],
-    "description": "",
+    "description": "ONLYOFFICE与Nextcloud集成 | 告别Office 365订阅费！ 还在为Office 365年费几百块而心疼吗？今天教你免费搭建自己的在线…",
     "published": "2026-04-08",
     "excerpt": "ONLYOFFICE与Nextcloud集成 告别Office 365订阅费！ 还在为Office 365年费几百块而心疼吗？今天教你免费搭建自己的在线办公套件！ 为什么要自建在线办公套件？ 省钱大法：完全免费，没有订阅费用 实时协作：多人同时编辑文档，像Google Docs一样 隐私保护：文档数据完全掌握在自己手中 全兼容：完美兼容Microsoft Office格式 准备工作：fnOS系统环",
     "url": "/posts/ONLYOFFICE%E5%BC%80%E6%BA%90%E5%9C%A8%E7%BA%BF%E5%85%A8%E5%B9%B3%E5%8F%B0office%E7%BC%96%E8%BE%91%E5%99%A8/"
@@ -210,10 +246,12 @@
     "title": "Obsidian-私有化同步：通过-1Panel-部署-LiveSync",
     "category": "密码与管理",
     "tags": [
-      "计划任务",
-      "预备项目"
+      "Obsidian",
+      "LiveSync",
+      "1Panel",
+      "同步备份"
     ],
-    "description": "",
+    "description": "Obsidian笔记同步服务 | 告别付费同步服务！ 还在为Obsidian同步服务付费而心疼吗？今天教你免费搭建自己的笔记同步服务！ 为什么要自建笔记同步…",
     "published": "2026-04-08",
     "excerpt": "Obsidian笔记同步服务 告别付费同步服务！ 还在为Obsidian同步服务付费而心疼吗？今天教你免费搭建自己的笔记同步服务！ 为什么要自建笔记同步服务？ 省钱大法：完全免费，没有同步费用 隐私保护：笔记数据完全掌握在自己手中 实时同步：多设备实时同步，像官方服务一样 无限制：没有设备数量限制，没有笔记数量限制 准备工作：fnOS系统环境 在fnOS系统中，我们已经内置了容器化环境，无需手动安",
     "url": "/posts/Obsidian%E7%A7%81%E6%9C%89%E5%8C%96%E5%90%8C%E6%AD%A5%E9%80%9A%E8%BF%871Panel%E9%83%A8%E7%BD%B2LiveSync/"
@@ -223,9 +261,9 @@
     "title": "OpenClaw命令行工具速查手册",
     "category": "OpenClaw",
     "tags": [
-      "技术手册"
+      "OpenClaw"
     ],
-    "description": "",
+    "description": "OpenClaw 命令行工具速查手册 概述 OpenClaw 提供了丰富的命令行工具，方便用户快速配置、管理和使用 AI 助手。本文档整理了最常用的 CLI…",
     "published": "2026-04-08",
     "excerpt": "OpenClaw 命令行工具速查手册 概述 OpenClaw 提供了丰富的命令行工具，方便用户快速配置、管理和使用 AI 助手。本文档整理了最常用的 CLI 命令和斜杠命令，帮助你高效地操作 OpenClaw。 CLI 命令 查看帮助 bash 查看所有可用命令 openclaw help 查看特定命令的帮助 openclaw <command help 查看版本信息 openclaw versi",
     "url": "/posts/OpenClaw%E5%91%BD%E4%BB%A4%E8%A1%8C%E5%B7%A5%E5%85%B7%E9%80%9F%E6%9F%A5%E6%89%8B%E5%86%8C/"
@@ -235,9 +273,10 @@
     "title": "OpenClaw安全问题注意事项",
     "category": "OpenClaw",
     "tags": [
-      "技术手册"
+      "OpenClaw",
+      "踩坑排查"
     ],
-    "description": "",
+    "description": "OpenClaw 安全问题注意事项 概述 在使用 OpenClaw 时，安全性至关重要。本文将详细介绍 OpenClaw 的安全注意事项、最佳实践和安全配置…",
     "published": "2026-04-08",
     "excerpt": "OpenClaw 安全问题注意事项 概述 在使用 OpenClaw 时，安全性至关重要。本文将详细介绍 OpenClaw 的安全注意事项、最佳实践和安全配置方法，帮助你构建安全可靠的 AI 助手系统。 安全威胁概述 常见安全威胁 威胁类型 描述 风险等级 未授权访问 未经授权的用户访问系统 高 数据泄露 敏感信息泄露给未授权方 高 提示词注入 通过特殊输入操纵 AI 行为 高 权限提升 获得超出应",
     "url": "/posts/OpenClaw%E5%AE%89%E5%85%A8%E9%97%AE%E9%A2%98%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A1%B9/"
@@ -247,9 +286,11 @@
     "title": "OpenClaw完整卸载",
     "category": "OpenClaw",
     "tags": [
-      "技术手册"
+      "OpenClaw",
+      "踩坑排查",
+      "自托管"
     ],
-    "description": "",
+    "description": "OpenClaw完整卸载 本教程涵盖在不同操作系统和不同安装方式下完整卸载 OpenClaw 的方法。 Docker Compose 容器化部署卸载 停止并…",
     "published": "2026-04-08",
     "excerpt": "OpenClaw完整卸载 本教程涵盖在不同操作系统和不同安装方式下完整卸载 OpenClaw 的方法。 Docker Compose 容器化部署卸载 停止并删除容器和卷 bash 进入 OpenClaw 项目目录 cd /openclaw 停止并删除容器、网络 docker compose down 停止并删除容器、网络、数据卷（彻底删除数据） docker compose down v 删除项目",
     "url": "/posts/OpenClaw%E5%AE%8C%E6%95%B4%E5%8D%B8%E8%BD%BD/"
@@ -259,9 +300,10 @@
     "title": "OpenClaw工作流的用法，实现多Agent协作",
     "category": "OpenClaw",
     "tags": [
-      "技术手册"
+      "OpenClaw",
+      "AI Agent"
     ],
-    "description": "",
+    "description": "OpenClaw 工作流的用法，实现多 Agent 协作 概述 工作流是 OpenClaw 中实现多 Agent 协作的核心机制。通过定义工作流，可以让多个…",
     "published": "2026-04-08",
     "excerpt": "OpenClaw 工作流的用法，实现多 Agent 协作 概述 工作流是 OpenClaw 中实现多 Agent 协作的核心机制。通过定义工作流，可以让多个 Agent 按照预定的逻辑协同工作，完成复杂的任务。本文将详细介绍工作流的使用方法和多 Agent 协作的最佳实践。 工作流基础概念 什么是工作流 工作流是一系列有序的任务步骤，每个步骤可以由不同的 Agent 执行。工作流定义了： 任务的执",
     "url": "/posts/OpenClaw%E5%B7%A5%E4%BD%9C%E6%B5%81%E7%9A%84%E7%94%A8%E6%B3%95%EF%BC%8C%E5%AE%9E%E7%8E%B0%E5%A4%9AAgent%E5%8D%8F%E4%BD%9C/"
@@ -271,9 +313,11 @@
     "title": "OpenClaw常见问题解决方案",
     "category": "OpenClaw",
     "tags": [
-      "技术手册"
+      "OpenClaw",
+      "踩坑排查",
+      "自托管"
     ],
-    "description": "",
+    "description": "OpenClaw 常见问题解决方案 概述 本文档收集了 OpenClaw 使用过程中常见的问题及其解决方案，帮助你快速定位和解决问题。 安装与部署问题 Do…",
     "published": "2026-04-08",
     "excerpt": "OpenClaw 常见问题解决方案 概述 本文档收集了 OpenClaw 使用过程中常见的问题及其解决方案，帮助你快速定位和解决问题。 安装与部署问题 Docker 部署相关问题 问题：容器无法启动 症状： bash docker compose up d 容器启动后立即退出 可能原因： 端口被占用 配置文件错误 权限问题 资源不足 解决方案： 1. 检查端口占用： bash Windows Po",
     "url": "/posts/OpenClaw%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88/"
@@ -283,9 +327,9 @@
     "title": "OpenClaw接入各种频道",
     "category": "OpenClaw",
     "tags": [
-      "技术手册"
+      "OpenClaw"
     ],
-    "description": "",
+    "description": "OpenClaw 接入各种频道 概述 OpenClaw 支持多种通信频道接入，让你能够在不同的平台上使用 AI 助手。本文将详细介绍如何配置和使用各种频道。…",
     "published": "2026-04-08",
     "excerpt": "OpenClaw 接入各种频道 概述 OpenClaw 支持多种通信频道接入，让你能够在不同的平台上使用 AI 助手。本文将详细介绍如何配置和使用各种频道。 支持的频道列表 频道 状态 特性 难度 Telegram ✅ 完整支持 Bot API、Webhook、文件传输 ⭐ WhatsApp ✅ 完整支持 消息同步、群组支持 ⭐⭐⭐ Discord ✅ 完整支持 机器人、 Slash 命令 ⭐⭐ ",
     "url": "/posts/OpenClaw%E6%8E%A5%E5%85%A5%E5%90%84%E7%A7%8D%E9%A2%91%E9%81%93/"
@@ -295,9 +339,10 @@
     "title": "OpenClaw搭建教程",
     "category": "OpenClaw",
     "tags": [
-      "技术手册"
+      "OpenClaw",
+      "自托管"
     ],
-    "description": "",
+    "description": "OpenClaw 搭建教程 概述 OpenClaw 是一个开源的个人 AI 助理平台，支持多通道（Telegram、WhatsApp、Discord 等）接…",
     "published": "2026-04-08",
     "excerpt": "OpenClaw 搭建教程 概述 OpenClaw 是一个开源的个人 AI 助理平台，支持多通道（Telegram、WhatsApp、Discord 等）接入，具备技能扩展和自动化能力。 本教程涵盖以下部署方式： Windows 本地部署（推荐使用 WSL2 或 Docker Desktop） macOS 本地部署（Apple Silicon 和 Intel 均支持） Linux (Ubuntu ",
     "url": "/posts/OpenClaw%E6%90%AD%E5%BB%BA%E6%95%99%E7%A8%8B/"
@@ -307,9 +352,11 @@
     "title": "OpenClaw模型配置完整指南",
     "category": "OpenClaw",
     "tags": [
-      "技术手册"
+      "OpenClaw",
+      "踩坑排查",
+      "本地模型"
     ],
-    "description": "",
+    "description": "OpenClaw 模型配置完整指南 概述 OpenClaw 支持多种大语言模型，包括本地模型（Ollama）、云端模型（OpenAI、Claude、国产模型…",
     "published": "2026-04-08",
     "excerpt": "OpenClaw 模型配置完整指南 概述 OpenClaw 支持多种大语言模型，包括本地模型（Ollama）、云端模型（OpenAI、Claude、国产模型等）。本文档详细介绍如何配置各种模型，帮助你根据需求选择最适合的模型方案。 模型类型概述 模型类型 优点 缺点 适用场景 本地模型 隐私安全、无网络依赖、成本低 需要硬件支持、性能较弱 隐私敏感、离线使用、成本控制 云端模型 性能强大、更新及时",
     "url": "/posts/OpenClaw%E6%A8%A1%E5%9E%8B%E9%85%8D%E7%BD%AE%E5%AE%8C%E6%95%B4%E6%8C%87%E5%8D%97/"
@@ -319,9 +366,10 @@
     "title": "OpenClaw调优节约Token",
     "category": "OpenClaw",
     "tags": [
-      "技术手册"
+      "OpenClaw",
+      "本地模型"
     ],
-    "description": "",
+    "description": "OpenClaw 调优节约 Token 概述 在使用 OpenClaw 与大语言模型（LLM）交互时，Token 消耗是主要的成本因素。本文将详细介绍如何在…",
     "published": "2026-04-08",
     "excerpt": "OpenClaw 调优节约 Token 概述 在使用 OpenClaw 与大语言模型（LLM）交互时，Token 消耗是主要的成本因素。本文将详细介绍如何在 OpenClaw 中进行调优，以最大限度地减少 Token 使用量，降低运行成本。 Token 消耗基础 什么是 Token Token 是大语言模型处理文本的基本单位。1 Token 大约等于： 英文：约 0.75 个单词 中文：约 0.5",
     "url": "/posts/OpenClaw%E8%B0%83%E4%BC%98%E8%8A%82%E7%BA%A6Token/"
@@ -331,9 +379,11 @@
     "title": "OpenClaw配置Agent",
     "category": "OpenClaw",
     "tags": [
-      "技术手册"
+      "OpenClaw",
+      "本地模型",
+      "AI Agent"
     ],
-    "description": "",
+    "description": "OpenClaw 配置 Agent 概述 Agent 是 OpenClaw 的核心组件，负责处理用户请求、执行任务和调用技能。本文将详细介绍如何配置和管理 …",
     "published": "2026-04-08",
     "excerpt": "OpenClaw 配置 Agent 概述 Agent 是 OpenClaw 的核心组件，负责处理用户请求、执行任务和调用技能。本文将详细介绍如何配置和管理 Agent。 Agent 基础概念 什么是 Agent Agent 是一个具有特定角色和能力的智能实体，它可以： 接收和处理用户输入 调用不同的技能和工具 与其他 Agent 协作 执行复杂的任务链 Agent 组成部分 组件 说明 示例 角色",
     "url": "/posts/OpenClaw%E9%85%8D%E7%BD%AEAgent/"
@@ -342,31 +392,27 @@
     "slug": "PVE如何显卡直通到虚拟机",
     "title": "PVE如何显卡直通到虚拟机",
     "category": "系统管理",
-    "tags": [],
-    "description": "",
+    "tags": [
+      "PVE",
+      "虚拟化",
+      "硬件直通"
+    ],
+    "description": "配置步骤 第一步：启用BIOS/UEFI中的虚拟化功能 1. 进入BIOS/UEFI设置 2. 启用以下选项： Intel: Intel VT x , In…",
     "published": "2026-04-08",
     "excerpt": "配置步骤 第一步：启用BIOS/UEFI中的虚拟化功能 1. 进入BIOS/UEFI设置 2. 启用以下选项： Intel: Intel VTx, Intel VTd AMD: SVM Mode, IOMMU 3. 保存并重启 第二步：修改GRUB启用IOMMU 编辑GRUB配置文件： bash nano /etc/default/grub Intel CPU修改为： GRUBCMDLINELIN",
     "url": "/posts/PVE%E5%A6%82%E4%BD%95%E6%98%BE%E5%8D%A1%E7%9B%B4%E9%80%9A%E5%88%B0%E8%99%9A%E6%8B%9F%E6%9C%BA/"
-  },
-  {
-    "slug": "PVE如何直通硬盘",
-    "title": "pve如何直通硬盘",
-    "category": "系统管理",
-    "tags": [],
-    "description": "",
-    "published": "2026-04-08",
-    "excerpt": "通过磁盘ID直通 优点 使用磁盘唯一ID，即使硬盘位置改变也不会出错 最稳定可靠的方法 查看硬盘信息 bash ls l /dev/disk/byid/ 输出示例： lrwxrwxrwx 1 root root 9 Dec 18 09:53 ataST2000DM0011CH164S1E1FMP5 ../../sdb lrwxrwxrwx 1 root root 10 Dec 18 09:53 a",
-    "url": "/posts/PVE%E5%A6%82%E4%BD%95%E7%9B%B4%E9%80%9A%E7%A1%AC%E7%9B%98/"
   },
   {
     "slug": "PhotoPrism只属于你自己的智能相册",
     "title": "PhotoPrism-只属于你自己的智能相册",
     "category": "媒体与存储",
     "tags": [
-      "计划任务",
-      "预备项目"
+      "PhotoPrism",
+      "相册管理",
+      "Docker",
+      "自托管"
     ],
-    "description": "",
+    "description": "PhotoPrism智能相册 | 告别Google照片存储限制！ 还在为Google照片免费额度用完而烦恼吗？今天教你搭建自己的AI智能相册！ 为什么要自建…",
     "published": "2026-04-08",
     "excerpt": "PhotoPrism智能相册 告别Google照片存储限制！ 还在为Google照片免费额度用完而烦恼吗？今天教你搭建自己的AI智能相册！ 为什么要自建智能相册？ 无限存储：没有容量限制，想存多少存多少 AI智能识别：自动识别照片内容，智能分类 地图展示：GPS位置信息直观展示 隐私保护：照片数据完全掌握在自己手中 准备工作：fnOS系统环境 在fnOS系统中，我们已经内置了容器化环境，无需手动安",
     "url": "/posts/PhotoPrism%E5%8F%AA%E5%B1%9E%E4%BA%8E%E4%BD%A0%E8%87%AA%E5%B7%B1%E7%9A%84%E6%99%BA%E8%83%BD%E7%9B%B8%E5%86%8C/"
@@ -375,8 +421,12 @@
     "slug": "PowerToys微软官方Windows效率神器合集",
     "title": "PowerToys-微软官方Windows效率神器合集",
     "category": "Windows技巧",
-    "tags": [],
-    "description": "",
+    "tags": [
+      "PowerToys",
+      "Windows",
+      "效率工具"
+    ],
+    "description": "PowerToys核心功能 高级粘贴: 支持 markdown 支持 json 支持 图像 转 文本 支持粘贴 png 支持转码: mp3 mp4 适用于程…",
     "published": "2026-04-08",
     "excerpt": "PowerToys核心功能 高级粘贴: 支持markdown 支持json 支持图像转文本 支持粘贴png 支持转码: mp3 mp4 适用于程序员 颜色选择器: 可自定义快捷键 可选使用哪种颜色格式进行复制 适用于设计人员和前端 PowerToys Run: Windows 自带的 win + S 搜索,有广告,且经常 explor 未响应,导致无法呼出,这个就是组好的选择 适用于快捷启动软件 ",
     "url": "/posts/PowerToys%E5%BE%AE%E8%BD%AF%E5%AE%98%E6%96%B9Windows%E6%95%88%E7%8E%87%E7%A5%9E%E5%99%A8%E5%90%88%E9%9B%86/"
@@ -385,153 +435,26 @@
     "slug": "Prometheus核心配置文件详解",
     "title": "Prometheus-核心配置文件-prometheus.yml-详解",
     "category": "监控与日志",
-    "tags": [],
-    "description": "",
+    "tags": [
+      "Prometheus",
+      "运维监控",
+      "Kubernetes"
+    ],
+    "description": "此贴仅进行 yml 文件的解析,需要知道怎么部署点击:[在 Kubernetes 上部署 Prometheus 和 Grafana](/posts/在Kubernetes上部署Prometheus和Grafana/) Prometh…",
     "published": "2026-04-08",
-    "excerpt": "此贴仅进行yml文件的解析,需要知道怎么部署点击:[[在 Ubuntu 上部署 Prometheus 和 Grafana 到 K8s]] Prometheus 配置文件完整解析 📝 配置文件概述 Prometheus 的配置基于 YAML 格式，定义了其所有核心行为： 全局默认参数 规则文件加载 告警管理集成 指标采集任务 远程存储配置 ️⃣ 全局配置（global） global 块定义了适用",
+    "excerpt": "此贴仅进行yml文件的解析,需要知道怎么部署点击:在 Kubernetes 上部署 Prometheus 和 Grafana Prometheus 配置文件完整解析 📝 配置文件概述 Prometheus 的配置基于 YAML 格式，定义了其所有核心行为： 全局默认参数 规则文件加载 告警管理集成 指标采集任务 远程存储配置 ️⃣ 全局配置（global） global 块定义了适用于所有配置的",
     "url": "/posts/Prometheus%E6%A0%B8%E5%BF%83%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6%E8%AF%A6%E8%A7%A3/"
-  },
-  {
-    "slug": "Python-for循环",
-    "title": "for循环",
-    "category": "Python学习",
-    "tags": [
-      "StudyProject",
-      "技术学习路径",
-      "Python",
-      "笔记"
-    ],
-    "description": "",
-    "published": "2026-04-08",
-    "excerpt": "范围() 要循环遍历一组指定次数的代码,我们可以使用 for 循环和 range() 功能。 的 range() 函数返回一个数字序列。默认情况下,序列从 0 开始并以 1 为增量,以指定数字结束。 py for i in range(6): print(i) 对于数字 i 里面 range(6), 即 0 到 5,打印数字 i。 这将输出: sh 0 1 2 3 4 5 请注意,它如何停止在 5",
-    "url": "/posts/Python-for%E5%BE%AA%E7%8E%AF/"
-  },
-  {
-    "slug": "Python-while循环",
-    "title": "while循环",
-    "category": "Python学习",
-    "tags": [
-      "StudyProject",
-      "技术学习路径",
-      "Python",
-      "笔记"
-    ],
-    "description": "",
-    "published": "2026-04-08",
-    "excerpt": "While 循环 现在我们先睹为快 while 循环,让我们看看它做什么！🔄 一个 while 循环看起来非常相似 if 陈述。就像一个 if 语句,如果条件为,则执行代码 True。 然而,不同之处在于 while 只要条件满足,循环就会一遍又一遍地继续执行其中的代码 True。 py while condition: code inside 换句话说,而不是执行一次 如果 条件为真,它会一次",
-    "url": "/posts/Python-while%E5%BE%AA%E7%8E%AF/"
-  },
-  {
-    "slug": "Python多条件判断Elif",
-    "title": "Elif",
-    "category": "Python学习",
-    "tags": [
-      "StudyProject",
-      "技术学习路径",
-      "Python",
-      "笔记"
-    ],
-    "description": "",
-    "published": "2026-04-08",
-    "excerpt": "一个或多个 elif 语句(“else if”的缩写）可以选择性地添加到 if 和 else 提供额外的条件来检查。有时两个根本不够。 py if grade 90: print('A') elif grade 80: print('B') elif grade 70: print('C') elif grade 60: print('D') else: print('F') 注: 这些选项中只有",
-    "url": "/posts/Python%E5%A4%9A%E6%9D%A1%E4%BB%B6%E5%88%A4%E6%96%ADElif/"
-  },
-  {
-    "slug": "Python嵌套",
-    "title": "嵌套",
-    "category": "Python学习",
-    "tags": [
-      "StudyProject"
-    ],
-    "description": "",
-    "published": "2026-04-08",
-    "excerpt": "嵌套 If 语句 语法 随着我们的程序变得越来越长、越来越复杂,我们的代码决策也变得越来越复杂。您可能已经遇到过这样的情况:在某个条件为真之后,您想检查另一个条件。 你知道我们还能做什么 if/elif/else 声明？ 我们可以把它们嵌套在一起！🪹 一个 嵌套 if 语句 是 if 声明 里面 另一个 if 陈述。 假设我们有一个简单的 if/else 声明: py if age = 18: ",
-    "url": "/posts/Python%E5%B5%8C%E5%A5%97/"
-  },
-  {
-    "slug": "Python循环嵌套",
-    "title": "循环嵌套",
-    "category": "Python学习",
-    "tags": [
-      "StudyProject",
-      "技术学习路径",
-      "Python",
-      "笔记"
-    ],
-    "description": "",
-    "published": "2026-04-08",
-    "excerpt": "嵌套循环 嵌套循环 类似于筑巢的方式 if/elif/else 语句,您还可以嵌套循环！ 一个 嵌套循环 是一个循环,里面还有另一个循环。例如: py for i in range(1, 6): for j in range(1, 6): print(i j) 有一个外部 for 具有嵌套内部的循环 for 环形。为了循环外循环的一次迭代,我们必须迭代 整个 嵌套循环。 在 Python 中,我们",
-    "url": "/posts/Python%E5%BE%AA%E7%8E%AF%E5%B5%8C%E5%A5%97/"
-  },
-  {
-    "slug": "Python条件判断If",
-    "title": "If",
-    "category": "Python学习",
-    "tags": [
-      "StudyProject"
-    ],
-    "description": "",
-    "published": "2026-04-08",
-    "excerpt": "如果声明 安 if 语句用于测试真值条件: 如果条件评估为 True, 代码在 if 部分已执行。 如果条件评估为 False, 代码被跳过。 py if condition: code inside 例如,如果 grade 变量大于 60: py if grade 60: print('You passed!') 代码“内部” if 语句必须缩进（最好是 2 个空格）。 否则 安 else 子句",
-    "url": "/posts/Python%E6%9D%A1%E4%BB%B6%E5%88%A4%E6%96%ADIf/"
-  },
-  {
-    "slug": "Python正方形列表",
-    "title": "正方形列表",
-    "category": "Python学习",
-    "tags": [
-      "StudyProject"
-    ],
-    "description": "",
-    "published": "2026-04-08",
-    "excerpt": "正方形 1949年5月6日, EDSAC早期的电子存储程序计算机在剑桥大学运行了其第一个程序。 它计算并打印出正方形列表: sh 0 0 1 1 2 4 3 9 4 16 5 25 6 36 7 49 8 64 9 81 在左边,你得到了从 0 到 9 的所有个位数。右边是他们的正方形。例如,在最后一行,9 × 9 = 81。 这可以在 Python 中使用字符串连接来完成: py String ",
-    "url": "/posts/Python%E6%AD%A3%E6%96%B9%E5%BD%A2%E5%88%97%E8%A1%A8/"
-  },
-  {
-    "slug": "Python笔记",
-    "title": "Python笔记",
-    "category": "Python学习",
-    "tags": [
-      "StudyProject"
-    ],
-    "description": "",
-    "published": "2026-04-08",
-    "excerpt": "link 环境 解释器 Python解释器 纯净,占用空间少 Anaconda Python集成环境,包含常用的工具库 也提供了常用的代码开发工具,体积较大 规则 严格区分大小写 代码运行是至上而下的 每一个不同的部分要注释 引入工具包 import package from xx import package:导入 package 包中的 xx form os import getwd as g",
-    "url": "/posts/Python%E7%AC%94%E8%AE%B0/"
-  },
-  {
-    "slug": "Python逻辑运算与或",
-    "title": "逻辑运算(与,或)",
-    "category": "Python学习",
-    "tags": [
-      "StudyProject"
-    ],
-    "description": "",
-    "published": "2026-04-08",
-    "excerpt": "逻辑运算符 我们还应该学习的一件事是逻辑运算符。 逻辑运算符, 也称为布尔运算符,结合并评估两个条件。他们是 and, or, 和 not 运营商: and 返回 True 如果两个条件都是 True, 并返回 False 否则。 or 返回 True 如果至少一个条件是 True, 和 False 否则。 not 返回 True 如果条件是 False, 反之亦然。 以下是一些示例: py if",
-    "url": "/posts/Python%E9%80%BB%E8%BE%91%E8%BF%90%E7%AE%97%E4%B8%8E%E6%88%96/"
-  },
-  {
-    "slug": "Python随机数random",
-    "title": "random随机数",
-    "category": "Python学习",
-    "tags": [
-      "StudyProject",
-      "技术学习路径",
-      "Python",
-      "笔记"
-    ],
-    "description": "",
-    "published": "2026-04-08",
-    "excerpt": "随机的 在 Python 中,模块是 。py 包含可在另一个 Python 程序中导入的 Python 代码的文件。Python 标准库包含我们可以使用的 200 多个模块。 我们可以使用 .randint() 来自模块的函数 random 从某个范围生成一个随机数。 但首先,让我们导入这个模块,以便我们可以使用它的功能。 py import random 接下来,我们将创建一个变量来存储随机生成",
-    "url": "/posts/Python%E9%9A%8F%E6%9C%BA%E6%95%B0random/"
   },
   {
     "slug": "QuickLook让Windows拥有Mac般文件预览体验",
     "title": "QuickLook-让Windows拥有Mac般文件预览体验",
     "category": "Windows技巧",
-    "tags": [],
-    "description": "",
+    "tags": [
+      "QuickLook",
+      "Windows",
+      "效率工具"
+    ],
+    "description": "QuickLook 让Windows拥有Mac般文件预览体验 科技猎手 图片 快速访问 快速查看 预览 资源管理器 Windows Mac quickloo…",
     "published": "2026-04-08",
     "excerpt": "QuickLook让Windows拥有Mac般文件预览体验 科技猎手 图片 快速访问 快速查看 预览 资源管理器 Windows Mac quicklook 前言 Mac 用户按下空格,大部分的文件都可以直接预览 而 Windows 的预览功能基本等于没有 每种格式都需要单独的软件 系统自带的播放器也兼容性堪忧 展示 有了它就可以拥有超过 Mac 的预览体验 选中文件按空格 图片\\\\PDF\\\\视频",
     "url": "/posts/QuickLook%E8%AE%A9Windows%E6%8B%A5%E6%9C%89Mac%E8%88%AC%E6%96%87%E4%BB%B6%E9%A2%84%E8%A7%88%E4%BD%93%E9%AA%8C/"
@@ -541,32 +464,25 @@
     "title": "RustDesk-安全、简单、快捷的开源远程软件",
     "category": "远程访问",
     "tags": [
-      "计划任务",
-      "预备项目"
+      "fnOS",
+      "NAS",
+      "家庭服务器"
     ],
-    "description": "",
+    "description": "RustDesk自建服务器 | 告别TeamViewer付费限制！ 还在为TeamViewer商业使用付费而烦恼吗？今天教你免费搭建自己的远程桌面服务！ 为…",
     "published": "2026-04-08",
     "excerpt": "RustDesk自建服务器 告别TeamViewer付费限制！ 还在为TeamViewer商业使用付费而烦恼吗？今天教你免费搭建自己的远程桌面服务！ 为什么要自建远程桌面服务？ 省钱大法：完全免费，没有商业使用限制 隐私保护：连接数据完全经过自己的服务器 连接稳定：不受第三方服务器影响 无限制：没有连接时间限制，没有功能限制 准备工作：fnOS系统环境 在fnOS系统中，我们已经内置了容器化环境，",
     "url": "/posts/RustDesk%E5%AE%89%E5%85%A8%E7%AE%80%E5%8D%95%E5%BF%AB%E6%8D%B7%E7%9A%84%E5%BC%80%E6%BA%90%E8%BF%9C%E7%A8%8B%E8%BD%AF%E4%BB%B6/"
   },
   {
-    "slug": "SteamOS打造专属客厅游戏主机",
-    "title": "SteamOS-2300元打造专属客厅游戏主机",
-    "category": "操作系统体验",
-    "tags": [
-      "完成任务"
-    ],
-    "description": "",
-    "published": "2026-04-08",
-    "excerpt": "SteamOS2300元打造专属客厅游戏主机 这是2300块的电脑实现的游戏效果，你觉得怎样呢？ 本次主机的选择是闲置下来的机械革命iminipro，搭载一颗Zen 4的R7 8845hs,8核心16线程。基础频率：3.8 GHz，最大5.1GHz，Radeon 780M的集成显卡，在这台设备上可以跑满65W。两根16G 5600的内存，1T的M.2固态硬盘。 装这个系统可给我折腾的够呛。Stea",
-    "url": "/posts/SteamOS%E6%89%93%E9%80%A0%E4%B8%93%E5%B1%9E%E5%AE%A2%E5%8E%85%E6%B8%B8%E6%88%8F%E4%B8%BB%E6%9C%BA/"
-  },
-  {
     "slug": "Ubuntu24.04换源教程",
     "title": "Ubuntu24.04换源教程",
     "category": "系统管理",
-    "tags": [],
-    "description": "",
+    "tags": [
+      "Linux",
+      "Ubuntu",
+      "软件源"
+    ],
+    "description": "常用国内镜像源 阿里云镜像源 deb https://mirrors.aliyun.com/ubuntu/ noble main restricted un…",
     "published": "2026-04-08",
     "excerpt": "常用国内镜像源 阿里云镜像源 deb https://mirrors.aliyun.com/ubuntu/ noble main restricted universe multiverse deb https://mirrors.aliyun.com/ubuntu/ nobleupdates main restricted universe multiverse deb https://mirr",
     "url": "/posts/Ubuntu24.04%E6%8D%A2%E6%BA%90%E6%95%99%E7%A8%8B/"
@@ -575,8 +491,12 @@
     "slug": "Ubuntu24.04配置固定IP",
     "title": "Ubuntu24.04配置固定IP",
     "category": "系统管理",
-    "tags": [],
-    "description": "",
+    "tags": [
+      "Linux",
+      "Ubuntu",
+      "网络配置"
+    ],
+    "description": "配置步骤 查看当前网络接口 bash ip addr show 或者 bash ip link show 记录下需要配置的网络接口名称，例如： ens33 …",
     "published": "2026-04-08",
     "excerpt": "配置步骤 查看当前网络接口 bash ip addr show 或者 bash ip link show 记录下需要配置的网络接口名称，例如：ens33 备份现有配置 bash sudo cp /etc/netplan/01networkmanagerall.yaml /etc/netplan/01networkmanagerall.yaml.bak 编辑Netplan配置文件 查看现有配置文件：",
     "url": "/posts/Ubuntu24.04%E9%85%8D%E7%BD%AE%E5%9B%BA%E5%AE%9AIP/"
@@ -585,8 +505,11 @@
     "slug": "deepin国产化操作系统",
     "title": "全面转向国产化的今天，它是你最好的入口——deepin",
     "category": "操作系统体验",
-    "tags": [],
-    "description": "",
+    "tags": [
+      "Linux发行版",
+      "桌面系统"
+    ],
+    "description": "全面转向国产化的今天，它是你最好的入口——deepin “国产化”，近几年被提到的次数越来越堵。 但真正开始落地时，很多人会面对一个现实问题： 国产化不是简…",
     "published": "2026-04-08",
     "excerpt": "全面转向国产化的今天，它是你最好的入口——deepin “国产化”，近几年被提到的次数越来越堵。 但真正开始落地时，很多人会面对一个现实问题： 国产化不是简单的换一个系统， 而是整个使用习惯推翻重来的过程。 真正的难点，从来不在于技术本身， 而在于老百姓是否愿意尝试，和能否持续使用下去。 在全面国产化的前提下，操作系统是普通人参与其中最实际的选择。 为什么推荐deepin? 迄今为止，常见的国产操",
     "url": "/posts/deepin%E5%9B%BD%E4%BA%A7%E5%8C%96%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/"
@@ -595,8 +518,12 @@
     "slug": "在Kubernetes上部署Prometheus和Grafana",
     "title": "在-Kubernetes-上部署-Prometheus-和-Grafana-(Helm)",
     "category": "容器与编排",
-    "tags": [],
-    "description": "",
+    "tags": [
+      "Prometheus",
+      "运维监控",
+      "Kubernetes"
+    ],
+    "description": "在 K8s 上部署 Prometheus 和 Grafana 🔧 准备工作 环境要求 操作系统 : Ubuntu 20.04+ Kubernetes : 正…",
     "published": "2026-04-08",
     "excerpt": "在 K8s 上部署 Prometheus 和 Grafana 🔧 准备工作 环境要求 操作系统: Ubuntu 20.04+ Kubernetes: 正常运行的集群 Helm: 3.x 版本 kubectl: 已配置且可用 安装必要工具 bash 安装 Helm 3 curl https://raw.githubusercontent.com/helm/helm/main/scripts/get",
     "url": "/posts/%E5%9C%A8Kubernetes%E4%B8%8A%E9%83%A8%E7%BD%B2Prometheus%E5%92%8CGrafana/"
@@ -605,8 +532,12 @@
     "slug": "在Kubernetes集群中部署PostgreSQL",
     "title": "在-Kubernetes-集群中部署-PostgreSQL",
     "category": "容器与编排",
-    "tags": [],
-    "description": "",
+    "tags": [
+      "Kubernetes",
+      "容器编排",
+      "PostgreSQL"
+    ],
+    "description": "🚀 一、准备环境 确保你的集群运行正常： bash 查看节点是否全部Ready kubectl get nodes o wide 如果有多个节点，建议选择一…",
     "published": "2026-04-08",
     "excerpt": "🚀 一、准备环境 确保你的集群运行正常： bash 查看节点是否全部Ready kubectl get nodes o wide 如果有多个节点，建议选择一个用于运行数据库的 StorageClass（比如 localpath、nfs 或 rookceph）。 🧱 二、创建命名空间与持久化存储 bash 创建一个 YAML 文件，用于定义 PVC（PersistentVolumeClaim，持",
     "url": "/posts/%E5%9C%A8Kubernetes%E9%9B%86%E7%BE%A4%E4%B8%AD%E9%83%A8%E7%BD%B2PostgreSQL/"
@@ -616,31 +547,25 @@
     "title": "如何使用本地模型连接Openclaw",
     "category": "Ollama本地模型",
     "tags": [
-      "技术手册"
+      "OpenClaw",
+      "踩坑排查",
+      "本地模型"
     ],
-    "description": "",
+    "description": "概述 OpenClaw 是一个开源的个人 AI 助理平台，支持多种模型提供商，包括云端模型（OpenAI、Claude 等）和本地模型（Ollama、vLL…",
     "published": "2026-04-08",
     "excerpt": "概述 OpenClaw 是一个开源的个人 AI 助理平台，支持多种模型提供商，包括云端模型（OpenAI、Claude 等）和本地模型（Ollama、vLLM 等）。使用本地模型连接 OpenClaw 可以带来以下优势： 隐私安全：数据不离开本地，适合处理敏感信息 成本控制：无需支付 API 费用，一次性硬件投入 离线可用：无网络依赖，适合内网环境 低延迟：本地推理，响应速度快 可定制：支持自定义",
     "url": "/posts/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8%E6%9C%AC%E5%9C%B0%E6%A8%A1%E5%9E%8B%E8%BF%9E%E6%8E%A5Openclaw/"
-  },
-  {
-    "slug": "如何使用电脑",
-    "title": "如何使用电脑",
-    "category": "Windows技巧",
-    "tags": [],
-    "description": "",
-    "published": "2026-04-08",
-    "excerpt": "如何使用电脑 Windows系统基础操作指南 电脑基本组成 硬件组成部分 想象电脑就像一个完整的人体系统，每个部件都有自己的重要功能： 显示器：就像电脑的\"脸\"，让我们能够看到电脑在\"想什么\"和\"做什么\"。没有显示器，电脑就像一个会思考却不会说话的人。 主机：这是电脑的\"大脑和心脏\"，里面装着： CPU（中央处理器）：电脑的\"大脑\"，负责思考和计算 内存（缓存）：电脑的\"短期记忆\"，暂时记住正在做",
-    "url": "/posts/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8%E7%94%B5%E8%84%91/"
   },
   {
     "slug": "如何挑选适合自己的本地模型",
     "title": "如何挑选适合自己的本地模型？什么是多模态，什么是TTS？",
     "category": "Ollama本地模型",
     "tags": [
-      "技术手册"
+      "Ollama",
+      "本地模型",
+      "LLM"
     ],
-    "description": "",
+    "description": "概述 随着开源大语言模型的快速发展，越来越多的本地模型可供选择。如何根据实际需求选择合适的模型？多模态模型能做什么？TTS（文本转语音）技术如何应用？ 本文…",
     "published": "2026-04-08",
     "excerpt": "概述 随着开源大语言模型的快速发展，越来越多的本地模型可供选择。如何根据实际需求选择合适的模型？多模态模型能做什么？TTS（文本转语音）技术如何应用？ 本文将为您详细解答这些问题，帮助您做出明智的技术选型。 本地模型选择指南 硬件要求评估 内存需求 模型大小 推荐内存 最低内存 适用场景 1B3B 8GB 4GB 入门级、低资源环境 7B8B 16GB 8GB 日常使用、中等复杂度任务 13B14",
     "url": "/posts/%E5%A6%82%E4%BD%95%E6%8C%91%E9%80%89%E9%80%82%E5%90%88%E8%87%AA%E5%B7%B1%E7%9A%84%E6%9C%AC%E5%9C%B0%E6%A8%A1%E5%9E%8B/"
@@ -650,9 +575,10 @@
     "title": "如何搭建《饥荒：联机版》专属服务器",
     "category": "游戏服务器",
     "tags": [
-      "完成任务"
+      "Linux",
+      "Ubuntu"
     ],
-    "description": "",
+    "description": "饥荒联机版专用服务器搭建指南 🔧 1. 安装编译环境 Ubuntu 系统 bash sudo add apt repository multiverse s…",
     "published": "2026-04-08",
     "excerpt": "饥荒联机版专用服务器搭建指南 🔧 1. 安装编译环境 Ubuntu 系统 bash sudo addaptrepository multiverse sudo dpkg addarchitecture i386 sudo apt update y sudo apt install lib32gcc1 libcurl4gnutlsdev:i386 lib32stdc++6 lib32z1 y su",
     "url": "/posts/%E5%A6%82%E4%BD%95%E6%90%AD%E5%BB%BA%E9%A5%A5%E8%8D%92%E8%81%94%E6%9C%BA%E7%89%88%E4%B8%93%E5%B1%9E%E6%9C%8D%E5%8A%A1%E5%99%A8/"
@@ -662,9 +588,11 @@
     "title": "如何选择适合你的大模型",
     "category": "OpenClaw",
     "tags": [
-      "技术手册"
+      "OpenClaw",
+      "本地模型",
+      "自托管"
     ],
-    "description": "",
+    "description": "如何选择适合你的大模型 概述 选择合适的大模型是构建高效 AI 助手的关键。本文将从性能、成本、功能、场景等多个维度，帮助你根据实际需求选择最合适的模型方案…",
     "published": "2026-04-08",
     "excerpt": "如何选择适合你的大模型 概述 选择合适的大模型是构建高效 AI 助手的关键。本文将从性能、成本、功能、场景等多个维度，帮助你根据实际需求选择最合适的模型方案。 模型选择核心要素 核心决策矩阵 决策因素 权重 说明 成本 ⭐⭐⭐⭐⭐ 每次调用的费用和月度预算 性能 ⭐⭐⭐⭐⭐ 响应速度、准确率、推理能力 功能 ⭐⭐⭐⭐ 支持的功能（文本、图像、代码等） 隐私 ⭐⭐⭐⭐ 数据是否上传云端 易用性 ⭐⭐",
     "url": "/posts/%E5%A6%82%E4%BD%95%E9%80%89%E6%8B%A9%E9%80%82%E5%90%88%E4%BD%A0%E7%9A%84%E5%A4%A7%E6%A8%A1%E5%9E%8B/"
@@ -673,8 +601,11 @@
     "slug": "扩展屏幕手机平板做副屏是怎么实现的",
     "title": "扩展屏幕--手机平板做副屏是怎么实现的",
     "category": "Windows技巧",
-    "tags": [],
-    "description": "",
+    "tags": [
+      "Windows",
+      "多屏协作"
+    ],
+    "description": "扩展屏幕 手机平板做副屏是怎么实现的 扩展屏幕 手机平板做副屏是怎么实现的，跟着我操作 准备工具 在我的博客找到这两个软件下载： ParsecVDispla…",
     "published": "2026-04-08",
     "excerpt": "扩展屏幕手机平板做副屏是怎么实现的 扩展屏幕手机平板做副屏是怎么实现的，跟着我操作 准备工具 在我的博客找到这两个软件下载： ParsecVDisplay：用于生成虚拟屏幕 UU远程：可以用任意远程软件替代 电脑版 安卓版 IOS版本 MACOS版本 装虚拟显示器 1. 打开安装包 2. 点击同意继续 3. 等它装完 4. 安装好后会自动打开，点击中间的添加屏幕 装UU远程 主机端（电脑）： 1.",
     "url": "/posts/%E6%89%A9%E5%B1%95%E5%B1%8F%E5%B9%95%E6%89%8B%E6%9C%BA%E5%B9%B3%E6%9D%BF%E5%81%9A%E5%89%AF%E5%B1%8F%E6%98%AF%E6%80%8E%E4%B9%88%E5%AE%9E%E7%8E%B0%E7%9A%84/"
@@ -683,8 +614,11 @@
     "slug": "监控平台",
     "title": "监控平台",
     "category": "监控与日志",
-    "tags": [],
-    "description": "",
+    "tags": [
+      "Prometheus",
+      "运维监控"
+    ],
+    "description": "docker国内安装脚本： bash <(curl sSL https://linuxmirrors.cn/docker.sh) Nagios 适合： 小规…",
     "published": "2026-04-08",
     "excerpt": "docker国内安装脚本： bash <(curl sSL https://linuxmirrors.cn/docker.sh) Nagios 适合： 小规模服务器 内网 / 传统 IDC 想“看得见机器活没活”的场景 不适合： 云原生 自动扩缩容 指标维度特别复杂（这时候你该上 Prometheus 了） 直接部署 .更新系统+安装依赖 shell 更新系统 sudo apt update 安装",
     "url": "/posts/%E7%9B%91%E6%8E%A7%E5%B9%B3%E5%8F%B0/"
@@ -694,9 +628,11 @@
     "title": "阿里云 OpenClaw 一键部署教程",
     "category": "OpenClaw",
     "tags": [
-      "技术手册"
+      "OpenClaw",
+      "本地模型",
+      "自托管"
     ],
-    "description": "",
+    "description": "阿里云 OpenClaw 一键部署教程 概述 阿里云轻量应用服务器提供了一键部署 OpenClaw 的方案，让你在几分钟内就能拥有自己的 AI 助手。本教程…",
     "published": "2026-04-08",
     "excerpt": "阿里云 OpenClaw 一键部署教程 概述 阿里云轻量应用服务器提供了一键部署 OpenClaw 的方案，让你在几分钟内就能拥有自己的 AI 助手。本教程将指导你完成从购买到配置的全过程。 准备工作 账户准备 1. 注册阿里云账户：https://www.aliyun.com 2. 完成实名认证（需要身份证） 3. 绑定支付宝或银行卡 了解费用 资源类型 价格 说明 服务器（2核2G） ¥68/",
     "url": "/posts/%E9%98%BF%E9%87%8C%E4%BA%91OpenClaw%E4%B8%80%E9%94%AE%E9%83%A8%E7%BD%B2%E6%95%99%E7%A8%8B/"
@@ -705,92 +641,26 @@
     "slug": "飞牛OS老旧笔记本变身全能服务器",
     "title": "飞牛OS-废物转生-老旧笔记本变身全能服务器",
     "category": "媒体与存储",
-    "tags": [],
-    "description": "",
+    "tags": [
+      "fnOS",
+      "NAS",
+      "家庭服务器"
+    ],
+    "description": "飞牛OS 废物转生 老旧笔记本变身全能服务器 一台2018年的老笔记本，如何让他继续发光发热，不如给它换个赛道，NAS服务器如何。 为什么会选择飞牛OS 轻…",
     "published": "2026-04-08",
     "excerpt": "飞牛OS废物转生老旧笔记本变身全能服务器 一台2018年的老笔记本，如何让他继续发光发热，不如给它换个赛道，NAS服务器如何。 为什么会选择飞牛OS 轻量：更加适合小型设备使用 自带WebUI：简单，上手容易 访问方便：提供FN Connect可以更方便的连接到服务 准备工作： 1. U盘：至少8GB容量的U盘 2. 系统镜像：从飞牛OS官网下载最新版本镜像 3. 刻录工具：Rufus（Windo",
     "url": "/posts/%E9%A3%9E%E7%89%9BOS%E8%80%81%E6%97%A7%E7%AC%94%E8%AE%B0%E6%9C%AC%E5%8F%98%E8%BA%AB%E5%85%A8%E8%83%BD%E6%9C%8D%E5%8A%A1%E5%99%A8/"
-  },
-  {
-    "slug": "安全漏洞扫描脚本",
-    "title": "安全漏洞扫描脚本",
-    "category": "运维脚本",
-    "tags": [
-      "ScriptFile"
-    ],
-    "description": "",
-    "published": "2026-04-06",
-    "excerpt": "创建安全漏洞扫描脚本 securityscan.sh bash !/bin/bash 配置：安全扫描参数（可按需修改） REPORTDIR=\"$HOME/securityreports\" DATE=$(date +%Y%m%d%H%M%S) REPORTFILE=\"$REPORTDIR/securityreport$DATE.txt\" EMAIL=\"admin@example.com\" 创建报告目",
-    "url": "/posts/%E5%AE%89%E5%85%A8%E6%BC%8F%E6%B4%9E%E6%89%AB%E6%8F%8F%E8%84%9A%E6%9C%AC/"
-  },
-  {
-    "slug": "容器化部署管理脚本",
-    "title": "容器化部署管理脚本",
-    "category": "运维脚本",
-    "tags": [
-      "ScriptFile"
-    ],
-    "description": "",
-    "published": "2026-04-06",
-    "excerpt": "创建容器化部署管理脚本 dockermanager.sh bash !/bin/bash 配置：Docker项目参数（可按需修改） PROJECTNAME=\"myapp\" COMPOSEFILE=\"dockercompose.yml\" WORKINGDIR=\"/var/www/$PROJECTNAME\" BACKUPDIR=\"/var/backups/$PROJECTNAME\" DATE=$(da",
-    "url": "/posts/%E5%AE%B9%E5%99%A8%E5%8C%96%E9%83%A8%E7%BD%B2%E7%AE%A1%E7%90%86%E8%84%9A%E6%9C%AC/"
-  },
-  {
-    "slug": "数据库备份与恢复脚本",
-    "title": "数据库备份与恢复脚本",
-    "category": "运维脚本",
-    "tags": [
-      "ScriptFile"
-    ],
-    "description": "",
-    "published": "2026-04-06",
-    "excerpt": "创建数据库备份脚本 dbbackup.sh bash !/bin/bash 配置：数据库参数（可按需修改） DBTYPE=\"mysql\" mysql 或 postgresql DBHOST=\"localhost\" DBPORT=\"3306\" 或 PostgreSQL 默认 5432 DBUSER=\"root\" DBPASS=\"password\" DBNAME=\"myapp\" BACKUPDIR=\"",
-    "url": "/posts/%E6%95%B0%E6%8D%AE%E5%BA%93%E5%A4%87%E4%BB%BD%E4%B8%8E%E6%81%A2%E5%A4%8D%E8%84%9A%E6%9C%AC/"
-  },
-  {
-    "slug": "日志自动备份脚本",
-    "title": "日志自动备份脚本",
-    "category": "运维脚本",
-    "tags": [
-      "ScriptFile"
-    ],
-    "description": "",
-    "published": "2026-04-06",
-    "excerpt": "创建备份脚本 backuplogs.sh bash !/bin/bash 配置：日志保存目录（可按需修改） LOGDIR=\"$HOME/logs\" DATE=$(date +%Y%m%d%H%M%S) 创建日志目录（若不存在）——确保目标路径可用 mkdir p \"$LOGDIR\" 备份常见系统日志(根据实际情况修改)——文件名后方添加Date时间戳 若需外带脚本，将cp替换为scp 进行外带拷贝",
-    "url": "/posts/%E6%97%A5%E5%BF%97%E8%87%AA%E5%8A%A8%E5%A4%87%E4%BB%BD%E8%84%9A%E6%9C%AC/"
-  },
-  {
-    "slug": "服务器性能监控脚本",
-    "title": "服务器性能监控脚本",
-    "category": "运维脚本",
-    "tags": [
-      "ScriptFile"
-    ],
-    "description": "",
-    "published": "2026-04-06",
-    "excerpt": "创建性能监控脚本 monitorserver.sh bash !/bin/bash 配置：监控阈值（可按需修改） CPUTHRESHOLD=80 MEMTHRESHOLD=85 DISKTHRESHOLD=85 EMAIL=\"admin@example.com\" 获取当前服务器性能指标 CPUUSAGE=$(top bn1 grep \"Cpu(s)\" awk '{print $2}' cut d'",
-    "url": "/posts/%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%80%A7%E8%83%BD%E7%9B%91%E6%8E%A7%E8%84%9A%E6%9C%AC/"
-  },
-  {
-    "slug": "自动化部署脚本",
-    "title": "自动化部署脚本",
-    "category": "运维脚本",
-    "tags": [
-      "ScriptFile"
-    ],
-    "description": "",
-    "published": "2026-04-06",
-    "excerpt": "创建自动化部署脚本 deploy.sh bash !/bin/bash 配置：部署参数（可按需修改） APPNAME=\"myapp\" REPOURL=\"git@github.com:username/myapp.git\" DEPLOYPATH=\"/var/www/$APPNAME\" BACKUPPATH=\"/var/backups/$APPNAME\" SERVERS=(\"server1.examp",
-    "url": "/posts/%E8%87%AA%E5%8A%A8%E5%8C%96%E9%83%A8%E7%BD%B2%E8%84%9A%E6%9C%AC/"
   },
   {
     "slug": "Ollama使用指南",
     "title": "Ollama使用指南",
     "category": "Ollama本地模型",
     "tags": [
-      "技术手册"
+      "Ollama",
+      "本地模型",
+      "LLM"
     ],
-    "description": "",
+    "description": "概述 Ollama 是一个开源的大语言模型运行框架，支持在本地运行 Llama、Gemma、Mistral、Qwen 等多种开源模型。它提供了两种主要的使用…",
     "published": "2026-03-24",
     "excerpt": "概述 Ollama 是一个开源的大语言模型运行框架，支持在本地运行 Llama、Gemma、Mistral、Qwen 等多种开源模型。它提供了两种主要的使用方式： CLI 命令行：直接在终端中与模型交互 REST API：通过 HTTP 接口集成到应用程序中 本文将详细介绍 Ollama 的完整使用方法，帮助您快速上手并充分利用其功能。 安装与验证 安装 Ollama Windows powers",
     "url": "/posts/Ollama%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97/"
@@ -800,9 +670,11 @@
     "title": "Ollama常见问题解决方式",
     "category": "Ollama本地模型",
     "tags": [
-      "技术手册"
+      "Ollama",
+      "本地模型",
+      "LLM"
     ],
-    "description": "",
+    "description": "概述 在使用 Ollama 的过程中，可能会遇到各种问题，包括安装失败、模型下载缓慢、GPU 不可用、内存不足、API 调用失败等。本文总结了常见问题及其解…",
     "published": "2026-03-24",
     "excerpt": "概述 在使用 Ollama 的过程中，可能会遇到各种问题，包括安装失败、模型下载缓慢、GPU 不可用、内存不足、API 调用失败等。本文总结了常见问题及其解决方案，帮助您快速排查和解决问题。 安装问题 Windows 安装失败 症状： 安装程序无法启动 安装完成后无法运行 提示缺少依赖 解决方案： powershell 检查系统要求 Windows 10 64位 或更高版本 以管理员身份运行安装程",
     "url": "/posts/Ollama%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E8%A7%A3%E5%86%B3%E6%96%B9%E5%BC%8F/"
@@ -811,8 +683,12 @@
     "slug": "Ollama部署——8845HS、32G",
     "title": "Ollama部署——8845HS、32G",
     "category": "Ollama本地模型",
-    "tags": [],
-    "description": "",
+    "tags": [
+      "Ollama",
+      "本地模型",
+      "LLM"
+    ],
+    "description": "简介： 我的设备是机械革命iminipro cpu:8845hs 内存：32G 硬盘：990evo 1T 系统：Ubuntu24.04 环境准备 Docke…",
     "published": "2026-03-24",
     "excerpt": "简介： 我的设备是机械革命iminipro cpu:8845hs 内存：32G 硬盘：990evo 1T 系统：Ubuntu24.04 环境准备 Docker shell 更新软件包索引 sudo apt update 安装 Docker 及其依赖 sudo apt install y docker.io dockercomposev2 启动并设置开机自启 sudo systemctl enabl",
     "url": "/posts/Ollama%E9%83%A8%E7%BD%B2%E2%80%94%E2%80%948845HS%E3%80%8132G/"
@@ -821,10 +697,8 @@
     "slug": "AI_Agent智能体架构与实践",
     "title": "AI_Agent智能体架构与实践",
     "category": "AI核心基础",
-    "tags": [
-      "技术手册"
-    ],
-    "description": "",
+    "tags": [],
+    "description": "概述 AI Agent（智能体）是一种能够自主感知环境、做出决策并执行行动的智能系统。与单纯的语言模型不同，Agent 具备 规划、记忆、工具使用 三大核心…",
     "published": "2026-03-21",
     "excerpt": "概述 AI Agent（智能体）是一种能够自主感知环境、做出决策并执行行动的智能系统。与单纯的语言模型不同，Agent 具备规划、记忆、工具使用三大核心能力，能够完成复杂的多步骤任务。 如果说 LLM 是「大脑」，那么 Agent 就是「大脑+手脚+感官」的完整智能体。Agent 让 AI 从被动响应走向主动行动，从单步回答走向任务闭环。 Agent vs 传统软件 维度 传统软件 AI Agen",
     "url": "/posts/AI_Agent%E6%99%BA%E8%83%BD%E4%BD%93%E6%9E%B6%E6%9E%84%E4%B8%8E%E5%AE%9E%E8%B7%B5/"
@@ -833,8 +707,12 @@
     "slug": "Brave浏览器评测",
     "title": "Brave-浏览器评测：注重隐私与安全的“硬核”选择",
     "category": "桌面与工具",
-    "tags": [],
-    "description": "",
+    "tags": [
+      "Shell",
+      "自动化运维",
+      "安全审计"
+    ],
+    "description": "实测 Brave 浏览器 Shields 广告拦截、指纹防护、Tor 窗口与 HTTPS 升级等隐私功能，评估日常上网体验与资源占用。",
     "published": "2026-03-21",
     "excerpt": "1. Brave Shields（广告与跟踪一键屏蔽） 功能是什么： Brave 自带一个叫 Shields 的实时拦截系统，会自动屏蔽： 各种广告脚本 隐私跟踪代码 社交平台的隐藏收集 指纹识别脚本 第三方 Cookie 实际体验： 网页干净、加载快、不发热、不卡顿。 你会第一次体验到“原来我家网速挺快，只是以前被广告拖累了”。 Chrome/Edge 为什么不做： 因为他们本身就需要广告生态支",
     "url": "/posts/Brave%E6%B5%8F%E8%A7%88%E5%99%A8%E8%AF%84%E6%B5%8B/"
@@ -843,10 +721,8 @@
     "slug": "Function_Calling函数调用完全指南",
     "title": "Function_Calling函数调用完全指南",
     "category": "AI核心基础",
-    "tags": [
-      "技术手册"
-    ],
-    "description": "",
+    "tags": [],
+    "description": "概述 Function Calling（函数调用）是一种让 LLM 主动调用预定义函数 的能力。模型可以根据对话上下文，判断何时需要调用哪个函数，并从外部获…",
     "published": "2026-03-21",
     "excerpt": "概述 Function Calling（函数调用）是一种让 LLM 主动调用预定义函数的能力。模型可以根据对话上下文，判断何时需要调用哪个函数，并从外部获取执行结果。 如果说普通 LLM 是一个\"会说话的大脑\"，那么 Function Calling 让它拥有了\"动手能力\"——可以查询实时数据、执行代码、操作文件，真正从被动回答走向主动行动。 为什么需要 Function Calling LLM ",
     "url": "/posts/Function_Calling%E5%87%BD%E6%95%B0%E8%B0%83%E7%94%A8%E5%AE%8C%E5%85%A8%E6%8C%87%E5%8D%97/"
@@ -855,10 +731,8 @@
     "slug": "LLM微调Fine-tuning完全指南",
     "title": "LLM微调Fine-tuning完全指南",
     "category": "AI核心基础",
-    "tags": [
-      "技术手册"
-    ],
-    "description": "",
+    "tags": [],
+    "description": "概述 Fine tuning（微调）是指在大语言模型（LLM）的基础上，使用特定领域或任务的数据进行 二次训练 ，使模型在特定场景下表现更优。 与 RAG …",
     "published": "2026-03-21",
     "excerpt": "概述 Finetuning（微调）是指在大语言模型（LLM）的基础上，使用特定领域或任务的数据进行二次训练，使模型在特定场景下表现更优。 与 RAG 不同，微调是让模型真正学会新知识，而不是每次回答时从外部检索。微调适合需要模型深度理解某个领域、掌握特定行为模式的场景。 什么时候需要微调 场景 建议 原因 需要特定的输出格式/风格 ✅ 微调 Prompt难以稳定约束 需要模型学习领域专有表达 ✅ ",
     "url": "/posts/LLM%E5%BE%AE%E8%B0%83Fine-tuning%E5%AE%8C%E5%85%A8%E6%8C%87%E5%8D%97/"
@@ -867,10 +741,8 @@
     "slug": "Model_Context_Protocol_MCP协议完全指南",
     "title": "Model_Context_Protocol_MCP协议完全指南",
     "category": "AI核心基础",
-    "tags": [
-      "技术手册"
-    ],
-    "description": "",
+    "tags": [],
+    "description": "概述 MCP（Model Context Protocol，模型上下文协议）是由 Anthropic 于 2024 年底开源的协议标准，旨在为 AI 模型与…",
     "published": "2026-03-21",
     "excerpt": "概述 MCP（Model Context Protocol，模型上下文协议）是由 Anthropic 于 2024 年底开源的协议标准，旨在为 AI 模型与外部数据源、工具之间建立标准化通信接口。 在 MCP 出现之前，每个 AI 应用都需要为不同的数据源和工具单独开发适配代码，导致： 重复开发，资源浪费 工具无法复用，生态碎片化 用户难以灵活组合不同工具 MCP 的出现解决了这些问题——它就像 ",
     "url": "/posts/Model_Context_Protocol_MCP%E5%8D%8F%E8%AE%AE%E5%AE%8C%E5%85%A8%E6%8C%87%E5%8D%97/"
@@ -879,10 +751,8 @@
     "slug": "Prompt_Engineering_提示词工程完全指南",
     "title": "Prompt_Engineering_提示词工程完全指南",
     "category": "AI核心基础",
-    "tags": [
-      "技术手册"
-    ],
-    "description": "",
+    "tags": [],
+    "description": "概述 Prompt 工程（Prompt Engineering）是指通过 设计和优化输入提示词 ，引导 AI 模型产生更准确、更有价值的输出的一系列技术方法…",
     "published": "2026-03-21",
     "excerpt": "概述 Prompt 工程（Prompt Engineering）是指通过设计和优化输入提示词，引导 AI 模型产生更准确、更有价值的输出的一系列技术方法。 在 LLM 时代，Prompt 是人类与 AI 沟通的唯一界面。同样的模型，优秀的 Prompt 和普通的 Prompt 效果差距可能达到 80% 以上。掌握 Prompt 工程，是每个人提升 AI 使用效率的必备技能。 为什么 Prompt ",
     "url": "/posts/Prompt_Engineering_%E6%8F%90%E7%A4%BA%E8%AF%8D%E5%B7%A5%E7%A8%8B%E5%AE%8C%E5%85%A8%E6%8C%87%E5%8D%97/"
@@ -891,10 +761,8 @@
     "slug": "RAG检索增强生成技术完全指南",
     "title": "RAG检索增强生成技术完全指南",
     "category": "AI核心基础",
-    "tags": [
-      "技术手册"
-    ],
-    "description": "",
+    "tags": [],
+    "description": "概述 RAG（Retrieval Augmented Generation，检索增强生成）是由 Meta AI 研究团队于 2020 年提出的技术架构，其核…",
     "published": "2026-03-21",
     "excerpt": "概述 RAG（RetrievalAugmented Generation，检索增强生成）是由 Meta AI 研究团队于 2020 年提出的技术架构，其核心思想是让 LLM 在回答问题前先检索相关资料，再基于检索结果生成答案。 RAG 完美解决了 LLM 的两大痛点： 1. 知识过时：模型知识截止于训练时间点 2. 幻觉问题：模型可能生成看似合理但错误的内容 为什么需要 RAG LLM 的知识局限",
     "url": "/posts/RAG%E6%A3%80%E7%B4%A2%E5%A2%9E%E5%BC%BA%E7%94%9F%E6%88%90%E6%8A%80%E6%9C%AF%E5%AE%8C%E5%85%A8%E6%8C%87%E5%8D%97/"
@@ -903,10 +771,8 @@
     "slug": "Token与LLM上下文管理完全指南",
     "title": "Token与LLM上下文管理完全指南",
     "category": "AI核心基础",
-    "tags": [
-      "技术手册"
-    ],
-    "description": "",
+    "tags": [],
+    "description": "概述 Token（词元）是 AI 模型处理文本的 最小单元 。理解 Token 对于控制 AI 使用成本和优化输入至关重要。 当你说\"你好\"时，模型实际处理…",
     "published": "2026-03-21",
     "excerpt": "概述 Token（词元）是 AI 模型处理文本的最小单元。理解 Token 对于控制 AI 使用成本和优化输入至关重要。 当你说\"你好\"时，模型实际处理的不是这2个字，而是若干个 Token。理解 Token 的计算方式，能帮助你： 准确估算 API 成本 优化 Prompt，减少浪费 合理规划上下文使用 Token 的基本原理 什么是 Tokenization Tokenization（分词）是",
     "url": "/posts/Token%E4%B8%8ELLM%E4%B8%8A%E4%B8%8B%E6%96%87%E7%AE%A1%E7%90%86%E5%AE%8C%E5%85%A8%E6%8C%87%E5%8D%97/"
@@ -915,10 +781,8 @@
     "slug": "向量Embedding与语义搜索完全指南",
     "title": "向量Embedding与语义搜索完全指南",
     "category": "AI核心基础",
-    "tags": [
-      "技术手册"
-    ],
-    "description": "",
+    "tags": [],
+    "description": "概述 Embedding（向量嵌入）是将 高维离散数据 （文字、图像、声音等）转换为 低维连续向量 的技术，使得语义相似的内容在向量空间中距离更近。 如果说…",
     "published": "2026-03-21",
     "excerpt": "概述 Embedding（向量嵌入）是将高维离散数据（文字、图像、声音等）转换为低维连续向量的技术，使得语义相似的内容在向量空间中距离更近。 如果说文本是\"符号世界\"，那么向量就是\"数学世界\"。Embedding 让\"语义\"这种抽象概念变得可计算、可检索。 Embedding 的直观理解 从文本到数字 文本：「人工智能」 ↓ Embedding 向量：[0.23, 0.45, 0.78, 0.12",
     "url": "/posts/%E5%90%91%E9%87%8FEmbedding%E4%B8%8E%E8%AF%AD%E4%B9%89%E6%90%9C%E7%B4%A2%E5%AE%8C%E5%85%A8%E6%8C%87%E5%8D%97/"
@@ -927,10 +791,8 @@
     "slug": "大语言模型LLM技术完全指南",
     "title": "大语言模型LLM技术完全指南",
     "category": "AI核心基础",
-    "tags": [
-      "技术手册"
-    ],
-    "description": "",
+    "tags": [],
+    "description": "概述 LLM（Large Language Model，大语言模型）是一类基于深度学习的大规模预训练语言模型，能够理解和生成人类语言文本。它是当前人工智能领…",
     "published": "2026-03-21",
     "excerpt": "概述 LLM（Large Language Model，大语言模型）是一类基于深度学习的大规模预训练语言模型，能够理解和生成人类语言文本。它是当前人工智能领域最核心、最受关注的技术之一。 2017年，Google在论文《Attention Is All You Need》中提出了Transformer架构，奠定了现代NLP的根基。此后，OpenAI沿着「规模越大、能力越强」的Scaling Law",
     "url": "/posts/%E5%A4%A7%E8%AF%AD%E8%A8%80%E6%A8%A1%E5%9E%8BLLM%E6%8A%80%E6%9C%AF%E5%AE%8C%E5%85%A8%E6%8C%87%E5%8D%97/"
@@ -939,52 +801,10 @@
     "slug": "提示词实战模板与最佳实践",
     "title": "提示词实战模板与最佳实践",
     "category": "AI核心基础",
-    "tags": [
-      "技术手册"
-    ],
-    "description": "",
+    "tags": [],
+    "description": "概述 本指南将系统化拆解提示词的各个组成部分，提供可直接套用的模板和经过验证的实战技巧。无论你是 AI 新手还是有一定基础的开发者，都能从中获得实用价值。 …",
     "published": "2026-03-21",
     "excerpt": "概述 本指南将系统化拆解提示词的各个组成部分，提供可直接套用的模板和经过验证的实战技巧。无论你是 AI 新手还是有一定基础的开发者，都能从中获得实用价值。 提示词基础结构 一个高质量的提示词通常包含六大模块： ┌─────────────────────────────────────────┐ │ 高质量提示词结构 │ ├─────────────────────────────────────",
     "url": "/posts/%E6%8F%90%E7%A4%BA%E8%AF%8D%E5%AE%9E%E6%88%98%E6%A8%A1%E6%9D%BF%E4%B8%8E%E6%9C%80%E4%BD%B3%E5%AE%9E%E8%B7%B5/"
-  },
-  {
-    "slug": "2026-11-27-127-0-0-1-80-loopback-explained",
-    "title": "127.0.0.1:80",
-    "category": "网络与安全",
-    "tags": [],
-    "description": "用 AI 做完网页，工具给的是 http://127.0.0.1:80。自己打开很顺，发给朋友却打不开。这一期讲怎么把监听改到 0.0.0.0，查出局域网 IP，让朋友直接访问。",
-    "published": "'2026-11-27T10:30:00+08:00'",
-    "excerpt": "你使用 AI 制作了一个网页。在开发中，工具会自动打开侧边栏。里面的 http://127.0.0.1:80 地址就是你的网页。这时候你兴高采烈的复制下地址发送给朋友。朋友回你一句：\"打不开啊。\" 知道为什么打不开吗？朋友怎样可以访问？大家好，我是多多。这期内容来解答这些问题。 本机实测截图：左边是 AI 工具。右边浏览器里就是它。 先认识这栋楼 我们把这件事放进一栋楼里看。整栋房子就是局域网。你",
-    "url": "/posts/2026-11-27-127-0-0-1-80-loopback-explained/"
-  },
-  {
-    "slug": "2026-11-19-uv-venv-redirect",
-    "title": "uv 0.13.9 预览支持 PEP 832 .venv 重定向文件：本机实测",
-    "category": "AI开发工具",
-    "tags": [],
-    "description": "2026 年 11 月 17 日发布的 uv 0.13.9 把 PEP 832 .venv 重定向文件列为预览特性。本文在本机下载并校验官方二进制，建立外部虚拟环境、把项目里的 .venv 换成一行重定向文件，实测 uv python find、uv sync、uv run 和 uv pip list 的解析结果，并记录告警开关、路径写法与几种失败情形。",
-    "published": "'2026-11-19'",
-    "excerpt": "2026 年 11 月 17 日，astralsh/uv 发布 0.13.9。发布说明的「Preview features」一节写着：支持用于项目环境的 PEP 832 .venv 重定向文件（21822）。本篇记录 2026 年 11 月 19 日在本机的一次命令行实测：下载并校验官方二进制、在项目目录外面建一个虚拟环境、把项目里的 .venv 换成一行指向它的文本，然后看 uv 的各条命令实际",
-    "url": "/posts/2026-11-19-uv-venv-redirect/"
-  },
-  {
-    "slug": "2026-11-18-cheesedb-memory-recall",
-    "title": "CheeseDB v0.3.0 本地实测：删掉来源，记忆跟着消失",
-    "category": "AI开发工具",
-    "tags": [],
-    "description": "2026 年 11 月 16 日发布的 CheeseDB v0.3.0 加入按语义搜索和两步撤销确认。本文在本机安装命令行工具，跑通来源登记、记忆依赖、Fair/Strict 撤销与磁盘擦除，并记录没有配置嵌入模型时的边界。",
-    "published": "'2026-11-18'",
-    "excerpt": "2026 年 11 月 16 日，GitHub 项目 govinargolabs/cheesedb 发布 v0.3.0（preview），发布标题写的是「search by meaning, and recall that asks first」。项目主页把它定位成给 AI 智能体用的嵌入式记忆数据库：每条记忆都要登记来源，撤销一个来源时，从它学来的记忆也一起处理。本篇记录 2026 年 11 月",
-    "url": "/posts/2026-11-18-cheesedb-memory-recall/"
-  },
-  {
-    "slug": "2026-11-17-aws-emulator-local-s3",
-    "title": "在本地跑通 AWS Emulator 的 S3：一次 Boto3 实测",
-    "category": "AI开发工具",
-    "tags": [],
-    "description": "本机安装 AWS Emulator 1.0.485 后，隔离云凭据并指向本地端点，用 Boto3 完成 S3 建桶、上传、下载与正文比对；附流程、实测输出和边界说明。",
-    "published": "'2026-11-17'",
-    "excerpt": "2026 年 11 月 11 日，AWS 发布 AWS Emulator。发布文章《AWS Emulator and the engineer's job when agents write the code》的作者是 Swaminathan Sivasubramanian，新闻入口在这里，项目仓库是 https://github.com/aws/awsemulator 。本篇记录 2026 年 ",
-    "url": "/posts/2026-11-17-aws-emulator-local-s3/"
   }
 ]

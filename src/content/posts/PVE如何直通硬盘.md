@@ -5,6 +5,12 @@ category: "系统管理"
 lang: "zh"
 draft: false
 series: "系统运维与自动化"
+tags:
+  - "PVE"
+  - "虚拟化"
+  - "硬件直通"
+description: "通过磁盘ID直通 优点 使用磁盘唯一ID，即使硬盘位置改变也不会出错 最稳定可靠的方法 查看硬盘信息 bash ls l /dev/disk/by id/ …"
+legacyNote: true
 ---
 
 ## 通过磁盘ID直通

@@ -5,9 +5,12 @@ category: "密码与管理"
 lang: "zh"
 draft: false
 tags:
-  - "计划任务"
-  - "预备项目"
+  - "Bitwarden"
+  - "密码管理"
+  - "自托管"
+  - "Docker"
 series: "网络安全"
+description: "今天推荐的软件是Bitwarden，一款开源安全的自部署密码管理工具。 为什么要自建密码管理器？ 1. 省钱 ：类似于1password这种全平台软件价格很…"
 ---
 
 > 今天推荐的软件是Bitwarden，一款开源安全的自部署密码管理工具。

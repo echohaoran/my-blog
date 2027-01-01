@@ -5,11 +5,11 @@ category: "Python学习"
 lang: "zh"
 draft: false
 tags:
-  - "StudyProject"
-  - "技术学习路径"
   - "Python"
-  - "笔记"
+  - "编程基础"
 series: "Python"
+description: "While 循环 现在我们先睹为快 while 循环,让我们看看它做什么！🔄 一个 while 循环看起来非常相似 if 陈述。就像一个 if 语句,如果条…"
+legacyNote: true
 ---
 
 ## [#](https://www.codedex.io/python/18-guess-number#while-loop) While 循环

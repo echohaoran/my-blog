@@ -4,7 +4,7 @@ import FeaturedGallery from "../../components/home/FeaturedGallery.astro";
 import { siteConfig } from "../../config";
 import { PAGE_SIZE } from "../../constants/constants";
 import Layout from "../../layouts/Layout.astro";
-import { getCategoryList, getSortedPosts, type PostForList } from "../../utils/content-utils";
+import { getCategoryList, getFeaturedPosts, getSortedPosts, type PostForList } from "../../utils/content-utils";
 
 export const getStaticPaths = (async ({ paginate }) =>
 	paginate(await getSortedPosts(), { pageSize: PAGE_SIZE })) satisfies GetStaticPaths;
@@ -22,7 +22,7 @@ const posts = allSorted.map(({ data, slug }) => ({
 	description: data.description || data.category || "技术笔记",
 	date: data.published.toISOString().slice(0, 10),
 }));
-const featured = allSorted.slice(0, 4).map((post) => ({
+const featured = (await getFeaturedPosts(4)).map((post) => ({
 	slug: post.slug,
 	title: post.data.title,
 	description: post.data.description || "深入拆解原理、步骤与实战细节的技术笔记。",

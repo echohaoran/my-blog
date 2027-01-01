@@ -1,19 +1,19 @@
 ---
-title: 127.0.0.1:80
+title: "127.0.0.1:80 是什么？为什么本地能打开、发给朋友却打不开"
 published: '2026-11-27T10:30:00+08:00'
 updated: '2026-11-27'
 category: 网络与安全
 series: 网络安全
 draft: false
 tags:
-- 127.0.0.1
-- 回环地址
-- 端口
-- Vibe Coding
-- 内网穿透
-- 网络基础
+  - "127.0.0.1"
+  - "回环地址"
+  - "端口"
+  - "Vibe Coding"
+  - "内网穿透"
+  - "网络基础"
 lang: zh-CN
-description: 用 AI 做完网页，工具给的是 http://127.0.0.1:80。自己打开很顺，发给朋友却打不开。这一期讲怎么把监听改到 0.0.0.0，查出局域网 IP，让朋友直接访问。
+description: "用 AI 做完网页，工具给的是 http://127.0.0.1:80。自己打开很顺，发给朋友却打不开。这一期讲怎么把监听改到 0.0.0.0，查出局域网 IP，让朋友直接访问。"
 source_urls:
   - https://www.rfc-editor.org/rfc/rfc1122.txt
   - https://www.rfc-editor.org/rfc/rfc6890.txt
@@ -27,6 +27,8 @@ image: https://images.echohaoran.top/my-blog/cover-wide-127-0-0-1-80-20261127.pn
 image_portrait: https://images.echohaoran.top/my-blog/cover-portrait-127-0-0-1-80-20261127.png
 image_square: https://images.echohaoran.top/my-blog/cover-square-127-0-0-1-80-20261127.png
 image_wechat: https://images.echohaoran.top/my-blog/cover-wechat-127-0-0-1-80-20261127.png
+featured: true
+featuredOrder: 1
 ---
 
 你使用 AI 制作了一个网页。在开发中，工具会自动打开侧边栏。里面的 `http://127.0.0.1:80` 地址就是你的网页。这时候你兴高采烈的复制下地址发送给朋友。朋友回你一句："打不开啊。"

@@ -5,6 +5,10 @@ category: "系统管理"
 lang: "zh"
 draft: false
 series: "系统运维与自动化"
+tags:
+  - "Linux"
+  - "磁盘管理"
+description: "Linux 磁盘分区自动挂载配置指南 🔍 前期准备 在开始配置自动挂载之前，请确保： 具有 root 或 sudo 权限 了解目标磁盘的文件系统类型 备份重…"
 ---
 
 # Linux 磁盘分区自动挂载配置指南

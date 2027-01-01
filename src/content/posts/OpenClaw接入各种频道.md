@@ -2,9 +2,10 @@
 title: "OpenClaw接入各种频道"
 published: 2026-04-08
 tags:
-  - "技术手册"
+  - "OpenClaw"
 category: "OpenClaw"
 series: "AI应用"
+description: "OpenClaw 接入各种频道 概述 OpenClaw 支持多种通信频道接入，让你能够在不同的平台上使用 AI 助手。本文将详细介绍如何配置和使用各种频道。…"
 ---
 
 # OpenClaw 接入各种频道

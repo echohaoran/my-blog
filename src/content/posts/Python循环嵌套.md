@@ -5,11 +5,11 @@ category: "Python学习"
 lang: "zh"
 draft: false
 tags:
-  - "StudyProject"
-  - "技术学习路径"
   - "Python"
-  - "笔记"
+  - "编程基础"
 series: "Python"
+description: "嵌套循环 嵌套循环 类似于筑巢的方式 if / elif / else 语句,您还可以嵌套循环！ 一个 嵌套循环 是一个循环,里面还有另一个循环。例如: p…"
+legacyNote: true
 ---
 
 # 嵌套循环

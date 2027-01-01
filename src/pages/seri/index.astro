@@ -11,10 +11,10 @@ const seriesPosts = (seri: (typeof allSeries)[number]) =>
 		(post) =>
 			post.data.series === (seri.data.filter?.series || seri.id) || post.data.series === seri.data.title,
 	);
-const nonEmptySeries = allSeries.filter((seri) => seriesPosts(seri).length > 0);
+const nonEmptySeries = allSeries.filter((seri) => seriesPosts(seri).filter((post) => !post.data.legacyNote).length > 0);
 const panels = [
 	{ title: "最新发布", posts: allPosts.slice(0, 10) },
-	{ title: "可能感兴趣", posts: [...allPosts].sort(() => Math.random() - 0.5).slice(0, 10) },
+	{ title: "编辑推荐", posts: allPosts.filter((post) => post.data.featured).concat(allPosts.filter((post) => !post.data.featured)).slice(0, 10) },
 ];
 ---
 

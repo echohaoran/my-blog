@@ -5,11 +5,11 @@ category: "Python学习"
 lang: "zh"
 draft: false
 tags:
-  - "StudyProject"
-  - "技术学习路径"
   - "Python"
-  - "笔记"
+  - "编程基础"
 series: "Python"
+description: "范围() 要循环遍历一组指定次数的代码,我们可以使用 for 循环和 range() 功能。 的 range() 函数返回一个数字序列。默认情况下,序列从 …"
+legacyNote: true
 ---
 
 ## [#](https://www.codedex.io/python/19-detention#range) 范围()

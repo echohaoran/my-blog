@@ -2,9 +2,11 @@
 title: "OpenClaw搭建教程"
 published: 2026-04-08
 tags:
-  - "技术手册"
+  - "OpenClaw"
+  - "自托管"
 category: "OpenClaw"
 series: "AI应用"
+description: "OpenClaw 搭建教程 概述 OpenClaw 是一个开源的个人 AI 助理平台，支持多通道（Telegram、WhatsApp、Discord 等）接…"
 ---
 
 # OpenClaw 搭建教程

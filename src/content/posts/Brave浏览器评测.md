@@ -5,6 +5,11 @@ category: "桌面与工具"
 lang: "zh"
 draft: false
 series: "桌面和操作系统"
+tags:
+  - "Shell"
+  - "自动化运维"
+  - "安全审计"
+description: "实测 Brave 浏览器 Shields 广告拦截、指纹防护、Tor 窗口与 HTTPS 升级等隐私功能，评估日常上网体验与资源占用。"
 ---
 
 # **1. Brave Shields（广告与跟踪一键屏蔽）**

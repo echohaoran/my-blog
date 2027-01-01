@@ -5,8 +5,11 @@ category: "前端学习"
 lang: "zh"
 draft: false
 tags:
-  - "StudyProject"
+  - "前端基础"
+  - "CSS"
 series: "前端开发"
+description: "早期 CSS 基础语法学习摘录，整理选择器、字体与文本属性、引入方式及常见布局规则，归档备查。"
+legacyNote: true
 ---
 
 ## 语法规范:

@@ -4,7 +4,9 @@ import IndexHeading from "../components/layout/IndexHeading.astro";
 import Layout from "../layouts/Layout.astro";
 import { getSortedPosts } from "../utils/content-utils";
 
-const sortedPosts = await getSortedPosts();
+const allPublicPosts = await getSortedPosts(false, { includeLegacy: true });
+const sortedPosts = allPublicPosts.filter((post) => !post.data.legacyNote && !post.data.noindex);
+const legacyPosts = allPublicPosts.filter((post) => post.data.legacyNote || post.data.noindex);
 const grouped = new Map<string, typeof sortedPosts>();
 for (const post of sortedPosts) {
 	const year = String(post.data.published.getFullYear());
@@ -17,7 +19,7 @@ const formatDate = (date: Date) => date.toLocaleDateString("zh-CN", { month: "2-
 
 <Layout
 	title={`归档 - ${siteConfig.title}`}
-	description={`按时间浏览 ${siteConfig.title} 的 ${sortedPosts.length} 篇文章`}
+	description={`按时间浏览 ${siteConfig.title} 的 ${sortedPosts.length} 篇精选文章，另附早期学习笔记归档备查。`}
 >
 	<IndexHeading slot="index-heading" title="文章归档" enTitle="Archive" label="Archive">
 		<span data-zh="按年份浏览" data-en="Browse">按年份浏览</span> {sortedPosts.length} <span data-zh="篇公开文章" data-en="public posts by year">篇公开文章</span>
@@ -57,6 +59,32 @@ const formatDate = (date: Date) => date.toLocaleDateString("zh-CN", { month: "2-
 			})
 		}
 	</div>
+
+	{
+		legacyPosts.length > 0 && (
+			<section class="archive-legacy" aria-labelledby="legacy-archive-title">
+				<div class="legacy-head">
+					<p class="site-eyebrow">EARLY NOTES · 备查归档</p>
+					<h2 id="legacy-archive-title">早期学习笔记</h2>
+					<p>入门阶段的基础语法摘录与搭建碎片记录，保留原文可访问，不再参与首页信息流与搜索引擎收录。</p>
+				</div>
+				<div class="archive-list">
+					{legacyPosts.map((post) => (
+						<article>
+							<a href={`/posts/${post.slug}/`} class="site-post-row">
+								<time datetime={post.data.published.toISOString()}>{formatDate(post.data.published)}</time>
+								<div>
+									<h3>{post.data.title}</h3>
+									<p>{post.data.category || "学习笔记"}</p>
+								</div>
+								<span class="legacy-badge">早期学习笔记</span>
+							</a>
+						</article>
+					))}
+				</div>
+			</section>
+		)
+	}
 </Layout>
 
 <style>
@@ -129,5 +157,38 @@ const formatDate = (date: Date) => date.toLocaleDateString("zh-CN", { month: "2-
 		.archive-year .site-post-row time {
 			grid-column: auto;
 		}
+	}
+
+	.legacy-badge {
+		font: 11px var(--font-mono);
+		color: var(--text-muted);
+		border: 1px solid var(--border-color);
+		padding: 4px 9px;
+		white-space: nowrap;
+	}
+	.archive-legacy {
+		margin-top: 72px;
+		padding-top: 32px;
+		border-top: 2px solid var(--ink);
+	}
+	.legacy-head {
+		margin-bottom: 24px;
+	}
+	.legacy-head h2 {
+		margin: 8px 0 10px;
+		font-family: var(--font-editorial);
+		font-size: clamp(24px, 2.6vw, 34px);
+	}
+	.legacy-head p:last-child {
+		margin: 0;
+		color: var(--text-secondary);
+		font-size: 14px;
+		line-height: 1.8;
+		max-width: 640px;
+	}
+	.archive-legacy h3 {
+		margin: 0;
+		font-size: 16px;
+		font-weight: 500;
 	}
 </style>

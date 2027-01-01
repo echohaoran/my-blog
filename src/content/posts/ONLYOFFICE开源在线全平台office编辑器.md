@@ -5,9 +5,12 @@ category: "办公协作"
 lang: "zh"
 draft: false
 tags:
-  - "计划任务"
-  - "预备项目"
+  - "Nextcloud"
+  - "私有云"
+  - "自托管"
+  - "Docker"
 series: "效率工具"
+description: "ONLYOFFICE与Nextcloud集成 | 告别Office 365订阅费！ 还在为Office 365年费几百块而心疼吗？今天教你免费搭建自己的在线…"
 ---
 
 #  ONLYOFFICE与Nextcloud集成 | 告别Office 365订阅费！

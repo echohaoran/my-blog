@@ -5,8 +5,11 @@ category: "Python学习"
 lang: "zh"
 draft: false
 tags:
-  - "StudyProject"
+  - "Python"
+  - "编程基础"
 series: "Python"
+description: "正方形 1949年5月6日, EDSAC早期的电子存储程序计算机在剑桥大学运行了其第一个程序。 它计算并打印出正方形列表: sh 0 0 1 1 2 4 3…"
+legacyNote: true
 ---
 
 ## [#](https://www.codedex.io/python/20-99-bottles#squares) 正方形

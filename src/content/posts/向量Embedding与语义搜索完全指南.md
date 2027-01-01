@@ -1,10 +1,10 @@
 ---
 title: "向量Embedding与语义搜索完全指南"
 published: 2026-03-21
-tags:
-  - "技术手册"
+tags: []
 category: "AI核心基础"
 series: "AI基础"
+description: "概述 Embedding（向量嵌入）是将 高维离散数据 （文字、图像、声音等）转换为 低维连续向量 的技术，使得语义相似的内容在向量空间中距离更近。 如果说…"
 ---
 
 ## 概述

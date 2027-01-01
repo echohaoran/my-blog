@@ -5,8 +5,11 @@ category: "Python学习"
 lang: "zh"
 draft: false
 tags:
-  - "StudyProject"
+  - "Python"
+  - "编程基础"
 series: "Python"
+description: "逻辑运算符 我们还应该学习的一件事是逻辑运算符。 逻辑运算符 , 也称为布尔运算符,结合并评估两个条件。他们是 and , or , 和 not 运营商: …"
+legacyNote: true
 ---
 
 ## [#](https://www.codedex.io/python/15-the-cyclone#logical-operators) 逻辑运算符

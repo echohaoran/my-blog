@@ -2,9 +2,11 @@
 title: "OpenClaw安全问题注意事项"
 published: 2026-04-08
 tags:
-  - "技术手册"
+  - "OpenClaw"
+  - "踩坑排查"
 category: "OpenClaw"
 series: "AI应用"
+description: "OpenClaw 安全问题注意事项 概述 在使用 OpenClaw 时，安全性至关重要。本文将详细介绍 OpenClaw 的安全注意事项、最佳实践和安全配置…"
 ---
 
 # OpenClaw 安全问题注意事项

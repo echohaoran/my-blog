@@ -5,9 +5,11 @@ category: "远程访问"
 lang: "zh"
 draft: false
 tags:
-  - "计划任务"
-  - "预备项目"
+  - "fnOS"
+  - "NAS"
+  - "家庭服务器"
 series: "网络安全"
+description: "RustDesk自建服务器 | 告别TeamViewer付费限制！ 还在为TeamViewer商业使用付费而烦恼吗？今天教你免费搭建自己的远程桌面服务！ 为…"
 ---
 
 #  RustDesk自建服务器 | 告别TeamViewer付费限制！

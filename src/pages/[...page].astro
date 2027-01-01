@@ -5,7 +5,7 @@ import { profileConfig } from "../config";
 import { PAGE_SIZE } from "../constants/constants";
 import { blogDescription } from "../seo/meta";
 import Layout from "../layouts/Layout.astro";
-import { getSortedPosts, type PostForList } from "../utils/content-utils";
+import { getFeaturedPosts, getSortedPosts, type PostForList } from "../utils/content-utils";
 
 export const getStaticPaths = (async ({ paginate }) => {
 	return paginate(await getSortedPosts(), { pageSize: PAGE_SIZE });
@@ -16,7 +16,7 @@ interface Props {
 }
 const { page } = Astro.props;
 const allPosts = await getSortedPosts();
-const featured = (allPosts.filter((p) => p.data.image?.trim()).slice(0, 2).concat(allPosts).filter((p, i, arr) => arr.findIndex((x) => x.slug === p.slug) === i)).slice(0, 4).map((post) => ({
+const featured = (await getFeaturedPosts(4)).map((post) => ({
 	slug: post.slug,
 	title: post.data.title,
 	description: post.data.description || "深入拆解原理、步骤与实战细节的技术笔记。",

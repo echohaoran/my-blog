@@ -5,8 +5,11 @@ category: "Python学习"
 lang: "zh"
 draft: false
 tags:
-  - "StudyProject"
+  - "Python"
+  - "编程基础"
 series: "Python"
+description: "嵌套 If 语句 语法 随着我们的程序变得越来越长、越来越复杂,我们的代码决策也变得越来越复杂。您可能已经遇到过这样的情况:在某个条件为真之后,您想检查另一…"
+legacyNote: true
 ---
 
 # 嵌套 If 语句

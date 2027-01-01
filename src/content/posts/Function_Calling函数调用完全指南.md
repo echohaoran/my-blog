@@ -1,10 +1,10 @@
 ---
 title: "Function_Calling函数调用完全指南"
 published: 2026-03-21
-tags:
-  - "技术手册"
+tags: []
 category: "AI核心基础"
 series: "AI基础"
+description: "概述 Function Calling（函数调用）是一种让 LLM 主动调用预定义函数 的能力。模型可以根据对话上下文，判断何时需要调用哪个函数，并从外部获…"
 ---
 
 ## 概述

@@ -5,6 +5,7 @@
  */
 import fs from "node:fs";
 import path from "node:path";
+import yaml from "js-yaml";
 import { fileURLToPath } from "node:url";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -17,13 +18,8 @@ function parsePost(filePath) {
   const match = content.match(/^---\n([\s\S]*?)\n---\n?/);
   const body = match ? content.slice(match[0].length) : content;
 
-  const fm = {};
-  if (match) {
-    for (const line of match[1].split("\n")) {
-      const kv = line.match(/^(\w+):\s*(.+)$/);
-      if (kv) fm[kv[1]] = kv[2].replace(/^"(.*)"$/, "$1");
-    }
-  }
+  const fm = match ? (yaml.load(match[1]) || {}) : {};
+  if (fm.legacyNote || fm.noindex || fm.draft) return null;
 
   const slug = path.basename(filePath, ".md");
 
@@ -38,10 +34,7 @@ function parsePost(filePath) {
     .replace(/\s+/g, " ")
     .trim();
 
-  const tagsBlock = match ? match[1].match(/^tags:\s*\n((?:\s+-\s+.*\n?)+)/m) : null;
-  const tags = tagsBlock
-    ? (tagsBlock[1].match(/-\s+["']?([^"'\n]+)["']?/g) || []).map(s => s.replace(/^-\s+["']?/, '').replace(/["']?$/, '').trim()).filter(Boolean)
-    : [];
+  const tags = Array.isArray(fm.tags) ? fm.tags : [];
 
   return {
     slug,
@@ -49,7 +42,7 @@ function parsePost(filePath) {
     category: fm.category || "",
     tags,
     description: fm.description || "",
-    published: fm.published || "",
+    published: fm.published ? new Date(fm.published).toISOString().slice(0, 10) : "",
     excerpt: plainText.slice(0, 200),
     url: `${BASE}/posts/${encodeURIComponent(slug)}/`,
   };
@@ -57,7 +50,7 @@ function parsePost(filePath) {
 
 function main() {
   const files = fs.readdirSync(POSTS_DIR).filter((f) => f.endsWith(".md"));
-  const index = files.map((f) => parsePost(path.join(POSTS_DIR, f)));
+  const index = files.map((f) => parsePost(path.join(POSTS_DIR, f))).filter(Boolean);
 
   // Sort by date descending
   index.sort((a, b) => (b.published || "").localeCompare(a.published || ""));

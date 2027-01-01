@@ -2,7 +2,7 @@
 title: CheeseDB v0.3.0 本地实测：删掉来源，记忆跟着消失
 published: '2026-11-18'
 updated: '2026-11-18'
-description: 2026 年 11 月 16 日发布的 CheeseDB v0.3.0 加入按语义搜索和两步撤销确认。本文在本机安装命令行工具，跑通来源登记、记忆依赖、Fair/Strict 撤销与磁盘擦除，并记录没有配置嵌入模型时的边界。
+description: "2026 年 11 月 16 日发布的 CheeseDB v0.3.0 加入按语义搜索和两步撤销确认。本文在本机安装命令行工具，跑通来源登记、记忆依赖、Fair/Strict 撤销与磁盘擦除，并记录没有配置嵌入模型时的边界。"
 category: AI开发工具
 lang: zh-CN
 draft: false
@@ -12,11 +12,14 @@ image_portrait: https://images.echohaoran.top/my-blog/cover-portrait-cheesedb-me
 image_square: https://images.echohaoran.top/my-blog/cover-square-cheesedb-memory-recall-20261118.png
 image_wechat: https://images.echohaoran.top/my-blog/cover-wechat-cheesedb-memory-recall-20261118.png
 tags:
-- CheeseDB
-- AI记忆
-- MCP
-- Go
-- 本地实测
+  - "CheeseDB"
+  - "AI记忆"
+  - "MCP"
+  - "Go"
+  - "本地实测"
+  - "Linux"
+featured: true
+featuredOrder: 3
 ---
 
 2026 年 11 月 16 日，GitHub 项目 `govinargo-labs/cheesedb` 发布 [v0.3.0（preview）](https://github.com/govinargo-labs/cheesedb/releases/tag/v0.3.0)，发布标题写的是「search by meaning, and recall that asks first」。项目[主页](https://github.com/govinargo-labs/cheesedb)把它定位成给 AI 智能体用的嵌入式记忆数据库：每条记忆都要登记来源，撤销一个来源时，从它学来的记忆也一起处理。本篇记录 2026 年 11 月 18 日在本机的一次命令行实测：安装 v0.3.0、登记来源和记忆、撤销并核对磁盘内容，最后清理测试目录。本文只使用命令行工具，没有运行需要大模型的 `demo`、`ask` 或 `learn`。

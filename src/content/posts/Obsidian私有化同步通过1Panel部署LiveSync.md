@@ -5,9 +5,12 @@ category: "密码与管理"
 lang: "zh"
 draft: false
 tags:
-  - "计划任务"
-  - "预备项目"
+  - "Obsidian"
+  - "LiveSync"
+  - "1Panel"
+  - "同步备份"
 series: "网络安全"
+description: "Obsidian笔记同步服务 | 告别付费同步服务！ 还在为Obsidian同步服务付费而心疼吗？今天教你免费搭建自己的笔记同步服务！ 为什么要自建笔记同步…"
 ---
 
 # Obsidian笔记同步服务 | 告别付费同步服务！

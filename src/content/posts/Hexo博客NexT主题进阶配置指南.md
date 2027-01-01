@@ -5,8 +5,11 @@ category: "博客与建站"
 lang: "zh"
 draft: false
 tags:
-  - "完成任务"
+  - "Hexo"
+  - "博客搭建"
 series: "效率工具"
+description: "这是一个非常详尽的 Hexo Next 主题进阶配置指南。 本文记录了对 Hexo + NexT 博客进行定制和美化的进阶技巧。 作者：多多是只猫 (htt…"
+legacyNote: true
 ---
 
 这是一个非常详尽的 Hexo Next 主题进阶配置指南。
@@ -15,7 +18,7 @@ series: "效率工具"
 > 作者：多多是只猫 ([https://blog.echospace.top](https://blog.echospace.top))_
 > 原作者：木鸟杂记 （https://www.qtmuniao.com）
 
-*此贴仅进行主题的教学需要了解怎么部署点[[Hexo 博客完整部署与 Git 管理指南]]
+*此贴仅进行主题的教学需要了解怎么部署点[Hexo 博客部署与 Git 版本管理指南](/posts/Hexo博客部署与Git版本管理完全指南/)
 
 # 🎨 Hexo NexT 主题进阶定制指南
 **提示：** 每次修改配置后，请在本地运行

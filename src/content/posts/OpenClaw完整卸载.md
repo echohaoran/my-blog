@@ -2,9 +2,12 @@
 title: "OpenClaw完整卸载"
 published: 2026-04-08
 tags:
-  - "技术手册"
+  - "OpenClaw"
+  - "踩坑排查"
+  - "自托管"
 category: "OpenClaw"
 series: "AI应用"
+description: "OpenClaw完整卸载 本教程涵盖在不同操作系统和不同安装方式下完整卸载 OpenClaw 的方法。 Docker Compose 容器化部署卸载 停止并…"
 ---
 
 #  OpenClaw完整卸载

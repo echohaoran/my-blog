@@ -1,10 +1,10 @@
 ---
 title: "LLM微调Fine-tuning完全指南"
 published: 2026-03-21
-tags:
-  - "技术手册"
+tags: []
 category: "AI核心基础"
 series: "AI基础"
+description: "概述 Fine tuning（微调）是指在大语言模型（LLM）的基础上，使用特定领域或任务的数据进行 二次训练 ，使模型在特定场景下表现更优。 与 RAG …"
 ---
 
 ## 概述

@@ -2,9 +2,12 @@
 title: "Ollama使用指南"
 published: 2026-03-24
 tags:
-  - "技术手册"
+  - "Ollama"
+  - "本地模型"
+  - "LLM"
 category: "Ollama本地模型"
 series: "AI应用"
+description: "概述 Ollama 是一个开源的大语言模型运行框架，支持在本地运行 Llama、Gemma、Mistral、Qwen 等多种开源模型。它提供了两种主要的使用…"
 ---
 
 ## 概述

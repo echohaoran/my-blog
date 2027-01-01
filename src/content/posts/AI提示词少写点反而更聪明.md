@@ -8,11 +8,11 @@ lang: zh-CN
 draft: false
 description: "几个月以前模型没那么聪明，提示词得写很长；现在模型变强了，直接把需求说清楚就行。行业里的话要说准，Prompt 工程那套模板不用背。"
 tags:
-  - AI
-  - 提示词
-  - 大模型
-  - Prompt
-  - 经验分享
+  - "AI"
+  - "提示词"
+  - "大模型"
+  - "Prompt"
+  - "经验分享"
 image: "https://images.echohaoran.top/my-blog/ai-prompts/cover-1920.png"
 ---
 

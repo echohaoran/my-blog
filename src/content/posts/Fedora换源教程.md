@@ -5,6 +5,11 @@ category: "系统管理"
 lang: "zh"
 draft: false
 series: "系统运维与自动化"
+tags:
+  - "Linux"
+  - "系统配置"
+  - "软件源"
+description: "常用国内镜像源 阿里云镜像源 Fedora: https://mirrors.aliyun.com/fedora/ Updates: https://mir…"
 ---
 
 ## 常用国内镜像源

@@ -5,8 +5,11 @@ category: "操作系统体验"
 lang: "zh"
 draft: false
 tags:
-  - "完成任务"
+  - "Linux"
+  - "Ubuntu"
 series: "桌面和操作系统"
+description: "Linux发行版 AnduinOS让Windows用户无痛转型Linux 大家好，我是Echo。 很多人一听linux就想到密密麻麻的命令搞得头都大，又听那…"
+legacyNote: true
 ---
 
 # Linux发行版-AnduinOS让Windows用户无痛转型Linux

@@ -2,9 +2,11 @@
 title: "OpenClaw调优节约Token"
 published: 2026-04-08
 tags:
-  - "技术手册"
+  - "OpenClaw"
+  - "本地模型"
 category: "OpenClaw"
 series: "AI应用"
+description: "OpenClaw 调优节约 Token 概述 在使用 OpenClaw 与大语言模型（LLM）交互时，Token 消耗是主要的成本因素。本文将详细介绍如何在…"
 ---
 
 # OpenClaw 调优节约 Token

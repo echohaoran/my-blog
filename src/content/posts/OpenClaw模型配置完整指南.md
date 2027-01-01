@@ -2,9 +2,12 @@
 title: "OpenClaw模型配置完整指南"
 published: 2026-04-08
 tags:
-  - "技术手册"
+  - "OpenClaw"
+  - "踩坑排查"
+  - "本地模型"
 category: "OpenClaw"
 series: "AI应用"
+description: "OpenClaw 模型配置完整指南 概述 OpenClaw 支持多种大语言模型，包括本地模型（Ollama）、云端模型（OpenAI、Claude、国产模型…"
 ---
 
 # OpenClaw 模型配置完整指南

@@ -2,9 +2,10 @@
 title: "OpenClaw命令行工具速查手册"
 published: 2026-04-08
 tags:
-  - "技术手册"
+  - "OpenClaw"
 category: "OpenClaw"
 series: "AI应用"
+description: "OpenClaw 命令行工具速查手册 概述 OpenClaw 提供了丰富的命令行工具，方便用户快速配置、管理和使用 AI 助手。本文档整理了最常用的 CLI…"
 ---
 
 # OpenClaw 命令行工具速查手册

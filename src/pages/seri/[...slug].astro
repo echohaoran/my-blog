@@ -28,7 +28,7 @@ export async function getStaticPaths() {
 
 const { seri } = Astro.props as { seri: SeriesEntry };
 const { title, subtitle, description, filter } = seri.data;
-const allPosts = await getSortedPosts();
+const allPosts = await getSortedPosts(false, { includeLegacy: true });
 const filteredPosts = allPosts.filter((post) => {
 	if (!filter) return false;
 	if (filter.series && post.data.series === filter.series) return true;

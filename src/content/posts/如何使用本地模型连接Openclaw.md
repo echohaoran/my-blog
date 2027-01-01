@@ -2,9 +2,12 @@
 title: "如何使用本地模型连接Openclaw"
 published: 2026-04-08
 tags:
-  - "技术手册"
+  - "OpenClaw"
+  - "踩坑排查"
+  - "本地模型"
 category: "Ollama本地模型"
 series: "AI应用"
+description: "概述 OpenClaw 是一个开源的个人 AI 助理平台，支持多种模型提供商，包括云端模型（OpenAI、Claude 等）和本地模型（Ollama、vLL…"
 ---
 
 ## 概述

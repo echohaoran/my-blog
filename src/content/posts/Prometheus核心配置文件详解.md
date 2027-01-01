@@ -5,9 +5,14 @@ category: "监控与日志"
 lang: "zh"
 draft: false
 series: "系统运维与自动化"
+tags:
+  - "Prometheus"
+  - "运维监控"
+  - "Kubernetes"
+description: "此贴仅进行 yml 文件的解析,需要知道怎么部署点击:[在 Kubernetes 上部署 Prometheus 和 Grafana](/posts/在Kubernetes上部署Prometheus和Grafana/) Prometh…"
 ---
 
-*此贴仅进行`yml`文件的解析,需要知道怎么部署点击:[[在 Ubuntu 上部署 Prometheus 和 Grafana 到 K8s]]*
+*此贴仅进行`yml`文件的解析,需要知道怎么部署点击:[在 Kubernetes 上部署 Prometheus 和 Grafana](/posts/在Kubernetes上部署Prometheus和Grafana/)*
 # Prometheus 配置文件完整解析
 
 ## 📝 配置文件概述

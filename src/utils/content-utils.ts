@@ -8,11 +8,13 @@ export function getPostCover(image: string | undefined): string {
 	return image?.trim() || makeUrl(DEFAULT_POST_COVER);
 }
 
-async function getRawSortedPosts(filterArchived = false) {
+async function getRawSortedPosts(filterArchived = false, includeLegacy = false) {
 	const allBlogPosts = await getCollection("posts", ({ data }) => {
 		const isDraft = import.meta.env.PROD ? data.draft === true : false;
 		const isArchived = data.archive === true;
 		const isProtected = !!data.password;
+		const isLegacy = data.legacyNote === true || data.noindex === true;
+		if (!includeLegacy && isLegacy) return false;
 		if (filterArchived) {
 			return !isDraft && !isProtected && !isArchived;
 		}
@@ -35,8 +37,9 @@ async function getRawSortedPosts(filterArchived = false) {
 }
 export async function getSortedPosts(
 	filterArchived = false,
+	options: { includeLegacy?: boolean } = {},
 ): Promise<CollectionEntry<"posts">[]> {
-	const sorted = await getRawSortedPosts(filterArchived);
+	const sorted = await getRawSortedPosts(filterArchived, options.includeLegacy ?? false);
 	for (let i = 1; i < sorted.length; i++) {
 		sorted[i].data.nextSlug = sorted[i - 1].slug;
 		sorted[i].data.nextTitle = sorted[i - 1].data.title;
@@ -46,6 +49,22 @@ export async function getSortedPosts(
 		sorted[i].data.prevTitle = sorted[i + 1].data.title;
 	}
 	return sorted;
+}
+
+export async function getFeaturedPosts(limit = 4): Promise<CollectionEntry<"posts">[]> {
+	const allPosts = await getRawSortedPosts(false, false);
+	const explicit = allPosts
+		.filter((post) => post.data.featured)
+		.sort((a, b) => {
+			const orderA = a.data.featuredOrder ?? 999;
+			const orderB = b.data.featuredOrder ?? 999;
+			if (orderA !== orderB) return orderA - orderB;
+			return new Date(b.data.published).getTime() - new Date(a.data.published).getTime();
+		});
+	const fallback = allPosts.filter(
+		(post) => post.data.image?.trim() && !explicit.some((e) => e.slug === post.slug),
+	);
+	return [...explicit, ...fallback].slice(0, limit);
 }
 export type PostForList = {
 	slug: string;
@@ -67,7 +86,8 @@ export type Tag = {
 };
 export async function getTagList(): Promise<Tag[]> {
 	const allBlogPosts = await getCollection("posts", ({ data }) => {
-		return import.meta.env.PROD ? data.draft !== true && !data.password : true;
+		const publishedOk = import.meta.env.PROD ? data.draft !== true : true;
+		return publishedOk && !data.password && !data.legacyNote && !data.noindex;
 	});
 	const countMap: { [key: string]: number } = {};
 	allBlogPosts.forEach((post: CollectionEntry<"posts">) => {
@@ -90,7 +110,8 @@ export type Category = {
 };
 export async function getCategoryList(): Promise<Category[]> {
 	const allBlogPosts = await getCollection("posts", ({ data }) => {
-		return import.meta.env.PROD ? data.draft !== true && !data.password : true;
+		const publishedOk = import.meta.env.PROD ? data.draft !== true : true;
+		return publishedOk && !data.password && !data.legacyNote && !data.noindex;
 	});
 	const count: { [key: string]: number } = {};
 	allBlogPosts.forEach((post: CollectionEntry<"posts">) => {
@@ -124,7 +145,7 @@ export async function getRelatedPosts(
 	currentPost: CollectionEntry<"posts">,
 	limit = 3,
 ): Promise<PostForList[]> {
-	const allPosts = await getSortedPosts(false);
+	const allPosts = (await getSortedPosts(false)).filter((p) => p.slug !== currentPost.slug);
 	const tokenize = (text: string) => {
 		if (!text) return new Set<string>();
 		const matches =
@@ -157,15 +178,14 @@ export async function getRelatedPosts(
 	const currentTags = new Set(currentPost.data.tags || []);
 	const currentCategory = currentPost.data.category;
 	const scoredPosts = allPosts
-		.filter((post) => post.id !== currentPost.id)
 		.map((post) => {
 			let score = 0;
 			if (currentCategory && post.data.category === currentCategory) {
-				score += 5;
+				score += 8;
 			}
 			const postTags = post.data.tags || [];
 			postTags.forEach((tag: string) => {
-				if (currentTags.has(tag)) score += 3;
+				if (currentTags.has(tag)) score += 10;
 			});
 			const postTokens = tokenize(post.data.title);
 			postTokens.forEach((token) => {
@@ -173,8 +193,7 @@ export async function getRelatedPosts(
 			});
 			return { post, score };
 		})
-		.filter((item) => item.score > 0)
-		.sort((a, b) => b.score - a.score)
+		.sort((a, b) => b.score - a.score || new Date(b.post.data.published).getTime() - new Date(a.post.data.published).getTime())
 		.slice(0, limit)
 		.map((item) => ({
 			slug: item.post.slug,

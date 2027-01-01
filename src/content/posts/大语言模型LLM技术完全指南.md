@@ -1,10 +1,10 @@
 ---
 title: "大语言模型LLM技术完全指南"
 published: 2026-03-21
-tags:
-  - "技术手册"
+tags: []
 category: "AI核心基础"
 series: "AI基础"
+description: "概述 LLM（Large Language Model，大语言模型）是一类基于深度学习的大规模预训练语言模型，能够理解和生成人类语言文本。它是当前人工智能领…"
 ---
 
 ## 概述

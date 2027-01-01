@@ -5,6 +5,11 @@ category: "系统管理"
 lang: "zh"
 draft: false
 series: "系统运维与自动化"
+tags:
+  - "Linux"
+  - "Ubuntu"
+  - "网络配置"
+description: "配置步骤 查看当前网络接口 bash ip addr show 或者 bash ip link show 记录下需要配置的网络接口名称，例如： ens33 …"
 ---
 
 ## 配置步骤

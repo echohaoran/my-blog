@@ -2,9 +2,12 @@
 title: "使用GPT-SoVITS训练专属语音模型"
 published: 2026-04-08
 tags:
-  - "技术手册"
+  - "GPT-SoVITS"
+  - "语音合成"
+  - "AI语音"
 category: "AI开发工具"
 series: "其他"
+description: "如何使用 GPT SoVITS 训练专属语音模型 概述 本文介绍如何在个人电脑上，使用自己的声音数据训练一个专属的文本转语音（Text to Speech,…"
 ---
 
 # 如何使用 GPT-SoVITS 训练专属语音模型

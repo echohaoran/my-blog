@@ -5,8 +5,11 @@ category: "前端学习"
 lang: "zh"
 draft: false
 tags:
-  - "StudyProject"
+  - "前端基础"
+  - "HTML"
 series: "前端开发"
+description: "早期 HTML 基础标签与文档结构学习笔记，记录常用标签语法与页面骨架，归档备查。"
+legacyNote: true
 ---
 
 ## -语法规范

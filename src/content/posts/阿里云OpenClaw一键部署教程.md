@@ -2,9 +2,12 @@
 title: "阿里云 OpenClaw 一键部署教程"
 published: 2026-04-08
 tags:
-  - "技术手册"
+  - "OpenClaw"
+  - "本地模型"
+  - "自托管"
 category: "OpenClaw"
 series: "AI应用"
+description: "阿里云 OpenClaw 一键部署教程 概述 阿里云轻量应用服务器提供了一键部署 OpenClaw 的方案，让你在几分钟内就能拥有自己的 AI 助手。本教程…"
 ---
 
 # 阿里云 OpenClaw 一键部署教程

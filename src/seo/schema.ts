@@ -54,7 +54,7 @@ export function generateJsonLd({
 	const schemaType: string | string[] = isPostPage
 		? ["BlogPosting", "TechArticle"]
 		: isHomePage
-			? ["WebPage", "CollectionPage"]
+			? ["Blog", "CollectionPage"]
 			: currentPath.includes("/about/")
 				? "AboutPage"
 				: currentPath.includes("/links/") || currentPath.includes("/blog/")
@@ -117,7 +117,12 @@ export function generateJsonLd({
 			name: "Echo HaoRan",
 			url: "https://echohaoran.top/",
 		};
-		mainEntity.publisher = { "@id": personId };
+		mainEntity.publisher = {
+			"@type": "Person",
+			"@id": personId,
+			name: "Echo HaoRan",
+			url: "https://echohaoran.top/",
+		};
 		mainEntity.datePublished = published?.toISOString();
 		mainEntity.dateModified = (updated || published)?.toISOString();
 		mainEntity.image = ogImage;

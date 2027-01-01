@@ -5,9 +5,12 @@ category: "办公协作"
 lang: "zh"
 draft: false
 tags:
-  - "计划任务"
-  - "预备项目"
+  - "Nextcloud"
+  - "私有云"
+  - "自托管"
+  - "Docker"
 series: "效率工具"
+description: "Nextcloud私有云部署教程 | 告别网盘刺客！ 还在为网盘限速、文件被和谐、隐私泄露而烦恼吗？今天手把手教你搭建自己的私有云盘！ 为什么要自建Next…"
 ---
 
 # Nextcloud私有云部署教程 | 告别网盘刺客！

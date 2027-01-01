@@ -5,6 +5,11 @@ category: "系统管理"
 lang: "zh"
 draft: false
 series: "系统运维与自动化"
+tags:
+  - "PVE"
+  - "虚拟化"
+  - "硬件直通"
+description: "配置步骤 第一步：启用BIOS/UEFI中的虚拟化功能 1. 进入BIOS/UEFI设置 2. 启用以下选项： Intel: Intel VT x , In…"
 ---
 
 ## 配置步骤

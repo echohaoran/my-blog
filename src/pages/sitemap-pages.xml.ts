@@ -3,7 +3,9 @@ export const GET: APIRoute = async ({ site }) => {
 	const siteUrl = site?.toString() || "https://your-site.com/";
 	const pages = [
 		{ url: "/", priority: "1.0", changefreq: "daily" },
+		{ url: "/blog/", priority: "0.9", changefreq: "daily" },
 		{ url: "/archive/", priority: "0.8", changefreq: "weekly" },
+		{ url: "/privacy/", priority: "0.4", changefreq: "yearly" },
 		{ url: "/about/", priority: "0.8", changefreq: "monthly" },
 		{ url: "/links/", priority: "0.8", changefreq: "weekly" },
 		{ url: "/seri/", priority: "0.8", changefreq: "weekly" },

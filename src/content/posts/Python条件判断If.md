@@ -5,8 +5,11 @@ category: "Python学习"
 lang: "zh"
 draft: false
 tags:
-  - "StudyProject"
+  - "Python"
+  - "编程基础"
 series: "Python"
+description: "如果声明 安 if 语句用于测试真值条件: 如果条件评估为 True , 代码在 if 部分已执行。 如果条件评估为 False , 代码被跳过。 py i…"
+legacyNote: true
 ---
 
 ## [#](https://www.codedex.io/python/12-grades#if-statement) 如果声明
