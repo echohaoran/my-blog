@@ -83,6 +83,10 @@ export function generateJsonLd({
 			"https://note.echohaoran.top/prompts/",
 			"https://note.echohaoran.top/mcps/",
 		],
+		mentions: [
+			{ "@id": "https://note.echohaoran.top/#website" },
+			{ "@id": "https://echohaoran.top/#website" },
+		],
 		inLanguage: "zh-CN",
 	};
 
@@ -103,6 +107,24 @@ export function generateJsonLd({
 				"https://note.echohaoran.top/",
 				"https://note.echohaoran.top/tools/",
 			],
+		},
+		{
+			"@type": "WebSite",
+			"@id": "https://note.echohaoran.top/#website",
+			url: "https://note.echohaoran.top/",
+			name: "EchoNote · AI 百科全书",
+			alternateName: "EchoNote · AI Encyclopedia",
+			description: "AI 百科全书，收录 Bot、Skills、MCP、Prompts 词条与在线工具。",
+			inLanguage: "zh-CN",
+		},
+		{
+			"@type": "WebSite",
+			"@id": "https://echohaoran.top/#website",
+			url: "https://echohaoran.top/",
+			name: "EchoHome · 个人主页",
+			alternateName: "EchoHome",
+			description: "EchoHaoRan 的个人主页与平铺 CD 数字专辑舞台。",
+			inLanguage: "zh-CN",
 		},
 		{
 			"@type": "Person",

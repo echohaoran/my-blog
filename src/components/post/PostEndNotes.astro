@@ -31,34 +31,34 @@ const haystack = [
 ].join(" ").toLowerCase();
 
 let noteTarget: MatrixTarget = {
-	eyebrow: "ECHONOTE · AGI 词典",
-	title: "去 EchoNote 查 AI 提示词、Skill 与 MCP 配置",
-	desc: "收录可一键复制的高分 Prompt、SOP 技能包、Agent Bot 预设与 mcpServers 配置，附带验收标准。",
-	cta: "打开 EchoNote",
+	eyebrow: "ECHONOTE · AI 百科全书",
+	title: "去 EchoNote · AI 百科全书查 Prompt、Skill 与 MCP 词条",
+	desc: "收录 Bot、Skills、MCP、Prompts 词条与在线工具，提供可一键复制的配置与验收标准。",
+	cta: "打开 AI 百科全书",
 	url: withUtm("/"),
 };
 
 if (/mcp|context protocol/.test(haystack)) {
 	noteTarget = {
-		eyebrow: "ECHONOTE · MCP 专区",
-		title: "查看更多开箱即用的 MCP 服务配置",
-		desc: "精选 mcpServers JSON 配置与接入说明，复制到客户端即可接入工具调用能力。",
+		eyebrow: "ECHONOTE · AI 百科全书",
+		title: "AI 百科全书 · 查看更多 MCP 词条与接入配置",
+		desc: "EchoNote 收录精选 mcpServers JSON 配置与接入说明，复制到客户端即可接入工具调用能力。",
 		cta: "浏览 MCP 词条",
 		url: withUtm("/mcps/"),
 	};
 } else if (/openclaw|bot|多agent|工作流/.test(haystack)) {
 	noteTarget = {
-		eyebrow: "ECHONOTE · BOT 预设",
-		title: "领取 OpenClaw / Agent 机器人预设与 SOP",
-		desc: "112+ 有边界、有验收标准的 Bot 角色设定与岗位 SOP，配合本文部署教程直接使用。",
-		cta: "查看 Bot 预设",
+		eyebrow: "ECHONOTE · AI 百科全书",
+		title: "AI 百科全书 · 领取 OpenClaw / Bot 词条预设与 SOP",
+		desc: "112+ 有边界、有验收标准的 Bot 角色词条与岗位 SOP，配合本文部署教程直接使用。",
+		cta: "查看 Bot 词条",
 		url: withUtm("/bots/"),
 	};
 } else if (/prompt|提示词|llm|大模型|rag|embedding|token|微调|fine-tuning/.test(haystack)) {
 	noteTarget = {
-		eyebrow: "ECHONOTE · PROMPT",
-		title: "复制即用的高分提示词与 AGI 词典",
-		desc: "把概念手册变成可操作的 Prompt 模板、变量占位说明与效果验收清单。",
+		eyebrow: "ECHONOTE · AI 百科全书",
+		title: "AI 百科全书 · 复制即用的 Prompts 词条与提示词模板",
+		desc: "把概念词条变成可操作的 Prompt 模板、变量占位说明与效果验收清单。",
 		cta: "前往提示词库",
 		url: withUtm("/prompts/"),
 	};
@@ -77,25 +77,25 @@ if (/mcp|context protocol/.test(haystack)) {
 					? "timestamp-converter"
 					: "tools";
 	noteTarget = {
-		eyebrow: "ECHONOTE · 在线工具",
+		eyebrow: "ECHONOTE · AI 百科全书",
 		title: isJson
-			? "在线格式化 / 校验 JSON（本地运行）"
+			? "AI 百科全书在线工具 · 格式化 / 校验 JSON"
 			: isRegex
-				? "在线测试正则表达式，即输即测"
+				? "AI 百科全书在线工具 · 测试正则表达式"
 				: isEncode
-					? "在线 Base64 编解码小工具"
+					? "AI 百科全书在线工具 · Base64 编解码"
 					: isTime
-						? "Unix 时间戳与日期互转工具"
-						: "23 款免费纯本地开发者小工具",
-		desc: "无需注册、不上传数据，全部计算在你的浏览器本地完成，写脚本与调接口时随手可用。",
+						? "AI 百科全书在线工具 · Unix 时间戳互转"
+						: "AI 百科全书在线工具 · 23 款免费开发者小工具",
+		desc: "EchoNote 工具箱无需注册、不上传数据，全部计算在浏览器本地完成，写脚本与调接口时随手可用。",
 		cta: "立即使用工具",
 		url: withUtm(toolSlug === "tools" ? "/tools/" : `/tools/${toolSlug}/`),
 	};
 } else if (/网络|127\.0\.0\.1|端口|内网穿透|ip/.test(haystack)) {
 	noteTarget = {
-		eyebrow: "ECHONOTE · 在线工具",
-		title: "开发者常备的编码、换算与网络排查小工具",
-		desc: "URL 编码、进制转换、哈希计算、文本对比等 23 款纯本地工具，数据不出浏览器。",
+		eyebrow: "ECHONOTE · AI 百科全书",
+		title: "AI 百科全书在线工具 · 编码、换算与网络排查",
+		desc: "EchoNote 提供 URL 编码、进制转换、哈希计算、文本对比等 23 款纯本地工具，数据不出浏览器。",
 		cta: "打开工具箱",
 		url: withUtm("/tools/url-encoder/"),
 	};
@@ -143,9 +143,9 @@ const homeUrl = `https://echohaoran.top/?${utm}`;
 			</a>
 			<a class="matrix-card home-card" href={homeUrl} target="_blank" rel="noopener noreferrer">
 				<div class="matrix-copy">
-					<span class="matrix-eyebrow">ECHOHOME · 个人主站</span>
-					<h3>了解作者与全部作品矩阵</h3>
-					<p>主站门面、AI 喵实验室内容合集、社群入口与更多项目动态都在这里汇总。</p>
+					<span class="matrix-eyebrow">ECHOHOME · 个人主页</span>
+					<h3>访问 EchoHome 个人主页与平铺 CD 数字专辑</h3>
+					<p>平铺 CD 数字专辑舞台、作品集、AI 喵实验室内容合集与社群入口都在这里汇总。</p>
 				</div>
 				<span class="matrix-cta">
 					<span>访问 EchoHome</span>
