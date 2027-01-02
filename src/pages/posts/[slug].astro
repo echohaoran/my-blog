@@ -71,6 +71,7 @@ const categoryHref = entry.data.category ? `/categories/${encodeURIComponent(ent
 	tags={entry.data.tags}
 	wordCount={wordCount}
 	noindex={isLegacy}
+	showAdSense={!isLegacy}
 >
 	<article class="reader">
 		<header class="mast">
@@ -114,6 +115,7 @@ const categoryHref = entry.data.category ? `/categories/${encodeURIComponent(ent
 					)
 				}
 				<PostEndNotes entry={entry} />
+				{!isLegacy && <AdSlot />}
 				<nav class="adjacent" aria-label="相邻文章">
 					{prevPost && (
 						<a href={`/posts/${prevPost.slug}/`}>
@@ -128,7 +130,6 @@ const categoryHref = entry.data.category ? `/categories/${encodeURIComponent(ent
 						</a>
 					)}
 				</nav>
-				<AdSlot />
 			</div>
 
 			<aside class="side-rail" aria-label="文章侧栏" data-aria-zh="文章侧栏" data-aria-en="Article sidebar">

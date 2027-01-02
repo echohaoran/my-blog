@@ -1,49 +1,66 @@
 ---
-/**
- * Google AdSense 广告槽位（合规开关控制）
- * 仅在环境变量 PUBLIC_ADSENSE_CLIENT（如 ca-pub-XXXXXXXXXXXXXXXX）配置后渲染。
- * slot 参数为 AdSense 后台对应广告单元的 ad-slot ID；未配置时完全不输出 DOM，避免空框。
- */
 interface Props {
 	slot?: string;
-	label?: string;
 }
-const { slot = "", label = "广告" } = Astro.props;
-const client = import.meta.env.PUBLIC_ADSENSE_CLIENT as string | undefined;
-const enabled = Boolean(client && client.startsWith("ca-pub-") && slot);
+const { slot } = Astro.props;
+const client = (import.meta.env.PUBLIC_ADSENSE_CLIENT as string | undefined)?.trim();
+const adSlot = (slot ?? (import.meta.env.PUBLIC_ADSENSE_SLOT as string | undefined))?.trim();
+const enabled = Boolean(client && client.startsWith("ca-pub-") && adSlot);
 ---
 
 {
 	enabled && (
-		<div class="ad-slot" aria-label={label}>
-			<span class="ad-label">{label}</span>
-			<ins
-				class="adsbygoogle"
-				style="display:block"
-				data-ad-client={client}
-				data-ad-slot={slot}
-				data-ad-format="auto"
-				data-full-width-responsive="true"
-			/>
+		<aside class="ad-slot" aria-label="广告">
+			<span class="ad-label">AD</span>
+			<div class="ad-frame">
+				<ins
+					class="adsbygoogle"
+					style="display:inline-block;width:728px;height:90px"
+					data-ad-client={client}
+					data-ad-slot={adSlot}
+				/>
+			</div>
 			<script is:inline>
 				(adsbygoogle = window.adsbygoogle || []).push({});
 			</script>
-		</div>
+		</aside>
 	)
 }
 
 <style>
 	.ad-slot {
-		margin: 32px 0;
-		padding: 12px 0;
-		border-block: 1px solid var(--border-color);
+		position: relative;
+		margin: 36px auto 20px;
+		padding: 18px 12px 12px;
+		border: 1px solid var(--border-color, rgba(30, 41, 59, 0.12));
+		background: transparent;
+		font-family: var(--font-editorial, Georgia, "Songti SC", serif);
 		text-align: center;
 	}
 	.ad-label {
-		display: block;
-		margin-bottom: 6px;
-		font-size: 11px;
-		color: var(--text-muted);
-		letter-spacing: 0.08em;
+		position: absolute;
+		top: 4px;
+		left: 8px;
+		font-size: 9px;
+		line-height: 1;
+		letter-spacing: 0.14em;
+		color: var(--text-muted, #94a3b8);
+	}
+	.ad-frame {
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		min-height: 90px;
+		max-height: 120px;
+		overflow: hidden;
+	}
+	@media (max-width: 767px) {
+		.ad-slot {
+			margin-top: 28px;
+			padding-inline: 6px;
+		}
+		.ad-frame {
+			max-height: 100px;
+		}
 	}
 </style>
